@@ -66,7 +66,11 @@ def http_json(url: str, *, retries: int = 6, accept_404: bool = False):
                 return None
             last = e
             if e.code in (429, 500, 502, 503, 504):
-                time.sleep(2 * (i + 1))
+                try:
+                    wait = float(e.headers.get("Retry-After") or 0)
+                except ValueError:
+                    wait = 0
+                time.sleep(max(wait, (30 if e.code == 429 else 2) * (i + 1)))
                 continue
             raise
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
@@ -80,12 +84,12 @@ _scry_last = [0.0]
 
 
 def scryfall(path: str, params: dict | None = None):
-    """Appel Scryfall poli : 1 appel à la fois, ~100 ms d'écart."""
+    """Appel Scryfall poli : 1 appel à la fois, ≥ 250 ms d'écart (Scryfall demande ≥ 100 ms)."""
     url = path if path.startswith("http") else SCRYFALL + path
     if params:
         url += "?" + urllib.parse.urlencode(params)
     with _scry_lock:
-        wait = 0.11 - (time.time() - _scry_last[0])
+        wait = 0.25 - (time.time() - _scry_last[0])
         if wait > 0:
             time.sleep(wait)
         try:
@@ -333,6 +337,7 @@ def build_pokemon(guide: dict, *, full: bool, only_sets: set[str] | None, worker
 RARITY_MTG = {"common": "Commune", "uncommon": "Peu commune", "rare": "Rare", "mythic": "Mythique",
               "special": "Spéciale", "bonus": "Bonus"}
 SF_PRICES: dict[str, dict] = {}
+WARNINGS: list[str] = []
 FINISH = {"nonfoil": ("normal", "Normale"), "foil": ("foil", "Foil"), "etched": ("etched", "Foil gravé")}
 
 
@@ -388,7 +393,11 @@ def mtg_price(v: dict, entry: dict | None, card: dict) -> list[float]:
 
 def build_magic(guide: dict, *, only_sets: set[str] | None) -> list[dict]:
     entries = []
-    sf_sets = {s["code"]: s for s in scryfall("/sets")["data"]}
+    try:
+        sf_sets = {s["code"]: s for s in scryfall("/sets")["data"]}
+    except Exception as e:
+        log(f"  ATTENTION : liste des extensions Scryfall indisponible ({e})")
+        sf_sets = {}
     groups = CONFIG["magic"]["sets"]
     oracle_of: dict[str, set] = {}
     built: dict[str, dict] = {}
@@ -399,11 +408,23 @@ def build_magic(guide: dict, *, only_sets: set[str] | None) -> list[dict]:
             continue
         s = sf_sets.get(code)
         if not s:
-            log(f"  Magic : extension {code} introuvable sur Scryfall")
+            old = load_json(DATA / "catalogue" / "magic" / f"{code}.json")
+            log(f"  ATTENTION {code} : introuvable sur Scryfall" + (" ; fiche précédente conservée" if old else ""))
+            WARNINGS.append(code)
+            if old:
+                built[code] = old
             continue
-        cards = scryfall_search(f"e:{code}", include_extras="true", include_variations="true")
-        fr = {(c["set"], c["collector_number"]): c.get("printed_name") or c["name"]
-              for c in scryfall_search(f"e:{code} lang:fr", include_extras="true", include_variations="true")}
+        try:
+            cards = scryfall_search(f"e:{code}", include_extras="true", include_variations="true")
+            fr = {(c["set"], c["collector_number"]): c.get("printed_name") or c["name"]
+                  for c in scryfall_search(f"e:{code} lang:fr", include_extras="true", include_variations="true")}
+        except Exception as e:  # Scryfall indisponible : on garde la fiche de la veille, les prix CM sont mis à jour
+            old = load_json(DATA / "catalogue" / "magic" / f"{code}.json")
+            log(f"  ATTENTION {code} : Scryfall indisponible ({e}) ; fiche précédente conservée")
+            WARNINGS.append(code)
+            if old:
+                built[code] = old
+            continue
         for c in cards:
             if not c.get("reprint"):
                 oracle_of.setdefault(g.get("licence_group", code), set()).add(c.get("oracle_id"))
@@ -425,10 +446,21 @@ def build_magic(guide: dict, *, only_sets: set[str] | None) -> list[dict]:
             oracles |= oracle_of.get(src, set())
         oracles.discard(None)
         if not oracles:
+            old = load_json(DATA / "catalogue" / "magic" / f"{p['id']}.json")
+            if old:
+                built[p["id"]] = old
             continue
         excl = " ".join(f"-e:{x}" for x in p["exclude_sets"])
-        cands = scryfall_search(f"game:paper {excl} date>={p['since']} ({p['query']})",
-                                include_extras="true", include_variations="true")
+        try:
+            cands = scryfall_search(f"game:paper {excl} date>={p['since']} ({p['query']})",
+                                    include_extras="true", include_variations="true")
+        except Exception as e:
+            old = load_json(DATA / "catalogue" / "magic" / f"{p['id']}.json")
+            log(f"  ATTENTION {p['id']} : Scryfall indisponible ({e}) ; fiche précédente conservée")
+            WARNINGS.append(p["id"])
+            if old:
+                built[p["id"]] = old
+            continue
         cards = [c for c in cands if c.get("oracle_id") in oracles]
         built[p["id"]] = {
             "licence": "magic", "id": p["id"], "name": p["name"], "serie": p.get("serie", ""),
@@ -531,6 +563,9 @@ def main():
     }
     (DATA / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=0), encoding="utf-8")
     log(f"Terminé : {len(sets)} extensions dans l'index.")
+    if WARNINGS:
+        # visible dans le résumé GitHub Actions, sans faire échouer la mise à jour des prix
+        print(f"::warning::Scryfall indisponible pour : {', '.join(WARNINGS)} (fiches de la veille conservées)")
 
 
 if __name__ == "__main__":
