@@ -1,6 +1,8 @@
 // Collections TCG — point d'entrée : navigation, filtre global, écrans.
 import { loadIndex, loadSet, loadPrices, refPrice, imageUrl, setsFor, LICENCES } from './catalogue.js';
 import { esc, eur, eur0, int, dateFr, toast } from './ui.js';
+import { auth } from './store.js';
+import { viewCompte } from './views/compte.js';
 
 const view = document.getElementById('view');
 const fLicence = document.getElementById('f-licence');
@@ -48,6 +50,7 @@ const routes = {
   accueil: viewHome,
   collections: viewCollections,
   completer: viewTodo('Compléter', 'Coût pour finir, cartes à viser, budget d\'achat et export Excel.'),
+  compte: viewCompte,
   stats: viewTodo('Stats', 'Répartition par rareté, par extension, évolution de la valeur.'),
 };
 
@@ -98,7 +101,7 @@ async function viewHome() {
           <td class="num">${int(v.sets)}</td><td class="num">${int(v.cards)}</td><td class="num">${int(v.priced)}</td></tr>`).join('')}</tbody>
       </table>
       <p class="muted small">Prix Cardmarket du ${esc(dateFr((idx.priceGuides?.pokemon || '').slice(0, 10)))}.
-      Votre collection (valeur, courbe, derniers mouvements) apparaîtra ici après la connexion.</p>
+      ${auth.user ? 'Valeur, courbe et derniers mouvements : étape 3.' : 'Votre collection apparaîtra ici après la <a href="#/compte">connexion</a>.'}</p>
     </div>
   </section>`);
 }
@@ -160,10 +163,22 @@ if ('serviceWorker' in navigator) {
   });
 }
 
-document.getElementById('btn-account').addEventListener('click', () => toast('Connexion : étape 2'));
+document.getElementById('btn-account').addEventListener('click', () => { location.hash = '#/compte'; });
+function updateAccountBtn() {
+  const b = document.getElementById('btn-account');
+  b.classList.toggle('signed-in', !!auth.user);
+  b.title = auth.user ? `Compte (${auth.user.email})` : 'Se connecter';
+}
+auth.onChange(() => { updateAccountBtn(); render(); });
 
 // ---------------------------------------------------------------- démarrage
 (async () => {
+  try {
+    await auth.init();
+  } catch (e) {
+    console.warn('Supabase indisponible', e);
+  }
+  updateAccountBtn();
   try {
     await fillSetSelect();
   } catch (e) {

@@ -158,3 +158,5 @@ table.list td.num, table.list th.num { text-align: right; white-space: nowrap; }
 @media (min-width: 720px) {
   .grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
 }
+
+.icon-btn.signed-in::after { content: ''; width: 8px; height: 8px; border-radius: 50%; background: #4ade80; margin-left: -6px; margin-top: -14px; }

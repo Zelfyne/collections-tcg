@@ -5,7 +5,7 @@
  * - Images des cartes (TCGdex, Scryfall) : cache d'abord, conservées pour le hors-ligne.
  * - Supabase et le reste : réseau direct.
  */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
@@ -19,6 +19,10 @@ const SHELL_FILES = [
   './js/app.js',
   './js/catalogue.js',
   './js/ui.js',
+  './js/config.js',
+  './js/store.js',
+  './js/views/compte.js',
+  './js/vendor/supabase-2.120.0.js',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
