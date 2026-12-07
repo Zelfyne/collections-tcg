@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-07T23:04:25Z",
+"generated": "2026-12-07T23:15:23Z",
 "date": "2026-12-07",
 "priceGuides": {
 "pokemon": "2026-12-07T01:29:50+0100",
@@ -3365,6 +3365,38 @@
 "months": [
 "2026-12"
 ]
+},
+{
+"licence": "topps",
+"id": "topps-f1",
+"name": "topps-f1",
+"serie": "Topps",
+"releaseDate": "",
+"official": 353,
+"total": 413,
+"cards": 413,
+"logo": "",
+"symbol": "",
+"priced": 0,
+"v": "a3c277229f",
+"pv": "798057710d",
+"months": []
+},
+{
+"licence": "topps",
+"id": "topps-ucc",
+"name": "topps-ucc",
+"serie": "Topps",
+"releaseDate": "",
+"official": 491,
+"total": 559,
+"cards": 559,
+"logo": "",
+"symbol": "",
+"priced": 0,
+"v": "e9c86cf339",
+"pv": "798057710d",
+"months": []
 }
 ]
 }
