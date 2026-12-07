@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-07T23:15:23Z",
+"generated": "2026-12-07T23:22:06Z",
 "date": "2026-12-07",
 "priceGuides": {
 "pokemon": "2026-12-07T01:29:50+0100",
@@ -3369,32 +3369,32 @@
 {
 "licence": "topps",
 "id": "topps-f1",
-"name": "topps-f1",
-"serie": "Topps",
-"releaseDate": "",
+"name": "Turbo Attax F1 2026",
+"serie": "Turbo Attax F1",
+"releaseDate": "2026-03-01",
 "official": 353,
 "total": 413,
 "cards": 413,
 "logo": "",
 "symbol": "",
 "priced": 0,
-"v": "a3c277229f",
+"v": "132e66ea39",
 "pv": "798057710d",
 "months": []
 },
 {
 "licence": "topps",
 "id": "topps-ucc",
-"name": "topps-ucc",
-"serie": "Topps",
-"releaseDate": "",
+"name": "Match Attax UCC 2026/27",
+"serie": "Match Attax UCC",
+"releaseDate": "2026-09-01",
 "official": 491,
 "total": 559,
 "cards": 559,
 "logo": "",
 "symbol": "",
 "priced": 0,
-"v": "e9c86cf339",
+"v": "14abe873f9",
 "pv": "798057710d",
 "months": []
 }
