@@ -61,12 +61,12 @@
   },
   "topps": {
     "sets": {
-      "f1-26": {
+      "topps-f1": {
         "name": "Turbo Attax F1 2026",
         "serie": "Turbo Attax F1",
         "releaseDate": "2026-03-01"
       },
-      "ucc-2627": {
+      "topps-ucc": {
         "name": "Match Attax UCC 2026/27",
         "serie": "Match Attax UCC",
         "releaseDate": "2026-09-01"
