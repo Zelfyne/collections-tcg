@@ -497,6 +497,7 @@ def finish_set(meta: dict, guide: dict, price_fn) -> dict:
         "releaseDate": meta.get("releaseDate", ""), "official": meta.get("official", 0),
         "total": meta.get("total", 0), "cards": len(meta["cards"]),
         "logo": meta.get("logo", ""), "symbol": meta.get("symbol", ""),
+        **({"aliases": meta["aliases"]} if meta.get("aliases") else {}),
         "priced": len(prices), "v": short_hash(mtext), "pv": short_hash(ptext),
         "months": sorted(p.stem for p in (DATA / "history" / lic / sid).glob("*.jsonl")),
     }
@@ -525,11 +526,53 @@ def append_history(lic: str, sid: str, prices: dict):
     write_if_changed(path, "\n".join(kept) + "\n")
 
 
+
+# ---------------------------------------------------------------- Topps (checklists CSV fournies)
+TOPPS_CSV = ROOT / "sources" / "topps_checklists.csv"
+
+
+def build_topps() -> list[dict]:
+    """Checklists Topps : sources/topps_checklists.csv
+    (UTF-8, séparateur « ; », colonnes licence;extension;card_id;numero;nom;famille;detail;type).
+    Pas de cote automatique : les prix sont saisis dans l'appli."""
+    if not TOPPS_CSV.exists():
+        log("Topps : pas de checklist (sources/topps_checklists.csv absent)")
+        return []
+    import csv
+    text = TOPPS_CSV.read_text(encoding="utf-8-sig")
+    rows = list(csv.DictReader(text.splitlines(), delimiter=";"))
+    names = CONFIG.get("topps", {}).get("sets", {})
+    groups: dict[str, list] = {}
+    for r in rows:
+        r = {(k or "").strip().lower(): (v or "").strip() for k, v in r.items()}
+        if r.get("licence", "topps").lower() != "topps" or not r.get("card_id"):
+            continue
+        groups.setdefault(r.get("extension", ""), []).append(r)
+    entries = []
+    for ext, cards in groups.items():
+        sid = slug(ext)
+        conf = names.get(sid, {})
+        meta = {
+            "licence": "topps", "id": sid, "name": conf.get("name") or ext, "serie": conf.get("serie", "Topps"),
+            "aliases": sorted({ext} - {sid}), "releaseDate": conf.get("releaseDate", ""),
+            "official": sum(1 for c in cards if c.get("type", "").lower().startswith("num")), "total": len(cards),
+            "logo": "", "symbol": "",
+            "cards": [{
+                "id": c["card_id"], "num": c.get("numero", ""), "name": c.get("nom", ""),
+                "rarity": c.get("type", ""), "fam": c.get("famille", ""), "det": c.get("detail", ""),
+                "variants": [{"k": "normal", "label": "Normale", "type": "normal", "main": 1}],
+            } for c in cards],
+        }
+        write_if_changed(DATA / "catalogue" / "topps" / f"{sid}.json", dump(meta))
+        entries.append(finish_set(meta, {}, lambda v, entry, card: [0.0] * 6))
+        log(f"  {sid:10} {len(cards):4} cartes (Topps)")
+    return entries
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--full", action="store_true", help="rafraîchir toutes les cartes Pokémon")
-    ap.add_argument("--only", choices=["pokemon", "magic"], help="une seule licence")
+    ap.add_argument("--only", choices=["pokemon", "magic", "topps"], help="une seule licence")
     ap.add_argument("--sets", help="liste d'extensions (séparées par des virgules), pour tester")
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
@@ -543,6 +586,8 @@ def main():
         g6, created6 = load_price_guide(6)
         guides["pokemon"] = created6
         entries += build_pokemon(g6, full=args.full, only_sets=only_sets, workers=args.workers)
+    if args.only in (None, "topps"):
+        entries += build_topps()
     if args.only in (None, "magic"):
         g1, created1 = load_price_guide(1)
         guides["magic"] = created1

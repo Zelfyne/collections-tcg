@@ -5,63 +5,48 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Collections TCG</title>
   <meta name="description" content="Mes collections de cartes : Pokémon, Magic, Topps.">
-  <meta name="theme-color" content="#1e293b">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0e0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Collections">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/readex-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-row">
-      <h1 class="brand">Collections</h1>
-      <span id="net-status" class="pill" hidden>Hors ligne</span>
+<div class="app">
+  <header class="top">
+    <div class="tr">
+      <button class="back" id="back" hidden>‹ Retour</button>
+      <h1 id="title">Collections TCG</h1>
+      <span class="sync" id="sync" hidden></span>
       <button id="btn-account" class="icon-btn" aria-label="Compte" title="Compte">
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5Z"/></svg>
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
       </button>
     </div>
-    <div class="filters" id="filters">
-      <select id="f-licence" aria-label="Licence">
-        <option value="">Toutes licences</option>
-        <option value="pokemon">Pokémon</option>
-        <option value="magic">Magic</option>
-        <option value="topps">Topps</option>
-      </select>
-      <select id="f-set" aria-label="Extension">
-        <option value="">Toutes extensions</option>
-      </select>
+    <div class="flt" id="flt">
+      <select class="inp" id="flic" aria-label="Licence"></select>
+      <select class="inp" id="fext" aria-label="Extension"></select>
     </div>
   </header>
+  <main id="view" tabindex="-1"><p class="empty">Chargement…</p></main>
+</div>
 
-  <main id="view" class="view" tabindex="-1">
-    <p class="muted center pad">Chargement…</p>
-  </main>
+<div class="tabs"><nav aria-label="Navigation">
+  <a class="tab" href="#/accueil" data-tab="accueil"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg>Accueil</a>
+  <a class="tab" href="#/collections" data-tab="collections"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="9" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Collections</a>
+  <a class="tab" href="#/completer" data-tab="completer"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Compléter</a>
+  <a class="tab" href="#/stats" data-tab="stats"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Stats</a>
+</nav></div>
 
-  <nav class="tabbar" aria-label="Navigation">
-    <a href="#/accueil" data-tab="accueil">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3L12 3Z"/></svg>
-      <span>Accueil</span>
-    </a>
-    <a href="#/collections" data-tab="collections">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z"/></svg>
-      <span>Collections</span>
-    </a>
-    <a href="#/completer" data-tab="completer">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4h10l1 3h3v2h-1.2l-1.6 10.2A2 2 0 0 1 16.2 21H7.8a2 2 0 0 1-2-1.8L4.2 9H3V7h3l1-3Zm-.8 5 1.6 10h8.4l1.6-10H6.2Z"/></svg>
-      <span>Compléter</span>
-    </a>
-    <a href="#/stats" data-tab="stats">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 20V10h3v10H4Zm6 0V4h3v16h-3Zm6 0v-7h3v7h-3Z"/></svg>
-      <span>Stats</span>
-    </a>
-  </nav>
+<div id="layer"><div class="veil" id="veil"></div><section class="sheet" id="sheet" role="dialog" aria-modal="true"></section></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden><span id="tmsg"></span><button id="undo" hidden>Annuler</button></div>
 
-  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-  <script src="js/vendor/supabase-2.120.0.js"></script>
-  <script type="module" src="js/app.js"></script>
+<script src="js/vendor/supabase-2.120.0.js"></script>
+<script type="module" src="js/app.js"></script>
 </body>
 </html>

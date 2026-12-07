@@ -58,5 +58,19 @@
         "query": "is:promo or e:plst or e:sld or e:spg or e:pw26 or e:pf26"
       }
     ]
+  },
+  "topps": {
+    "sets": {
+      "f1-26": {
+        "name": "Turbo Attax F1 2026",
+        "serie": "Turbo Attax F1",
+        "releaseDate": "2026-03-01"
+      },
+      "ucc-2627": {
+        "name": "Match Attax UCC 2026/27",
+        "serie": "Match Attax UCC",
+        "releaseDate": "2026-09-01"
+      }
+    }
   }
 }

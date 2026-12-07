@@ -1,0 +1,202 @@
+// Collections : tuiles par extension, classeur d'une extension (saisie rapide, ajout par numéros),
+// et catalogue complet pour ouvrir une extension pas encore dans ma collection.
+import { scope } from '../app.js';
+import { loadIndex, LICENCES } from '../catalogue.js';
+import { auth } from '../store.js';
+import {
+  getSetData, setStats, cardQty, priceOf, mainVariant, addQty, getQty, setQty, isTracked, modeOf, setSuivie,
+  LANGS, LANG_LABEL, setKey, mySets,
+} from '../state.js';
+import { esc, eur, html, thumb, toast, openSheet, plural, dateFr } from '../ui.js';
+import { withData, bindCards, setHref } from './common.js';
+
+// ---------------------------------------------------------------- liste des extensions
+export async function viewCollections() {
+  const sets = await scope();
+  const data = await withData(sets);
+  const node = html('<section></section>');
+  if (!data.length) {
+    node.innerHTML = `<div class="card"><h2>Aucune extension</h2><p class="small">${auth.user
+      ? 'Votre collection est vide pour ce filtre. Ouvrez une extension du catalogue pour y ajouter des cartes.'
+      : 'Connectez-vous pour voir votre collection, ou parcourez le catalogue.'}</p>
+      <a class="btn y block" href="#/catalogue">Parcourir le catalogue</a></div>`;
+    return node;
+  }
+  let lastLic = null;
+  for (const { s, sd, st } of data) {
+    if (s.licence !== lastLic && data.some((x) => x.s.licence !== s.licence)) node.append(html(`<h2>${esc(LICENCES[s.licence] || s.licence)}</h2>`));
+    lastLic = s.licence;
+    const best = sd.cards.filter((c) => cardQty(sd, c.id) > 0)
+      .map((c) => ({ c, p: priceOf(sd, c, mainVariant(c).k) })).sort((a, b) => b.p - a.p).slice(0, 3);
+    node.append(html(`<a class="tile" href="${setHref(s)}"><b style="font-size:18px">${esc(s.name)}</b>${s.tracked ? (st.mode === 'master' ? '<span class="badge y">master set</span>' : '') : '<span class="badge">non suivie</span>'}
+      <span class="cap" style="font-size:14px"><span>${st.own} / ${st.total} ${st.mode === 'master' ? 'versions' : 'cartes'} · ${Math.floor(st.pc)} %</span><b class="num">${st.value ? esc(eur(st.value)) : ''}</b></span>
+      <span class="bar" style="display:block"><i style="width:${st.pc}%"></i></span>
+      ${best.length ? `<span class="fan">${best.map((o) => `<span>${thumb(o.c)}</span>`).join('')}</span>` : ''}</a>`));
+  }
+  node.append(html('<p class="note" style="text-align:center"><a href="#/catalogue">Parcourir tout le catalogue</a> pour ajouter une autre extension.</p>'));
+  return node;
+}
+
+// ---------------------------------------------------------------- catalogue complet
+let catQ = '';
+export async function viewCatalogue() {
+  const idx = await loadIndex();
+  const mine = new Set((await mySets()).map((s) => s.key));
+  const node = html(`<section>
+    <div class="tools"><input class="inp grow" id="cq" type="search" placeholder="Nom de l'extension, série, code…" value="${esc(catQ)}" aria-label="Rechercher une extension"></div>
+    <div id="cl"></div>
+    <p class="note">Catalogue du ${esc(dateFr(idx.date))} · ${idx.sets.length} extensions · prix Cardmarket.</p></section>`);
+  const draw = () => {
+    const q = catQ.trim().toLowerCase();
+    const list = idx.sets.filter((s) => !q || `${s.name} ${s.serie} ${s.id}`.toLowerCase().includes(q))
+      .sort((a, b) => a.licence.localeCompare(b.licence) || (b.releaseDate || '').localeCompare(a.releaseDate || ''));
+    let lic = null, serie = null, out = '';
+    for (const s of list) {
+      if (s.licence !== lic) { out += `<h2>${esc(LICENCES[s.licence] || s.licence)}</h2>`; lic = s.licence; serie = null; }
+      if (s.serie !== serie) { out += `<p class="lbl" style="margin-top:12px">${esc(s.serie || 'Autres')}</p>`; serie = s.serie; }
+      out += `<a class="row" href="${setHref(s)}"><span class="t"><b>${esc(s.name)}${mine.has(`${s.licence}/${s.id}`) ? '<span class="badge y">dans ma collection</span>' : ''}</b>
+        <small>${esc(s.id)} · ${plural(s.cards, 'carte')}${s.releaseDate ? ` · ${esc(s.releaseDate.slice(0, 4))}` : ''}</small></span></a>`;
+    }
+    node.querySelector('#cl').innerHTML = out || '<p class="empty">Aucune extension</p>';
+  };
+  node.querySelector('#cq').addEventListener('input', (e) => { catQ = e.target.value; draw(); });
+  draw();
+  return node;
+}
+
+// ---------------------------------------------------------------- classeur d'une extension
+const V = { filt: 'all', q: '', sort: 'num', quick: false, key: null };
+export const prefLang = (licence) => localStorage.getItem(`ctcg-lang-${licence}`) || LANGS[licence]?.[0] || 'fr';
+
+export async function viewSet(licence, id) {
+  const sd = await getSetData(licence, id);
+  const k = setKey(licence, id);
+  if (V.key !== k) Object.assign(V, { filt: 'all', q: '', key: k });
+  const st = setStats(sd);
+  const tracked = isTracked(licence, id);
+  const mode = modeOf(licence, id);
+  const node = html(`<section>
+    <div class="cap" style="font-size:14px;margin-top:12px"><span>${st.own} / ${st.total} ${mode === 'master' ? 'versions' : 'cartes'} · ${Math.floor(st.pc)} %</span><b class="num">${st.value ? esc(eur(st.value)) : ''}</b></div>
+    <div class="bar"><i style="width:${st.pc}%"></i></div>
+    ${auth.user ? `<div class="tools" style="padding-bottom:0">
+      <label class="sw"><input type="checkbox" id="trk" ${tracked ? 'checked' : ''}> Suivie</label>
+      <select class="inp" id="mode" aria-label="Mode de complétion" ${tracked ? '' : 'disabled'}>
+        <option value="base" ${mode === 'base' ? 'selected' : ''}>Une version par carte</option>
+        <option value="master" ${mode === 'master' ? 'selected' : ''}>Master set (toutes versions)</option></select></div>` : ''}
+    <div class="tools"><div class="seg">${[['all', 'Toutes'], ['own', 'Possédées'], ['miss', 'Manquantes'], ['dbl', 'Doubles']]
+      .map(([f, l]) => `<button data-filt="${f}" aria-pressed="${V.filt === f}">${l}</button>`).join('')}</div>
+      <input class="inp grow" id="q" type="search" placeholder="Nom ou numéro" value="${esc(V.q)}" aria-label="Rechercher une carte">
+      <select class="inp" id="sort" aria-label="Trier"><option value="num">N°</option><option value="prix" ${V.sort === 'prix' ? 'selected' : ''}>Prix</option></select></div>
+    ${auth.user ? `<div class="tools" style="padding-top:0"><label class="sw grow"><input type="checkbox" id="quick" ${V.quick ? 'checked' : ''}> Saisie rapide : un appui = +1</label>
+      <button class="btn y" id="bulk">+ Par numéros</button></div>` : ''}
+    <div class="grid" id="grid"></div>
+    <p class="note">${sd.licence === 'topps' ? 'Pas de visuel officiel ni de cote automatique pour Topps : prix à saisir dans la fiche de la carte.'
+      : sd.perso ? 'Série personnelle : images et prix de la carte d\'origine.' : `Prix Cardmarket (tendance) · ${esc(sd.serie || '')}${sd.releaseDate ? ` · sortie le ${esc(dateFr(sd.releaseDate))}` : ''}.`}
+      ${tracked ? '' : ' Extension non suivie : hors calcul de complétion dans Compléter.'}</p>
+  </section>`);
+
+  const grid = node.querySelector('#grid');
+  const drawGrid = () => {
+    const q = V.q.trim().toLowerCase();
+    let list = sd.cards.filter((c) => {
+      const n = cardQty(sd, c.id);
+      if (V.filt === 'own' && !n) return false;
+      if (V.filt === 'miss' && n) return false;
+      if (V.filt === 'dbl' && n < 2) return false;
+      return !q || `${c.name} ${c.num} ${c.fam || ''} ${c.nameEn || ''}`.toLowerCase().includes(q) || c.num.replace(/^0+/, '') === q;
+    });
+    if (V.sort === 'prix') list = list.slice().sort((a, b) => priceOf(sd, b, mainVariant(b).k) - priceOf(sd, a, mainVariant(a).k));
+    grid.innerHTML = list.map((c) => {
+      const n = cardQty(sd, c.id);
+      const p = priceOf(sd, c, mainVariant(c).k);
+      return `<button class="pk ${n ? '' : 'no'}" data-card="${esc(`${licence}/${id}/${c.id}`)}" aria-label="${esc(`${c.name} n° ${c.num}`)}">${thumb(c)}
+        <span class="nb">${esc(c.num)}</span>${n > 1 ? `<span class="qty">×${n}</span>` : ''}
+        <span class="cap"><span>${esc(c.num)}</span><b class="num">${p ? esc(eur(p)) : ''}</b></span></button>`;
+    }).join('') || '<p class="empty">Aucune carte</p>';
+  };
+  drawGrid();
+
+  node.addEventListener('click', (e) => {
+    const f = e.target.closest('[data-filt]');
+    if (f) { V.filt = f.dataset.filt; node.querySelectorAll('[data-filt]').forEach((b) => b.setAttribute('aria-pressed', b === f)); drawGrid(); }
+  });
+  node.querySelector('#q').addEventListener('input', (e) => { V.q = e.target.value; drawGrid(); });
+  node.querySelector('#sort').addEventListener('change', (e) => { V.sort = e.target.value; drawGrid(); });
+  node.querySelector('#quick')?.addEventListener('change', (e) => { V.quick = e.target.checked; });
+  node.querySelector('#bulk')?.addEventListener('click', () => openBulk(sd));
+  node.querySelector('#trk')?.addEventListener('change', async (e) => {
+    try {
+      await setSuivie(licence, id, { suivie: e.target.checked, nom: sd.name, source: sd.perso ? 'perso' : ({ pokemon: 'tcgdex', magic: 'scryfall', topps: 'topps' })[licence] });
+      toast(e.target.checked ? 'Extension suivie' : 'Extension retirée du suivi');
+    } catch (err) { toast(`Échec : ${err.message}`); }
+  });
+  node.querySelector('#mode')?.addEventListener('change', async (e) => {
+    try { await setSuivie(licence, id, { mode: e.target.value }); } catch (err) { toast(`Échec : ${err.message}`); }
+  });
+
+  // Saisie rapide : un appui = +1 sur la version principale, langue préférée
+  bindCards(node, {
+    intercept: (t) => {
+      if (!V.quick || !t.classList.contains('pk') || !auth.user) return false;
+      const cid = t.dataset.card.split('/').slice(2).join('/');
+      const card = sd.byId.get(cid);
+      const vk = mainVariant(card).k, lang = prefLang(licence);
+      addQty(licence, id, cid, vk, lang, 1);
+      t.classList.remove('flash'); void t.offsetWidth; t.classList.add('flash');
+      toast(`+1 ${card.name} n° ${card.num}`, () => addQty(licence, id, cid, vk, lang, -1));
+      return true;
+    },
+  });
+  return { node, title: sd.name };
+}
+
+// ---------------------------------------------------------------- ajout par numéros
+function openBulk(sd) {
+  const counts = new Map();
+  for (const c of sd.cards) for (const v of c.variants) if (!v.main) counts.set(v.label, (counts.get(v.label) || 0) + 1);
+  const others = [...counts].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([l]) => l);
+  const langs = LANGS[sd.licence] || ['fr'];
+  const node = html(`<div><h3 style="font-size:22px;margin:0 0 6px">Ajouter par numéros</h3>
+    <p class="lbl">${esc(sd.name)} · séparer par des virgules ou des espaces, plages avec un tiret${sd.licence === 'topps' ? ', codes imprimés acceptés (LE3)' : ''}.</p>
+    <textarea class="inp" id="nums" rows="3" style="width:100%;margin:12px 0" placeholder="${sd.licence === 'topps' ? '12, 45-48, LE3' : '12, 45-48, 101'}"></textarea>
+    <div class="tools" style="padding:0"><select class="inp" id="bv" aria-label="Version"><option value="">Version principale</option>${others.map((l) => `<option>${esc(l)}</option>`).join('')}</select>
+    ${langs.length > 1 ? `<select class="inp" id="bl" aria-label="Langue">${langs.map((l) => `<option value="${l}" ${l === prefLang(sd.licence) ? 'selected' : ''}>${LANG_LABEL[l] || l}</option>`).join('')}</select>` : ''}
+    <button class="btn y grow" id="doBulk">Ajouter</button></div>
+    <p class="note" id="bres"></p><button class="btn ghost block" data-close style="margin-top:14px">Fermer</button></div>`);
+  node.querySelector('#doBulk').addEventListener('click', () => {
+    const label = node.querySelector('#bv').value;
+    const lang = node.querySelector('#bl')?.value || langs[0];
+    const want = [];
+    for (const tok of node.querySelector('#nums').value.split(/[\s,;]+/).filter(Boolean)) {
+      const m = tok.match(/^([A-Za-z]*)(\d+)-\1?(\d+)$/);
+      if (m) { for (let n = +m[2]; n <= +m[3] && n - m[2] < 500; n++) want.push(m[1] + n); } else want.push(tok);
+    }
+    const done = [], bad = [], noVar = [];
+    for (const w of want) {
+      const card = findByNum(sd, w);
+      if (!card) { bad.push(w); continue; }
+      const v = label ? card.variants.find((x) => x.label === label) : mainVariant(card);
+      if (!v) { noVar.push(w); continue; }
+      done.push([card.id, v.k, getQty(sd.licence, sd.id, card.id, v.k, lang)]);
+      addQty(sd.licence, sd.id, card.id, v.k, lang, 1);
+    }
+    node.querySelector('#bres').textContent = `${plural(done.length, 'carte ajoutée', 'cartes ajoutées')}`
+      + (bad.length ? ` · introuvable : ${bad.join(', ')}` : '') + (noVar.length ? ` · sans cette version : ${noVar.join(', ')}` : '');
+    if (done.length) {
+      node.querySelector('#nums').value = [...bad, ...noVar].join(', ');
+      toast(`${plural(done.length, 'carte ajoutée', 'cartes ajoutées')}`, () => {
+        for (const [cid, vk, before] of done.reverse()) setQty(sd.licence, sd.id, cid, vk, lang, before);
+      });
+    }
+  });
+  openSheet(node);
+  setTimeout(() => node.querySelector('#nums').focus(), 300);
+}
+
+function findByNum(sd, w) {
+  const lw = w.toLowerCase();
+  return sd.cards.find((c) => c.num.toLowerCase() === lw)
+    || (/^\d+$/.test(w) ? sd.cards.find((c) => /^\d+$/.test(c.num) && +c.num === +w) : null)
+    || sd.cards.find((c) => c.id.toLowerCase() === lw);
+}
+

@@ -1,190 +1,172 @@
-// Collections TCG — point d'entrée : navigation, filtre global, écrans.
-import { loadIndex, loadSet, loadPrices, refPrice, imageUrl, setsFor, LICENCES } from './catalogue.js';
-import { esc, eur, eur0, int, dateFr, toast } from './ui.js';
+// Collections TCG — point d'entrée : navigation, filtre global licence / extension, synchronisation.
+import { loadIndex, LICENCES } from './catalogue.js';
 import { auth } from './store.js';
+import { db, loadAll, mySets, onData, pendingCount, invalidateSetData, clearLocal, flush } from './state.js';
+import { $, esc, toast, closeSheet, sheetOpen } from './ui.js';
 import { viewCompte } from './views/compte.js';
-
-const view = document.getElementById('view');
-const fLicence = document.getElementById('f-licence');
-const fSet = document.getElementById('f-set');
+import { viewAccueil } from './views/accueil.js';
+import { viewCollections, viewSet, viewCatalogue } from './views/collections.js';
+import { viewCompleter } from './views/completer.js';
+import { viewStats } from './views/stats.js';
 
 // ---------------------------------------------------------------- filtre global
-export const filter = {
-  licence: localStorage.getItem('f-licence') || '',
-  set: localStorage.getItem('f-set') || '', // "licence/id"
-};
+export const filter = { lic: 'all', ext: 'all' }; // ext = "licence/id"
+try { Object.assign(filter, JSON.parse(localStorage.getItem('ctcg-filtre') || '{}')); } catch (e) { /* défaut */ }
+function saveFilter() { localStorage.setItem('ctcg-filtre', JSON.stringify(filter)); }
 
-async function fillSetSelect() {
-  const idx = await loadIndex();
-  const sets = setsFor(idx, filter.licence).slice().reverse(); // plus récentes d'abord
-  const groups = new Map();
-  for (const s of sets) {
-    const g = `${LICENCES[s.licence] || s.licence} — ${s.serie || 'Autres'}`;
-    if (!groups.has(g)) groups.set(g, []);
-    groups.get(g).push(s);
-  }
-  fSet.innerHTML = '<option value="">Toutes extensions</option>' + [...groups].map(([g, list]) =>
-    `<optgroup label="${esc(g)}">${list.map((s) =>
-      `<option value="${esc(`${s.licence}/${s.id}`)}">${esc(s.name)}</option>`).join('')}</optgroup>`).join('');
-  if (filter.set && !idx.byKey.has(filter.set)) filter.set = '';
-  fSet.value = filter.set;
+/** Extensions de ma collection retenues par le filtre. */
+export async function scope() {
+  return (await mySets()).filter((s) => (filter.lic === 'all' || s.licence === filter.lic) && (filter.ext === 'all' || s.key === filter.ext));
+}
+export async function scopeName() {
+  if (filter.ext !== 'all') return (await mySets()).find((s) => s.key === filter.ext)?.name || filter.ext;
+  if (filter.lic !== 'all') return LICENCES[filter.lic] || filter.lic;
+  return 'toutes mes collections';
+}
+export function setFilter(lic, ext) {
+  filter.lic = lic;
+  filter.ext = ext;
+  saveFilter();
 }
 
-fLicence.value = filter.licence;
-fLicence.addEventListener('change', async () => {
-  filter.licence = fLicence.value;
-  filter.set = '';
-  localStorage.setItem('f-licence', filter.licence);
-  localStorage.setItem('f-set', '');
-  await fillSetSelect();
-  render();
-});
-fSet.addEventListener('change', () => {
-  filter.set = fSet.value;
-  localStorage.setItem('f-set', filter.set);
-  render();
+async function drawFilter(hide) {
+  const sets = await mySets();
+  if (filter.ext !== 'all' && !sets.some((s) => s.key === filter.ext)) filter.ext = 'all';
+  const lics = Object.keys(LICENCES).filter((l) => sets.some((s) => s.licence === l));
+  if (filter.lic !== 'all' && !lics.includes(filter.lic)) filter.lic = 'all';
+  $('#flt').hidden = hide || !sets.length;
+  $('#flic').innerHTML = `<option value="all">Toutes licences</option>${lics.map((l) => `<option value="${l}" ${filter.lic === l ? 'selected' : ''}>${esc(LICENCES[l])}</option>`).join('')}`;
+  const shown = lics.filter((l) => filter.lic === 'all' || l === filter.lic);
+  $('#fext').innerHTML = `<option value="all">Toutes extensions</option>${shown.map((l) => (filter.lic === 'all' ? `<optgroup label="${esc(LICENCES[l])}">` : '')
+    + sets.filter((s) => s.licence === l).map((s) => `<option value="${esc(s.key)}" ${filter.ext === s.key ? 'selected' : ''}>${esc(s.name)}${s.tracked ? '' : ' ·'}</option>`).join('')
+    + (filter.lic === 'all' ? '</optgroup>' : '')).join('')}`;
+  $('#flic').classList.toggle('on', filter.lic !== 'all');
+  $('#fext').classList.toggle('on', filter.ext !== 'all');
+}
+$('#flic').addEventListener('change', (e) => { setFilter(e.target.value, 'all'); render(true); });
+$('#fext').addEventListener('change', (e) => {
+  const v = e.target.value;
+  setFilter(v === 'all' ? filter.lic : (filter.lic === 'all' ? 'all' : v.split('/')[0]), v);
+  render(true);
 });
 
 // ---------------------------------------------------------------- routeur
-const routes = {
-  accueil: viewHome,
-  collections: viewCollections,
-  completer: viewTodo('Compléter', 'Coût pour finir, cartes à viser, budget d\'achat et export Excel.'),
-  compte: viewCompte,
-  stats: viewTodo('Stats', 'Répartition par rareté, par extension, évolution de la valeur.'),
-};
+const TITLES = { accueil: 'Mes collections', collections: 'Collections', completer: 'Compléter', stats: 'Statistiques', compte: 'Compte', catalogue: 'Catalogue' };
 
 function parseHash() {
-  const [name, ...rest] = (location.hash.replace(/^#\/?/, '') || 'accueil').split('/');
-  return { name: routes[name] ? name : 'accueil', args: rest.map(decodeURIComponent) };
+  const [name, ...args] = (location.hash.replace(/^#\/?/, '') || 'accueil').split('/').map(decodeURIComponent);
+  return { name: TITLES[name] ? name : 'accueil', args };
 }
 
-let renderSeq = 0;
-async function render() {
+let seq = 0;
+const scrollMemo = new Map();
+export async function render(toTop = false) {
   const { name, args } = parseHash();
-  document.querySelectorAll('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === name));
-  const seq = ++renderSeq;
+  const inSet = name === 'collections' && args.length >= 2;
+  const tab = name === 'catalogue' ? 'collections' : name;
+  document.querySelectorAll('.tab').forEach((a) => a.setAttribute('aria-current', a.dataset.tab === tab ? 'page' : 'false'));
+  $('#back').hidden = !(inSet || name === 'catalogue' || name === 'compte');
+  const my = ++seq;
+  const y = window.scrollY;
   try {
-    const node = await routes[name](...args);
-    if (seq !== renderSeq) return; // une navigation plus récente a eu lieu
-    view.replaceChildren(...(Array.isArray(node) ? node : [node]));
+    await drawFilter(inSet || name === 'compte' || name === 'catalogue');
+    let title = TITLES[name];
+    let node;
+    if (!auth.user && !['compte', 'catalogue', 'collections'].includes(name)) node = await welcome();
+    else if (inSet) {
+      const r = await viewSet(args[0], args[1]);
+      title = r.title;
+      node = r.node;
+    } else {
+      node = await ({ accueil: viewAccueil, collections: viewCollections, completer: viewCompleter, stats: viewStats,
+        compte: viewCompte, catalogue: viewCatalogue })[name](...args);
+    }
+    if (my !== seq) return;
+    $('#title').textContent = title;
+    $('#view').replaceChildren(...(Array.isArray(node) ? node : [node]));
+    window.scrollTo(0, toTop ? 0 : y);
   } catch (e) {
     console.error(e);
-    if (seq === renderSeq) view.innerHTML = `<div class="card"><b>Erreur</b><p class="muted small">${esc(e.message)}</p></div>`;
+    if (my === seq) $('#view').innerHTML = `<div class="card"><b>Erreur</b><p class="note">${esc(e.message || e)}</p></div>`;
   }
 }
-window.addEventListener('hashchange', render);
 
-function el(str) {
-  const t = document.createElement('template');
-  t.innerHTML = str.trim();
-  return t.content.firstElementChild;
-}
+let lastHash = location.hash;
+window.addEventListener('hashchange', () => {
+  scrollMemo.set(lastHash, window.scrollY);
+  lastHash = location.hash;
+  if (sheetOpen()) closeSheet();
+  render(true).then(() => { if (scrollMemo.has(location.hash)) window.scrollTo(0, scrollMemo.get(location.hash)); });
+});
+let navCount = 0;
+window.addEventListener('hashchange', () => { navCount++; });
+$('#back').addEventListener('click', () => {
+  if (navCount > 0) history.back();
+  else location.hash = '#/collections';
+});
 
-// ---------------------------------------------------------------- écrans (étape 1 : catalogue seul)
-async function viewHome() {
+async function welcome() {
   const idx = await loadIndex();
-  const sets = setsFor(idx, filter.licence);
-  const byLic = {};
-  for (const s of sets) {
-    byLic[s.licence] ??= { sets: 0, cards: 0, priced: 0 };
-    byLic[s.licence].sets++;
-    byLic[s.licence].cards += s.cards;
-    byLic[s.licence].priced += s.priced;
-  }
-  return el(`<section>
-    <div class="card">
-      <div class="card-head"><h2>Catalogue</h2><span class="pill ok">à jour du ${esc(dateFr(idx.date))}</span></div>
-      <table class="list">
-        <thead><tr><th>Licence</th><th class="num">Extensions</th><th class="num">Cartes</th><th class="num">Avec prix</th></tr></thead>
-        <tbody>${Object.entries(byLic).map(([l, v]) => `<tr><td>${esc(LICENCES[l] || l)}</td>
-          <td class="num">${int(v.sets)}</td><td class="num">${int(v.cards)}</td><td class="num">${int(v.priced)}</td></tr>`).join('')}</tbody>
-      </table>
-      <p class="muted small">Prix Cardmarket du ${esc(dateFr((idx.priceGuides?.pokemon || '').slice(0, 10)))}.
-      ${auth.user ? 'Valeur, courbe et derniers mouvements : étape 3.' : 'Votre collection apparaîtra ici après la <a href="#/compte">connexion</a>.'}</p>
-    </div>
-  </section>`);
+  const t = document.createElement('section');
+  t.innerHTML = `<div class="hero"><p class="lbl">Bienvenue</p><p class="big">Mes cartes</p>
+    <p>Connectez-vous pour retrouver votre collection sur tous vos appareils.</p>
+    <p><a class="btn y block" href="#/compte">Se connecter</a></p>
+    <p class="note">Catalogue à jour du ${esc(new Date(`${idx.date}T12:00`).toLocaleDateString('fr-FR'))} :
+    ${idx.sets.length} extensions. <a href="#/catalogue">Parcourir</a></p></div>`;
+  return t;
 }
 
-async function viewCollections(licence, id) {
-  if (!licence && filter.set) [licence, id] = filter.set.split('/');
-  const idx = await loadIndex();
-  if (!licence || !id) {
-    const sets = setsFor(idx, filter.licence).slice().reverse();
-    const node = el(`<section class="card set-list"><div class="card-head"><h2>Extensions</h2>
-      <span class="muted small">${int(sets.length)}</span></div></section>`);
-    for (const s of sets) {
-      const sym = s.symbol ? (s.symbol.includes('tcgdex') ? `${s.symbol}.webp` : s.symbol) : '';
-      const item = el(`<a class="set-item" href="#/collections/${encodeURIComponent(s.licence)}/${encodeURIComponent(s.id)}" style="color:inherit;text-decoration:none">
-        ${sym ? `<img class="sym" loading="lazy" src="${esc(sym)}" alt="">` : '<span class="sym"></span>'}
-        <div class="grow"><div class="name">${esc(s.name)}</div>
-        <div class="muted small">${esc(LICENCES[s.licence])} · ${esc(s.serie)} · ${int(s.cards)} cartes</div></div>
-        <span class="muted tiny nowrap">${esc((s.releaseDate || '').slice(0, 4))}</span></a>`);
-      item.querySelector('img')?.addEventListener('error', (e) => { e.target.style.visibility = 'hidden'; });
-      node.append(item);
-    }
-    return node;
-  }
-  const [set, prices] = await Promise.all([loadSet(licence, id), loadPrices(licence, id)]);
-  const node = el(`<section>
-    <div class="card"><div class="card-head"><h2>${esc(set.name)}</h2><a href="#/collections" class="small">Toutes</a></div>
-    <div class="muted small">${esc(set.serie)} · ${int(set.cards.length)} cartes · sortie le ${esc(dateFr(set.releaseDate))}</div></div>
-    <div class="grid"></div></section>`);
-  const grid = node.querySelector('.grid');
-  for (const c of set.cards) {
-    const main = c.variants.find((v) => v.main) || c.variants[0];
-    const price = main ? refPrice(prices, c.id, main.k) : 0;
-    const tile = el(`<div class="tile" title="${esc(`${c.num} · ${c.name} · ${eur(price)}`)}">
-      <div class="ph"><b>${esc(c.num)}</b><span>${esc(c.name)}</span></div>
-      ${c.img ? `<img loading="lazy" decoding="async" src="${esc(imageUrl(c))}" alt="${esc(c.name)}">` : ''}
-      <span class="num">${esc(c.num)}</span></div>`);
-    tile.querySelector('img')?.addEventListener('error', (e) => e.target.remove());
-    grid.append(tile);
-  }
-  return node;
-}
-
-function viewTodo(title, text) {
-  return async () => el(`<section class="card"><h2>${esc(title)}</h2>
-    <p class="muted">${esc(text)}</p><p class="muted small">Écran en construction (étape 3).</p></section>`);
-}
-
-// ---------------------------------------------------------------- hors ligne + service worker
-function updateNet() { document.getElementById('net-status').hidden = navigator.onLine; }
-window.addEventListener('online', updateNet);
-window.addEventListener('offline', updateNet);
-updateNet();
-
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js').catch((e) => console.warn('SW', e));
-  const hadController = !!navigator.serviceWorker.controller;
-  navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (hadController) toast('Application mise à jour — rechargez pour en profiter', 5000);
-  });
-}
-
-document.getElementById('btn-account').addEventListener('click', () => { location.hash = '#/compte'; });
-function updateAccountBtn() {
-  const b = document.getElementById('btn-account');
+// ---------------------------------------------------------------- compte + synchro
+$('#btn-account').addEventListener('click', () => { location.hash = '#/compte'; });
+function updateHeader() {
+  const b = $('#btn-account');
   b.classList.toggle('signed-in', !!auth.user);
   b.title = auth.user ? `Compte (${auth.user.email})` : 'Se connecter';
+  const n = pendingCount();
+  const sync = $('#sync');
+  if (!navigator.onLine) { sync.hidden = false; sync.textContent = n ? `hors ligne · ${n} en attente` : 'hors ligne'; sync.className = 'sync off'; }
+  else if (db.error && auth.user) { sync.hidden = false; sync.textContent = 'erreur de synchro'; sync.className = 'sync off'; sync.title = db.error.message || ''; }
+  else if (n) { sync.hidden = false; sync.textContent = `${n} à envoyer…`; sync.className = 'sync'; }
+  else sync.hidden = true;
 }
-auth.onChange(() => { updateAccountBtn(); render(); });
+window.addEventListener('online', updateHeader);
+window.addEventListener('offline', updateHeader);
+
+let dataTimer = null;
+onData(() => {
+  updateHeader();
+  // pas de re-rendu pendant une saisie dans la fiche : la vue se met à jour à la fermeture
+  clearTimeout(dataTimer);
+  dataTimer = setTimeout(() => { if (!sheetOpen() && !document.activeElement?.matches('input,textarea,select')) render(); }, 50);
+});
+
+auth.onChange(async () => {
+  clearLocal();
+  invalidateSetData();
+  updateHeader();
+  await loadAll();
+  render(true);
+});
+
+// ---------------------------------------------------------------- service worker
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').catch((e) => console.warn('SW', e));
+  const had = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (had) toast('Nouvelle version installée', () => location.reload(), 10000);
+  });
+  const undoBtn = $('#undo');
+  new MutationObserver(() => { undoBtn.textContent = $('#tmsg').textContent.startsWith('Nouvelle version') ? 'Recharger' : 'Annuler'; })
+    .observe($('#tmsg'), { childList: true, characterData: true, subtree: true });
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && auth.user) flush().catch(() => {});
+});
 
 // ---------------------------------------------------------------- démarrage
 (async () => {
-  try {
-    await auth.init();
-  } catch (e) {
-    console.warn('Supabase indisponible', e);
-  }
-  updateAccountBtn();
-  try {
-    await fillSetSelect();
-  } catch (e) {
-    console.error(e);
-  }
-  render();
+  try { await auth.init(); } catch (e) { console.warn('Supabase indisponible', e); }
+  updateHeader();
+  if (auth.user) loadAll().then(() => render());
+  render(true);
 })();
-
-export { eur0 };

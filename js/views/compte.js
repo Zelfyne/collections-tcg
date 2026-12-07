@@ -22,9 +22,9 @@ function loginPanel() {
       <form id="f-code" hidden>
         <label class="field-label" for="code">Code reçu par e-mail</label>
         <input id="code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required>
-        <div class="row" style="margin-top:12px">
+        <div class="tools" style="margin-top:12px;padding:0">
           <button class="btn" type="button" id="b-back">Changer d'adresse</button>
-          <button class="btn primary spacer" type="submit">Valider</button>
+          <button class="btn primary grow" type="submit">Valider</button>
         </div>
       </form>
       <p id="msg" class="small" hidden></p>
