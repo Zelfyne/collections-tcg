@@ -1,0 +1,59 @@
+name: Catalogue
+
+on:
+  schedule:
+    # chaque nuit, après la publication des price guides Cardmarket (~00:30 UTC)
+    - cron: "37 2 * * *"
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Rafraîchir toutes les cartes Pokémon (sinon : récentes + rotation hebdomadaire)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "catalogue/**"
+      - ".github/workflows/catalogue.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalogue
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Construire le catalogue
+        run: python catalogue/build.py ${{ inputs.full && '--full' || '' }}
+
+      - name: Volume des fichiers produits
+        run: |
+          du -sh data/catalogue data/prices data/history
+          echo "Fichiers : $(find data -type f | wc -l)"
+
+      - name: Commiter les données
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+            exit 0
+          fi
+          git commit -q -m "Catalogue du $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

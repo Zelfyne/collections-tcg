@@ -1,0 +1,537 @@
+#!/usr/bin/env python3
+"""Construit le catalogue public de Collections TCG dans data/.
+
+Sources
+- Pokémon : TCGdex (https://api.tcgdex.net/v2/fr) pour les cartes, variantes et images ;
+  prix Cardmarket (price_guide_6.json) rapprochés par l'identifiant produit Cardmarket
+  que TCGdex expose pour chaque variante (variants_detailed[].thirdParty.cardmarket).
+- Magic : Scryfall pour les cartes et images ; prix Cardmarket (price_guide_1.json)
+  rapprochés par cardmarket_id, repli sur les prix eur / eur_foil de Scryfall.
+
+Fichiers produits (aucune donnée de collection personnelle) :
+- data/index.json                              liste des extensions + empreintes
+- data/catalogue/<licence>/<extension>.json    cartes et variantes (change rarement)
+- data/prices/<licence>/<extension>.json       prix du jour
+- data/history/<licence>/<extension>/<AAAA-MM>.jsonl
+      historique compact : 1re ligne {"keys": [...]}, puis une ligne par jour
+      {"d": "AAAA-MM-JJ", "v": [centimes...]} alignée sur la dernière ligne "keys".
+
+Uniquement la bibliothèque standard Python (pas de dépendance à installer).
+"""
+from __future__ import annotations
+
+import argparse
+import concurrent.futures as cf
+import datetime as dt
+import hashlib
+import json
+import os
+import re
+import sys
+import threading
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+import zlib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+CONFIG = json.loads((Path(__file__).parent / "config.json").read_text(encoding="utf-8"))
+
+UA = "CollectionsTCG/1.0 (+https://github.com/Zelfyne/collections-tcg)"
+TCGDEX = "https://api.tcgdex.net/v2/fr"
+SCRYFALL = "https://api.scryfall.com"
+PRICE_GUIDE = "https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_{}.json"
+
+TODAY = dt.datetime.now(dt.timezone.utc).date()
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+# ---------------------------------------------------------------- HTTP
+def http_json(url: str, *, retries: int = 6, accept_404: bool = False):
+    last = None
+    for i in range(retries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 404 and accept_404:
+                return None
+            last = e
+            if e.code in (429, 500, 502, 503, 504):
+                time.sleep(2 * (i + 1))
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            last = e
+            time.sleep(2 * (i + 1))
+    raise RuntimeError(f"Échec {url}: {last}")
+
+
+_scry_lock = threading.Lock()
+_scry_last = [0.0]
+
+
+def scryfall(path: str, params: dict | None = None):
+    """Appel Scryfall poli : 1 appel à la fois, ~100 ms d'écart."""
+    url = path if path.startswith("http") else SCRYFALL + path
+    if params:
+        url += "?" + urllib.parse.urlencode(params)
+    with _scry_lock:
+        wait = 0.11 - (time.time() - _scry_last[0])
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            return http_json(url, accept_404=True)
+        finally:
+            _scry_last[0] = time.time()
+
+
+def scryfall_search(q: str, **extra):
+    params = {"q": q, "unique": "prints", "order": "set", **extra}
+    page = scryfall("/cards/search", params)
+    out = []
+    while page:
+        out.extend(page.get("data", []))
+        if not page.get("has_more"):
+            break
+        page = scryfall(page["next_page"])
+    return out
+
+
+# ---------------------------------------------------------------- utilitaires
+def slug(s: str) -> str:
+    s = unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-") or "x"
+
+
+def num(x):
+    """Prix Cardmarket : None ou 0 = donnée absente."""
+    try:
+        x = float(x)
+    except (TypeError, ValueError):
+        return 0.0
+    return round(x, 2) if x > 0 else 0.0
+
+
+def ref_price(trend, avg7, avg30, avg1, avg, low):
+    """Ordre de repli : tendance → moyenne 7 j → 30 j → 1 j → moyenne → plus bas."""
+    for v in (trend, avg7, avg30, avg1, avg, low):
+        if v and v > 0:
+            return v
+    return 0.0
+
+
+def dump(obj) -> str:
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+
+
+def write_if_changed(path: Path, text: str) -> bool:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists() and path.read_text(encoding="utf-8") == text:
+        return False
+    path.write_text(text, encoding="utf-8")
+    return True
+
+
+def short_hash(text: str) -> str:
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:10]
+
+
+def load_json(path: Path, default=None):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def load_price_guide(n: int) -> tuple[dict, str]:
+    log(f"Téléchargement price_guide_{n}.json…")
+    d = http_json(PRICE_GUIDE.format(n))
+    guide = {p["idProduct"]: p for p in d["priceGuides"]}
+    log(f"  {len(guide)} produits, créé le {d.get('createdAt')}")
+    return guide, d.get("createdAt", "")
+
+
+def cm_prices(entry: dict | None, suffix: str = "") -> list[float]:
+    """[réf, tendance, moy.1j, moy.7j, moy.30j, plus bas] depuis une ligne du price guide."""
+    if not entry:
+        return [0.0] * 6
+    g = lambda k: num(entry.get(k + suffix))
+    trend, avg1, avg7, avg30, low, avg = g("trend"), g("avg1"), g("avg7"), g("avg30"), g("low"), g("avg")
+    return [ref_price(trend, avg7, avg30, avg1, avg, low), trend, avg1, avg7, avg30, low]
+
+
+# ---------------------------------------------------------------- Pokémon
+TYPE_FR = {"normal": "Normale", "holo": "Holo", "reverse": "Reverse", "lenticular": "Lenticulaire"}
+FOIL_FR = {"league": "Ligue", "pokeball": "Pokéball", "masterball": "Master Ball"}
+STAMP_FR = {
+    "30th-anniversary": "Tampon 30 ans",
+    "30th-pokeday": "Tampon Pokémon Day 30 ans",
+    "player-rewards-program": "Tampon Play! Pokémon",
+    "logo-de-la-serie": "Tampon logo extension",
+    "regional-championships": "Tampon Championnats régionaux",
+    "trick-or-trade": "Tampon Halloween",
+    "ligue-ultra-ball": "Tampon Ligue",
+    "1re-edition": "1re Édition",
+    "pikachu": "Tampon Pikachu",
+}
+
+
+def poke_variant_key(v: dict) -> str:
+    parts = [slug(v.get("type") or "normal")]
+    if v.get("foil"):
+        parts.append(slug(v["foil"]))
+    if v.get("subtype"):
+        parts.append(slug(v["subtype"]))
+    for s in v.get("stamp") or []:
+        parts.append("t-" + slug(s))
+    if v.get("size") and v["size"] != "Standard":
+        parts.append(slug(v["size"]))
+    return "-".join(parts)
+
+
+def poke_variant_label(v: dict) -> str:
+    t = (v.get("type") or "normal").lower()
+    label = TYPE_FR.get(t, v.get("type") or "Normale")
+    if v.get("foil"):
+        label += " " + FOIL_FR.get(slug(v["foil"]), v["foil"])
+    extra = []
+    if v.get("subtype"):
+        extra.append(v["subtype"])
+    for s in v.get("stamp") or []:
+        extra.append(STAMP_FR.get(slug(s), "Tampon " + s))
+    if v.get("size") and v["size"] != "Standard":
+        extra.append(v["size"])
+    return label + (" · " + " · ".join(extra) if extra else "")
+
+
+def poke_card_meta(card: dict, setwide_stamps: set[str]) -> dict:
+    vd = card.get("variants_detailed") or []
+    if not vd:  # repli sur l'ancien format booléen
+        flags = card.get("variants") or {}
+        vd = [{"type": t} for t, f in (("Normal", flags.get("normal")), ("Holo", flags.get("holo")),
+                                        ("Reverse", flags.get("reverse"))) if f] or [{"type": "Normal"}]
+    variants, seen = [], set()
+    plain_cm = {(v.get("thirdParty") or {}).get("cardmarket") for v in vd if (v.get("type") or "").lower() != "reverse"}
+    for i, v in enumerate(vd):
+        k = base = poke_variant_key(v)
+        n = 2
+        while k in seen:
+            k = f"{base}-{n}"
+            n += 1
+        seen.add(k)
+        cm = (v.get("thirdParty") or {}).get("cardmarket")
+        is_rev = (v.get("type") or "").lower() == "reverse"
+        # Cardmarket : la reverse d'une carte est vendue sur le même produit, prix dans les champs « -holo ».
+        field = "holo" if (is_rev and cm and cm in plain_cm) else ""
+        stamps = [s for s in (v.get("stamp") or []) if s not in setwide_stamps]
+        score = (100 if is_rev else 0) + (50 if (v.get("size") or "Standard") != "Standard" else 0) \
+            + (20 if v.get("foil") else 0) + 10 * len(stamps) + (5 if v.get("subtype") and i else 0)
+        item = {"k": k, "label": poke_variant_label(v), "type": (v.get("type") or "Normal").lower()}
+        for f in ("foil", "subtype", "size"):
+            if v.get(f) and not (f == "size" and v[f] == "Standard"):
+                item[f] = v[f]
+        if v.get("stamp"):
+            item["stamp"] = v["stamp"]
+        if cm:
+            item["cm"] = cm
+        if field:
+            item["cmf"] = field
+        item["_score"] = (score, i)
+        variants.append(item)
+    main = min(variants, key=lambda x: x["_score"])
+    for x in variants:
+        x.pop("_score")
+        if x is main:
+            x["main"] = 1
+    out = {"id": card["id"], "num": card.get("localId", ""), "name": card.get("name", ""),
+           "rarity": card.get("rarity") or ""}
+    if card.get("image"):
+        out["img"] = card["image"]  # + /high.webp ou /low.webp côté appli
+    if card.get("category") and card["category"] != "Pokémon":
+        out["cat"] = card["category"]
+    out["variants"] = variants
+    return out
+
+
+def poke_price(v: dict, entry: dict | None, card: dict) -> list[float]:
+    return cm_prices(entry, "-" + v["cmf"] if v.get("cmf") else "")
+
+
+def build_pokemon(guide: dict, *, full: bool, only_sets: set[str] | None, workers: int) -> list[dict]:
+    sets = http_json(f"{TCGDEX}/sets")
+    log(f"Pokémon : {len(sets)} extensions TCGdex (fr)")
+    if only_sets:
+        sets = [s for s in sets if s["id"] in only_sets]
+    weekday = TODAY.weekday()
+
+    def brief(s):
+        return http_json(f"{TCGDEX}/sets/{urllib.parse.quote(s['id'])}")
+
+    with cf.ThreadPoolExecutor(workers) as ex:
+        briefs = list(ex.map(brief, sets))
+
+    entries = []
+    excluded = set(CONFIG["pokemon"].get("exclude_series", []))
+    for s, b in zip(sets, briefs):
+        sid = s["id"]
+        if not b.get("cards") or (b.get("serie") or {}).get("id") in excluded:
+            continue  # extensions vides ou numériques (Pokémon TCG Pocket)
+        path = DATA / "catalogue" / "pokemon" / f"{slug(sid) if '/' in sid else sid}.json"
+        old = load_json(path)
+        release = b.get("releaseDate") or ""
+        recent = False
+        try:
+            recent = (TODAY - dt.date.fromisoformat(release)).days < CONFIG["pokemon"]["recent_days"]
+        except ValueError:
+            pass
+        old_ids = [c["id"] for c in (old or {}).get("cards", [])]
+        new_ids = [c["id"] for c in b.get("cards", [])]
+        rotation = zlib.crc32(sid.encode()) % 7 == weekday
+        refresh = full or old is None or old_ids != new_ids or recent or rotation
+
+        if refresh:
+            def detail(c):
+                return http_json(f"{TCGDEX}/cards/{urllib.parse.quote(c['id'])}", accept_404=True) or c
+            with cf.ThreadPoolExecutor(workers) as ex:
+                details = list(ex.map(detail, b.get("cards", [])))
+            stamp_count: dict[str, int] = {}
+            for c in details:
+                st = set()
+                for v in c.get("variants_detailed") or []:
+                    st.update(v.get("stamp") or [])
+                for x in st:
+                    stamp_count[x] = stamp_count.get(x, 0) + 1
+            setwide = {x for x, n in stamp_count.items() if details and n >= 0.8 * len(details)}
+            cards = [poke_card_meta(c, setwide) for c in details]
+            meta = {
+                "licence": "pokemon", "id": sid, "name": b.get("name", sid),
+                "serie": (b.get("serie") or {}).get("name", ""), "serieId": (b.get("serie") or {}).get("id", ""),
+                "releaseDate": release,
+                "official": (b.get("cardCount") or {}).get("official", 0),
+                "total": (b.get("cardCount") or {}).get("total", len(cards)),
+                "logo": b.get("logo", ""), "symbol": b.get("symbol", ""),
+                "cards": cards,
+            }
+            write_if_changed(path, dump(meta))
+            log(f"  {sid:10} {len(cards):4} cartes (rafraîchies)")
+        else:
+            meta = old
+        entries.append(finish_set(meta, guide, poke_price))
+    return entries
+
+
+# ---------------------------------------------------------------- Magic
+RARITY_MTG = {"common": "Commune", "uncommon": "Peu commune", "rare": "Rare", "mythic": "Mythique",
+              "special": "Spéciale", "bonus": "Bonus"}
+SF_PRICES: dict[str, dict] = {}
+FINISH = {"nonfoil": ("normal", "Normale"), "foil": ("foil", "Foil"), "etched": ("etched", "Foil gravé")}
+
+
+def mtg_image(c: dict) -> str:
+    uris = c.get("image_uris") or ((c.get("card_faces") or [{}])[0].get("image_uris")) or {}
+    return uris.get("normal", "")
+
+
+def mtg_card(c: dict, fr_names: dict, set_prefix: bool) -> dict:
+    key = (c["set"], c["collector_number"])
+    variants = []
+    for f in c.get("finishes") or ["nonfoil"]:
+        k, label = FINISH.get(f, (slug(f), f))
+        v = {"k": k, "label": label, "type": k}
+        if c.get("cardmarket_id"):
+            v["cm"] = c["cardmarket_id"]
+            if f != "nonfoil":
+                v["cmf"] = "foil"
+        variants.append(v)
+    if variants:
+        variants[0]["main"] = 1
+    out = {
+        "id": f"{c['set']}-{c['collector_number']}",
+        "num": (c["set"].upper() + " " if set_prefix else "") + c["collector_number"],
+        "name": (fr_names.get(key) or "").strip() or c["name"],
+        "rarity": RARITY_MTG.get(c.get("rarity"), c.get("rarity", "")),
+    }
+    if out["name"] != c["name"]:
+        out["nameEn"] = c["name"]
+    img = mtg_image(c)
+    if img:
+        out["img"] = img
+    promo = [p for p in (c.get("promo_types") or []) if p != "universesbeyond"]
+    if promo:
+        out["promo"] = promo
+    if c.get("type_line", "").startswith("Token"):
+        out["cat"] = "Jeton"
+    # prix Scryfall (repli) : gardés hors du fichier catalogue, qui ne doit changer que rarement
+    SF_PRICES[out["id"]] = {"eur": num(c.get("prices", {}).get("eur")), "eur_foil": num(c.get("prices", {}).get("eur_foil"))}
+    out["variants"] = variants
+    return out
+
+
+def mtg_price(v: dict, entry: dict | None, card: dict) -> list[float]:
+    p = cm_prices(entry, "-foil" if v.get("cmf") else "")
+    if not p[0]:
+        sf = SF_PRICES.get(card["id"]) or {}
+        alt = sf.get("eur_foil") if v["k"] != "normal" else sf.get("eur")
+        if alt:
+            p[0] = alt
+    return p
+
+
+def build_magic(guide: dict, *, only_sets: set[str] | None) -> list[dict]:
+    entries = []
+    sf_sets = {s["code"]: s for s in scryfall("/sets")["data"]}
+    groups = CONFIG["magic"]["sets"]
+    oracle_of: dict[str, set] = {}
+    built: dict[str, dict] = {}
+
+    for g in groups:
+        code = g["id"]
+        if only_sets and code not in only_sets:
+            continue
+        s = sf_sets.get(code)
+        if not s:
+            log(f"  Magic : extension {code} introuvable sur Scryfall")
+            continue
+        cards = scryfall_search(f"e:{code}", include_extras="true", include_variations="true")
+        fr = {(c["set"], c["collector_number"]): c.get("printed_name") or c["name"]
+              for c in scryfall_search(f"e:{code} lang:fr", include_extras="true", include_variations="true")}
+        for c in cards:
+            if not c.get("reprint"):
+                oracle_of.setdefault(g.get("licence_group", code), set()).add(c.get("oracle_id"))
+        meta = {
+            "licence": "magic", "id": code, "name": g.get("name") or s["name"], "serie": g.get("serie", ""),
+            "releaseDate": s.get("released_at", ""), "official": s.get("printed_size") or s.get("card_count", 0),
+            "total": len(cards), "logo": "", "symbol": s.get("icon_svg_uri", ""),
+            "cards": [mtg_card(c, fr, False) for c in cards],
+        }
+        built[code] = meta
+        log(f"  {code:10} {len(cards):4} cartes")
+
+    # Promos dispersées dans d'autres extensions Scryfall (ex. : The Hobbit)
+    for p in CONFIG["magic"].get("promo_groups", []):
+        if only_sets and p["id"] not in only_sets:
+            continue
+        oracles = set()
+        for src in p["from"]:
+            oracles |= oracle_of.get(src, set())
+        oracles.discard(None)
+        if not oracles:
+            continue
+        excl = " ".join(f"-e:{x}" for x in p["exclude_sets"])
+        cands = scryfall_search(f"game:paper {excl} date>={p['since']} ({p['query']})",
+                                include_extras="true", include_variations="true")
+        cards = [c for c in cands if c.get("oracle_id") in oracles]
+        built[p["id"]] = {
+            "licence": "magic", "id": p["id"], "name": p["name"], "serie": p.get("serie", ""),
+            "releaseDate": p["since"], "official": len(cards), "total": len(cards), "logo": "", "symbol": "",
+            "cards": [mtg_card(c, {}, True) for c in cards],
+        }
+        log(f"  {p['id']:10} {len(cards):4} promos (sur {len(cands)} candidates)")
+
+    for code, meta in built.items():
+        write_if_changed(DATA / "catalogue" / "magic" / f"{code}.json", dump(meta))
+        entries.append(finish_set(meta, guide, mtg_price))
+    return entries
+
+
+# ---------------------------------------------------------------- prix + historique
+def finish_set(meta: dict, guide: dict, price_fn) -> dict:
+    lic, sid = meta["licence"], meta["id"]
+    prices: dict[str, dict[str, list]] = {}
+    for card in meta["cards"]:
+        pc = {}
+        for v in card["variants"]:
+            entry = guide.get(v.get("cm")) if v.get("cm") else None
+            p = price_fn(v, entry, card)
+            if any(p):
+                pc[v["k"]] = p
+        if pc:
+            prices[card["id"]] = pc
+    ptext = dump({"date": TODAY.isoformat(), "p": prices})
+    write_if_changed(DATA / "prices" / lic / f"{sid}.json", ptext)
+    append_history(lic, sid, prices)
+    mtext = (DATA / "catalogue" / lic / f"{sid}.json").read_text(encoding="utf-8")
+    return {
+        "licence": lic, "id": sid, "name": meta["name"], "serie": meta.get("serie", ""),
+        "releaseDate": meta.get("releaseDate", ""), "official": meta.get("official", 0),
+        "total": meta.get("total", 0), "cards": len(meta["cards"]),
+        "logo": meta.get("logo", ""), "symbol": meta.get("symbol", ""),
+        "priced": len(prices), "v": short_hash(mtext), "pv": short_hash(ptext),
+        "months": sorted(p.stem for p in (DATA / "history" / lic / sid).glob("*.jsonl")),
+    }
+
+
+def append_history(lic: str, sid: str, prices: dict):
+    """Une valeur (prix de référence, en centimes) par carte × variante et par jour."""
+    path = DATA / "history" / lic / sid / f"{TODAY:%Y-%m}.jsonl"
+    values = {f"{cid}|{k}": int(round(p[0] * 100)) for cid, pc in prices.items() for k, p in pc.items() if p[0] > 0}
+    if not values:
+        return
+    lines = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+    keys = None
+    kept = []
+    for line in lines:
+        o = json.loads(line)
+        if "keys" in o:
+            keys = o["keys"]
+            kept.append(line)
+        elif o.get("d") != TODAY.isoformat():
+            kept.append(line)
+    if keys is None or any(k not in set(keys) for k in values):
+        keys = sorted(set(keys or []) | set(values))
+        kept.append(dump({"keys": keys}))
+    kept.append(dump({"d": TODAY.isoformat(), "v": [values.get(k, 0) for k in keys]}))
+    write_if_changed(path, "\n".join(kept) + "\n")
+
+
+# ---------------------------------------------------------------- main
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--full", action="store_true", help="rafraîchir toutes les cartes Pokémon")
+    ap.add_argument("--only", choices=["pokemon", "magic"], help="une seule licence")
+    ap.add_argument("--sets", help="liste d'extensions (séparées par des virgules), pour tester")
+    ap.add_argument("--workers", type=int, default=4)
+    args = ap.parse_args()
+    only_sets = set(args.sets.split(",")) if args.sets else None
+
+    index = load_json(DATA / "index.json", {"sets": []})
+    old_sets = {(s["licence"], s["id"]): s for s in index.get("sets", [])}
+    entries, guides = [], {}
+
+    if args.only in (None, "pokemon"):
+        g6, created6 = load_price_guide(6)
+        guides["pokemon"] = created6
+        entries += build_pokemon(g6, full=args.full, only_sets=only_sets, workers=args.workers)
+    if args.only in (None, "magic"):
+        g1, created1 = load_price_guide(1)
+        guides["magic"] = created1
+        log("Magic :")
+        entries += build_magic(g1, only_sets=only_sets)
+
+    # Passage partiel : conserver les extensions non reconstruites
+    if only_sets is None and args.only is None:
+        old_sets = {}
+    for e in entries:
+        old_sets[(e["licence"], e["id"])] = e
+    sets = sorted(old_sets.values(), key=lambda s: (s["licence"], s.get("releaseDate", ""), s["id"]))
+    index = {
+        "generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "date": TODAY.isoformat(),
+        "priceGuides": {**index.get("priceGuides", {}), **guides},
+        "sets": sets,
+    }
+    (DATA / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=0), encoding="utf-8")
+    log(f"Terminé : {len(sets)} extensions dans l'index.")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

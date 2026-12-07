@@ -1,0 +1,124 @@
+/* Service worker de Collections TCG.
+ * - Coquille de l'appli : mise en cache à l'installation, servie hors ligne.
+ * - Catalogue (data/) : les fichiers versionnés (?v=empreinte) sont immuables → cache d'abord ;
+ *   data/index.json → réseau d'abord, cache en secours.
+ * - Images des cartes (TCGdex, Scryfall) : cache d'abord, conservées pour le hors-ligne.
+ * - Supabase et le reste : réseau direct.
+ */
+const VERSION = 'v1';
+const SHELL = `shell-${VERSION}`;
+const DATA = 'data-v1';
+const IMG = 'img-v1';
+const IMG_MAX = 4000;
+
+const SHELL_FILES = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './css/app.css',
+  './js/app.js',
+  './js/catalogue.js',
+  './js/ui.js',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/apple-touch-icon.png',
+  './icons/favicon-32.png',
+];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil((async () => {
+    await (await caches.open(SHELL)).addAll(SHELL_FILES);
+    try { await (await caches.open(DATA)).add('./data/index.json'); } catch (err) { /* hors ligne : tant pis */ }
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil((async () => {
+    const keep = new Set([SHELL, DATA, IMG]);
+    for (const k of await caches.keys()) if (!keep.has(k)) await caches.delete(k);
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('message', (e) => {
+  if (e.data === 'skipWaiting') self.skipWaiting();
+});
+
+const IMG_HOSTS = new Set(['assets.tcgdex.net', 'cards.scryfall.io', 'svgs.scryfall.io']);
+
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+
+  if (IMG_HOSTS.has(url.hostname)) {
+    e.respondWith(cacheFirst(req, IMG, true));
+    return;
+  }
+  if (url.origin !== self.location.origin) return; // Supabase, CDN… : réseau direct
+
+  const path = url.pathname;
+  if (path.includes('/data/')) {
+    if (path.endsWith('/data/index.json')) e.respondWith(networkFirst(req, DATA));
+    else if (url.searchParams.has('v')) e.respondWith(cacheFirst(req, DATA, false, true));
+    else e.respondWith(networkFirst(req, DATA));
+    return;
+  }
+  // Coquille : on sert le cache tout de suite et on le rafraîchit en arrière-plan.
+  e.respondWith(staleWhileRevalidate(req, SHELL));
+});
+
+async function cacheFirst(req, cacheName, trim = false, pruneOtherVersions = false) {
+  const cache = await caches.open(cacheName);
+  const hit = await cache.match(req);
+  if (hit) return hit;
+  try {
+    const res = await fetch(req);
+    if (res.ok || res.type === 'opaque') {
+      if (pruneOtherVersions) {
+        const base = req.url.split('?')[0];
+        for (const k of await cache.keys()) if (k.url.split('?')[0] === base) await cache.delete(k);
+      }
+      await cache.put(req, res.clone());
+      if (trim) trimCache(cache);
+    }
+    return res;
+  } catch (err) {
+    return new Response('', { status: 504, statusText: 'Hors ligne' });
+  }
+}
+
+async function networkFirst(req, cacheName) {
+  const cache = await caches.open(cacheName);
+  try {
+    const res = await fetch(req, { cache: 'no-cache' });
+    if (res.ok) await cache.put(req, res.clone());
+    return res;
+  } catch (err) {
+    const hit = await cache.match(req);
+    return hit || new Response('{}', { status: 504, headers: { 'Content-Type': 'application/json' } });
+  }
+}
+
+async function staleWhileRevalidate(req, cacheName) {
+  const cache = await caches.open(cacheName);
+  const hit = await cache.match(req, { ignoreSearch: true });
+  const net = fetch(req).then((res) => {
+    if (res.ok) cache.put(req, res.clone());
+    return res;
+  }).catch(() => null);
+  return hit || (await net) || (await cache.match('./index.html')) || new Response('Hors ligne', { status: 504 });
+}
+
+let trimming = false;
+async function trimCache(cache) {
+  if (trimming) return;
+  trimming = true;
+  try {
+    const keys = await cache.keys();
+    for (let i = 0; i < keys.length - IMG_MAX; i++) await cache.delete(keys[i]);
+  } finally {
+    trimming = false;
+  }
+}

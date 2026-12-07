@@ -1,0 +1,62 @@
+{
+  "pokemon": {
+    "recent_days": 120,
+    "exclude_series": [
+      "tcgp"
+    ]
+  },
+  "magic": {
+    "sets": [
+      {
+        "id": "hob",
+        "serie": "The Hobbit",
+        "licence_group": "hob"
+      },
+      {
+        "id": "hoc",
+        "serie": "The Hobbit",
+        "licence_group": "hob"
+      },
+      {
+        "id": "thob",
+        "serie": "The Hobbit",
+        "licence_group": "hob"
+      },
+      {
+        "id": "ltr",
+        "serie": "Le Seigneur des Anneaux"
+      },
+      {
+        "id": "ltc",
+        "serie": "Le Seigneur des Anneaux"
+      },
+      {
+        "id": "tltr",
+        "serie": "Le Seigneur des Anneaux"
+      },
+      {
+        "id": "pltr",
+        "serie": "Le Seigneur des Anneaux"
+      }
+    ],
+    "promo_groups": [
+      {
+        "id": "hob-promo",
+        "name": "The Hobbit — promos",
+        "serie": "The Hobbit",
+        "from": [
+          "hob"
+        ],
+        "since": "2026-06-01",
+        "exclude_sets": [
+          "hob",
+          "hoc",
+          "thob",
+          "ahob",
+          "ahoc"
+        ],
+        "query": "is:promo or e:plst or e:sld or e:spg or e:pw26 or e:pf26"
+      }
+    ]
+  }
+}
