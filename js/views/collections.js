@@ -145,7 +145,12 @@ export const prefLang = (licence) => localStorage.getItem(`ctcg-lang-${licence}`
 export async function viewSet(licence, id) {
   const sd = await getSetData(licence, id);
   const k = setKey(licence, id);
-  if (V.key !== k) Object.assign(V, { filt: 'all', q: '', key: k });
+  if (V.key !== k) Object.assign(V, { filt: 'all', q: '', key: k, ver: '' });
+  // versions proposées dans la barre : les autres versions les plus fréquentes de l'extension (Reverse, Foil…)
+  const verLabels = otherVersions(sd);
+  if (V.ver && !verLabels.includes(V.ver)) V.ver = '';
+  const variantFor = (c) => (V.ver ? c.variants.find((v) => v.label === V.ver) : mainVariant(c));
+  const verQty = (c, vk) => ownedRows(sd, c.id).filter((r) => r.variante === vk).reduce((a, r) => a + r.quantite, 0);
   const st = setStats(sd);
   const tracked = isTracked(licence, id);
   const mode = modeOf(licence, id);
@@ -163,6 +168,8 @@ export async function viewSet(licence, id) {
       <select class="inp" id="sort" aria-label="Trier"><option value="num">N°</option><option value="prix" ${V.sort === 'prix' ? 'selected' : ''}>Prix</option></select></div>
     <div class="grid" id="grid"></div>
     ${auth.user ? `<div class="qbar" role="group" aria-label="Effet d'un appui sur une carte">
+      ${verLabels.length ? `<select class="inp qver" id="qver" aria-label="Version saisie"><option value="">Version principale</option>
+        ${verLabels.map((l) => `<option ${V.ver === l ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select>` : ''}
       <div class="seg">${[['fiche', 'Fiche'], ['add', '+1'], ['sub', '−1']]
         .map(([m, l]) => `<button data-quick="${m}" aria-pressed="${V.quick === m}">${l}</button>`).join('')}</div>
       <button class="btn y" id="bulk" aria-label="Ajouter par numéros">+ N°</button></div>` : ''}
@@ -183,9 +190,11 @@ export async function viewSet(licence, id) {
     });
     if (V.sort === 'prix') list = list.slice().sort((a, b) => priceOf(sd, b, mainVariant(b).k) - priceOf(sd, a, mainVariant(a).k));
     grid.innerHTML = list.map((c) => {
-      const n = cardQty(sd, c.id);
-      const p = priceOf(sd, c, mainVariant(c).k);
-      return `<button class="pk ${n ? '' : 'no'}" data-card="${esc(`${licence}/${id}/${c.id}`)}" aria-label="${esc(`${c.name} n° ${c.num}`)}">${thumb(c)}
+      // avec une version choisie dans la barre, la grille montre cette version : possédée, manquante ou inexistante
+      const v = variantFor(c);
+      const n = V.ver ? (v ? verQty(c, v.k) : 0) : cardQty(sd, c.id);
+      const p = priceOf(sd, c, (v || mainVariant(c)).k);
+      return `<button class="pk ${n ? '' : 'no'} ${v ? '' : 'nv'}" data-card="${esc(`${licence}/${id}/${c.id}`)}" aria-label="${esc(`${c.name} n° ${c.num}`)}">${thumb(c)}
         <span class="nb">${esc(c.num)}</span>${n > 1 ? `<span class="qty">×${n}</span>` : ''}
         <span class="cap"><span>${esc(c.num)}</span><b class="num">${p ? esc(eur(p)) : ''}</b></span></button>`;
     }).join('') || '<p class="empty">Aucune carte</p>';
@@ -207,7 +216,8 @@ export async function viewSet(licence, id) {
   node.querySelector('#sort').addEventListener('change', (e) => { V.sort = e.target.value; drawGrid(); });
   node.classList.toggle('qadd', V.quick === 'add');
   node.classList.toggle('qsub', V.quick === 'sub');
-  node.querySelector('#bulk')?.addEventListener('click', () => openBulk(sd));
+  node.querySelector('#bulk')?.addEventListener('click', () => openBulk(sd, V.ver));
+  node.querySelector('#qver')?.addEventListener('change', (e) => { V.ver = e.target.value; e.target.blur(); drawGrid(); });
   node.querySelector('#trk')?.addEventListener('change', async (e) => {
     try {
       await setSuivie(licence, id, { suivie: e.target.checked, nom: sd.name, source: sd.perso ? 'perso' : ({ pokemon: 'tcgdex', magic: 'scryfall', topps: 'topps' })[licence] });
@@ -225,18 +235,22 @@ export async function viewSet(licence, id) {
       if (V.quick === 'fiche' || !t.classList.contains('pk') || !auth.user) return false;
       const cid = t.dataset.card.split('/').slice(2).join('/');
       const card = sd.byId.get(cid);
-      let vk = mainVariant(card).k, lang = prefLang(licence);
+      const chosen = variantFor(card);
+      if (!chosen) { toast(`Pas de version « ${V.ver} » pour ${card.name} n° ${card.num}`); return true; }
+      let vk = chosen.k, lang = prefLang(licence);
       const flash = () => { t.classList.remove('flash'); void t.offsetWidth; t.classList.add('flash'); };
+      const tag = V.ver ? ` (${V.ver})` : '';
       if (V.quick === 'add') {
         addQty(licence, id, cid, vk, lang, 1);
         flash();
-        toast(`+1 ${card.name} n° ${card.num}`, () => addQty(licence, id, cid, vk, lang, -1));
+        toast(`+1 ${card.name} n° ${card.num}${tag}`, () => addQty(licence, id, cid, vk, lang, -1));
         return true;
       }
       if (!(getQty(licence, id, cid, vk, lang) > 0)) {
-        const rows = ownedRows(sd, cid).filter((r) => r.quantite > 0)
+        // version choisie : seulement cette version (autre langue) ; sinon n'importe quel exemplaire de la carte
+        const rows = ownedRows(sd, cid).filter((r) => r.quantite > 0 && (!V.ver || r.variante === vk))
           .sort((a, b) => (b.variante === vk) - (a.variante === vk) || (b.langue === lang) - (a.langue === lang));
-        if (!rows.length) { toast(`Aucun exemplaire de ${card.name} n° ${card.num}`); return true; }
+        if (!rows.length) { toast(`Aucun exemplaire de ${card.name} n° ${card.num}${tag}`); return true; }
         ({ variante: vk, langue: lang } = rows[0]);
       }
       addQty(licence, id, cid, vk, lang, -1);
@@ -251,15 +265,19 @@ export async function viewSet(licence, id) {
 }
 
 // ---------------------------------------------------------------- ajout par numéros
-function openBulk(sd) {
+function otherVersions(sd) {
   const counts = new Map();
   for (const c of sd.cards) for (const v of c.variants) if (!v.main) counts.set(v.label, (counts.get(v.label) || 0) + 1);
-  const others = [...counts].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([l]) => l);
+  return [...counts].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([l]) => l);
+}
+
+function openBulk(sd, ver = '') {
+  const others = otherVersions(sd);
   const langs = LANGS[sd.licence] || ['fr'];
   const node = html(`<div><h3 style="font-size:22px;margin:0 0 6px">Ajouter par numéros</h3>
     <p class="lbl">${esc(sd.name)} · séparer par des virgules ou des espaces, plages avec un tiret${sd.licence === 'topps' ? ', codes imprimés acceptés (LE3)' : ''}.</p>
     <textarea class="inp" id="nums" rows="3" style="width:100%;margin:12px 0" placeholder="${sd.licence === 'topps' ? '12, 45-48, LE3' : '12, 45-48, 101'}"></textarea>
-    <div class="tools" style="padding:0"><select class="inp" id="bv" aria-label="Version"><option value="">Version principale</option>${others.map((l) => `<option>${esc(l)}</option>`).join('')}</select>
+    <div class="tools" style="padding:0"><select class="inp" id="bv" aria-label="Version"><option value="">Version principale</option>${others.map((l) => `<option ${l === ver ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select>
     ${langs.length > 1 ? `<select class="inp" id="bl" aria-label="Langue">${langs.map((l) => `<option value="${l}" ${l === prefLang(sd.licence) ? 'selected' : ''}>${LANG_LABEL[l] || l}</option>`).join('')}</select>` : ''}
     <button class="btn y grow" id="doBulk">Ajouter</button></div>
     <p class="note" id="bres"></p><button class="btn ghost block" data-close style="margin-top:14px">Fermer</button></div>`);

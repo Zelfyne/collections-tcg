@@ -219,3 +219,8 @@ details.bloc > summary small { color: var(--mute); font-size: 13px; margin-left:
 .qsub .pk.flash .im { animation: flashsub .5s; }
 @keyframes flashsub { from { outline: 3px solid var(--down); outline-offset: -3px; } }
 body:has(.qbar) .toast { bottom: calc(132px + env(safe-area-inset-bottom)); }
+.qbar { flex-wrap: wrap; }
+.qbar .qver { flex: 1 0 100%; min-height: 40px; font-size: 15px; }
+.pk.nv { opacity: .25; }
+.pk.nv .nb { display: none; }
+body:has(.qver) .toast { bottom: calc(184px + env(safe-area-inset-bottom)); }
