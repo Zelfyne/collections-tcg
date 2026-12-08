@@ -197,3 +197,13 @@ table.list .r { text-align: right; white-space: nowrap; }
 .imp-tab td { padding: 6px 0; border-top: 1px solid var(--line); vertical-align: top; }
 .imp-tab td small { display: block; }
 .imp-tab td.n { text-align: right; white-space: nowrap; padding-left: 10px; font-variant-numeric: tabular-nums; }
+
+/* Collections rangées par bloc */
+details.bloc { margin: 4px 0 14px; }
+details.bloc > summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: 10px; padding: 10px 2px 4px; border-bottom: 1px solid var(--line); }
+details.bloc > summary::-webkit-details-marker { display: none; }
+details.bloc > summary::before { content: "▸"; color: var(--mute); transition: transform .15s; display: inline-block; }
+details.bloc[open] > summary::before { transform: rotate(90deg); }
+details.bloc > summary b { font-size: 16px; }
+details.bloc > summary small { color: var(--mute); font-size: 13px; margin-left: auto; white-space: nowrap; }
+#cres .row { margin: 4px 0; }

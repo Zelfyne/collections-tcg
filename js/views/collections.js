@@ -8,9 +8,25 @@ import {
   LANGS, LANG_LABEL, setKey, mySets,
 } from '../state.js';
 import { esc, eur, html, thumb, toast, openSheet, plural, dateFr } from '../ui.js';
-import { withData, bindCards, setHref } from './common.js';
+import { withData, bindCards, setHref, cardRow } from './common.js';
 
 // ---------------------------------------------------------------- liste des extensions
+// Rangées par licence puis par bloc (série TCGdex : Méga-Évolution, Écarlate et Violet…), blocs repliables.
+// La recherche filtre les extensions et cherche les cartes de ma collection par nom ou numéro.
+const fold = (t) => String(t || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+let colQ = '';
+const closedKey = 'ctcg-blocs-fermes';
+const closedBlocs = () => { try { return new Set(JSON.parse(localStorage.getItem(closedKey) || '[]')); } catch (e) { return new Set(); } };
+
+function tileHtml({ s, sd, st }) {
+  const best = sd.cards.filter((c) => cardQty(sd, c.id) > 0)
+    .map((c) => ({ c, p: priceOf(sd, c, mainVariant(c).k) })).sort((a, b) => b.p - a.p).slice(0, 3);
+  return `<a class="tile" href="${setHref(s)}" data-q="${esc(fold(`${s.name} ${sd.serie || s.serie} ${s.id}`))}"><b style="font-size:18px">${esc(s.name)}</b>${s.tracked ? (st.mode === 'master' ? '<span class="badge y">master set</span>' : '') : '<span class="badge">non suivie</span>'}
+    <span class="cap" style="font-size:14px"><span>${st.own} / ${st.total} ${st.mode === 'master' ? 'versions' : 'cartes'} · ${Math.floor(st.pc)} %</span><b class="num">${st.value ? esc(eur(st.value)) : ''}</b></span>
+    <span class="bar" style="display:block"><i style="width:${st.pc}%"></i></span>
+    ${best.length ? `<span class="fan">${best.map((o) => `<span>${thumb(o.c)}</span>`).join('')}</span>` : ''}</a>`;
+}
+
 export async function viewCollections() {
   const sets = await scope();
   const data = await withData(sets);
@@ -22,18 +38,74 @@ export async function viewCollections() {
       <a class="btn y block" href="#/catalogue">Parcourir le catalogue</a></div>`;
     return node;
   }
-  let lastLic = null;
-  for (const { s, sd, st } of data) {
-    if (s.licence !== lastLic && data.some((x) => x.s.licence !== s.licence)) node.append(html(`<h2>${esc(LICENCES[s.licence] || s.licence)}</h2>`));
-    lastLic = s.licence;
-    const best = sd.cards.filter((c) => cardQty(sd, c.id) > 0)
-      .map((c) => ({ c, p: priceOf(sd, c, mainVariant(c).k) })).sort((a, b) => b.p - a.p).slice(0, 3);
-    node.append(html(`<a class="tile" href="${setHref(s)}"><b style="font-size:18px">${esc(s.name)}</b>${s.tracked ? (st.mode === 'master' ? '<span class="badge y">master set</span>' : '') : '<span class="badge">non suivie</span>'}
-      <span class="cap" style="font-size:14px"><span>${st.own} / ${st.total} ${st.mode === 'master' ? 'versions' : 'cartes'} · ${Math.floor(st.pc)} %</span><b class="num">${st.value ? esc(eur(st.value)) : ''}</b></span>
-      <span class="bar" style="display:block"><i style="width:${st.pc}%"></i></span>
-      ${best.length ? `<span class="fan">${best.map((o) => `<span>${thumb(o.c)}</span>`).join('')}</span>` : ''}</a>`));
+  // licence → bloc → extensions ; blocs du plus récent au plus ancien
+  const byLic = new Map();
+  for (const x of data) {
+    if (!byLic.has(x.s.licence)) byLic.set(x.s.licence, new Map());
+    const bloc = x.sd.serie || x.s.serie || 'Autres';
+    const m = byLic.get(x.s.licence);
+    if (!m.has(bloc)) m.set(bloc, []);
+    m.get(bloc).push(x);
   }
-  node.append(html('<p class="note" style="text-align:center"><a href="#/catalogue">Parcourir tout le catalogue</a> pour ajouter une autre extension.</p>'));
+  const closed = closedBlocs();
+  const multiLic = byLic.size > 1;
+  let body = '';
+  for (const [lic, blocs] of byLic) {
+    if (multiLic) body += `<h2 class="lic">${esc(LICENCES[lic] || lic)}</h2>`;
+    const ordered = [...blocs].map(([name, list]) => ({ name, list, last: list.reduce((a, x) => ((x.sd.releaseDate || '') > a ? x.sd.releaseDate : a), '') }))
+      .sort((a, b) => (a.name === 'Séries personnelles') - (b.name === 'Séries personnelles') || b.last.localeCompare(a.last));
+    for (const b of ordered) {
+      const k = `${lic}/${b.name}`;
+      const value = b.list.reduce((a, x) => a + x.st.value, 0);
+      b.list.sort((x, y) => (y.sd.releaseDate || '').localeCompare(x.sd.releaseDate || '') || x.s.name.localeCompare(y.s.name));
+      body += `<details class="bloc" data-k="${esc(k)}" ${closed.has(k) ? '' : 'open'}>
+        <summary><b>${esc(b.name)}</b><small>${plural(b.list.length, 'extension')}${value ? ` · ${esc(eur(value))}` : ''}</small></summary>
+        ${b.list.map(tileHtml).join('')}</details>`;
+    }
+  }
+  node.innerHTML = `<div class="tools"><input class="inp grow" id="cs" type="search" placeholder="Extension, carte, numéro…" value="${esc(colQ)}" aria-label="Rechercher dans ma collection"></div>
+    <div id="cres"></div><div id="cblocs">${body}</div>
+    <p class="note" style="text-align:center"><a href="#/catalogue">Parcourir tout le catalogue</a> pour ajouter une autre extension.</p>`;
+
+  node.querySelectorAll('details.bloc').forEach((d) => d.addEventListener('toggle', () => {
+    if (colQ.trim()) return; // ouverture forcée pendant une recherche : pas mémorisée
+    const c = closedBlocs();
+    if (d.open) c.delete(d.dataset.k); else c.add(d.dataset.k);
+    localStorage.setItem(closedKey, JSON.stringify([...c]));
+  }));
+
+  const res = node.querySelector('#cres');
+  const draw = () => {
+    const q = fold(colQ.trim());
+    const closedNow = closedBlocs();
+    node.querySelectorAll('details.bloc').forEach((d) => {
+      let any = false;
+      d.querySelectorAll('.tile').forEach((t) => { const hit = !q || t.dataset.q.includes(q); t.hidden = !hit; any ||= hit; });
+      d.hidden = !!q && !any;
+      d.open = q ? any : !closedNow.has(d.dataset.k);
+    });
+    node.querySelectorAll('h2.lic').forEach((h) => {
+      let n = h.nextElementSibling, any = false;
+      while (n && n.matches('details')) { any ||= !n.hidden; n = n.nextElementSibling; }
+      h.hidden = !any;
+    });
+    if (q.length < 2) { res.innerHTML = ''; return; }
+    const hits = [];
+    for (const { sd } of data) {
+      for (const c of sd.cards) {
+        const qty = cardQty(sd, c.id);
+        if (qty > 0 && (fold(c.name).includes(q) || fold(c.num) === q.replace(/^0+/, '') || fold(c.num) === q)) hits.push({ sd, c, qty });
+      }
+    }
+    hits.sort((a, b) => priceOf(b.sd, b.c, mainVariant(b.c).k) - priceOf(a.sd, a.c, mainVariant(a.c).k));
+    res.innerHTML = hits.length ? `<p class="lbl">Cartes de ma collection · ${hits.length}</p>${hits.slice(0, 40).map(({ sd, c, qty }) => {
+      const p = priceOf(sd, c, mainVariant(c).k);
+      return cardRow(sd, c, `${esc(sd.name)} · n° ${esc(c.num)} · ×${qty}`, `<b class="num">${p ? esc(eur(p)) : ''}</b>`);
+    }).join('')}${hits.length > 40 ? `<p class="note">… et ${hits.length - 40} autres : précisez la recherche.</p>` : ''}` : '';
+  };
+  node.querySelector('#cs').addEventListener('input', (e) => { colQ = e.target.value; draw(); });
+  bindCards(res);
+  draw();
   return node;
 }
 
