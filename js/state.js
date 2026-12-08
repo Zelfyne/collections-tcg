@@ -248,6 +248,7 @@ export async function mySets() {
     out.push({
       key: k, licence, id,
       name: info?.name || perso?.nom || db.suivies.get(k)?.nom || id,
+      nameEn: info?.nameEn || '',
       serie: info?.serie || (perso ? 'Séries personnelles' : ''),
       releaseDate: info?.releaseDate || '',
       perso: !!perso && !info,

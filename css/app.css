@@ -207,3 +207,15 @@ details.bloc[open] > summary::before { transform: rotate(90deg); }
 details.bloc > summary b { font-size: 16px; }
 details.bloc > summary small { color: var(--mute); font-size: 13px; margin-left: auto; white-space: nowrap; }
 #cres .row { margin: 4px 0; }
+
+/* Barre de saisie rapide, toujours à portée de pouce au-dessus des onglets */
+.qbar { position: sticky; bottom: calc(66px + env(safe-area-inset-bottom)); z-index: 4; display: flex; gap: 8px; align-items: center; margin-top: 12px;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 6px; box-shadow: 0 4px 18px rgb(0 0 0 / .12); }
+.qbar .seg { flex: 1; border-radius: 10px; }
+.qbar .seg button { font-size: 16px; font-weight: 500; }
+.qadd .qbar .seg button[aria-pressed=true] { background: var(--up); color: #fff; }
+.qsub .qbar .seg button[aria-pressed=true] { background: var(--down); color: #fff; }
+.qbar .btn { min-height: 44px; padding: 8px 12px; }
+.qsub .pk.flash .im { animation: flashsub .5s; }
+@keyframes flashsub { from { outline: 3px solid var(--down); outline-offset: -3px; } }
+body:has(.qbar) .toast { bottom: calc(132px + env(safe-area-inset-bottom)); }

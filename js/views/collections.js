@@ -4,7 +4,7 @@ import { scope } from '../app.js';
 import { loadIndex, LICENCES } from '../catalogue.js';
 import { auth } from '../store.js';
 import {
-  getSetData, setStats, cardQty, priceOf, mainVariant, addQty, getQty, setQty, isTracked, modeOf, setSuivie,
+  getSetData, setStats, cardQty, ownedRows, priceOf, mainVariant, addQty, getQty, setQty, isTracked, modeOf, setSuivie,
   LANGS, LANG_LABEL, setKey, mySets,
 } from '../state.js';
 import { esc, eur, html, thumb, toast, openSheet, plural, dateFr } from '../ui.js';
@@ -14,6 +14,8 @@ import { withData, bindCards, setHref, cardRow } from './common.js';
 // Rangées par licence puis par bloc (série TCGdex : Méga-Évolution, Écarlate et Violet…), blocs repliables.
 // La recherche filtre les extensions et cherche les cartes de ma collection par nom ou numéro.
 const fold = (t) => String(t || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+/** Tous les mots de la recherche présents, dans n'importe quel ordre (« reign delta » trouve « Delta Reign »). */
+const hasAll = (hay, q) => q.split(/\s+/).filter(Boolean).every((w) => hay.includes(w));
 let colQ = '';
 const closedKey = 'ctcg-blocs-fermes';
 const closedBlocs = () => { try { return new Set(JSON.parse(localStorage.getItem(closedKey) || '[]')); } catch (e) { return new Set(); } };
@@ -21,7 +23,7 @@ const closedBlocs = () => { try { return new Set(JSON.parse(localStorage.getItem
 function tileHtml({ s, sd, st }) {
   const best = sd.cards.filter((c) => cardQty(sd, c.id) > 0)
     .map((c) => ({ c, p: priceOf(sd, c, mainVariant(c).k) })).sort((a, b) => b.p - a.p).slice(0, 3);
-  return `<a class="tile" href="${setHref(s)}" data-q="${esc(fold(`${s.name} ${sd.serie || s.serie} ${s.id}`))}"><b style="font-size:18px">${esc(s.name)}</b>${s.tracked ? (st.mode === 'master' ? '<span class="badge y">master set</span>' : '') : '<span class="badge">non suivie</span>'}
+  return `<a class="tile" href="${setHref(s)}" data-q="${esc(fold(`${s.name} ${s.nameEn || ''} ${sd.serie || s.serie} ${s.id}`))}"><b style="font-size:18px">${esc(s.name)}</b>${s.tracked ? (st.mode === 'master' ? '<span class="badge y">master set</span>' : '') : '<span class="badge">non suivie</span>'}
     <span class="cap" style="font-size:14px"><span>${st.own} / ${st.total} ${st.mode === 'master' ? 'versions' : 'cartes'} · ${Math.floor(st.pc)} %</span><b class="num">${st.value ? esc(eur(st.value)) : ''}</b></span>
     <span class="bar" style="display:block"><i style="width:${st.pc}%"></i></span>
     ${best.length ? `<span class="fan">${best.map((o) => `<span>${thumb(o.c)}</span>`).join('')}</span>` : ''}</a>`;
@@ -80,7 +82,7 @@ export async function viewCollections() {
     const closedNow = closedBlocs();
     node.querySelectorAll('details.bloc').forEach((d) => {
       let any = false;
-      d.querySelectorAll('.tile').forEach((t) => { const hit = !q || t.dataset.q.includes(q); t.hidden = !hit; any ||= hit; });
+      d.querySelectorAll('.tile').forEach((t) => { const hit = !q || hasAll(t.dataset.q, q); t.hidden = !hit; any ||= hit; });
       d.hidden = !!q && !any;
       d.open = q ? any : !closedNow.has(d.dataset.k);
     });
@@ -94,7 +96,7 @@ export async function viewCollections() {
     for (const { sd } of data) {
       for (const c of sd.cards) {
         const qty = cardQty(sd, c.id);
-        if (qty > 0 && (fold(c.name).includes(q) || fold(c.num) === q.replace(/^0+/, '') || fold(c.num) === q)) hits.push({ sd, c, qty });
+        if (qty > 0 && (hasAll(fold(c.name), q) || fold(c.num) === q.replace(/^0+/, '') || fold(c.num) === q)) hits.push({ sd, c, qty });
       }
     }
     hits.sort((a, b) => priceOf(b.sd, b.c, mainVariant(b.c).k) - priceOf(a.sd, a.c, mainVariant(a.c).k));
@@ -119,15 +121,15 @@ export async function viewCatalogue() {
     <div id="cl"></div>
     <p class="note">Catalogue du ${esc(dateFr(idx.date))} · ${idx.sets.length} extensions · prix Cardmarket.</p></section>`);
   const draw = () => {
-    const q = catQ.trim().toLowerCase();
-    const list = idx.sets.filter((s) => !q || `${s.name} ${s.serie} ${s.id}`.toLowerCase().includes(q))
+    const q = fold(catQ.trim());
+    const list = idx.sets.filter((s) => !q || hasAll(fold(`${s.name} ${s.nameEn || ''} ${s.serie} ${s.id}`), q))
       .sort((a, b) => a.licence.localeCompare(b.licence) || (b.releaseDate || '').localeCompare(a.releaseDate || ''));
     let lic = null, serie = null, out = '';
     for (const s of list) {
       if (s.licence !== lic) { out += `<h2>${esc(LICENCES[s.licence] || s.licence)}</h2>`; lic = s.licence; serie = null; }
       if (s.serie !== serie) { out += `<p class="lbl" style="margin-top:12px">${esc(s.serie || 'Autres')}</p>`; serie = s.serie; }
       out += `<a class="row" href="${setHref(s)}"><span class="t"><b>${esc(s.name)}${mine.has(`${s.licence}/${s.id}`) ? '<span class="badge y">dans ma collection</span>' : ''}</b>
-        <small>${esc(s.id)} · ${plural(s.cards, 'carte')}${s.releaseDate ? ` · ${esc(s.releaseDate.slice(0, 4))}` : ''}</small></span></a>`;
+        <small>${esc(s.id)}${s.nameEn ? ` · ${esc(s.nameEn)}` : ''} · ${plural(s.cards, 'carte')}${s.releaseDate ? ` · ${esc(s.releaseDate.slice(0, 4))}` : ''}</small></span></a>`;
     }
     node.querySelector('#cl').innerHTML = out || '<p class="empty">Aucune extension</p>';
   };
@@ -137,7 +139,7 @@ export async function viewCatalogue() {
 }
 
 // ---------------------------------------------------------------- classeur d'une extension
-const V = { filt: 'all', q: '', sort: 'num', quick: false, key: null };
+const V = { filt: 'all', q: '', sort: 'num', quick: 'fiche', key: null }; // quick : fiche | add | sub
 export const prefLang = (licence) => localStorage.getItem(`ctcg-lang-${licence}`) || LANGS[licence]?.[0] || 'fr';
 
 export async function viewSet(licence, id) {
@@ -159,9 +161,11 @@ export async function viewSet(licence, id) {
       .map(([f, l]) => `<button data-filt="${f}" aria-pressed="${V.filt === f}">${l}</button>`).join('')}</div>
       <input class="inp grow" id="q" type="search" placeholder="Nom ou numéro" value="${esc(V.q)}" aria-label="Rechercher une carte">
       <select class="inp" id="sort" aria-label="Trier"><option value="num">N°</option><option value="prix" ${V.sort === 'prix' ? 'selected' : ''}>Prix</option></select></div>
-    ${auth.user ? `<div class="tools" style="padding-top:0"><label class="sw grow"><input type="checkbox" id="quick" ${V.quick ? 'checked' : ''}> Saisie rapide : un appui = +1</label>
-      <button class="btn y" id="bulk">+ Par numéros</button></div>` : ''}
     <div class="grid" id="grid"></div>
+    ${auth.user ? `<div class="qbar" role="group" aria-label="Effet d'un appui sur une carte">
+      <div class="seg">${[['fiche', 'Fiche'], ['add', '+1'], ['sub', '−1']]
+        .map(([m, l]) => `<button data-quick="${m}" aria-pressed="${V.quick === m}">${l}</button>`).join('')}</div>
+      <button class="btn y" id="bulk" aria-label="Ajouter par numéros">+ N°</button></div>` : ''}
     <p class="note">${sd.licence === 'topps' ? 'Pas de visuel officiel ni de cote automatique pour Topps : prix à saisir dans la fiche de la carte.'
       : sd.perso ? 'Série personnelle : images et prix de la carte d\'origine.' : `Prix Cardmarket (tendance) · ${esc(sd.serie || '')}${sd.releaseDate ? ` · sortie le ${esc(dateFr(sd.releaseDate))}` : ''}.`}
       ${tracked ? '' : ' Extension non suivie : hors calcul de complétion dans Compléter.'}</p>
@@ -169,13 +173,13 @@ export async function viewSet(licence, id) {
 
   const grid = node.querySelector('#grid');
   const drawGrid = () => {
-    const q = V.q.trim().toLowerCase();
+    const q = fold(V.q.trim());
     let list = sd.cards.filter((c) => {
       const n = cardQty(sd, c.id);
       if (V.filt === 'own' && !n) return false;
       if (V.filt === 'miss' && n) return false;
       if (V.filt === 'dbl' && n < 2) return false;
-      return !q || `${c.name} ${c.num} ${c.fam || ''} ${c.nameEn || ''}`.toLowerCase().includes(q) || c.num.replace(/^0+/, '') === q;
+      return !q || hasAll(fold(`${c.name} ${c.num} ${c.fam || ''} ${c.nameEn || ''}`), q) || c.num.replace(/^0+/, '') === q;
     });
     if (V.sort === 'prix') list = list.slice().sort((a, b) => priceOf(sd, b, mainVariant(b).k) - priceOf(sd, a, mainVariant(a).k));
     grid.innerHTML = list.map((c) => {
@@ -191,10 +195,18 @@ export async function viewSet(licence, id) {
   node.addEventListener('click', (e) => {
     const f = e.target.closest('[data-filt]');
     if (f) { V.filt = f.dataset.filt; node.querySelectorAll('[data-filt]').forEach((b) => b.setAttribute('aria-pressed', b === f)); drawGrid(); }
+    const qb = e.target.closest('[data-quick]');
+    if (qb) {
+      V.quick = qb.dataset.quick;
+      node.querySelectorAll('[data-quick]').forEach((b) => b.setAttribute('aria-pressed', b === qb));
+      node.classList.toggle('qadd', V.quick === 'add');
+      node.classList.toggle('qsub', V.quick === 'sub');
+    }
   });
   node.querySelector('#q').addEventListener('input', (e) => { V.q = e.target.value; drawGrid(); });
   node.querySelector('#sort').addEventListener('change', (e) => { V.sort = e.target.value; drawGrid(); });
-  node.querySelector('#quick')?.addEventListener('change', (e) => { V.quick = e.target.checked; });
+  node.classList.toggle('qadd', V.quick === 'add');
+  node.classList.toggle('qsub', V.quick === 'sub');
   node.querySelector('#bulk')?.addEventListener('click', () => openBulk(sd));
   node.querySelector('#trk')?.addEventListener('change', async (e) => {
     try {
@@ -206,16 +218,32 @@ export async function viewSet(licence, id) {
     try { await setSuivie(licence, id, { mode: e.target.value }); } catch (err) { toast(`Échec : ${err.message}`); }
   });
 
-  // Saisie rapide : un appui = +1 sur la version principale, langue préférée
+  // Saisie rapide : +1 sur la version principale dans la langue préférée ;
+  // −1 sur cette même version si je l'ai, sinon sur un autre exemplaire de la carte.
   bindCards(node, {
     intercept: (t) => {
-      if (!V.quick || !t.classList.contains('pk') || !auth.user) return false;
+      if (V.quick === 'fiche' || !t.classList.contains('pk') || !auth.user) return false;
       const cid = t.dataset.card.split('/').slice(2).join('/');
       const card = sd.byId.get(cid);
-      const vk = mainVariant(card).k, lang = prefLang(licence);
-      addQty(licence, id, cid, vk, lang, 1);
-      t.classList.remove('flash'); void t.offsetWidth; t.classList.add('flash');
-      toast(`+1 ${card.name} n° ${card.num}`, () => addQty(licence, id, cid, vk, lang, -1));
+      let vk = mainVariant(card).k, lang = prefLang(licence);
+      const flash = () => { t.classList.remove('flash'); void t.offsetWidth; t.classList.add('flash'); };
+      if (V.quick === 'add') {
+        addQty(licence, id, cid, vk, lang, 1);
+        flash();
+        toast(`+1 ${card.name} n° ${card.num}`, () => addQty(licence, id, cid, vk, lang, -1));
+        return true;
+      }
+      if (!(getQty(licence, id, cid, vk, lang) > 0)) {
+        const rows = ownedRows(sd, cid).filter((r) => r.quantite > 0)
+          .sort((a, b) => (b.variante === vk) - (a.variante === vk) || (b.langue === lang) - (a.langue === lang));
+        if (!rows.length) { toast(`Aucun exemplaire de ${card.name} n° ${card.num}`); return true; }
+        ({ variante: vk, langue: lang } = rows[0]);
+      }
+      addQty(licence, id, cid, vk, lang, -1);
+      flash();
+      const v = card.variants.find((x) => x.k === vk);
+      const detail = [v && !v.main ? v.label : '', lang !== prefLang(licence) ? (LANG_LABEL[lang] || lang) : ''].filter(Boolean).join(' · ');
+      toast(`−1 ${card.name} n° ${card.num}${detail ? ` (${detail})` : ''}`, () => addQty(licence, id, cid, vk, lang, 1));
       return true;
     },
   });

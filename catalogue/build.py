@@ -460,6 +460,11 @@ def poke_price(v: dict, entry: dict | None, card: dict) -> list[float]:
 
 def build_pokemon(guide: dict, *, full: bool, only_sets: set[str] | None, workers: int) -> list[dict]:
     sets = http_json(f"{TCGDEX}/sets")
+    try:  # noms anglais, pour retrouver une extension par son nom anglais (Delta Reign → Règne Delta)
+        en_names = {s["id"]: s["name"] for s in http_json(TCGDEX.rsplit("/", 1)[0] + "/en/sets")}
+    except Exception as e:  # noqa: BLE001 — confort, pas indispensable
+        log(f"Noms anglais indisponibles : {e}")
+        en_names = {}
     log(f"Pokémon : {len(sets)} extensions TCGdex (fr)")
     if only_sets:
         sets = [s for s in sets if s["id"] in only_sets]
@@ -524,7 +529,10 @@ def build_pokemon(guide: dict, *, full: bool, only_sets: set[str] | None, worker
             if fill_images(meta, old, workers) or relabelled:
                 write_if_changed(path, dump(meta))
         seen_cm.update(v["cm"] for c in meta["cards"] for v in c["variants"] if v.get("cm"))
-        entries.append(finish_set(meta, guide, poke_price))
+        entry = finish_set(meta, guide, poke_price)
+        if en_names.get(sid) and en_names[sid] != entry["name"]:
+            entry["nameEn"] = en_names[sid]
+        entries.append(entry)
     entries += build_pokemon_extra(guide, seen_cm, only_sets, workers)
     return entries
 
