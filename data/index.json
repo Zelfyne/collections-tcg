@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-08T15:51:16Z",
+"generated": "2026-12-08T16:03:35Z",
 "date": "2026-12-08",
 "priceGuides": {
 "pokemon": "2026-12-08T01:23:53+0100",
@@ -164,7 +164,8 @@
 "pv": "79fb2ccce1",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Base Set"
 },
 {
 "licence": "pokemon",
@@ -218,7 +219,8 @@
 "pv": "a5a1b54e2e",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Fossil"
 },
 {
 "licence": "pokemon",
@@ -326,7 +328,8 @@
 "pv": "327ccb1a24",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Expedition Base Set"
 },
 {
 "licence": "pokemon",
@@ -362,7 +365,8 @@
 "pv": "4f7b8a6889",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Ruby & Sapphire"
 },
 {
 "licence": "pokemon",
@@ -380,7 +384,8 @@
 "pv": "34da7e6bbd",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Sandstorm"
 },
 {
 "licence": "pokemon",
@@ -396,7 +401,8 @@
 "priced": 0,
 "v": "6ccb35fa94",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Nintendo Black Star Promos"
 },
 {
 "licence": "pokemon",
@@ -414,7 +420,8 @@
 "pv": "99b7660695",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Dragon"
 },
 {
 "licence": "pokemon",
@@ -432,7 +439,8 @@
 "pv": "62f482acab",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Team Magma vs Team Aqua"
 },
 {
 "licence": "pokemon",
@@ -450,7 +458,8 @@
 "pv": "b8e91ccd44",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Hidden Legends"
 },
 {
 "licence": "pokemon",
@@ -468,7 +477,8 @@
 "pv": "e41bcf6bbe",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "EX trainer Kit (Latias)"
 },
 {
 "licence": "pokemon",
@@ -486,7 +496,8 @@
 "pv": "39b7f9742d",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "EX trainer Kit (Latios)"
 },
 {
 "licence": "pokemon",
@@ -504,7 +515,8 @@
 "pv": "fbec04c2e6",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "FireRed & LeafGreen"
 },
 {
 "licence": "pokemon",
@@ -522,7 +534,8 @@
 "pv": "12c4bf2bf7",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "POP Series 1"
 },
 {
 "licence": "pokemon",
@@ -536,11 +549,12 @@
 "logo": "https://assets.tcgdex.net/fr/ex/ex8/logo",
 "symbol": "https://assets.tcgdex.net/univ/ex/ex8/symbol",
 "priced": 106,
-"v": "8a5ac913b9",
+"v": "7be2550e8b",
 "pv": "680d2c60d1",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Deoxys"
 },
 {
 "licence": "pokemon",
@@ -558,7 +572,8 @@
 "pv": "4e1213fb41",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Emerald"
 },
 {
 "licence": "pokemon",
@@ -576,7 +591,8 @@
 "pv": "45d9f55c9e",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "POP Series 2"
 },
 {
 "licence": "pokemon",
@@ -590,11 +606,12 @@
 "logo": "https://assets.tcgdex.net/fr/ex/ex10/logo",
 "symbol": "https://assets.tcgdex.net/univ/ex/ex10/symbol",
 "priced": 114,
-"v": "e56909b4e9",
+"v": "c982e51920",
 "pv": "8807cd3085",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Unseen Forces"
 },
 {
 "licence": "pokemon",
@@ -612,7 +629,8 @@
 "pv": "31f6950028",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Unseen Forces Unown Collection"
 },
 {
 "licence": "pokemon",
@@ -628,7 +646,8 @@
 "priced": 0,
 "v": "b78e19fc0f",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Delta Species"
 },
 {
 "licence": "pokemon",
@@ -644,7 +663,8 @@
 "priced": 0,
 "v": "d0d8f5c402",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Legend Maker"
 },
 {
 "licence": "pokemon",
@@ -662,7 +682,8 @@
 "pv": "e54cbdd981",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "EX trainer Kit 2 (Minun)"
 },
 {
 "licence": "pokemon",
@@ -680,7 +701,8 @@
 "pv": "9333cef2e9",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "EX trainer Kit 2 (Plusle)"
 },
 {
 "licence": "pokemon",
@@ -698,7 +720,8 @@
 "pv": "92f1d3d323",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "POP Series 3"
 },
 {
 "licence": "pokemon",
@@ -714,7 +737,8 @@
 "priced": 0,
 "v": "5bba814bde",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Holon Phantoms"
 },
 {
 "licence": "pokemon",
@@ -732,7 +756,8 @@
 "pv": "44ebde46d8",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "POP Series 4"
 },
 {
 "licence": "pokemon",
@@ -748,7 +773,8 @@
 "priced": 0,
 "v": "cbf861c521",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Crystal Guardians"
 },
 {
 "licence": "pokemon",
@@ -764,7 +790,8 @@
 "priced": 0,
 "v": "98288201da",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Dragon Frontiers"
 },
 {
 "licence": "pokemon",
@@ -780,7 +807,8 @@
 "priced": 0,
 "v": "6f76d2622f",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Power Keepers"
 },
 {
 "licence": "pokemon",
@@ -794,9 +822,10 @@
 "logo": "https://assets.tcgdex.net/fr/dp/dp1/logo",
 "symbol": "https://assets.tcgdex.net/univ/dp/dp1/symbol",
 "priced": 0,
-"v": "611580bd39",
+"v": "d7ed00fca2",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Diamond & Pearl"
 },
 {
 "licence": "pokemon",
@@ -812,7 +841,8 @@
 "priced": 0,
 "v": "e641a230e1",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "DP Black Star Promos"
 },
 {
 "licence": "pokemon",
@@ -828,7 +858,8 @@
 "priced": 0,
 "v": "d0d4f624cc",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Mysterious Treasures"
 },
 {
 "licence": "pokemon",
@@ -846,7 +877,8 @@
 "pv": "ad820882c6",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "DP trainer Kit (Lucario)"
 },
 {
 "licence": "pokemon",
@@ -864,7 +896,8 @@
 "pv": "4bac1b78ff",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "DP trainer Kit (Manaphy)"
 },
 {
 "licence": "pokemon",
@@ -880,7 +913,8 @@
 "priced": 0,
 "v": "05c13f5d68",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Secret Wonders"
 },
 {
 "licence": "pokemon",
@@ -896,7 +930,8 @@
 "priced": 0,
 "v": "00e604749d",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Great Encounters"
 },
 {
 "licence": "pokemon",
@@ -914,7 +949,8 @@
 "pv": "b9233dbf01",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "POP Series 7"
 },
 {
 "licence": "pokemon",
@@ -930,7 +966,8 @@
 "priced": 0,
 "v": "36633d2eef",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Majestic Dawn"
 },
 {
 "licence": "pokemon",
@@ -946,7 +983,8 @@
 "priced": 0,
 "v": "45fdcfa8f1",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Legends Awakened"
 },
 {
 "licence": "pokemon",
@@ -962,7 +1000,8 @@
 "priced": 0,
 "v": "e47883b2b1",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Stormfront"
 },
 {
 "licence": "pokemon",
@@ -980,7 +1019,8 @@
 "pv": "41edf23771",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Platinum"
 },
 {
 "licence": "pokemon",
@@ -994,11 +1034,12 @@
 "logo": "",
 "symbol": "https://assets.tcgdex.net/univ/pop/pop9/symbol",
 "priced": 17,
-"v": "39c4ce4f78",
+"v": "19e4c551ec",
 "pv": "0f337da341",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "POP Series 9"
 },
 {
 "licence": "pokemon",
@@ -1016,7 +1057,8 @@
 "pv": "88de08d229",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Rising Rivals"
 },
 {
 "licence": "pokemon",
@@ -1034,7 +1076,8 @@
 "pv": "d2d3999bd2",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Supreme Victors"
 },
 {
 "licence": "pokemon",
@@ -1070,7 +1113,8 @@
 "pv": "ed577be5b7",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "HGSS Black Star Promos"
 },
 {
 "licence": "pokemon",
@@ -1088,7 +1132,8 @@
 "pv": "86a048cd42",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "HS trainer Kit (Gyarados)"
 },
 {
 "licence": "pokemon",
@@ -1106,7 +1151,8 @@
 "pv": "2f1d75d467",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "HS trainer Kit (Raichu)"
 },
 {
 "licence": "pokemon",
@@ -1124,7 +1170,8 @@
 "pv": "bdf8188408",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Unleashed"
 },
 {
 "licence": "pokemon",
@@ -1142,7 +1189,8 @@
 "pv": "30d0953832",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Undaunted"
 },
 {
 "licence": "pokemon",
@@ -1160,7 +1208,8 @@
 "pv": "a6b5b2b210",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Triumphant"
 },
 {
 "licence": "pokemon",
@@ -1178,7 +1227,8 @@
 "pv": "37b3fad00d",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Call of Legends"
 },
 {
 "licence": "pokemon",
@@ -1196,7 +1246,8 @@
 "pv": "6ea9ad0779",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Black & White"
 },
 {
 "licence": "pokemon",
@@ -1212,7 +1263,8 @@
 "priced": 0,
 "v": "400200e5f9",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "BW Black Star Promos"
 },
 {
 "licence": "pokemon",
@@ -1230,7 +1282,8 @@
 "pv": "61b174da71",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "McDonald's Collection 2011"
 },
 {
 "licence": "pokemon",
@@ -1248,7 +1301,8 @@
 "pv": "0becb3c10e",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Emerging Powers"
 },
 {
 "licence": "pokemon",
@@ -1266,7 +1320,8 @@
 "pv": "3b52ea5be9",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "BW trainer Kit (Excadrill)"
 },
 {
 "licence": "pokemon",
@@ -1284,7 +1339,8 @@
 "pv": "148dd37660",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "BW trainer Kit (Zoroark)"
 },
 {
 "licence": "pokemon",
@@ -1302,7 +1358,8 @@
 "pv": "cfed12ae67",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Noble Victories"
 },
 {
 "licence": "pokemon",
@@ -1320,7 +1377,8 @@
 "pv": "0b788491c1",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Next Destinies"
 },
 {
 "licence": "pokemon",
@@ -1338,7 +1396,8 @@
 "pv": "6b4194d05a",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Dark Explorers"
 },
 {
 "licence": "pokemon",
@@ -1356,7 +1415,8 @@
 "pv": "c991c2d732",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "McDonald's Collection 2012"
 },
 {
 "licence": "pokemon",
@@ -1374,7 +1434,8 @@
 "pv": "1c67048ae8",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Dragons Exalted"
 },
 {
 "licence": "pokemon",
@@ -1392,7 +1453,8 @@
 "pv": "173a14eba0",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Dragon Vault"
 },
 {
 "licence": "pokemon",
@@ -1410,7 +1472,8 @@
 "pv": "ad0b54da8a",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Boundaries Crossed"
 },
 {
 "licence": "pokemon",
@@ -1428,7 +1491,8 @@
 "pv": "9a82a21cae",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Plasma Storm"
 },
 {
 "licence": "pokemon",
@@ -1446,7 +1510,8 @@
 "pv": "ded0f9b9cc",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Plasma Freeze"
 },
 {
 "licence": "pokemon",
@@ -1464,7 +1529,8 @@
 "pv": "03b0486e1f",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Plasma Blast"
 },
 {
 "licence": "pokemon",
@@ -1480,7 +1546,8 @@
 "priced": 0,
 "v": "43d18eb046",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "XY Black Star Promos"
 },
 {
 "licence": "pokemon",
@@ -1514,7 +1581,8 @@
 "priced": 0,
 "v": "5db94d0682",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Kalos Starter Set"
 },
 {
 "licence": "pokemon",
@@ -1546,7 +1614,8 @@
 "priced": 0,
 "v": "80b4619d87",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Yellow A Alternate"
 },
 {
 "licence": "pokemon",
@@ -1562,7 +1631,8 @@
 "priced": 0,
 "v": "2c3eeb8569",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "XY trainer Kit (Noivern)"
 },
 {
 "licence": "pokemon",
@@ -1578,7 +1648,8 @@
 "priced": 0,
 "v": "6ce9828877",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "XY trainer Kit (Sylveon)"
 },
 {
 "licence": "pokemon",
@@ -1594,7 +1665,8 @@
 "priced": 0,
 "v": "693cafcd3c",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Flashfire"
 },
 {
 "licence": "pokemon",
@@ -1612,7 +1684,8 @@
 "pv": "db45c93817",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "McDonald's Collection 2014"
 },
 {
 "licence": "pokemon",
@@ -1628,7 +1701,8 @@
 "priced": 0,
 "v": "dbe9970689",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Furious Fists"
 },
 {
 "licence": "pokemon",
@@ -1644,7 +1718,8 @@
 "priced": 0,
 "v": "71928c3f83",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "XY trainer Kit (Bisharp)"
 },
 {
 "licence": "pokemon",
@@ -1660,7 +1735,8 @@
 "priced": 0,
 "v": "c0b4e20f44",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "XY trainer Kit (Wigglytuff)"
 },
 {
 "licence": "pokemon",
@@ -1676,7 +1752,8 @@
 "priced": 0,
 "v": "0fb56d8530",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Phantom Forces"
 },
 {
 "licence": "pokemon",
@@ -1692,7 +1769,8 @@
 "priced": 0,
 "v": "378b4fb5bc",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Primal Clash"
 },
 {
 "licence": "pokemon",
@@ -1708,7 +1786,8 @@
 "priced": 0,
 "v": "50d23bac18",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Double Crisis"
 },
 {
 "licence": "pokemon",
@@ -1724,7 +1803,8 @@
 "priced": 0,
 "v": "c009372481",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "XY trainer Kit (Latias)"
 },
 {
 "licence": "pokemon",
@@ -1740,7 +1820,8 @@
 "priced": 0,
 "v": "454698dc61",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "XY trainer Kit (Latios)"
 },
 {
 "licence": "pokemon",
@@ -1756,7 +1837,8 @@
 "priced": 0,
 "v": "5ce090407d",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Roaring Skies"
 },
 {
 "licence": "pokemon",
@@ -1772,7 +1854,8 @@
 "priced": 0,
 "v": "c405986d55",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Ancient Origins"
 },
 {
 "licence": "pokemon",
@@ -1788,7 +1871,8 @@
 "priced": 0,
 "v": "abc49167e8",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "BREAKthrough"
 },
 {
 "licence": "pokemon",
@@ -1806,7 +1890,8 @@
 "pv": "6d753fcf43",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "McDonald's Collection 2015"
 },
 {
 "licence": "pokemon",
@@ -1822,7 +1907,8 @@
 "priced": 0,
 "v": "fe2507dbed",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "BREAKpoint"
 },
 {
 "licence": "pokemon",
@@ -1838,7 +1924,8 @@
 "priced": 0,
 "v": "69f961b9d4",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Generations"
 },
 {
 "licence": "pokemon",
@@ -1854,7 +1941,8 @@
 "priced": 0,
 "v": "2f441977f2",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "XY trainer Kit (Pikachu Libre)"
 },
 {
 "licence": "pokemon",
@@ -1870,7 +1958,8 @@
 "priced": 0,
 "v": "1dbf5f5628",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "XY trainer Kit (Suicune)"
 },
 {
 "licence": "pokemon",
@@ -1886,7 +1975,8 @@
 "priced": 0,
 "v": "f507d41ca1",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Fates Collide"
 },
 {
 "licence": "pokemon",
@@ -1902,7 +1992,8 @@
 "priced": 0,
 "v": "47d905b085",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Steam Siege"
 },
 {
 "licence": "pokemon",
@@ -1920,7 +2011,8 @@
 "pv": "d6157dbe56",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "McDonald's Collection 2016"
 },
 {
 "licence": "pokemon",
@@ -1936,7 +2028,8 @@
 "priced": 0,
 "v": "6b314578e0",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Evolutions"
 },
 {
 "licence": "pokemon",
@@ -1952,7 +2045,8 @@
 "priced": 0,
 "v": "8bec9488fa",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Sun & Moon"
 },
 {
 "licence": "pokemon",
@@ -1970,7 +2064,8 @@
 "pv": "e39359c34f",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "SM Black Star Promos"
 },
 {
 "licence": "pokemon",
@@ -1988,7 +2083,8 @@
 "pv": "41327f7dbc",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "SM trainer Kit (Lycanroc)"
 },
 {
 "licence": "pokemon",
@@ -2006,7 +2102,8 @@
 "pv": "28822c04e7",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "SM trainer Kit (Alolan Raichu)"
 },
 {
 "licence": "pokemon",
@@ -2022,7 +2119,8 @@
 "priced": 0,
 "v": "b00c6f6b7a",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Guardians Rising"
 },
 {
 "licence": "pokemon",
@@ -2040,7 +2138,8 @@
 "pv": "81d24b528c",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "McDonald's Collection 2017"
 },
 {
 "licence": "pokemon",
@@ -2058,7 +2157,8 @@
 "pv": "427b2cee37",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Burning Shadows"
 },
 {
 "licence": "pokemon",
@@ -2074,7 +2174,8 @@
 "priced": 0,
 "v": "0c99a294e5",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Shining Legends"
 },
 {
 "licence": "pokemon",
@@ -2090,7 +2191,8 @@
 "priced": 0,
 "v": "a613f1ac03",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Crimson Invasion"
 },
 {
 "licence": "pokemon",
@@ -2106,7 +2208,8 @@
 "priced": 0,
 "v": "401a1c7ad0",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Ultra Prism"
 },
 {
 "licence": "pokemon",
@@ -2124,7 +2227,8 @@
 "pv": "108c2671c8",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Forbidden Light"
 },
 {
 "licence": "pokemon",
@@ -2158,7 +2262,8 @@
 "priced": 0,
 "v": "984963c0d2",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Celestial Storm"
 },
 {
 "licence": "pokemon",
@@ -2174,7 +2279,8 @@
 "priced": 0,
 "v": "b932017a68",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Dragon Majesty"
 },
 {
 "licence": "pokemon",
@@ -2190,7 +2296,8 @@
 "priced": 0,
 "v": "877073f12f",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Lost Thunder"
 },
 {
 "licence": "pokemon",
@@ -2208,7 +2315,8 @@
 "pv": "0df00ea349",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Team Up"
 },
 {
 "licence": "pokemon",
@@ -2224,7 +2332,8 @@
 "priced": 0,
 "v": "1691d75dbe",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Detective Pikachu"
 },
 {
 "licence": "pokemon",
@@ -2242,7 +2351,8 @@
 "pv": "b68d315017",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Unbroken Bonds"
 },
 {
 "licence": "pokemon",
@@ -2260,7 +2370,8 @@
 "pv": "2aa4936436",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Unified Minds"
 },
 {
 "licence": "pokemon",
@@ -2276,7 +2387,8 @@
 "priced": 0,
 "v": "b83fe6192b",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Hidden Fates"
 },
 {
 "licence": "pokemon",
@@ -2292,7 +2404,8 @@
 "priced": 0,
 "v": "113a084c57",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Hidden Fates Shiny Vault"
 },
 {
 "licence": "pokemon",
@@ -2326,7 +2439,8 @@
 "priced": 0,
 "v": "bf54d1d782",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Cosmic Eclipse"
 },
 {
 "licence": "pokemon",
@@ -2344,7 +2458,8 @@
 "pv": "7814c876fa",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "SWSH Black Star Promos"
 },
 {
 "licence": "pokemon",
@@ -2360,7 +2475,8 @@
 "priced": 0,
 "v": "100df5779c",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Sword & Shield"
 },
 {
 "licence": "pokemon",
@@ -2378,7 +2494,8 @@
 "pv": "5a19108048",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Rebel Clash"
 },
 {
 "licence": "pokemon",
@@ -2396,7 +2513,8 @@
 "pv": "5163f7b1dc",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Darkness Ablaze"
 },
 {
 "licence": "pokemon",
@@ -2412,7 +2530,8 @@
 "priced": 0,
 "v": "bad7291353",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Champion's Path"
 },
 {
 "licence": "pokemon",
@@ -2430,7 +2549,8 @@
 "pv": "dcc0932f00",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Vivid Voltage"
 },
 {
 "licence": "pokemon",
@@ -2448,7 +2568,8 @@
 "pv": "6d5cbd8d4b",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "McDonald's Collection 2021"
 },
 {
 "licence": "pokemon",
@@ -2466,7 +2587,8 @@
 "pv": "0baf624c0e",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Shining Fates"
 },
 {
 "licence": "pokemon",
@@ -2484,7 +2606,8 @@
 "pv": "79dcaac98a",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Shining Fates Shiny Vault"
 },
 {
 "licence": "pokemon",
@@ -2502,7 +2625,8 @@
 "pv": "99ef08c876",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Battle Styles"
 },
 {
 "licence": "pokemon",
@@ -2520,7 +2644,8 @@
 "pv": "3d2df0e953",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Chilling Reign"
 },
 {
 "licence": "pokemon",
@@ -2538,7 +2663,8 @@
 "pv": "9a02b54dee",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Evolving Skies"
 },
 {
 "licence": "pokemon",
@@ -2556,7 +2682,8 @@
 "pv": "e9cbcce2a3",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Celebrations"
 },
 {
 "licence": "pokemon",
@@ -2574,7 +2701,8 @@
 "pv": "bfa0c399c0",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Celebrations Classic Collection"
 },
 {
 "licence": "pokemon",
@@ -2592,7 +2720,8 @@
 "pv": "20fd5b1601",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Fusion Strike"
 },
 {
 "licence": "pokemon",
@@ -2610,7 +2739,8 @@
 "pv": "ef4ff3eaa4",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Brilliant Stars"
 },
 {
 "licence": "pokemon",
@@ -2628,7 +2758,8 @@
 "pv": "63184e4748",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Brilliant Stars Trainer Gallery"
 },
 {
 "licence": "pokemon",
@@ -2646,7 +2777,8 @@
 "pv": "32871ab7ce",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Astral Radiance"
 },
 {
 "licence": "pokemon",
@@ -2664,7 +2796,8 @@
 "pv": "ba52bdce76",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Astral Radiance Trainer Gallery"
 },
 {
 "licence": "pokemon",
@@ -2700,7 +2833,8 @@
 "pv": "98da390639",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "McDonald's Collection 2022"
 },
 {
 "licence": "pokemon",
@@ -2718,7 +2852,8 @@
 "pv": "ff27c11f0b",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Lost Origin"
 },
 {
 "licence": "pokemon",
@@ -2736,7 +2871,8 @@
 "pv": "fddadbe6bb",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Lost Origin Trainer Gallery"
 },
 {
 "licence": "pokemon",
@@ -2754,7 +2890,8 @@
 "pv": "8a70a3e5d8",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Silver Tempest"
 },
 {
 "licence": "pokemon",
@@ -2772,7 +2909,8 @@
 "pv": "20b6cad77b",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Silver Tempest Trainer Gallery"
 },
 {
 "licence": "pokemon",
@@ -2790,7 +2928,8 @@
 "pv": "3ac7a3afef",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Crown Zenith"
 },
 {
 "licence": "pokemon",
@@ -2808,7 +2947,8 @@
 "pv": "ed3d9cd66f",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Crown Zenith Galarian Gallery"
 },
 {
 "licence": "pokemon",
@@ -2824,7 +2964,8 @@
 "priced": 0,
 "v": "e8b092b05d",
 "pv": "a1972c3e93",
-"months": []
+"months": [],
+"nameEn": "Scarlet & Violet"
 },
 {
 "licence": "pokemon",
@@ -2842,7 +2983,8 @@
 "pv": "4d70087d02",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Scarlet & Violet Energy"
 },
 {
 "licence": "pokemon",
@@ -2878,7 +3020,8 @@
 "pv": "bfbd6f61c8",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Paldea Evolved"
 },
 {
 "licence": "pokemon",
@@ -2896,7 +3039,8 @@
 "pv": "22cf96a678",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "McDonald's Collection 2023"
 },
 {
 "licence": "pokemon",
@@ -2914,7 +3058,8 @@
 "pv": "10242b9fad",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Obsidian Flames"
 },
 {
 "licence": "pokemon",
@@ -2950,7 +3095,8 @@
 "pv": "0aaa6a2ffc",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Paradox Rift"
 },
 {
 "licence": "pokemon",
@@ -2964,11 +3110,12 @@
 "logo": "https://assets.tcgdex.net/fr/sv/sv04.5/logo",
 "symbol": "https://assets.tcgdex.net/univ/sv/sv04.5/symbol",
 "priced": 245,
-"v": "4ddff11773",
+"v": "40dc94841d",
 "pv": "6802adcc87",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Paldean Fates"
 },
 {
 "licence": "pokemon",
@@ -2982,11 +3129,12 @@
 "logo": "https://assets.tcgdex.net/fr/sv/sv05/logo",
 "symbol": "https://assets.tcgdex.net/univ/sv/sv05/symbol",
 "priced": 218,
-"v": "18116fe71c",
+"v": "0bbfc2bb6a",
 "pv": "60d74c3430",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Temporal Forces"
 },
 {
 "licence": "pokemon",
@@ -3004,7 +3152,8 @@
 "pv": "681f14b487",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Twilight Masquerade"
 },
 {
 "licence": "pokemon",
@@ -3022,7 +3171,8 @@
 "pv": "83acc1cfd0",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Shrouded Fable"
 },
 {
 "licence": "pokemon",
@@ -3040,7 +3190,8 @@
 "pv": "55560515aa",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Stellar Crown"
 },
 {
 "licence": "pokemon",
@@ -3058,7 +3209,8 @@
 "pv": "8a49e68a6a",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Surging Sparks"
 },
 {
 "licence": "pokemon",
@@ -3076,7 +3228,8 @@
 "pv": "7fdf0e7d25",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "McDonald's Collection 2024"
 },
 {
 "licence": "pokemon",
@@ -3090,11 +3243,12 @@
 "logo": "https://assets.tcgdex.net/fr/sv/sv08.5/logo",
 "symbol": "",
 "priced": 180,
-"v": "7d37888fdf",
+"v": "4d786f57ee",
 "pv": "a47ad7138e",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Prismatic Evolutions"
 },
 {
 "licence": "pokemon",
@@ -3112,7 +3266,8 @@
 "pv": "9a19abd33c",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Journey Together"
 },
 {
 "licence": "pokemon",
@@ -3130,7 +3285,8 @@
 "pv": "4014a98770",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Destined Rivals"
 },
 {
 "licence": "pokemon",
@@ -3148,7 +3304,8 @@
 "pv": "0abd111bf6",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Black Bolt"
 },
 {
 "licence": "pokemon",
@@ -3166,7 +3323,8 @@
 "pv": "5a72059c81",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "White Flare"
 },
 {
 "licence": "pokemon",
@@ -3184,7 +3342,8 @@
 "pv": "04dbc94c3c",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Mega Evolution Energy"
 },
 {
 "licence": "pokemon",
@@ -3198,11 +3357,12 @@
 "logo": "https://assets.tcgdex.net/fr/me/me01/logo",
 "symbol": "https://assets.tcgdex.net/univ/me/me01/symbol",
 "priced": 188,
-"v": "83869aa044",
+"v": "e4ba1feafb",
 "pv": "ee545befe3",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Mega Evolution"
 },
 {
 "licence": "pokemon",
@@ -3238,7 +3398,8 @@
 "pv": "fadcf07a6b",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Phantasmal Flames"
 },
 {
 "licence": "pokemon",
@@ -3256,7 +3417,8 @@
 "pv": "b9cd6b66e0",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Ascended Heroes"
 },
 {
 "licence": "pokemon",
@@ -3274,7 +3436,8 @@
 "pv": "fb97fdb28b",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Perfect Order"
 },
 {
 "licence": "pokemon",
@@ -3292,7 +3455,8 @@
 "pv": "22350bc75d",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Chaos Rising"
 },
 {
 "licence": "pokemon",
@@ -3310,7 +3474,8 @@
 "pv": "b939166199",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Pitch Black"
 },
 {
 "licence": "pokemon",
@@ -3328,7 +3493,8 @@
 "pv": "291bf7537e",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "30th Celebration"
 },
 {
 "licence": "pokemon",
@@ -3344,6 +3510,25 @@
 "priced": 30,
 "v": "4117d0f695",
 "pv": "88571118da",
+"months": [
+"2026-12"
+],
+"nameEn": "30th Classic Collection"
+},
+{
+"licence": "pokemon",
+"id": "2026mcd",
+"name": "Collection McDonald's 2026",
+"serie": "Collection McDonald's",
+"releaseDate": "2026-11-02",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "f57e45ef4b",
+"pv": "846a8a9ff4",
 "months": [
 "2026-12"
 ]
@@ -3364,7 +3549,8 @@
 "pv": "e42bf98ee2",
 "months": [
 "2026-12"
-]
+],
+"nameEn": "Delta Reign"
 },
 {
 "licence": "topps",
