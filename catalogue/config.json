@@ -3,7 +3,104 @@
     "recent_days": 120,
     "exclude_series": [
       "tcgp"
-    ]
+    ],
+    "extra_sets_note": "Extensions absentes de TCGdex, décrites à la main d'après Cardmarket (cm = idProduct). Ignorées automatiquement dès que TCGdex publie une carte avec le même produit Cardmarket.",
+    "extra_sets": [
+      {
+        "id": "2026mcd",
+        "name": "Collection McDonald's 2026",
+        "serie": "Collection McDonald's",
+        "serieId": "mc",
+        "releaseDate": "2026-11-02",
+        "rarity": "Sans Rareté",
+        "variant": {
+          "k": "holo",
+          "label": "Holo",
+          "type": "holo"
+        },
+        "cards": [
+          {
+            "num": "1",
+            "name": "Archéduc",
+            "cm": 920953
+          },
+          {
+            "num": "2",
+            "name": "Lugulabre",
+            "cm": 920956
+          },
+          {
+            "num": "3",
+            "name": "Superdofin",
+            "cm": 920958
+          },
+          {
+            "num": "4",
+            "name": "Pikachu",
+            "cm": 920960
+          },
+          {
+            "num": "5",
+            "name": "Mimiqui",
+            "cm": 920961
+          },
+          {
+            "num": "6",
+            "name": "Lucario",
+            "cm": 920964
+          },
+          {
+            "num": "7",
+            "name": "Brutalibré",
+            "cm": 920967
+          },
+          {
+            "num": "8",
+            "name": "Tyranocif",
+            "cm": 920976
+          },
+          {
+            "num": "9",
+            "name": "Absol",
+            "cm": 920980
+          },
+          {
+            "num": "10",
+            "name": "Zoroark",
+            "cm": 920954
+          },
+          {
+            "num": "11",
+            "name": "Métalosse",
+            "cm": 920986
+          },
+          {
+            "num": "12",
+            "name": "Jirachi",
+            "cm": 920990
+          },
+          {
+            "num": "13",
+            "name": "Évoli",
+            "cm": 920993
+          },
+          {
+            "num": "14",
+            "name": "Ronflex",
+            "cm": 920996
+          },
+          {
+            "num": "15",
+            "name": "Moumouton",
+            "cm": 920999
+          }
+        ]
+      }
+    ],
+    "variant_labels": {
+      "_note": "Libellés imposés pour une variante précise (carte/clé), quand TCGdex est trop vague.",
+      "sv05-051/holo-t-pokemon-day": "Holo · Tampon Journée Pokémon 2026 (30 ans)"
+    }
   },
   "magic": {
     "sets": [

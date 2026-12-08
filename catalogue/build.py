@@ -178,7 +178,7 @@ TYPE_FR = {"normal": "Normale", "holo": "Holo", "reverse": "Reverse", "lenticula
 FOIL_FR = {"league": "Ligue", "pokeball": "Pokéball", "masterball": "Master Ball"}
 STAMP_FR = {
     "30th-anniversary": "Tampon 30 ans",
-    "30th-pokeday": "Tampon Pokémon Day 30 ans",
+    "30th-pokeday": "Tampon Journée Pokémon 30 ans",
     "player-rewards-program": "Tampon Play! Pokémon",
     "logo-de-la-serie": "Tampon logo extension",
     "regional-championships": "Tampon Championnats régionaux",
@@ -186,7 +186,7 @@ STAMP_FR = {
     "ligue-ultra-ball": "Tampon Ligue",
     "1re-edition": "1re Édition",
     "pikachu": "Tampon Pikachu",
-    "pokemon-day": "Tampon Pokémon Day",
+    "pokemon-day": "Tampon Journée Pokémon",
     "snowflake": "Tampon flocon",
     "countdown-calendar": "Tampon calendrier de l'Avent",
     "mcdonalds": "Tampon McDonald's",
@@ -444,9 +444,10 @@ def fill_images(meta: dict, old: dict | None, workers: int) -> int:
 def relabel(meta: dict) -> bool:
     """Recalcule les libellés de variantes (traductions ajoutées depuis) sans tout retélécharger."""
     changed = False
+    forced = CONFIG["pokemon"].get("variant_labels", {})
     for c in meta["cards"]:
         for v in c["variants"]:
-            lab = poke_variant_label(v)
+            lab = forced.get(f"{c['id']}/{v['k']}") or poke_variant_label(v)
             if lab != v.get("label"):
                 v["label"] = lab
                 changed = True
@@ -471,6 +472,7 @@ def build_pokemon(guide: dict, *, full: bool, only_sets: set[str] | None, worker
         briefs = list(ex.map(brief, sets))
 
     entries = []
+    seen_cm: set = set()
     excluded = set(CONFIG["pokemon"].get("exclude_series", []))
     for s, b in zip(sets, briefs):
         sid = s["id"]
@@ -512,6 +514,7 @@ def build_pokemon(guide: dict, *, full: bool, only_sets: set[str] | None, worker
                 "logo": b.get("logo", ""), "symbol": b.get("symbol", ""),
                 "cards": cards,
             }
+            relabel(meta)
             fill_images(meta, old, workers)
             write_if_changed(path, dump(meta))
             log(f"  {sid:10} {len(cards):4} cartes (rafraîchies)")
@@ -520,6 +523,35 @@ def build_pokemon(guide: dict, *, full: bool, only_sets: set[str] | None, worker
             relabelled = relabel(meta)
             if fill_images(meta, old, workers) or relabelled:
                 write_if_changed(path, dump(meta))
+        seen_cm.update(v["cm"] for c in meta["cards"] for v in c["variants"] if v.get("cm"))
+        entries.append(finish_set(meta, guide, poke_price))
+    entries += build_pokemon_extra(guide, seen_cm, only_sets, workers)
+    return entries
+
+
+def build_pokemon_extra(guide: dict, seen_cm: set, only_sets: set[str] | None, workers: int) -> list[dict]:
+    """Extensions absentes de TCGdex, décrites dans config.json d'après Cardmarket (ex. McDonald's 2026)."""
+    entries = []
+    for x in CONFIG["pokemon"].get("extra_sets", []):
+        sid = x["id"]
+        if only_sets and sid not in only_sets:
+            continue
+        if any(c["cm"] in seen_cm for c in x["cards"]):
+            log(f"  {sid:10} désormais fournie par TCGdex : description manuelle ignorée")
+            continue
+        path = DATA / "catalogue" / "pokemon" / f"{sid}.json"
+        old = load_json(path)
+        meta = {
+            "licence": "pokemon", "id": sid, "name": x["name"], "serie": x.get("serie", ""), "serieId": x.get("serieId", ""),
+            "releaseDate": x.get("releaseDate", ""), "official": len(x["cards"]), "total": len(x["cards"]),
+            "logo": "", "symbol": "", "manual": 1,
+            "cards": [{"id": f"{sid}-{c['num']}", "num": c["num"], "name": c["name"], "rarity": c.get("rarity", x.get("rarity", "")),
+                       "variants": [{**x.get("variant", {"k": "normal", "label": "Normale", "type": "normal"}), "cm": c["cm"], "main": 1}]}
+                      for c in x["cards"]],
+        }
+        fill_images(meta, old, workers)
+        write_if_changed(path, dump(meta))
+        log(f"  {sid:10} {len(meta['cards']):4} cartes (description manuelle)")
         entries.append(finish_set(meta, guide, poke_price))
     return entries
 
