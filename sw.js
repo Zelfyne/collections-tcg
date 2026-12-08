@@ -5,7 +5,7 @@
  * - Images des cartes (TCGdex, Scryfall) : cache d'abord, conservées pour le hors-ligne.
  * - Supabase et le reste : réseau direct.
  */
-const VERSION = 'v11';
+const VERSION = 'v12';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
@@ -44,7 +44,8 @@ const SHELL_FILES = [
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
-    await (await caches.open(SHELL)).addAll(SHELL_FILES);
+    // cache: 'reload' : ne pas reprendre une copie périmée du cache HTTP du navigateur (GitHub Pages : 10 min)
+    await (await caches.open(SHELL)).addAll(SHELL_FILES.map((u) => new Request(u, { cache: 'reload' })));
     try { await (await caches.open(DATA)).add('./data/index.json'); } catch (err) { /* hors ligne : tant pis */ }
     await self.skipWaiting();
   })());
@@ -60,6 +61,7 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('message', (e) => {
   if (e.data === 'skipWaiting') self.skipWaiting();
+  if (e.data === 'version') e.ports[0]?.postMessage(VERSION);
 });
 
 const IMG_HOSTS = new Set(['assets.tcgdex.net', 'assets.pokemon.com', 'cards.scryfall.io', 'svgs.scryfall.io']);

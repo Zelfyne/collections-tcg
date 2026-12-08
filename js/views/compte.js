@@ -3,7 +3,69 @@ import { auth, errFr, sb } from '../store.js';
 import { esc, html, toast } from '../ui.js';
 
 export async function viewCompte() {
-  return auth.user ? accountPanel() : loginPanel();
+  const node = auth.user ? await accountPanel() : loginPanel();
+  node.append(updateCard());
+  return node;
+}
+
+// ---------------------------------------------------------------- mise à jour de l'appli
+function swVersion() {
+  const ctl = navigator.serviceWorker?.controller;
+  if (!ctl) return Promise.resolve(null);
+  return new Promise((res) => {
+    const ch = new MessageChannel();
+    ch.port1.onmessage = (e) => res(e.data);
+    ctl.postMessage('version', [ch.port2]);
+    setTimeout(() => res(null), 1500);
+  });
+}
+
+/** Recharge en vidant la coquille de l'appli en cache (le catalogue et les images restent). */
+async function hardReload() {
+  for (const k of await caches.keys()) if (k.startsWith('shell-')) await caches.delete(k);
+  location.reload();
+}
+
+function updateCard() {
+  const node = html(`<div class="card">
+    <h2>Application</h2>
+    <p class="small" id="u-ver">Version installée : …</p>
+    <button class="btn y block" id="u-check">Vérifier les mises à jour</button>
+    <p class="small" id="u-msg" hidden></p>
+    <button class="btn ghost block" id="u-force" style="margin-top:10px">Recharger l'appli</button>
+    <p class="note">Vos cartes ne sont pas touchées : elles sont enregistrées dans votre compte.</p>
+  </div>`);
+  const msg = node.querySelector('#u-msg');
+  const say = (t) => { msg.hidden = false; msg.textContent = t; };
+  swVersion().then((v) => { node.querySelector('#u-ver').textContent = v ? `Version installée : ${v}` : 'Version installée : inconnue (mode sans cache)'; });
+  node.querySelector('#u-force').addEventListener('click', hardReload);
+  node.querySelector('#u-check').addEventListener('click', async (e) => {
+    const btn = e.currentTarget;
+    btn.disabled = true;
+    say('Vérification…');
+    try {
+      const reg = await navigator.serviceWorker?.getRegistration();
+      if (!reg) { say('Mises à jour automatiques indisponibles ici : rechargement.'); setTimeout(hardReload, 800); return; }
+      const before = await swVersion();
+      await reg.update();
+      const incoming = reg.installing || reg.waiting;
+      if (!incoming) { say(`L'appli est à jour${before ? ` (${before})` : ''}.`); return; }
+      say('Nouvelle version trouvée : installation…');
+      const done = new Promise((res) => {
+        navigator.serviceWorker.addEventListener('controllerchange', res, { once: true });
+        setTimeout(res, 15000);
+      });
+      incoming.postMessage('skipWaiting');
+      await done;
+      say('Installée : rechargement…');
+      location.reload();
+    } catch (err) {
+      say(`Vérification impossible (${err.message || err}). Essayez « Recharger l'appli ».`);
+    } finally {
+      btn.disabled = false;
+    }
+  });
+  return node;
 }
 
 function loginPanel() {

@@ -154,7 +154,15 @@ auth.onChange(async () => {
 
 // ---------------------------------------------------------------- service worker
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js').catch((e) => console.warn('SW', e));
+  navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
+    .then((reg) => {
+      // l'appli installée n'est pas rechargée quand on y revient : on vérifie nous-mêmes (au plus toutes les 10 min)
+      let last = Date.now();
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible' && Date.now() - last > 600000) { last = Date.now(); reg.update().catch(() => {}); }
+      });
+    })
+    .catch((e) => console.warn('SW', e));
   const had = !!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (had) toast('Nouvelle version installée', () => location.reload(), 10000);
