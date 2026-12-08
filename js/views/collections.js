@@ -4,7 +4,7 @@ import { scope } from '../app.js';
 import { loadIndex, LICENCES } from '../catalogue.js';
 import { auth } from '../store.js';
 import {
-  getSetData, setStats, cardQty, ownedRows, priceOf, mainVariant, addQty, getQty, setQty, isTracked, modeOf, setSuivie,
+  getSetData, setStats, cardQty, ownedRows, priceOf, mainVariant, addQty, getQty, setQty, isTracked, modeOf, setSuivie, masterVariants,
   LANGS, LANG_LABEL, setKey, mySets,
 } from '../state.js';
 import { esc, eur, html, thumb, toast, openSheet, plural, dateFr } from '../ui.js';
@@ -159,9 +159,7 @@ export async function viewSet(licence, id) {
     <div class="bar"><i style="width:${st.pc}%"></i></div>
     ${auth.user ? `<div class="tools" style="padding-bottom:0">
       <label class="sw"><input type="checkbox" id="trk" ${tracked ? 'checked' : ''}> Suivie</label>
-      <select class="inp" id="mode" aria-label="Mode de complétion" ${tracked ? '' : 'disabled'}>
-        <option value="base" ${mode === 'base' ? 'selected' : ''}>Une version par carte</option>
-        <option value="master" ${mode === 'master' ? 'selected' : ''}>Master set (toutes versions)</option></select></div>` : ''}
+      <label class="sw"><input type="checkbox" id="mode" ${mode === 'master' ? 'checked' : ''}> Master set</label></div>` : ''}
     <div class="tools"><div class="seg">${[['all', 'Toutes'], ['own', 'Possédées'], ['miss', 'Manquantes'], ['dbl', 'Doubles']]
       .map(([f, l]) => `<button data-filt="${f}" aria-pressed="${V.filt === f}">${l}</button>`).join('')}</div>
       <input class="inp grow" id="q" type="search" placeholder="Nom ou numéro" value="${esc(V.q)}" aria-label="Rechercher une carte">
@@ -184,7 +182,8 @@ export async function viewSet(licence, id) {
     let list = sd.cards.filter((c) => {
       const n = cardQty(sd, c.id);
       if (V.filt === 'own' && !n) return false;
-      if (V.filt === 'miss' && n) return false;
+      // master set : « Manquantes » = au moins une version manquante
+      if (V.filt === 'miss' && (mode === 'master' ? masterVariants(sd, c).every((x) => verQty(c, x.k) > 0) : n)) return false;
       if (V.filt === 'dbl' && n < 2) return false;
       return !q || hasAll(fold(`${c.name} ${c.num} ${c.fam || ''} ${c.nameEn || ''}`), q) || c.num.replace(/^0+/, '') === q;
     });
@@ -194,8 +193,17 @@ export async function viewSet(licence, id) {
       const v = variantFor(c);
       const n = V.ver ? (v ? verQty(c, v.k) : 0) : cardQty(sd, c.id);
       const p = priceOf(sd, c, (v || mainVariant(c)).k);
+      // master set : versions possédées / versions à avoir (pastille « 1/3 », verte quand tout y est)
+      let mv = '';
+      if (mode === 'master' && !V.ver) {
+        const vs = masterVariants(sd, c);
+        if (vs.length > 1) {
+          const got = vs.filter((x) => verQty(c, x.k) > 0).length;
+          mv = `<span class="mv ${got === vs.length ? 'ok' : ''}">${got}/${vs.length}</span>`;
+        }
+      }
       return `<button class="pk ${n ? '' : 'no'} ${v ? '' : 'nv'}" data-card="${esc(`${licence}/${id}/${c.id}`)}" aria-label="${esc(`${c.name} n° ${c.num}`)}">${thumb(c)}
-        <span class="nb">${esc(c.num)}</span>${n > 1 ? `<span class="qty">×${n}</span>` : ''}
+        <span class="nb">${esc(c.num)}</span>${n > 1 ? `<span class="qty">×${n}</span>` : ''}${mv}
         <span class="cap"><span>${esc(c.num)}</span><b class="num">${p ? esc(eur(p)) : ''}</b></span></button>`;
     }).join('') || '<p class="empty">Aucune carte</p>';
   };
@@ -218,14 +226,21 @@ export async function viewSet(licence, id) {
   node.classList.toggle('qsub', V.quick === 'sub');
   node.querySelector('#bulk')?.addEventListener('click', () => openBulk(sd, V.ver));
   node.querySelector('#qver')?.addEventListener('change', (e) => { V.ver = e.target.value; e.target.blur(); drawGrid(); });
+  // (la vue se redessine via onData, qui attend que le focus quitte la case : on le retire tout de suite)
   node.querySelector('#trk')?.addEventListener('change', async (e) => {
+    e.target.blur();
     try {
       await setSuivie(licence, id, { suivie: e.target.checked, nom: sd.name, source: sd.perso ? 'perso' : ({ pokemon: 'tcgdex', magic: 'scryfall', topps: 'topps' })[licence] });
       toast(e.target.checked ? 'Extension suivie' : 'Extension retirée du suivi');
     } catch (err) { toast(`Échec : ${err.message}`); }
   });
   node.querySelector('#mode')?.addEventListener('change', async (e) => {
-    try { await setSuivie(licence, id, { mode: e.target.value }); } catch (err) { toast(`Échec : ${err.message}`); }
+    e.target.blur();
+    const master = e.target.checked;
+    try {
+      await setSuivie(licence, id, { mode: master ? 'master' : 'base', suivie: tracked });
+      toast(master ? 'Master set : chaque version compte' : 'Une version par carte suffit');
+    } catch (err) { toast(`Échec : ${err.message}`); }
   });
 
   // Saisie rapide : +1 sur la version principale dans la langue préférée ;

@@ -120,6 +120,8 @@ label.field-label { display: block; font-size: 13px; color: var(--mute); margin:
 .pk.no .im { outline: 1.5px dashed var(--line); outline-offset: -1.5px; }
 .pk .nb { position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%); z-index: 1; font-weight: 700; font-size: 18px; color: var(--mute); }
 .pk:not(.no) .nb { display: none; }
+.pk .mv { position: absolute; left: 5px; top: 5px; z-index: 2; background: var(--bg); color: var(--ink); border: 1px solid var(--line); font-size: 12px; font-weight: 700; border-radius: 99px; padding: 0 6px; }
+.pk .mv.ok { background: var(--up, #1a7f37); color: #fff; border-color: transparent; }
 .qty { position: absolute; right: 5px; top: 5px; z-index: 2; background: var(--ink); color: var(--bg); font-size: 12px; font-weight: 700; border-radius: 99px; padding: 1px 7px; }
 .pk.flash .im { animation: flash .5s; }
 @keyframes flash { from { outline: 3px solid var(--y); outline-offset: -3px; } }
