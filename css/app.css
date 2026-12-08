@@ -182,3 +182,18 @@ table.list .r { text-align: right; white-space: nowrap; }
 .im.tp .who b { display: block; font-size: 13px; margin-bottom: 3px; }
 .im.tp .who span { color: var(--mute); }
 .pk:has(.tp) .nb { display: none; }
+
+/* Import CSV */
+.imp-help { padding-left: 18px; word-break: break-word; }
+.imp-help li { margin: 4px 0; }
+.imp-issues details { border-top: 1px solid var(--line); padding: 8px 0; }
+.imp-issues summary { cursor: pointer; }
+.imp-issues ul { margin: 6px 0 0; padding-left: 18px; font-size: 13px; max-height: 320px; overflow: auto; }
+.imp-issues li { margin: 2px 0; word-break: break-word; }
+.imp-opt { display: flex; gap: 10px; align-items: flex-start; margin: 12px 0 4px; font-size: 14px; }
+.imp-opt input { width: 20px; height: 20px; flex: none; margin: 0; accent-color: var(--ink); }
+.imp-lic { font-size: 14px; margin: 14px 0 4px; color: var(--mute); font-weight: 500; }
+.imp-tab { width: 100%; border-collapse: collapse; font-size: 14px; }
+.imp-tab td { padding: 6px 0; border-top: 1px solid var(--line); vertical-align: top; }
+.imp-tab td small { display: block; }
+.imp-tab td.n { text-align: right; white-space: nowrap; padding-left: 10px; font-variant-numeric: tabular-nums; }

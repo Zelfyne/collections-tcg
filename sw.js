@@ -5,7 +5,7 @@
  * - Images des cartes (TCGdex, Scryfall) : cache d'abord, conservées pour le hors-ligne.
  * - Supabase et le reste : réseau direct.
  */
-const VERSION = 'v3';
+const VERSION = 'v4';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
@@ -21,6 +21,7 @@ const SHELL_FILES = [
   './fonts/readex-pro-latin-700-normal.woff2',
   './js/app.js',
   './js/catalogue.js',
+  './js/import.js',
   './js/config.js',
   './js/state.js',
   './js/store.js',
@@ -30,6 +31,7 @@ const SHELL_FILES = [
   './js/views/collections.js',
   './js/views/common.js',
   './js/views/compte.js',
+  './js/views/import.js',
   './js/views/completer.js',
   './js/views/stats.js',
   './js/vendor/supabase-2.120.0.js',

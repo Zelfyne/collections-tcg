@@ -82,6 +82,11 @@ async function accountPanel() {
       <p id="db" class="muted small">Vérification de la base…</p>
       <button class="btn danger" id="b-out">Se déconnecter</button>
     </div>
+    <div class="card">
+      <h2>Import</h2>
+      <p class="small">Importer ma collection ou mes extensions suivies depuis un fichier CSV.</p>
+      <a class="btn y block" href="#/import">Importer un CSV</a>
+    </div>
   </section>`);
   node.querySelector('#b-out').addEventListener('click', async () => {
     await auth.signOut();

@@ -8,6 +8,7 @@ import { viewAccueil } from './views/accueil.js';
 import { viewCollections, viewSet, viewCatalogue } from './views/collections.js';
 import { viewCompleter } from './views/completer.js';
 import { viewStats } from './views/stats.js';
+import { viewImport } from './views/import.js';
 
 // ---------------------------------------------------------------- filtre global
 export const filter = { lic: 'all', ext: 'all' }; // ext = "licence/id"
@@ -51,7 +52,7 @@ $('#fext').addEventListener('change', (e) => {
 });
 
 // ---------------------------------------------------------------- routeur
-const TITLES = { accueil: 'Mes collections', collections: 'Collections', completer: 'Compléter', stats: 'Statistiques', compte: 'Compte', catalogue: 'Catalogue' };
+const TITLES = { accueil: 'Mes collections', collections: 'Collections', completer: 'Compléter', stats: 'Statistiques', compte: 'Compte', catalogue: 'Catalogue', import: 'Importer' };
 
 function parseHash() {
   const [name, ...args] = (location.hash.replace(/^#\/?/, '') || 'accueil').split('/').map(decodeURIComponent);
@@ -63,23 +64,23 @@ const scrollMemo = new Map();
 export async function render(toTop = false) {
   const { name, args } = parseHash();
   const inSet = name === 'collections' && args.length >= 2;
-  const tab = name === 'catalogue' ? 'collections' : name;
+  const tab = name === 'catalogue' ? 'collections' : name === 'import' ? 'compte' : name;
   document.querySelectorAll('.tab').forEach((a) => a.setAttribute('aria-current', a.dataset.tab === tab ? 'page' : 'false'));
-  $('#back').hidden = !(inSet || name === 'catalogue' || name === 'compte');
+  $('#back').hidden = !(inSet || name === 'catalogue' || name === 'compte' || name === 'import');
   const my = ++seq;
   const y = window.scrollY;
   try {
-    await drawFilter(inSet || name === 'compte' || name === 'catalogue');
+    await drawFilter(inSet || ['compte', 'catalogue', 'import'].includes(name));
     let title = TITLES[name];
     let node;
-    if (!auth.user && !['compte', 'catalogue', 'collections'].includes(name)) node = await welcome();
+    if (!auth.user && !['compte', 'catalogue', 'collections', 'import'].includes(name)) node = await welcome();
     else if (inSet) {
       const r = await viewSet(args[0], args[1]);
       title = r.title;
       node = r.node;
     } else {
       node = await ({ accueil: viewAccueil, collections: viewCollections, completer: viewCompleter, stats: viewStats,
-        compte: viewCompte, catalogue: viewCatalogue })[name](...args);
+        compte: viewCompte, catalogue: viewCatalogue, import: viewImport })[name](...args);
     }
     if (my !== seq) return;
     $('#title').textContent = title;
@@ -137,7 +138,10 @@ onData(() => {
   updateHeader();
   // pas de re-rendu pendant une saisie dans la fiche : la vue se met à jour à la fermeture
   clearTimeout(dataTimer);
-  dataTimer = setTimeout(() => { if (!sheetOpen() && !document.activeElement?.matches('input,textarea,select')) render(); }, 50);
+  dataTimer = setTimeout(() => {
+    // l'écran d'import garde son aperçu / son résultat
+    if (!sheetOpen() && parseHash().name !== 'import' && !document.activeElement?.matches('input,textarea,select')) render();
+  }, 50);
 });
 
 auth.onChange(async () => {

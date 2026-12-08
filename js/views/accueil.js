@@ -108,8 +108,9 @@ function emptyHome() {
   return html(`<section class="hero">
     <p class="lbl">Valeur</p><p class="big num">0 €</p>
     <div class="card"><h2>Votre collection est vide</h2>
-    <p class="small">Importez votre CSV (bientôt disponible dans Compte), ou ouvrez une extension du catalogue
+    <p class="small">Importez votre fichier CSV, ou ouvrez une extension du catalogue
     et ajoutez vos cartes une à une ou par numéros.</p>
-    <p><a class="btn y block" href="#/catalogue">Parcourir le catalogue</a></p></div>
+    <p><a class="btn y block" href="#/import">Importer un CSV</a></p>
+    <p><a class="btn ghost block" href="#/catalogue">Parcourir le catalogue</a></p></div>
   </section>`);
 }
