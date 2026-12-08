@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-08T19:08:15Z",
+"generated": "2026-12-08T19:37:37Z",
 "date": "2026-12-08",
 "priceGuides": {
 "pokemon": "2026-12-08T01:23:53+0100",
@@ -3554,22 +3554,6 @@
 },
 {
 "licence": "topps",
-"id": "topps-psg",
-"name": "Topps PSG Team Set 2025/26",
-"serie": "Topps Team Set",
-"releaseDate": "2026-01-29",
-"official": 50,
-"total": 124,
-"cards": 124,
-"logo": "",
-"symbol": "",
-"priced": 0,
-"v": "fac1d61759",
-"pv": "a1972c3e93",
-"months": []
-},
-{
-"licence": "topps",
 "id": "topps-f1",
 "name": "Turbo Attax F1 2026",
 "serie": "Turbo Attax F1",
@@ -3597,6 +3581,22 @@
 "symbol": "",
 "priced": 0,
 "v": "14abe873f9",
+"pv": "a1972c3e93",
+"months": []
+},
+{
+"licence": "topps",
+"id": "topps-psg",
+"name": "Topps PSG Collector Tin 2026/27",
+"serie": "Topps Collector Tin",
+"releaseDate": "2026-10-23",
+"official": 29,
+"total": 49,
+"cards": 49,
+"logo": "",
+"symbol": "",
+"priced": 0,
+"v": "b51a265b6a",
 "pv": "a1972c3e93",
 "months": []
 }
