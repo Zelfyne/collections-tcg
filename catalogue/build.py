@@ -267,12 +267,17 @@ def poke_card_meta(card: dict, setwide_stamps: set[str]) -> dict:
 
 
 # ---------------------------------------------------------------- illustrations manquantes
-# L'API TCGdex n'annonce pas toujours l'image d'une carte (promos surtout), alors que le fichier existe
-# sur assets.tcgdex.net, parfois seulement dans une autre langue : on le cherche directement.
+# L'API TCGdex n'annonce pas toujours l'image d'une carte (promos surtout). Ordre de recherche :
+#   1. TCGdex en français (grande image), même si l'API ne l'annonce pas ;
+#   2. la base officielle Pokémon en français (assets.pokemon.com, image plus petite) ;
+#   3. TCGdex dans une autre langue (anglais, puis allemand, italien, espagnol, portugais).
+# Une carte sans image française est recherchée à nouveau chaque semaine.
 ASSETS = "https://assets.tcgdex.net"
+OFFICIAL = ["https://assets.pokemon.com/static-assets/content-assets/cms2-fr-fr/img/cards/web",
+            "https://assets.pokemon.com/assets/cms2-fr-fr/img/cards/web"]
 IMG_LANGS = ["fr", "en", "de", "it", "es", "pt"]
-NOIMG_RETRY_DAYS = 7
-IMG_PROBE_VERSION = 2  # à augmenter quand la recherche change : tout est recherché à nouveau
+RETRY_DAYS = 7
+IMG_PROBE_VERSION = 3  # à augmenter quand la recherche change : tout est recherché à nouveau
 
 
 def asset_exists(url: str):
@@ -291,61 +296,121 @@ def asset_exists(url: str):
     return None
 
 
+def official_codes(sid: str) -> list[str]:
+    """Codes d'extension possibles dans la base officielle (sm7.5 → SM75, sv03.5 → SV03PT5, mep → MEP…)."""
+    s = sid.upper().removesuffix("-FR")
+    out = [s, s.replace(".", ""), s.replace(".", "PT")]
+    m = re.match(r"^([A-Z]+)(\d+)(?:\.(\d))?$", s)
+    if m:
+        n2 = f"{int(m[2]):02d}"
+        out += [f"{m[1]}{n2}"] if not m[3] else [f"{m[1]}{n2}PT{m[3]}", f"{m[1]}{m[2]}{m[3]}"]
+    parent = re.sub(r"(TG|GG|SV|CC)$", "", s)
+    if parent != s:
+        out += official_codes(parent.lower())
+    return list(dict.fromkeys(out))
+
+
+def num_forms(num: str) -> list[str]:
+    return list(dict.fromkeys([num, num.lstrip("0") or "0"]))
+
+
+def official_url(base: str, code: str, num: str) -> str:
+    return f"{base}/{code}/{code}_FR_{urllib.parse.quote(num)}.png"
+
+
+def find_official_code(sid: str, cards: list[dict]) -> tuple[str, str] | None:
+    """(base, code) de l'extension dans la base officielle, d'après quelques cartes ; None si absente."""
+    sample = cards[:: max(1, len(cards) // 4)][:4]
+    for code in official_codes(sid):
+        for base in OFFICIAL:
+            for c in sample:
+                if any(asset_exists(official_url(base, code, n)) for n in num_forms(c["num"])):
+                    return base, code
+    return None
+
+
 def fill_images(meta: dict, old: dict | None, workers: int) -> int:
-    """Complète les images manquantes (autres langues comprises). Renvoie le nombre de cartes modifiées."""
+    """Complète les images manquantes ou non françaises. Renvoie le nombre de cartes modifiées."""
     serie, sid = meta.get("serieId") or "", meta["id"]
-    if not serie:
-        return 0
     old_cards = {c["id"]: c for c in (old or {}).get("cards", [])}
     todo = []
     for c in meta["cards"]:
-        if c.get("img"):
-            if c.get("imgLang") and not c["img"].startswith(f"{ASSETS}/{c['imgLang']}/"):
-                c.pop("imgLang", None)
-            continue
+        if c.get("img") and not c.get("imgLang") and not c.get("imgv"):
+            continue  # image française annoncée par l'API TCGdex
         o = old_cards.get(c["id"]) or c  # ancienne version de la carte (ou elle-même si pas rafraîchie)
-        if o is not c and o.get("img"):
-            c["img"] = o["img"]
-            if o.get("imgLang"):
-                c["imgLang"] = o["imgLang"]
-        elif o.get("noimg") and o.get("noimgv") == IMG_PROBE_VERSION \
-                and (TODAY - dt.date.fromisoformat(o["noimg"])).days < NOIMG_RETRY_DAYS:
-            c["noimg"], c["noimgv"] = o["noimg"], o["noimgv"]
+        # nouvel essai au bout de 7 à 13 jours selon la carte, pour étaler le travail sur la semaine
+        retry = RETRY_DAYS + zlib.crc32(c["id"].encode()) % 7
+        fresh = o.get("imgv") == IMG_PROBE_VERSION and o.get("imgd") \
+            and (TODAY - dt.date.fromisoformat(o["imgd"])).days < retry
+        french = o.get("imgv") == IMG_PROBE_VERSION and o.get("img") and not o.get("imgLang")
+        if fresh or french:
+            for k in ("img", "imgLang", "imgv", "imgd"):
+                if o.get(k):
+                    c[k] = o[k]
+                else:
+                    c.pop(k, None)
         else:
             todo.append(c)
     if not todo:
         return 0
-    # sous-ensembles (Galerie de Dresseurs, Coffre Étincelant…) : images rangées dans l'extension mère
-    parent = re.sub(r"(tg|gg|sv)$", "", sid)
-    folders = [sid] + ([parent] if parent != sid else [])
+    off = find_official_code(sid, todo)
+    folders = [sid] + ([re.sub(r"(tg|gg|sv)$", "", sid)] if re.search(r"(tg|gg|sv)$", sid) else [])
+
+    def tcgdex(c, lang):
+        for folder in folders:
+            base = f"{ASSETS}/{lang}/{serie}/{urllib.parse.quote(folder)}/{urllib.parse.quote(c['num'])}"
+            ok = asset_exists(base + "/low.webp")
+            if ok:
+                return base, False
+            if ok is None:
+                return None, True
+        return None, False
 
     def probe(c):
-        if not c.get("num"):
-            return c, None, False
         unknown = False
-        for lang in IMG_LANGS:  # français d'abord, puis anglais, puis les autres
-            for folder in folders:
-                base = f"{ASSETS}/{lang}/{serie}/{urllib.parse.quote(folder)}/{urllib.parse.quote(c['num'])}"
-                ok = asset_exists(base + "/low.webp")
+        if not c.get("num"):
+            return c, None, None, False
+        if serie:
+            url, u = tcgdex(c, "fr")
+            if url:
+                return c, url, None, False
+            unknown |= u
+        if off:
+            for n in num_forms(c["num"]):
+                url = official_url(off[0], off[1], n)
+                ok = asset_exists(url)
                 if ok:
-                    return c, (lang, base), False
-                unknown = unknown or ok is None
-        return c, None, unknown
+                    return c, url, None, False
+                unknown |= ok is None
+        if serie:
+            for lang in IMG_LANGS[1:]:
+                url, u = tcgdex(c, lang)
+                if url:
+                    return c, url, lang, False
+                unknown |= u
+        return c, None, None, unknown
 
     changed = 0
     with cf.ThreadPoolExecutor(min(workers, 4)) as ex:
-        for c, found, unknown in ex.map(probe, todo):
-            if found:
-                c["img"] = found[1]
-                if found[0] != "fr":
-                    c["imgLang"] = found[0]
-                c.pop("noimg", None)
-                c.pop("noimgv", None)
-            elif not unknown:
-                c["noimg"], c["noimgv"] = TODAY.isoformat(), IMG_PROBE_VERSION
+        for c, url, lang, unknown in ex.map(probe, todo):
+            if unknown and not url:
+                continue  # serveur indisponible : on garde l'état actuel, on retentera
+            if url:
+                c["img"] = url
+            else:
+                c.pop("img", None)
+            if lang:
+                c["imgLang"] = lang
+            else:
+                c.pop("imgLang", None)
+            c["imgv"], c["imgd"] = IMG_PROBE_VERSION, TODAY.isoformat()
+            c.pop("noimg", None)
+            c.pop("noimgv", None)
             changed += 1
-    n_found = sum(1 for c in todo if c.get("img"))
-    log(f"  {sid:10} images : {n_found} / {len(todo)} retrouvées sur assets.tcgdex.net")
+    fr = sum(1 for c in todo if c.get("img") and not c.get("imgLang"))
+    other = sum(1 for c in todo if c.get("imgLang"))
+    log(f"  {sid:10} images : {fr} en français, {other} dans une autre langue, {len(todo) - fr - other} sans image"
+        + (f" (base officielle : {off[1]})" if off else ""))
     return changed
 
 
