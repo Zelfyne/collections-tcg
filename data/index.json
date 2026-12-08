@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-08T16:03:35Z",
+"generated": "2026-12-08T19:08:15Z",
 "date": "2026-12-08",
 "priceGuides": {
 "pokemon": "2026-12-08T01:23:53+0100",
@@ -3551,6 +3551,22 @@
 "2026-12"
 ],
 "nameEn": "Delta Reign"
+},
+{
+"licence": "topps",
+"id": "topps-psg",
+"name": "Topps PSG Team Set 2025/26",
+"serie": "Topps Team Set",
+"releaseDate": "2026-01-29",
+"official": 50,
+"total": 124,
+"cards": 124,
+"logo": "",
+"symbol": "",
+"priced": 0,
+"v": "fac1d61759",
+"pv": "a1972c3e93",
+"months": []
 },
 {
 "licence": "topps",
