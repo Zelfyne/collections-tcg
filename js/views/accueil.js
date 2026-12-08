@@ -1,9 +1,13 @@
-// Accueil : valeur, courbe, avancement des extensions, top cartes, mouvements.
+// Accueil : tableau de bord court. Valeur et courbe, indicateurs (entrées / sorties sur 7 jours,
+// plus forte hausse et baisse de prix, complétion des extensions suivies), carrousels des cartes
+// les plus chères par licence, derniers mouvements. La liste des extensions reste dans Collections.
 import { scope, scopeName } from '../app.js';
 import { LICENCES } from '../catalogue.js';
 import { db, valueHistory, priceMove, priceOf, getSetData, setKey } from '../state.js';
-import { esc, eur, pct, ring, html, curve, dateFr, plural } from '../ui.js';
-import { withData, cardRow, bindCards, setHref } from './common.js';
+import { esc, eur, pct, ring, html, curve, dateFr, plural, thumb, int } from '../ui.js';
+import { withData, cardRow, bindCards } from './common.js';
+
+const DAY = 86400000;
 
 export async function viewAccueil() {
   const sets = await scope();
@@ -12,8 +16,9 @@ export async function viewAccueil() {
   const name = await scopeName();
   const total = data.reduce((a, x) => a + x.st.value, 0);
   const allTopps = data.length && data.every((x) => x.sd.licence === 'topps') && !total;
+  const sdByKey = new Map(data.map((x) => [setKey(x.sd.licence, x.sd.id), x.sd]));
 
-  // cartes possédées (carte × variante), pour le top et les mouvements
+  // cartes possédées (carte × version)
   const owned = [];
   for (const { sd } of data) {
     for (const [cid, rows] of db.bySet.get(setKey(sd.licence, sd.id)) || []) {
@@ -24,26 +29,54 @@ export async function viewAccueil() {
       for (const [vk, q] of byV) owned.push({ sd, card, vk, q, p: priceOf(sd, card, vk) });
     }
   }
-  const top = owned.filter((o) => o.p > 0).sort((a, b) => b.p - a.p).slice(0, 5);
-  const label = (o) => o.card.variants.find((v) => v.k === o.vk)?.label || o.vk;
 
-  const node = html(`<section>
+  // entrées / sorties des 7 derniers jours (saisies ; les imports CSV ne comptent pas)
+  const since = Date.now() - 7 * DAY;
+  const recent = db.mouvements.filter((m) => m.source !== 'import' && Date.parse(m.at) >= since && sdByKey.has(setKey(m.licence, m.extension)));
+  const io = { in: 0, out: 0, vin: 0, vout: 0 };
+  for (const m of recent) {
+    const sd = sdByKey.get(setKey(m.licence, m.extension));
+    const card = sd?.byId.get(m.carte);
+    const v = card ? priceOf(sd, card, m.variante) * Math.abs(m.delta) : 0;
+    if (m.delta > 0) { io.in += m.delta; io.vin += v; } else { io.out -= m.delta; io.vout += v; }
+  }
+
+  // complétion des extensions suivies
+  const tracked = data.filter((x) => x.s.tracked);
+  const comp = tracked.reduce((a, x) => ({ own: a.own + x.st.own, total: a.total + x.st.total }), { own: 0, total: 0 });
+  const compPc = comp.total ? (comp.own / comp.total) * 100 : 0;
+
+  // carrousels : les cartes les plus chères, par licence
+  const lics = Object.keys(LICENCES).filter((l) => owned.some((o) => o.sd.licence === l && o.p > 0));
+  const carousel = (l) => {
+    const list = owned.filter((o) => o.sd.licence === l && o.p > 0).sort((a, b) => b.p - a.p).slice(0, 12);
+    return `<section class="car-wrap"><div class="car-head"><h2>Les plus chères${lics.length > 1 ? ` · ${esc(LICENCES[l])}` : ''}</h2></div>
+      <div class="car">${list.map((o) => `<button class="car-it" data-card="${esc(`${o.sd.licence}/${o.sd.id}/${o.card.id}`)}">
+        ${thumb(o.card)}<b class="num">${esc(eur(o.p))}</b><small>${esc(o.card.name)}${o.q > 1 ? ` ×${o.q}` : ''}</small></button>`).join('')}</div></section>`;
+  };
+
+  const node = html(`<section class="home">
     <div class="hero"><p class="lbl">Valeur · ${esc(name)}</p><p class="big num">${allTopps ? '—' : esc(eur(total))}</p>
       <p class="chg" id="chg"></p>
       <div class="fig" id="fig"><svg id="curve" role="img" aria-label="Évolution de la valeur"></svg></div>
       <p class="note" id="fignote"></p></div>
-    <h2>${data.length > 1 ? 'Mes extensions' : 'Avancement'}</h2>
-    ${data.map(({ s, st }) => `<a class="row" href="${setHref(s)}">${ring(st.pc)}<span class="t"><b>${esc(s.name)}${s.tracked ? '' : '<span class="badge">non suivie</span>'}</b>
-      <small>${esc(LICENCES[s.licence] || s.licence)} · ${st.own} / ${st.total}${st.mode === 'master' ? ' (master set)' : ''}</small></span>
-      <span class="num">${st.value ? esc(eur(st.value)) : '<small class="lbl">—</small>'}</span></a>`).join('')}
-    ${top.length ? `<h2>Top cartes</h2>${top.map((o, n) => cardRow(o.sd, o.card, `${esc(o.sd.name)} · n° ${esc(o.card.num)} · ${esc(label(o))}${o.q > 1 ? ` · ×${o.q}` : ''}`,
-      `<span class="num"><b>${esc(eur(o.p))}</b></span>`).replace('<b>', `<b>${n + 1}. `)).join('')}` : ''}
-    <div id="moves"></div>
+
+    <div class="kpis">
+      <div class="kpi"><span class="k">Entrées · 7 j</span><b class="num up">+${int(io.in)}</b><small>${io.vin ? esc(eur(io.vin)) : plural(io.in, 'carte')}</small></div>
+      <div class="kpi"><span class="k">Sorties · 7 j</span><b class="num ${io.out ? 'down' : ''}">−${int(io.out)}</b><small>${io.vout ? esc(eur(io.vout)) : plural(io.out, 'carte')}</small></div>
+      <button class="kpi kc" id="k-up" disabled><span class="k">Hausse · 7 j</span><b class="num">…</b><small>&nbsp;</small></button>
+      <button class="kpi kc" id="k-down" disabled><span class="k">Baisse · 7 j</span><b class="num">…</b><small>&nbsp;</small></button>
+      <a class="kpi wide" href="#/completer">${ring(compPc, 46)}<span class="kt"><span class="k">Complétion des extensions suivies</span>
+        ${tracked.length ? `<b class="num">${Math.floor(compPc)} %</b><small>${int(comp.own)} / ${int(comp.total)} · ${plural(tracked.length, 'extension suivie', 'extensions suivies')}</small>`
+          : '<b>—</b><small>Aucune extension suivie : cochez « Suivie » dans une extension.</small>'}</span><span class="go">›</span></a>
+    </div>
+
+    ${lics.map(carousel).join('')}
     <div id="journal"></div>
   </section>`);
   bindCards(node);
 
-  // courbe + variation (asynchrone : lit l'historique des prix)
+  // courbe + variation
   (async () => {
     const pts = await valueHistory(sets, 30);
     const chg = node.querySelector('#chg');
@@ -54,51 +87,56 @@ export async function viewAccueil() {
       curve(node.querySelector('#curve'), pts);
     } else {
       node.querySelector('#fig').hidden = true;
-      node.querySelector('#fignote').textContent = 'La courbe se dessinera au fil des relevés de prix quotidiens (un point par jour).';
+      node.querySelector('#fignote').textContent = 'La courbe se dessinera au fil des relevés de prix quotidiens.';
     }
   })();
 
-  // mouvements de prix sur 7 jours (cartes possédées cotées au moins 1 €)
+  // plus forte hausse / baisse de prix (cartes possédées cotées au moins 1 €)
   (async () => {
-    const cands = owned.filter((o) => o.p >= 1).slice(0, 400);
-    const mv = (await Promise.all(cands.map(async (o) => ({ ...o, m: await priceMove(o.sd, o.card, o.vk, 7) })))).filter((o) => o.m && isFinite(o.m.pct) && o.m.pct);
-    if (!mv.length) return;
-    const ups = [...mv].sort((a, b) => b.m.pct - a.m.pct).filter((o) => o.m.pct > 0).slice(0, 3);
-    const downs = [...mv].sort((a, b) => a.m.pct - b.m.pct).filter((o) => o.m.pct < 0).slice(0, 3);
-    const r = (o) => cardRow(o.sd, o.card, esc(eur(o.p)), `<span class="num ${o.m.pct >= 0 ? 'up' : 'down'}">${esc(pct(o.m.pct))}</span>`);
-    node.querySelector('#moves').innerHTML = `<h2>Mouvements sur 7 jours</h2><div class="cols">
-      <div><p class="lbl">Plus fortes hausses</p>${ups.map(r).join('') || '<p class="note">Aucune</p>'}</div>
-      <div><p class="lbl">Plus fortes baisses</p>${downs.map(r).join('') || '<p class="note">Aucune</p>'}</div></div>
-      <p class="note">Cartes possédées cotées au moins 1 €.</p>`;
+    const cands = owned.filter((o) => o.p >= 1).sort((a, b) => b.p - a.p).slice(0, 400);
+    const mv = (await Promise.all(cands.map(async (o) => ({ ...o, m: await priceMove(o.sd, o.card, o.vk, 7) }))))
+      .filter((o) => o.m && isFinite(o.m.pct) && o.m.pct);
+    const fill = (id, o, cls) => {
+      const el = node.querySelector(id);
+      if (!o) { el.querySelector('b').textContent = '—'; el.querySelector('small').textContent = 'Aucune variation'; return; }
+      el.disabled = false;
+      el.dataset.card = `${o.sd.licence}/${o.sd.id}/${o.card.id}`;
+      el.classList.add('has');
+      el.innerHTML = `<span class="k">${el.querySelector('.k').textContent}</span><span class="km">${thumb(o.card)}</span>
+        <b class="num ${cls}">${esc(pct(o.m.pct))}</b><small>${esc(o.card.name)} · ${esc(eur(o.p))}</small>`;
+    };
+    const up = mv.filter((o) => o.m.pct > 0).sort((a, b) => b.m.pct - a.m.pct)[0];
+    const down = mv.filter((o) => o.m.pct < 0).sort((a, b) => a.m.pct - b.m.pct)[0];
+    fill('#k-up', up, 'up');
+    fill('#k-down', down, 'down');
   })();
 
-  // derniers mouvements de ma collection (journal Supabase)
+  // derniers mouvements de ma collection
   (async () => {
-    const keys = new Set(sets.map((s) => s.key));
-    const list = db.mouvements.filter((m) => keys.has(setKey(m.licence, m.extension)));
+    const list = db.mouvements.filter((m) => sdByKey.has(setKey(m.licence, m.extension)));
     if (!list.length) return;
     const lines = [];
     const imports = new Map();
     for (const m of list) {
       if (m.source === 'import') {
         const d = m.at.slice(0, 10);
-        const g = imports.get(d) || { d, n: 0, at: m.at };
+        const g = imports.get(d) || { d, n: 0 };
         g.n += m.delta;
         imports.set(d, g);
         if (!lines.includes(g)) lines.push(g);
       } else lines.push(m);
-      if (lines.length >= 8) break;
+      if (lines.length >= 5) break;
     }
     const rows = await Promise.all(lines.map(async (m) => {
-      if (m.n != null) return `<div class="row static"><span class="t"><b>Import CSV</b><small>${esc(dateFr(m.d))}</small></span><span class="num">${m.n >= 0 ? '+' : ''}${m.n}</span></div>`;
-      const sd = await getSetData(m.licence, m.extension).catch(() => null);
+      if (m.n != null) return `<div class="row static"><span class="t"><b>Import CSV</b><small>${esc(dateFr(m.d))}</small></span><span class="num">${m.n >= 0 ? '+' : ''}${int(m.n)}</span></div>`;
+      const sd = sdByKey.get(setKey(m.licence, m.extension)) || await getSetData(m.licence, m.extension).catch(() => null);
       const card = sd?.byId.get(m.carte);
-      if (!card) return `<div class="row static"><span class="t"><b>${esc(m.carte)}</b><small>${esc(dateFr(m.at))}</small></span><span class="num">${m.delta > 0 ? '+' : ''}${m.delta}</span></div>`;
-      const v = card.variants.find((x) => x.k === m.variante)?.label || m.variante;
-      return cardRow(sd, card, `${esc(sd.name)} · ${esc(v)} · ${esc(m.langue.toUpperCase())} · ${esc(dateFr(m.at, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }))}`,
-        `<span class="num ${m.delta > 0 ? 'up' : 'down'}"><b>${m.delta > 0 ? '+' : ''}${m.delta}</b></span>`);
+      const sign = `<span class="num ${m.delta > 0 ? 'up' : 'down'}"><b>${m.delta > 0 ? '+' : ''}${m.delta}</b></span>`;
+      if (!card) return `<div class="row static"><span class="t"><b>${esc(m.carte)}</b><small>${esc(dateFr(m.at))}</small></span>${sign}</div>`;
+      const v = card.variants.find((x) => x.k === m.variante);
+      return cardRow(sd, card, `${esc(sd.name)}${v && !v.main ? ` · ${esc(v.label)}` : ''} · ${esc(dateFr(m.at, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }))}`, sign);
     }));
-    node.querySelector('#journal').innerHTML = `<h2>Derniers mouvements</h2>${rows.join('')}`;
+    node.querySelector('#journal').innerHTML = `<h2>Dernières entrées et sorties</h2>${rows.join('')}`;
   })();
 
   return node;
