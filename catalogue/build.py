@@ -783,6 +783,10 @@ def build_topps() -> list[dict]:
     for ext, cards in groups.items():
         sid = slug(ext)
         conf = names.get(sid, {})
+        # parallèles de la série de base (config « parallels ») : une version par parallèle
+        # (les parallèles numérotés « /99 », « 1/1 » restent hors du mode master)
+        parallels = [{"k": slug(p), "label": p, "type": "parallel", **({"num": 1} if "/" in p else {})}
+                     for p in conf.get("parallels", [])]
         meta = {
             "licence": "topps", "id": sid, "name": conf.get("name") or ext, "serie": conf.get("serie", "Topps"),
             "aliases": sorted({ext} - {sid}), "releaseDate": conf.get("releaseDate", ""),
@@ -791,7 +795,8 @@ def build_topps() -> list[dict]:
             "cards": [{
                 "id": c["card_id"], "num": c.get("numero", ""), "name": c.get("nom", ""),
                 "rarity": c.get("type", ""), "fam": c.get("famille", ""), "det": c.get("detail", ""),
-                "variants": [{"k": "normal", "label": "Normale", "type": "normal", "main": 1}],
+                "variants": [{"k": "normal", "label": "Normale", "type": "normal", "main": 1}]
+                + (parallels if c.get("type", "").lower().startswith("num") else []),
             } for c in cards],
         }
         write_if_changed(DATA / "catalogue" / "topps" / f"{sid}.json", dump(meta))

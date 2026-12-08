@@ -268,7 +268,7 @@ export async function viewSet(licence, id) {
 function otherVersions(sd) {
   const counts = new Map();
   for (const c of sd.cards) for (const v of c.variants) if (!v.main) counts.set(v.label, (counts.get(v.label) || 0) + 1);
-  return [...counts].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([l]) => l);
+  return [...counts].sort((a, b) => b[1] - a[1]).slice(0, 16).map(([l]) => l);
 }
 
 function openBulk(sd, ver = '') {

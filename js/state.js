@@ -346,7 +346,7 @@ export function priceDetail(sd, card, vk) {
 // ---------------------------------------------------------------- complétion
 /** Variantes prises en compte en mode master set. */
 export function masterVariants(sd, card) {
-  if (sd.licence !== 'pokemon') return card.variants;
+  if (sd.licence !== 'pokemon') return card.variants.filter((v) => !v.num);
   const eligible = card.variants.filter((v) => !v.size && (v.type === 'reverse' ? true : !v.foil)
     && !(v.stamp || []).some((s) => !isSetwideStamp(sd, s)) && (!v.subtype || v.main));
   return eligible.length ? eligible : [mainVariant(card)];
