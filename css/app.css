@@ -135,7 +135,8 @@ label.field-label { display: block; font-size: 13px; color: var(--mute); margin:
 .veil { position: fixed; inset: 0; z-index: 8; background: rgba(0,0,0,.45); display: none; }
 .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9; max-width: 620px; margin: 0 auto; max-height: 92%; overflow: auto; background: var(--bg); border-radius: 18px 18px 0 0; padding: 8px 18px calc(24px + env(safe-area-inset-bottom)); transform: translateY(105%); transition: transform .25s ease; overscroll-behavior: contain; }
 .open .veil { display: block; } .open .sheet { transform: none; }
-.grab { width: 44px; height: 5px; border-radius: 9px; background: var(--line); margin: 4px auto 10px; }
+.grab { width: 44px; height: 5px; border-radius: 9px; background: var(--line); margin: 4px auto 10px; position: relative; }
+.grab::before { content: ""; position: absolute; inset: -14px -60px; }
 .fc { display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr); gap: 16px; align-items: start; }
 .fc h3 { font-size: 22px; line-height: 1.15; margin: 0 0 4px; }
 .kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5em, 1fr)); gap: 8px; margin: 14px 0; }

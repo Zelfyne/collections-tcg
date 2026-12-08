@@ -128,3 +128,55 @@ function toppsThumb(card) {
   return `<span class="im tp"><span class="band" style="background:${bg};color:${bg === '#111' ? '#fff' : '#111'}">${esc(card.num)}</span>
     <span class="who"><b>${esc(card.name)}</b><span>${esc(card.fam)}${card.det ? ` · ${esc(card.det)}` : ''}</span></span></span>`;
 }
+
+// ---------------------------------------------------------------- fermer le panneau en le glissant vers le bas
+// Le geste démarre quand le panneau est en haut de son défilement (ou sur la poignée) : il suit le doigt,
+// se ferme au-delà de ~90 px ou sur un geste rapide, sinon il revient en place.
+(() => {
+  const sh = $('#sheet');
+  const veil = $('#veil');
+  let y0 = 0, t0 = 0, dy = 0, armed = false, dragging = false;
+  const reset = () => {
+    sh.style.transition = '';
+    veil.style.transition = '';
+    requestAnimationFrame(() => { sh.style.transform = ''; veil.style.opacity = ''; });
+  };
+  sh.addEventListener('touchstart', (e) => {
+    if (e.touches.length !== 1 || e.target.closest('input, select, textarea')) { armed = false; return; }
+    armed = sh.scrollTop <= 0 || !!e.target.closest('.grab');
+    dragging = false;
+    y0 = e.touches[0].clientY;
+    t0 = e.timeStamp;
+    dy = 0;
+  }, { passive: true });
+  sh.addEventListener('touchmove', (e) => {
+    if (!armed) return;
+    dy = e.touches[0].clientY - y0;
+    if (!dragging) {
+      if (dy < 6) { if (dy < -6) armed = false; return; } // vers le haut : défilement normal
+      dragging = true;
+      sh.style.transition = 'none';
+      veil.style.transition = 'none';
+    }
+    e.preventDefault();
+    const d = Math.max(0, dy);
+    sh.style.transform = `translateY(${d}px)`;
+    veil.style.opacity = String(Math.max(0, 1 - d / (sh.offsetHeight || 600)));
+  }, { passive: false });
+  const end = (e) => {
+    if (!dragging) return;
+    dragging = false;
+    armed = false;
+    const fast = dy > 30 && dy / Math.max(1, e.timeStamp - t0) > 0.5;
+    if (dy > 90 || fast) {
+      sh.style.transition = '';
+      requestAnimationFrame(() => {
+        sh.style.transform = '';
+        closeSheet();
+        setTimeout(() => { veil.style.opacity = ''; veil.style.transition = ''; }, 300);
+      });
+    } else reset();
+  };
+  sh.addEventListener('touchend', end);
+  sh.addEventListener('touchcancel', end);
+})();
