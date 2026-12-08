@@ -186,7 +186,34 @@ STAMP_FR = {
     "ligue-ultra-ball": "Tampon Ligue",
     "1re-edition": "1re Édition",
     "pikachu": "Tampon Pikachu",
+    "pokemon-day": "Tampon Pokémon Day",
+    "snowflake": "Tampon flocon",
+    "countdown-calendar": "Tampon calendrier de l'Avent",
+    "mcdonalds": "Tampon McDonald's",
+    "ligue-poke-ball": "Tampon Ligue Poké Ball",
+    "platinum": "Tampon Platine",
+    "finalist": "Tampon finaliste",
+    "semi-finalist": "Tampon demi-finaliste",
+    "quarter-finalist": "Tampon quart de finaliste",
+    "top-sixteen": "Tampon Top 16",
+    "top-thirty-two": "Tampon Top 32",
+    "top-eight": "Tampon Top 8",
+    "champion": "Tampon champion",
 }
+FOIL_PRETTY = {"cracked-ice": "Cracked Ice", "tinsel": "Tinsel", "mirror": "Miroir", "player-reward": "Play! Pokémon",
+               "professor-program": "Programme Professeur"}
+
+
+def stamp_fr(s: str) -> str:
+    k = slug(s)
+    if k in STAMP_FR:
+        return STAMP_FR[k]
+    m = re.fullmatch(r"worlds-(\d{4})", k)
+    if m:
+        return f"Tampon Championnats du monde {m[1]}"
+    if s == s.lower() and "-" in s:  # identifiant brut (ex. nom de joueur « david-cohen »)
+        return "Tampon " + " ".join(w.capitalize() for w in s.split("-"))
+    return "Tampon " + s
 
 
 def poke_variant_key(v: dict) -> str:
@@ -206,12 +233,12 @@ def poke_variant_label(v: dict) -> str:
     t = (v.get("type") or "normal").lower()
     label = TYPE_FR.get(t, v.get("type") or "Normale")
     if v.get("foil"):
-        label += " " + FOIL_FR.get(slug(v["foil"]), v["foil"])
+        label += " " + FOIL_FR.get(slug(v["foil"]), FOIL_PRETTY.get(slug(v["foil"]), v["foil"]))
     extra = []
     if v.get("subtype"):
         extra.append(v["subtype"])
     for s in v.get("stamp") or []:
-        extra.append(STAMP_FR.get(slug(s), "Tampon " + s))
+        extra.append(stamp_fr(s))
     if v.get("size") and v["size"] != "Standard":
         extra.append(v["size"])
     return label + (" · " + " · ".join(extra) if extra else "")
@@ -414,6 +441,18 @@ def fill_images(meta: dict, old: dict | None, workers: int) -> int:
     return changed
 
 
+def relabel(meta: dict) -> bool:
+    """Recalcule les libellés de variantes (traductions ajoutées depuis) sans tout retélécharger."""
+    changed = False
+    for c in meta["cards"]:
+        for v in c["variants"]:
+            lab = poke_variant_label(v)
+            if lab != v.get("label"):
+                v["label"] = lab
+                changed = True
+    return changed
+
+
 def poke_price(v: dict, entry: dict | None, card: dict) -> list[float]:
     return cm_prices(entry, "-" + v["cmf"] if v.get("cmf") else "")
 
@@ -478,7 +517,8 @@ def build_pokemon(guide: dict, *, full: bool, only_sets: set[str] | None, worker
             log(f"  {sid:10} {len(cards):4} cartes (rafraîchies)")
         else:
             meta = old
-            if fill_images(meta, old, workers):
+            relabelled = relabel(meta)
+            if fill_images(meta, old, workers) or relabelled:
                 write_if_changed(path, dump(meta))
         entries.append(finish_set(meta, guide, poke_price))
     return entries
