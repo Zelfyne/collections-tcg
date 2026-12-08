@@ -785,7 +785,7 @@ def build_topps() -> list[dict]:
         conf = names.get(sid, {})
         # parallèles de la série de base (config « parallels ») : une version par parallèle
         # (les parallèles numérotés « /99 », « 1/1 » restent hors du mode master)
-        parallels = [{"k": slug(p), "label": p, "type": "parallel", **({"num": 1} if "/" in p else {})}
+        parallels = [{"k": slug(p), "label": p, "type": "parallel", **({"num": 1} if "/" in p or "numérot" in p.lower() else {})}
                      for p in conf.get("parallels", [])]
         meta = {
             "licence": "topps", "id": sid, "name": conf.get("name") or ext, "serie": conf.get("serie", "Topps"),
