@@ -272,6 +272,7 @@ def poke_card_meta(card: dict, setwide_stamps: set[str]) -> dict:
 ASSETS = "https://assets.tcgdex.net"
 IMG_LANGS = ["fr", "en", "de", "it", "es", "pt"]
 NOIMG_RETRY_DAYS = 7
+IMG_PROBE_VERSION = 2  # à augmenter quand la recherche change : tout est recherché à nouveau
 
 
 def asset_exists(url: str):
@@ -307,22 +308,28 @@ def fill_images(meta: dict, old: dict | None, workers: int) -> int:
             c["img"] = o["img"]
             if o.get("imgLang"):
                 c["imgLang"] = o["imgLang"]
-        elif o.get("noimg") and (TODAY - dt.date.fromisoformat(o["noimg"])).days < NOIMG_RETRY_DAYS:
-            c["noimg"] = o["noimg"]
+        elif o.get("noimg") and o.get("noimgv") == IMG_PROBE_VERSION \
+                and (TODAY - dt.date.fromisoformat(o["noimg"])).days < NOIMG_RETRY_DAYS:
+            c["noimg"], c["noimgv"] = o["noimg"], o["noimgv"]
         else:
             todo.append(c)
     if not todo:
         return 0
+    # sous-ensembles (Galerie de Dresseurs, Coffre Étincelant…) : images rangées dans l'extension mère
+    parent = re.sub(r"(tg|gg|sv)$", "", sid)
+    folders = [sid] + ([parent] if parent != sid else [])
+
     def probe(c):
         if not c.get("num"):
             return c, None, False
         unknown = False
         for lang in IMG_LANGS:  # français d'abord, puis anglais, puis les autres
-            base = f"{ASSETS}/{lang}/{serie}/{urllib.parse.quote(sid)}/{urllib.parse.quote(c['num'])}"
-            ok = asset_exists(base + "/low.webp")
-            if ok:
-                return c, (lang, base), False
-            unknown = unknown or ok is None
+            for folder in folders:
+                base = f"{ASSETS}/{lang}/{serie}/{urllib.parse.quote(folder)}/{urllib.parse.quote(c['num'])}"
+                ok = asset_exists(base + "/low.webp")
+                if ok:
+                    return c, (lang, base), False
+                unknown = unknown or ok is None
         return c, None, unknown
 
     changed = 0
@@ -333,8 +340,9 @@ def fill_images(meta: dict, old: dict | None, workers: int) -> int:
                 if found[0] != "fr":
                     c["imgLang"] = found[0]
                 c.pop("noimg", None)
+                c.pop("noimgv", None)
             elif not unknown:
-                c["noimg"] = TODAY.isoformat()
+                c["noimg"], c["noimgv"] = TODAY.isoformat(), IMG_PROBE_VERSION
             changed += 1
     n_found = sum(1 for c in todo if c.get("img"))
     log(f"  {sid:10} images : {n_found} / {len(todo)} retrouvées sur assets.tcgdex.net")
