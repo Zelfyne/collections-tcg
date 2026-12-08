@@ -266,6 +266,81 @@ def poke_card_meta(card: dict, setwide_stamps: set[str]) -> dict:
     return out
 
 
+# ---------------------------------------------------------------- illustrations manquantes
+# L'API TCGdex n'annonce pas toujours l'image d'une carte (promos surtout), alors que le fichier existe
+# sur assets.tcgdex.net, parfois seulement dans une autre langue : on le cherche directement.
+ASSETS = "https://assets.tcgdex.net"
+IMG_LANGS = ["fr", "en", "de", "it", "es", "pt"]
+NOIMG_RETRY_DAYS = 7
+
+
+def asset_exists(url: str):
+    """True / False ; None si le serveur ne répond pas correctement (on retentera plus tard)."""
+    for i in range(5):
+        try:
+            req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return 200 <= r.status < 300
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 404, 410):
+                return False
+            time.sleep(2 * (i + 1))
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            time.sleep(2 * (i + 1))
+    return None
+
+
+def fill_images(meta: dict, old: dict | None, workers: int) -> int:
+    """Complète les images manquantes (autres langues comprises). Renvoie le nombre de cartes modifiées."""
+    serie, sid = meta.get("serieId") or "", meta["id"]
+    if not serie:
+        return 0
+    old_cards = {c["id"]: c for c in (old or {}).get("cards", [])}
+    todo = []
+    for c in meta["cards"]:
+        if c.get("img"):
+            if c.get("imgLang") and not c["img"].startswith(f"{ASSETS}/{c['imgLang']}/"):
+                c.pop("imgLang", None)
+            continue
+        o = old_cards.get(c["id"]) or c  # ancienne version de la carte (ou elle-même si pas rafraîchie)
+        if o is not c and o.get("img"):
+            c["img"] = o["img"]
+            if o.get("imgLang"):
+                c["imgLang"] = o["imgLang"]
+        elif o.get("noimg") and (TODAY - dt.date.fromisoformat(o["noimg"])).days < NOIMG_RETRY_DAYS:
+            c["noimg"] = o["noimg"]
+        else:
+            todo.append(c)
+    if not todo:
+        return 0
+    def probe(c):
+        if not c.get("num"):
+            return c, None, False
+        unknown = False
+        for lang in IMG_LANGS:  # français d'abord, puis anglais, puis les autres
+            base = f"{ASSETS}/{lang}/{serie}/{urllib.parse.quote(sid)}/{urllib.parse.quote(c['num'])}"
+            ok = asset_exists(base + "/low.webp")
+            if ok:
+                return c, (lang, base), False
+            unknown = unknown or ok is None
+        return c, None, unknown
+
+    changed = 0
+    with cf.ThreadPoolExecutor(min(workers, 4)) as ex:
+        for c, found, unknown in ex.map(probe, todo):
+            if found:
+                c["img"] = found[1]
+                if found[0] != "fr":
+                    c["imgLang"] = found[0]
+                c.pop("noimg", None)
+            elif not unknown:
+                c["noimg"] = TODAY.isoformat()
+            changed += 1
+    n_found = sum(1 for c in todo if c.get("img"))
+    log(f"  {sid:10} images : {n_found} / {len(todo)} retrouvées sur assets.tcgdex.net")
+    return changed
+
+
 def poke_price(v: dict, entry: dict | None, card: dict) -> list[float]:
     return cm_prices(entry, "-" + v["cmf"] if v.get("cmf") else "")
 
@@ -325,10 +400,13 @@ def build_pokemon(guide: dict, *, full: bool, only_sets: set[str] | None, worker
                 "logo": b.get("logo", ""), "symbol": b.get("symbol", ""),
                 "cards": cards,
             }
+            fill_images(meta, old, workers)
             write_if_changed(path, dump(meta))
             log(f"  {sid:10} {len(cards):4} cartes (rafraîchies)")
         else:
             meta = old
+            if fill_images(meta, old, workers):
+                write_if_changed(path, dump(meta))
         entries.append(finish_set(meta, guide, poke_price))
     return entries
 

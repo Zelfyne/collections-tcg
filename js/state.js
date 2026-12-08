@@ -311,7 +311,7 @@ async function buildPerso(s) {
     const variants = o ? o.variants.map((v) => ({ ...v, main: c.origine_variante ? (v.k === c.origine_variante ? 1 : undefined) : v.main }))
       : [{ k: c.origine_variante || 'normal', label: 'Normale', main: 1 }];
     if (!variants.some((v) => v.main)) variants[0].main = 1;
-    return { id: c.carte, num: c.numero, name: c.nom || o?.name || c.carte, rarity: c.rarete || o?.rarity || '', img: o?.img,
+    return { id: c.carte, num: c.numero, name: c.nom || o?.name || c.carte, rarity: c.rarete || o?.rarity || '', img: o?.img, imgLang: o?.imgLang,
       originLabel: o ? `${oset.name} · n° ${o.num}` : (c.origine_carte || ''), variants };
   });
   return { licence: s.licence, id: s.code, name: s.nom, serie: 'Séries personnelles', releaseDate: '', cards,

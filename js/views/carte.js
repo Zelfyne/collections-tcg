@@ -36,6 +36,7 @@ export async function openCard(licence, ext, cardId) {
       <h3>${esc(card.name)}</h3>
       <p class="lbl">${esc(sd.name)} · n° ${esc(card.num)}<br>${esc(card.rarity)}${card.det ? ` · ${esc(card.det)}` : ''}${card.fam && card.fam !== card.name ? ` · ${esc(card.fam)}` : ''}</p>
       ${card.nameEn ? `<p class="note">${esc(card.nameEn)}</p>` : ''}
+      ${card.imgLang ? `<p class="note">Illustration en ${esc({ en: 'anglais', de: 'allemand', it: 'italien', es: 'espagnol', pt: 'portugais' }[card.imgLang] || card.imgLang)} (pas d'image française)</p>` : ''}
       ${card.originLabel ? `<p class="note">Carte d'origine : ${esc(card.originLabel)}</p>` : ''}
       ${trend && avg30 && trend < avg30 * 0.95 ? '<span class="tag">Sous sa moyenne 30 j</span>' : ''}
       ${card.promo?.length ? `<p class="note">${esc(card.promo.join(', '))}</p>` : ''}
