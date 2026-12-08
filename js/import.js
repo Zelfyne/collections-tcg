@@ -78,11 +78,21 @@ export function matchVariant(card, version, licence) {
     return vs.find((x) => x.type === 'reverse' && x.foil && syn.some((w) => flat(x.foil).replace(/ball$/, '').startsWith(flat(w))))
       || vs.find((x) => x.type === 'reverse' && (x.stamp || []).some((s) => syn.some((w) => flat(s).includes(flat(w))))) || null;
   }
-  if (/^reverse/.test(v)) return vs.find((x) => x.type === 'reverse' && plain(x)) || vs.find((x) => x.type === 'reverse' && !x.foil) || null;
+  if (/^reverse/.test(v)) {
+    // reverse « classique » ; dans les extensions sans reverse simple (ex. Héros Transcendants), c'est le reverse Énergie
+    const isBall = (x) => Object.values(BALLS).flat().some((w) => flat(x.foil || '').startsWith(flat(w)));
+    return vs.find((x) => x.type === 'reverse' && plain(x)) || vs.find((x) => x.type === 'reverse' && !x.foil && !x.size)
+      || vs.find((x) => x.type === 'reverse' && flat(x.foil || '') === 'energie' && !(x.stamp || []).length)
+      || vs.find((x) => x.type === 'reverse' && x.foil && !isBall(x) && !(x.stamp || []).length && !x.size) || null;
+  }
   if (/cosmos/.test(v)) return vs.find((x) => x.type !== 'reverse' && flat(x.foil || '') === 'cosmos' && !(x.stamp || []).length) || vs.find((x) => flat(x.foil || '') === 'cosmos') || null;
   if (/tampon|stamp/.test(v)) {
     let test;
-    if (/30/.test(v)) test = (s) => /30th|30/.test(flat(s));
+    if (/30/.test(v)) {
+      // 30 ans : tampon « 30th » ; à défaut, le tampon Pokémon Day (promos Pokémon Day des 30 ans)
+      test = (s) => /30th|30/.test(flat(s));
+      if (!vs.some((x) => (x.stamp || []).some(test))) test = (s) => /pokemonday|pokeday/.test(flat(s));
+    }
     else if (/logo|extension|serie/.test(v)) test = (s) => /logo/.test(flat(s));
     else if (/edition|1re|1st/.test(v)) test = (s) => /edition/.test(flat(s));
     else { const inner = flat(v.replace(/tampon|stamp|[()]/g, '')); test = (s) => flat(s).includes(inner); }
@@ -235,6 +245,18 @@ export async function writeCollection(analysis, { includeOff = false, purge = fa
   await flush().catch(() => {});
   const lignes = analysis.ok.filter((o) => includeOff || !o.offCatalogue)
     .map((o) => ({ licence: o.licence, extension: o.extension, carte: o.carte, variante: o.variante, langue: o.langue, quantite: o.quantite, note: o.note }));
+  {
+    // une ligne importée auparavant avec une version non reconnue est remplacée par la bonne variante
+    const inFile = new Set(lignes.map((l) => `${l.licence}|${l.extension}|${l.carte}|${l.variante}|${l.langue}`));
+    const cards = new Map(analysis.ok.filter((o) => o.card).map((o) => [`${o.licence}|${o.extension}|${o.carte}`, o.card]));
+    for (const r of db.rows.values()) {
+      const card = cards.get(`${r.licence}|${r.extension}|${r.carte}`);
+      if (card && r.quantite > 0 && !card.variants.some((x) => x.k === r.variante)
+        && !inFile.has(`${r.licence}|${r.extension}|${r.carte}|${r.variante}|${r.langue}`)) {
+        lignes.push({ licence: r.licence, extension: r.extension, carte: r.carte, variante: r.variante, langue: r.langue, quantite: 0, note: null });
+      }
+    }
+  }
   if (purge) {
     // remettre à zéro les cartes absentes du fichier, pour les licences qu'il contient
     const inFile = new Set(lignes.map((l) => `${l.licence}|${l.extension}|${l.carte}|${l.variante}|${l.langue}`));
