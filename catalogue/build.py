@@ -804,11 +804,57 @@ def build_topps() -> list[dict]:
         log(f"  {sid:10} {len(cards):4} cartes (Topps)")
     return entries
 
+# ---------------------------------------------------------------- World of Warcraft TCG
+WOW_CSV = ROOT / "sources" / "wow_cards.csv"
+WOWCARDS = "https://www.wowcards.info/scans/{folder}/en/{num}_{slug}.jpg"
+
+
+def wow_price(v: dict, entry: dict | None, card: dict) -> list[float]:
+    return cm_prices(entry, "-foil" if v.get("cmf") else "")
+
+
+def build_wow(guide: dict) -> list[dict]:
+    """World of Warcraft TCG (2006-2013) : sources/wow_cards.csv
+    (extension;card_id;numero;nom;nom_en;rarete;slug;cm). Prix Cardmarket (jeu n° 2), images anglaises wowcards.info."""
+    if not WOW_CSV.exists():
+        log("WoW : pas de liste (sources/wow_cards.csv absent)")
+        return []
+    import csv
+    rows = list(csv.DictReader(WOW_CSV.read_text(encoding="utf-8-sig").splitlines(), delimiter=";"))
+    groups: dict[str, list] = {}
+    for r in rows:
+        groups.setdefault(r["extension"], []).append(r)
+    entries = []
+    for sid, conf in CONFIG.get("wow", {}).get("sets", {}).items():
+        cards = groups.get(sid, [])
+        if not cards:
+            continue
+        out = []
+        for c in cards:
+            cm = int(c["cm"]) if c.get("cm") else None
+            variants = [{"k": "normal", "label": "Normale", "type": "normal", "main": 1}, {"k": "foil", "label": "Foil", "type": "foil"}]
+            if cm:
+                variants[0]["cm"] = variants[1]["cm"] = cm
+                variants[1]["cmf"] = "foil"
+            card = {"id": c["card_id"], "num": c["numero"], "name": c["nom"] or c["nom_en"], "rarity": c["rarete"],
+                    "img": WOWCARDS.format(folder=conf["scans"], num=c["numero"], slug=c["slug"]), "imgLang": "en",
+                    "variants": variants}
+            if c["nom_en"] and c["nom_en"] != card["name"]:
+                card["nameEn"] = c["nom_en"]
+            out.append(card)
+        meta = {"licence": "wow", "id": sid, "name": conf["name"], "serie": conf.get("serie", ""),
+                "releaseDate": conf.get("releaseDate", ""), "official": len(out), "total": len(out),
+                "logo": "", "symbol": "", "cards": out}
+        write_if_changed(DATA / "catalogue" / "wow" / f"{sid}.json", dump(meta))
+        entries.append(finish_set(meta, guide, wow_price))
+        log(f"  {sid:10} {len(out):4} cartes (WoW)")
+    return entries
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--full", action="store_true", help="rafraîchir toutes les cartes Pokémon")
-    ap.add_argument("--only", choices=["pokemon", "magic", "topps"], help="une seule licence")
+    ap.add_argument("--only", choices=["pokemon", "magic", "topps", "wow"], help="une seule licence")
     ap.add_argument("--sets", help="liste d'extensions (séparées par des virgules), pour tester")
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
@@ -829,6 +875,11 @@ def main():
         guides["magic"] = created1
         log("Magic :")
         entries += build_magic(g1, only_sets=only_sets)
+    if args.only in (None, "wow"):
+        g2, created2 = load_price_guide(2)
+        guides["wow"] = created2
+        log("World of Warcraft :")
+        entries += build_wow(g2)
 
     # Passage partiel : conserver les extensions non reconstruites
     if only_sets is None and args.only is None:

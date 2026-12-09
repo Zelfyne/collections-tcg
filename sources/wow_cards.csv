@@ -1,0 +1,1403 @@
+extension;card_id;numero;nom;nom_en;rarete;slug;cm
+hoa;hoa-1;1;Boris Barbesoyeuse;Boris Brightbeard;Inhabituel;Boris-Brightbeard;100207
+hoa;hoa-2;2;Dizdemone;Dizdemona;Inhabituel;Dizdemona;100376
+hoa;hoa-3;3;Elendril;Elendril;Inhabituel;Elendril;100432
+hoa;hoa-4;4;Graccus;Graccus;Inhabituel;Graccus;100595
+hoa;hoa-5;5;Litori Pincegivre;Litori Frostburn;Inhabituel;Litori-Frostburn;100878
+hoa;hoa-6;6;Sombrelune;Moonshadow;Inhabituel;Moonshadow;101004
+hoa;hoa-7;7;Timmo Sombrepas;Timmo Shadestep;Inhabituel;Timmo-Shadestep;101139
+hoa;hoa-8;8;Warrax;Warrax;Inhabituel;Warrax;101142
+hoa;hoa-9;9;Gorebelly;Gorebelly;Inhabituel;Gorebelly;100593
+hoa;hoa-10;10;Grennan Parlorage;Grennan Stormspeaker;Inhabituel;Grennan-Stormspeaker;100606
+hoa;hoa-11;11;Kayleitha;Kayleitha;Inhabituel;Kayleitha;100787
+hoa;hoa-12;12;Omedus le Comtempteur;Omedus the Punisher;Inhabituel;Omedus-the-Punisher;101068
+hoa;hoa-13;13;Radak Porteruine;Radak Doombringer;Inhabituel;Radak-Doombringer;101131
+hoa;hoa-14;14;Sen'zir Traquegibier;Sen'zir Beastwalker;Inhabituel;Senzir-Beastwalker;101134
+hoa;hoa-15;15;Ta'zo;Ta'zo;Inhabituel;Tazo;101135
+hoa;hoa-16;16;Thangal;Thangal;Inhabituel;Thangal;101138
+hoa;hoa-17;17;Sonner;Bash;Inhabituel;Bash;100133
+hoa;hoa-18;18;Forme d'Ours;Bear Form;Inhabituel;Bear-Form;100138
+hoa;hoa-19;19;Cercle de Vie;Circle of Life;Rare;Circle-of-Life;100274
+hoa;hoa-20;20;Sarments;Entangling Roots;Commune;Entangling-Roots;100439
+hoa;hoa-21;21;Rage Sauvage;Feral Rage;Rare;Feral-Rage;100490
+hoa;hoa-22;22;Toucher Guérisseur;Healing Touch;Inhabituel;Healing-Touch;100649
+hoa;hoa-23;23;Innervation;Innervate;Rare;Innervate;100719
+hoa;hoa-24;24;Marque du Fauve;Mark of the Wild;Commune;Mark-of-the-Wild;100935
+hoa;hoa-25;25;Mutiler;Maul;Inhabituel;Maul;100957
+hoa;hoa-26;26;Défenses Naturelles;Natural Defenses;Rare;Natural-Defenses;101037
+hoa;hoa-27;27;Sélection Naturelle;Natural Selection;Commune;Natural-Selection;101040
+hoa;hoa-28;28;Rapidité de la Nature;Nature's Swiftness;Rare;Natures-Swiftness;101043
+hoa;hoa-29;29;Frappes de prédateur;Predatory Strikes;Rare;Predatory-Strikes;101189
+hoa;hoa-30;30;Guérison Primordiale;Primal Mending;Inhabituel;Primal-Mending;101195
+hoa;hoa-31;31;Feu Stellaire;Starfire;Rare;Starfire;101458
+hoa;hoa-32;32;Visée;Aimed Shot;Rare;Aimed-Shot;100025
+hoa;hoa-33;33;Tir des Arcanes;Arcane Shot;Commune;Arcane-Shot;100075
+hoa;hoa-34;34;Aspect du Faucon;Aspect of the Hawk;Rare;Aspect-of-the-Hawk;100102
+hoa;hoa-35;35;Courroux Bestial;Bestial Wrath;Rare;Bestial-Wrath;100149
+hoa;hoa-36;36;Griffesang;Bloodclaw;Commune;Bloodclaw;100186
+hoa;hoa-37;37;Oeil d'Aigle;Eagle Eye;Inhabituel;Eagle-Eye;100413
+hoa;hoa-38;38;Fury;Fury;Rare;Fury;100554
+hoa;hoa-39;39;Désigné pour Mourir;Marked for Death;Inhabituel;Marked-for-Death;100937
+hoa;hoa-40;40;Maître Chasseur;Master of the Hunt;Rare;Master-of-the-Hunt;100954
+hoa;hoa-41;41;Flèches Multiples;Multi-Shot;Rare;Multi-Shot;101017
+hoa;hoa-42;42;Vieux Os;Old Bones;Inhabituel;Old-Bones;101067
+hoa;hoa-43;43;Tir rapide;Rapid Fire;Rare;Rapid-Fire;101232
+hoa;hoa-44;44;Morsure Vorace;Ravenous Bite;Commune;Ravenous-Bite;101235
+hoa;hoa-45;45;Rayder;Rayder;Inhabituel;Rayder;101236
+hoa;hoa-46;46;Pistage des Humanoïdes;Track Humanoids;Inhabituel;Track-Humanoids;101607
+hoa;hoa-47;47;Intelligence des Arcanes;Arcane Intellect;Inhabituel;Arcane-Intellect;100071
+hoa;hoa-48;48;Transfert;Blink;Commune;Blink;100177
+hoa;hoa-49;49;Gel Mental;Brain Freeze;Rare;Brain-Freeze;100210
+hoa;hoa-50;50;Morsure de Glace;Cold Snap;Rare;Cold-Snap;100286
+hoa;hoa-51;51;Contresort;Counterspell;Rare;Counterspell;100300
+hoa;hoa-52;52;Trait de Feu;Fire Blast;Commune;Fire-Blast;100500
+hoa;hoa-53;53;Boule de Feu;Fireball;Inhabituel;Fireball;100504
+hoa;hoa-54;54;Choc de Flammes;Flamestrike;Rare;Flamestrike;100517
+hoa;hoa-55;55;Nova de Givre;Frost Nova;Rare;Frost-Nova;100544
+hoa;hoa-56;56;Eclair de Givre;Frostbolt;Inhabituel;Frostbolt;100548
+hoa;hoa-57;57;Agate de Mana;Mana Agate;Inhabituel;Mana-Agate;100919
+hoa;hoa-58;58;Métamorphose;Polymorph;Commune;Polymorph;101179
+hoa;hoa-59;59;Explosion Pyrotechnique;Pyroblast;Rare;Pyroblast;101207
+hoa;hoa-60;60;Emprise Hivernale;Winter's Grasp;Inhabituel;Winters-Grasp;101736
+hoa;hoa-61;61;Monde en flammes;World in Flames;Rare;World-in-Flames;101740
+hoa;hoa-62;62;Bénédiction de Puissance;Blessing of Might;Inhabituel;Blessing-of-Might;100170
+hoa;hoa-63;63;Bénédiction de protection;Blessing of Protection;Inhabituel;Blessing-of-Protection;100171
+hoa;hoa-64;64;Bénédiction de Sagesse;Blessing of Wisdom;Rare;Blessing-of-Wisdom;100174
+hoa;hoa-65;65;Epuration;Cleanse;Inhabituel;Cleanse;100279
+hoa;hoa-66;66;Aura de Dévotion;Devotion Aura;Rare;Devotion-Aura;100365
+hoa;hoa-67;67;Bouclier Divin;Divine Shield;Rare;Divine-Shield;100374
+hoa;hoa-68;68;Marteau de la Justice;Hammer of Justice;Commune;Hammer-of-Justice;100630
+hoa;hoa-69;69;Lumière sacrée;Holy Light;Commune;Holy-Light;100679
+hoa;hoa-70;70;Bouclier Sacré;Holy Shield;Rare;Holy-Shield;100681
+hoa;hoa-71;71;Aura de Vindicte;Retribution Aura;Rare;Retribution-Aura;101268
+hoa;hoa-72;72;Devoir Sacré;Sacred Duty;Commune;Sacred-Duty;101314
+hoa;hoa-73;73;Sceau de Lumière;Seal of Light;Inhabituel;Seal-of-Light;101345
+hoa;hoa-74;74;Sceau de Sagesse;Seal of Wisdom;Rare;Seal-of-Wisdom;101349
+hoa;hoa-75;75;Touché par la Lumière;Touched by Light;Inhabituel;Touched-by-Light;101604
+hoa;hoa-76;76;Châtier;Chastise;Inhabituel;Chastise;100260
+hoa;hoa-77;77;Dissipation de la Magie;Dispel Magic;Inhabituel;Dispel-Magic;100369
+hoa;hoa-78;78;Soins Rapides;Flash Heal;Commune;Flash-Heal;100524
+hoa;hoa-79;79;Soins;Heal;Inhabituel;Heal;100647
+hoa;hoa-80;80;Attaque Mentale;Mind Blast;Rare;Mind-Blast;100978
+hoa;hoa-81;81;Contrôle Mental;Mind Control;Rare;Mind-Control;100979
+hoa;hoa-82;82;Dard Mental;Mind Spike;Commune;Mind-Spike;100981
+hoa;hoa-83;83;Mot de Pouvoir : Robustesse;Power Word: Fortitude;Commune;Power-Word-Fortitude;101183
+hoa;hoa-84;84;Prière de Soins;Prayer of Healing;Inhabituel;Prayer-of-Healing;101186
+hoa;hoa-85;85;Cri Psychique;Psychic Scream;Rare;Psychic-Scream;101201
+hoa;hoa-86;86;Résurrection;Resurrection;Rare;Resurrection;101254
+hoa;hoa-87;87;Mot de l'Ombre : Douleur;Shadow Word: Pain;Inhabituel;Shadow-Word-Pain;101372
+hoa;hoa-88;88;Forme d'Ombre;Shadowform;Rare;Shadowform;101375
+hoa;hoa-89;89;Châtiment;Smite;Rare;Smite;101427
+hoa;hoa-90;90;Soins Spirituels;Spiritual Healing;Rare;Spiritual-Healing;101450
+hoa;hoa-91;91;Attaque Sournoise;Backstab;Rare;Backstab;100116
+hoa;hoa-92;92;Sang Froid;Cold Blood;Rare;Cold-Blood;100284
+hoa;hoa-93;93;Coup Fatal;Coup de Grâce;Commune;Coup-de-Grce;100301
+hoa;hoa-94;94;Poison Affaiblissant;Crippling Poison;Inhabituel;Crippling-Poison;100305
+hoa;hoa-95;95;Poison Mortel;Deadly Poison;Inhabituel;Deadly-Poison;100337
+hoa;hoa-96;96;Démanteler;Dismantle;Inhabituel;Dismantle;100368
+hoa;hoa-97;97;Eviscération;Eviscerate;Rare;Eviscerate;100448
+hoa;hoa-98;98;Exposer l'Armure;Expose Armor;Rare;Expose-Armor;100457
+hoa;hoa-99;99;Suriner;Gouge;Commune;Gouge;100594
+hoa;hoa-100;100;Lobotomie;Lobotomize;Rare;Lobotomize;100882
+hoa;hoa-101;101;Préméditation;Premeditation;Rare;Premeditation;101190
+hoa;hoa-102;102;Attaque Pernicieuse;Sinister Strike;Commune;Sinister-Strike;101410
+hoa;hoa-103;103;Camouflage;Stealth;Inhabituel;Stealth;101460
+hoa;hoa-104;104;Voile de la Nuit;Veil of Night;Rare;Veil-of-Night;101659
+hoa;hoa-105;105;Embuscade;Waylay;Inhabituel;Waylay;101719
+hoa;hoa-106;106;Chaîne d'Eclairs;Chain Lightning;Rare;Chain-Lightning;100251
+hoa;hoa-107;107;Totem de Lien Terrestre;Earthbind Totem;Inhabituel;Earthbind-Totem;100420
+hoa;hoa-108;108;Focalisation Elémentaire;Elemental Focus;Rare;Elemental-Focus;100428
+hoa;hoa-109;109;Horion de Givre;Frost Shock;Commune;Frost-Shock;100545
+hoa;hoa-110;110;Loup Fantôme;Ghost Wolf;Inhabituel;Ghost-Wolf;100575
+hoa;hoa-111;111;Totem Guérisseur;Healing Stream Totem;Inhabituel;Healing-Stream-Totem;100648
+hoa;hoa-112;112;Vague de soins;Healing Wave;Commune;Healing-Wave;100650
+hoa;hoa-113;113;Eclair;Lightning Bolt;Commune;Lightning-Bolt;100868
+hoa;hoa-114;114;Expiation;Purge;Inhabituel;Purge;101204
+hoa;hoa-115;115;Arme Croque-Roc;Rockbiter Weapon;Rare;Rockbiter-Weapon;101290
+hoa;hoa-116;116;Totem Incendiaire;Searing Totem;Inhabituel;Searing-Totem;101352
+hoa;hoa-117;117;Appel Totémique;Totemic Call;Rare;Totemic-Call;101597
+hoa;hoa-118;118;Totem Furie-des-Vents;Windfury Totem;Rare;Windfury-Totem;101730
+hoa;hoa-119;119;Armes Furie-des-Vents;Windfury Weapon;Rare;Windfury-Weapon;101731
+hoa;hoa-120;120;Corruption;Corruption;Inhabituel;Corruption;100298
+hoa;hoa-121;121;Malédiction d'Agonie;Curse of Agony;Rare;Curse-of-Agony;100318
+hoa;hoa-122;122;Pacte Noir;Dark Pact;Rare;Dark-Pact;100327
+hoa;hoa-123;123;Peur;Fear;Commune;Fear;100476
+hoa;hoa-124;124;Connaissance Interdite;Forbidden Knowledge;Rare;Forbidden-Knowledge;100531
+hoa;hoa-125;125;Grimdron;Grimdron;Inhabituel;Grimdron;100607
+hoa;hoa-126;126;Helwen;Helwen;Rare;Helwen;100664
+hoa;hoa-127;127;Infernal;Infernal;Rare;Infernal;100712
+hoa;hoa-128;128;Connexion;Life Tap;Inhabituel;Life-Tap;100865
+hoa;hoa-129;129;Pluie de Feu;Rain of Fire;Rare;Rain-of-Fire;101221
+hoa;hoa-130;130;Sarmoth;Sarmoth;Commune;Sarmoth;101328
+hoa;hoa-131;131;Couper le Cordon;Sever the Cord;Commune;Sever-the-Cord;101363
+hoa;hoa-132;132;Trait de l'Ombre;Shadow Bolt;Inhabituel;Shadow-Bolt;101368
+hoa;hoa-133;133;Lien Spirituel;Soul Link;Rare;Soul-Link;101436
+hoa;hoa-134;134;Vol d'Ame;Steal Essence;Inhabituel;Steal-Essence;101459
+hoa;hoa-135;135;Cri de Guerre;Battle Shout;Commune;Battle-Shout;100137
+hoa;hoa-136;136;Posture Berserker;Berserker Stance;Rare;Berserker-Stance;100145
+hoa;hoa-137;137;Charge;Charge;Inhabituel;Charge;100256
+hoa;hoa-138;138;Enchaînement;Cleave;Rare;Cleave;100280
+hoa;hoa-139;139;Posture Défensive;Defensive Stance;Rare;Defensive-Stance;100349
+hoa;hoa-140;140;Cri Démoralisant;Demoralizing Shout;Inhabituel;Demoralizing-Shout;100358
+hoa;hoa-141;141;Exécution;Execute;Commune;Execute;100452
+hoa;hoa-142;142;Frappe héroïque;Heroic Strike;Inhabituel;Heroic-Strike;100668
+hoa;hoa-143;143;Dernier Rempart;Last Stand;Rare;Last-Stand;100828
+hoa;hoa-144;144;Coup Railleur;Mocking Blow;Rare;Mocking-Blow;100992
+hoa;hoa-145;145;Frappe Mortelle;Mortal Strike;Rare;Mortal-Strike;101015
+hoa;hoa-146;146;Pourfendre;Rend;Commune;Rend;101248
+hoa;hoa-147;147;Coup de Bouclier;Shield Bash;Rare;Shield-Bash;101398
+hoa;hoa-148;148;Protecteur Fidèle;Stalwart Protector;Inhabituel;Stalwart-Protector;101456
+hoa;hoa-149;149;Fracasser Armure;Sunder Armor;Inhabituel;Sunder-Armor;101484
+hoa;hoa-150;150;Ecrase Face;Face Smash;Commune;Face-Smash;100465
+hoa;hoa-151;151;Issu des Ténèbres;From the Shadows;Rare;From-the-Shadows;100541
+hoa;hoa-152;152;Furtivité;Sneak;Commune;Sneak;101431
+hoa;hoa-153;153;Au Coeur de l'Action;Into the Fray;Commune;Into-the-Fray;100727
+hoa;hoa-154;154;Avide de Bataille;Lust for Battle;Rare;Lust-for-Battle---HoA;100895
+hoa;hoa-155;155;Embrocher;Skewer;Commune;Skewer;101415
+hoa;hoa-156;156;Réduit en Cendres;Burn Away;Commune;Burn-Away;100230
+hoa;hoa-157;157;Appel d'un Esprit;Call the Spirit;Commune;Call-the-Spirit;100237
+hoa;hoa-158;158;Pris au Dépourvu;Caught Off-Guard;Commune;Caught-Off-Guard;100245
+hoa;hoa-159;159;Epuisement;Exhaustion;Commune;Exhaustion;100453
+hoa;hoa-160;160;Repli;Fall Back;Commune;Fall-Back;100470
+hoa;hoa-161;161;Tour de Garde;Guard Duty;Commune;Guard-Duty;100613
+hoa;hoa-162;162;Vous m'offrez une Chopine ?;Interest You in a Pint?;Commune;Interest-You-in-a-Pint;100725
+hoa;hoa-163;163;A l'Affût;Lie in Wait;Commune;Lie-in-Wait;100862
+hoa;hoa-164;164;Remis sur Pied;On Your Feet;Commune;On-Your-Feet;101070
+hoa;hoa-165;165;Frappe Rapide;Quick Strike;Commune;Quick-Strike;101211
+hoa;hoa-166;166;Ralliement des Troupes;Rally the Troops;Commune;Rally-the-Troops;101224
+hoa;hoa-167;167;A la Hauteur;Rise to the Challenge;Épique;Rise-to-the-Challenge;101284
+hoa;hoa-168;168;Coup dévastateur;Shattering Blow;Commune;Shattering-Blow;101388
+hoa;hoa-169;169;Maître des Ames;Spirit Healer;Épique;Spirit-Healer;101447
+hoa;hoa-170;170;Retournement de Situation;Sudden Reversal;Commune;Sudden-Reversal;101480
+hoa;hoa-171;171;Victoire;Vanquish;Commune;Vanquish;101657
+hoa;hoa-172;172;Retraite;Withdraw;Commune;Withdraw;101738
+hoa;hoa-173;173;Acolyte Demia;Acolyte Demia;Inhabituel;Acolyte-Demia;100018
+hoa;hoa-174;174;Adepte Berton;Adept Breton;Inhabituel;Adept-Breton;100019
+hoa;hoa-175;175;Anika Berlyn;Anika Berlyn;Commune;Anika-Berlyn;100056
+hoa;hoa-176;176;Apprentie Teep;Apprentice Teep;Commune;Apprentice-Teep;100062
+hoa;hoa-177;177;Augustus Marchandâme;Augustus Corpsemonger;Rare;Augustus-Corpsemonger;100106
+hoa;hoa-178;178;Bizzik Ecladacier;Bizzik Sparkcog;Inhabituel;Bizzik-Sparkcog;100155
+hoa;hoa-179;179;Braxiss le Dormeur;Braxiss the Sleeper;Inhabituel;Braxiss-the-Sleeper;100214
+hoa;hoa-180;180;Igvand le Fou;Crazy Igvand;Commune;Crazy-Igvand;100302
+hoa;hoa-181;181;Donna Calister;Donna Calister;Inhabituel;Donna-Calister;100378
+hoa;hoa-182;182;Dorric le Martyre;Dorric the Martyr;Commune;Dorric-the-Martyr;100384
+hoa;hoa-183;183;Freya Portéclat;Freya Lightsworn;Commune;Freya-Lightsworn;100540
+hoa;hoa-184;184;Galahandra, Gardienne du Bosquet Silencieux;Galahandra, Keeper of the Silent Grove;Commune;Galahandra-Keeper-of-the-Silent-Grove;100559
+hoa;hoa-185;185;Galway Sifflevapeur;Galway Steamwhistle;Inhabituel;Galway-Steamwhistle;100560
+hoa;hoa-186;186;Grint Tirfracassant;Grint Sundershot;Commune;Grint-Sundershot;100608
+hoa;hoa-187;187;Hannah l'Inarrétable;Hannah the Unstoppable;Commune;Hannah-the-Unstoppable;100638
+hoa;hoa-188;188;Gardes d'Ironforge;Ironforge Guards;Commune;Ironforge-Guards;100736
+hoa;hoa-189;189;Kailis Arcvéritable;Kailis Truearc;Rare;Kailis-Truearc;100775
+hoa;hoa-190;190;Kena Marquombre;Kena Shadowbrand;Commune;Kena-Shadowbrand;100790
+hoa;hoa-191;191;Roi Magni Bronzebeard;King Magni Bronzebeard;Épique;King-Magni-Bronzebeard;100802
+hoa;hoa-192;192;Kor Veinecendrée;Kor Cindervein;Commune;Kor-Cindervein;100809
+hoa;hoa-193;193;Kryton Barleybeard;Kryton Barleybeard;Inhabituel;Kryton-Barleybeard;100816
+hoa;hoa-194;194;Dame Courtney Noel;Lady Courtney Noel;Commune;Lady-Courtney-Noel;100821
+hoa;hoa-195;195;Dame Jaina Proudmoore;Lady Jaina Proudmoore;Épique;Lady-Jaina-Proudmoore;100822
+hoa;hoa-196;196;Lafiel;Lafiel;Commune;Lafiel;100826
+hoa;hoa-197;197;Latro Abiectus;Latro Abiectus;Commune;Latro-Abiectus;100829
+hoa;hoa-198;198;Leeroy Jenkins;Leeroy Jenkins;Épique;Leeroy-Jenkins;100844
+hoa;hoa-199;199;Lhurg Lamevenin;Lhurg Venomblade;Rare;Lhurg-Venomblade;100859
+hoa;hoa-200;200;Liba Wobblebonk;Liba Wobblebonk;Commune;Liba-Wobblebonk;100861
+hoa;hoa-201;201;Seigneur Grayson Shadowbreaker;Lord Grayson Shadowbreaker;Épique;Lord-Grayson-Shadowbreaker;100887
+hoa;hoa-202;202;Gardien du Savoir Darian;Lorekeeper Darian;Rare;Lorekeeper-Darian;100888
+hoa;hoa-203;203;Lt. Commandant Dudefella;Lt. Commander Dudefella;Rare;Lt-Commander-Dudefella;100891
+hoa;hoa-204;204;Maxum Brassefer;Maxum Ironbrew;Commune;Maxum-Ironbrew;100958
+hoa;hoa-205;205;Medoc Gardesprit;Medoc Spiritwarden;Inhabituel;Medoc-Spiritwarden;100961
+hoa;hoa-206;206;Melgwy Pingzot;Melgwy Pingzot;Inhabituel;Melgwy-Pingzot;100966
+hoa;hoa-207;207;Mezzik Eclassombre;Mezzik Darkspark;Inhabituel;Mezzik-Darkspark;100973
+hoa;hoa-208;208;Milo l'Inflexible;Milo the Unmerciful;Commune;Milo-the-Unmerciful;100977
+hoa;hoa-209;209;Moira Coeursombre;Moira Darkheart;Commune;Moira-Darkheart;100993
+hoa;hoa-210;210;Nerra Dondevie;Nerra Lifeboon;Commune;Nerra-Lifeboon;101050
+hoa;hoa-211;211;Floranuit;Nightbloom;Rare;Nightbloom;101056
+hoa;hoa-212;212;Parvink;Parvink;Commune;Parvink;101155
+hoa;hoa-213;213;Randipan;Randipan;Inhabituel;Randipan;101229
+hoa;hoa-214;214;Ryn Marcherêve;Ryn Dreamstrider;Commune;Ryn-Dreamstrider;101312
+hoa;hoa-215;215;Sentinelle Gwynn;Sentry Gwynn;Rare;Sentry-Gwynn;101357
+hoa;hoa-216;216;Seva Danceténèbres;Seva Shadowdancer;Rare;Seva-Shadowdancer;101362
+hoa;hoa-217;217;Sha'lin Ventnocturne;Sha'lin Nightwind;Commune;Shalin-Nightwind;101365
+hoa;hoa-218;218;Stylean Acierargent;Stylean Silversteel;Commune;Stylean-Silversteel;101478
+hoa;hoa-219;219;Pisteur Gallen;Tracker Gallen;Commune;Tracker-Gallen;101608
+hoa;hoa-220;220;Chantarbre;Treesong;Inhabituel;Treesong;101617
+hoa;hoa-221;221;Tristan Vivefrappe;Tristan Rapidstrike;Commune;Tristan-Rapidstrike;101620
+hoa;hoa-222;222;Gardien Tonarin;Warden Tonarin;Commune;Warden-Tonarin;101705
+hoa;hoa-223;223;Wilba;Wilba;Rare;Wilba;101728
+hoa;hoa-224;224;Wyneth Harridan;Wyneth Harridan;Rare;Wyneth-Harridan;101751
+hoa;hoa-225;225;Arnold Flem;Arnold Flem;Inhabituel;Arnold-Flem;100097
+hoa;hoa-226;226;Bala Lamemuette;Bala Silentblade;Commune;Bala-Silentblade;100119
+hoa;hoa-227;227;Barak le Pénitent;Barak the Shamed;Rare;Barak-the-Shamed;100125
+hoa;hoa-228;228;Benethor Draigo;Benethor Draigo;Commune;Benethor-Draigo;100143
+hoa;hoa-229;229;Besh'iah;Besh'iah;Commune;Beshiah;100147
+hoa;hoa-230;230;Garde de Sang Mal'wani;Blood Guard Mal'wani;Commune;Blood-Guard-Malwani;100182
+hoa;hoa-231;231;Brigg;Brigg;Commune;Brigg;100220
+hoa;hoa-232;232;Confesseur Mildred;Confessor Mildred;Commune;Confessor-Mildred;100289
+hoa;hoa-233;233;Sombre Clerc Jocasta;Dark Cleric Jocasta;Inhabituel;Dark-Cleric-Jocasta;100326
+hoa;hoa-234;234;Diacre Johanna;Deacon Johanna;Inhabituel;Deacon-Johanna;100334
+hoa;hoa-235;235;Ancient Moorf;Elder Moorf;Inhabituel;Elder-Moorf;100426
+hoa;hoa-236;236;Fa'tafi;Fa'tafi;Commune;Fatafi;100464
+hoa;hoa-237;237;Fianna Lieuse de Sort;Fianna Spellbinder;Épique;Fianna-Spellbinder;100491
+hoa;hoa-238;238;Gartok Skullsplitter;Gartok Skullsplitter;Commune;Gartok-Skullsplitter;100566
+hoa;hoa-239;239;Gellrin du Gibet;Gellrin of the Gallows;Rare;Gellrin-of-the-Gallows;100572
+hoa;hoa-240;240;Gardien Cornacier;Guardian Steelhorn;Commune;Guardian-Steelhorn;100615
+hoa;hoa-241;241;Halnar le Solitaire;Halnar Stands-Alone;Rare;Halnar-Stands-Alone;100628
+hoa;hoa-242;242;Hiérophant Caydiem;Hierophant Caydiem;Inhabituel;Hierophant-Caydiem;100674
+hoa;hoa-243;243;Hur Brisécu;Hur Shieldsmasher;Commune;Hur-Shieldsmasher;100695
+hoa;hoa-244;244;Jin'lak Crocsombre;Jin'lak Nightfang;Commune;Jinlak-Nightfang;100758
+hoa;hoa-245;245;Kaal Soulreaper;Kaal Soulreaper;Épique;Kaal-Soulreaper;100772
+hoa;hoa-246;246;Kagra de la Croisée;Kagra of the Crossroads;Commune;Kagra-of-the-Crossroads;100774
+hoa;hoa-247;247;Karkas Hurlemort;Karkas Deathhowl;Commune;Karkas-Deathhowl;100782
+hoa;hoa-248;248;Ka'tali Brocheroc;Ka'tali Stonetusk;Commune;Katali-Stonetusk;100771
+hoa;hoa-249;249;Kulan Gardeterre;Kulan Earthguard;Commune;Kulan-Earthguard;100817
+hoa;hoa-250;250;Masten Eternâme;Masten Everspirit;Rare;Masten-Everspirit;100950
+hoa;hoa-251;251;Mias la Putride;Mias the Putrid;Commune;Mias-the-Putrid;100975
+hoa;hoa-252;252;Moko Chassematin;Moko Hunts-at-Dawn;Inhabituel;Moko-Hunts-at-Dawn;100997
+hoa;hoa-253;253;Ophelia Barrows;Ophelia Barrows;Commune;Ophelia-Barrows;101083
+hoa;hoa-254;254;Grunts d'Orgrimmar;Orgrimmar Grunts;Commune;Orgrimmar-Grunts;101088
+hoa;hoa-255;255;Panax l'Instable;Panax the Unstable;Rare;Panax-the-Unstable;101151
+hoa;hoa-256;256;Pugg;Pugg;Inhabituel;Pugg;101202
+hoa;hoa-257;257;Rak Fureur-du-Ciel;Rak Skyfury;Inhabituel;Rak-Skyfury;101222
+hoa;hoa-258;258;Samuel Grey;Samuel Grey;Inhabituel;Samuel-Grey;101325
+hoa;hoa-259;259;Skorn, Maîtresse de l'Ombre;Skorn, Mistress of Shadow;Rare;Skorn-Mistress-of-Shadow;101417
+hoa;hoa-260;260;Taz'Dingo;Taz'dingo;Commune;Tazdingo;101517
+hoa;hoa-261;261;Tewa Wildmane;Tewa Wildmane;Rare;Tewa-Wildmane;101526
+hoa;hoa-262;262;Vaerik Fièresabots;Vaerik Proudhoof;Commune;Vaerik-Proudhoof;101650
+hoa;hoa-263;263;Valthak Abreuvâme;Valthak Spiritdrinker;Rare;Valthak-Spiritdrinker;101652
+hoa;hoa-264;264;Vesh'ral;Vesh'ral;Commune;Veshral;101662
+hoa;hoa-265;265;Vexra Chutesombre;Vexra Darkfall;Inhabituel;Vexra-Darkfall;101665
+hoa;hoa-266;266;Voss Pliarbre;Voss Treebender;Commune;Voss-Treebender;101691
+hoa;hoa-267;267;Chef de Guerre Thrall;Warchief Thrall;Épique;Warchief-Thrall;101702
+hoa;hoa-268;268;Seigneur de Guerre Goretooth;Warlord Goretooth;Épique;Warlord-Goretooth;101707
+hoa;hoa-269;269;Gardien Mal'wi;Watcher Mal'wi;Commune;Watcher-Malwi;101717
+hoa;hoa-270;270;Wazzuli Pansauvage;Wazzuli Wildmender;Commune;Wazzuli-Wildmender;101721
+hoa;hoa-271;271;Tarus Prophète des Vents;Windseer Tarus;Inhabituel;Windseer-Tarus;101732
+hoa;hoa-272;272;Absinthe;Wormwood;Inhabituel;Wormwood;101741
+hoa;hoa-273;273;Ya'mon;Ya'mon;Rare;Yamon;101756
+hoa;hoa-274;274;Zorm Pierrefurieuse;Zorm Stonefury;Commune;Zorm-Stonefury;101771
+hoa;hoa-275;275;Zygor Briselame;Zygore Bladebreaker;Commune;Zygore-Bladebreaker;101774
+hoa;hoa-276;276;Zy'lah Massacreuse;Zy'lah Manslayer;Rare;Zylah-Manslayer;101773
+hoa;hoa-277;277;Chromie;Chromie;Épique;Chromie;100273
+hoa;hoa-278;278;Landro Tirauloin;Landro Longshot;Rare;Landro-Longshot;100827
+hoa;hoa-279;279;Gueule d'Acier des Mers;Saltwater Snapjaw;Rare;Saltwater-Snapjaw;101321
+hoa;hoa-280;280;Hippogryphe Tête-Tonnerre;Thunderhead Hippogryph;Rare;Thunderhead-Hippogryph;101574
+hoa;hoa-281;281;Masque du Grand Mojo;Bad Mojo Mask;Rare;Bad-Mojo-Mask;100117
+hoa;hoa-282;282;Cape Chromatique;Chromatic Cloak;Inhabituel;Chromatic-Cloak;100272
+hoa;hoa-283;283;Cuirasse de Dispensateur de Mort;Deathdealer Breastplate;Rare;Deathdealer-Breastplate;100343
+hoa;hoa-284;284;Jambières diablosaures;Devilsaur Leggings;Inhabituel;Devilsaur-Leggings;100364
+hoa;hoa-285;285;Déflecteur Draconien;Draconian Deflector;Inhabituel;Draconian-Deflector;100390
+hoa;hoa-286;286;Gantelets du Maitre des Confins;Edgemaster's Handguards;Inhabituel;Edgemasters-Handguards;100425
+hoa;hoa-287;287;Oeil de Flamme;Eye of Flame;Rare;Eye-of-Flame;100458
+hoa;hoa-288;288;Oeil de Rend;Eye of Rend;Inhabituel;Eye-of-Rend;100461
+hoa;hoa-289;289;Ceinturon d'Uther;Girdle of Uther;Rare;Girdle-of-Uther;100581
+hoa;hoa-290;290;Heaume du Crâne de Golem;Golem Skull Helm;Inhabituel;Golem-Skull-Helm;100589
+hoa;hoa-291;291;Armure de Dragonnet Vert;Green Whelp Armor;Inhabituel;Green-Whelp-Armor;100605
+hoa;hoa-292;292;Casque de Feu;Helm of Fire;Rare;Helm-of-Fire;100661
+hoa;hoa-293;293;Epaulières d'Herod;Herod's Shoulder;Rare;Herods-Shoulder;100666
+hoa;hoa-294;294;Peau du Fauve;Hide of the Wild;Inhabituel;Hide-of-the-Wild;100673
+hoa;hoa-295;295;Cornes d'Eranikus;Horns of Eranikus;Rare;Horns-of-Eranikus;100685
+hoa;hoa-296;296;Cotte de Mailles Invulnérable;Invulnerable Mail;Épique;Invulnerable-Mail;100735
+hoa;hoa-297;297;Heaume Coeur-de-Lion;Lionheart Helm;Inhabituel;Lionheart-Helm;100877
+hoa;hoa-298;298;Robe en étoffe Lunaire;Mooncloth Robe;Rare;Mooncloth-Robe;101001
+hoa;hoa-299;299;Bouclier Flamboyant;Skullflame Shield;Épique;Skullflame-Shield;101418
+hoa;hoa-300;300;Gantelets de Forteresse;Stronghold Gauntlets;Épique;Stronghold-Gauntlets;101477
+hoa;hoa-301;301;Cuirasse en Vrai-Argent;Truesilver Breastplate;Inhabituel;Truesilver-Breastplate;101623
+hoa;hoa-302;302;Mur des Morts;Wall of the Dead;Épique;Wall-of-the-Dead;101693
+hoa;hoa-303;303;Chapeau de Whitemane;Whitemane's Chapeau;Inhabituel;Whitemanes-Chapeau;101727
+hoa;hoa-304;304;Cloche des Barov;Barov Peasant Caller;Rare;Barov-Peasant-Caller;100132
+hoa;hoa-305;305;Pierre de Foyer;Hearthstone;Épique;Hearthstone;100653
+hoa;hoa-306;306;Collier de Lis;Lei of Lilies;Épique;Lei-of-Lilies;100851
+hoa;hoa-307;307;Anneau de la fraternité des maçons;Masons Fraternity Ring;Inhabituel;Masons-Fraternity-Ring;100947
+hoa;hoa-308;308;Insigne de Myrmidon;Myrmidon's Signet;Inhabituel;Myrmidons-Signet;101023
+hoa;hoa-309;309;Elixir de Noggenfogger;Noggenfogger Elixir;Rare;Noggenfogger-Elixir;101059
+hoa;hoa-310;310;Piccolo des Feux Ardents;Piccolo of the Flaming Fire;Rare;Piccolo-of-the-Flaming-Fire;101164
+hoa;hoa-311;311;Arc d'Os des Anciens;Ancient Bone Bow;Inhabituel;Ancient-Bone-Bow;100045
+hoa;hoa-312;312;Annihilateur;Annihilator;Inhabituel;Annihilator;100057
+hoa;hoa-313;313;Déchireuse d'Arcanite;Arcanite Reaper;Rare;Arcanite-Reaper;100084
+hoa;hoa-314;314;Croisé d'Argent;Argent Crusader;Rare;Argent-Crusader;100090
+hoa;hoa-315;315;Tesson du Tavernier;Barman Shanker;Inhabituel;Barman-Shanker;100128
+hoa;hoa-316;316;Incandescente;Brain Hacker;Inhabituel;Brain-Hacker;100211
+hoa;hoa-317;317;La Main Cruelle de Timmy;The Cruel Hand of Timmy;Rare;The-Cruel-Hand-of-Timmy;101533
+hoa;hoa-318;318;Destin;Destiny;Épique;Destiny;100361
+hoa;hoa-319;319;Canon à Main Nain;Dwarven Hand Cannon;Épique;Dwarven-Hand-Cannon;100411
+hoa;hoa-320;320;Croc de l'Araignée de Cristal;Fang of the Crystal Spider;Rare;Fang-of-the-Crystal-Spider;100475
+hoa;hoa-321;321;Courroux des Flammes;Flame Wrath;Rare;Flame-Wrath;100514
+hoa;hoa-322;322;Don des Magi Elfes;Gift of the Elven Magi;Rare;Gift-of-the-Elven-Magi;100577
+hoa;hoa-323;323;Marteau de Béatitude;The Hammer of Grace;Inhabituel;The-Hammer-of-Grace;101542
+hoa;hoa-324;324;Main d'Edward l'étrange;Hand of Edward the Odd;Épique;Hand-of-Edward-the-Odd;100637
+hoa;hoa-325;325;Charge du Maître;Headmaster's Charge;Épique;Headmasters-Charge;100646
+hoa;hoa-326;326;Crève-Coeur;Heartseeker;Inhabituel;Heartseeker;100654
+hoa;hoa-327;327;Lame Hypnotique;Hypnotic Blade;Rare;Hypnotic-Blade;100697
+hoa;hoa-328;328;Trancheuse Glaciale;Iceblade Hacker;Inhabituel;Iceblade-Hacker;100699
+hoa;hoa-329;329;Bâtonnet d'Illusion;Illusionary Rod;Inhabituel;Illusionary-Rod;100703
+hoa;hoa-330;330;Epée Focale de l'Inventeur;Inventor's Focal Sword;Rare;Inventors-Focal-Sword;100730
+hoa;hoa-331;331;Lame Krol;Krol Blade;Inhabituel;Krol-Blade;100814
+hoa;hoa-332;332;Bâtonnet des Ogres Magi;Rod of the Ogre Magi;Inhabituel;Rod-of-the-Ogre-Magi;101291
+hoa;hoa-333;333;Kriss Ecarlate;Scarlet Kris;Inhabituel;Scarlet-Kris;101334
+hoa;hoa-334;334;Le Briseur;The Shatterer;Inhabituel;The-Shatterer;101558
+hoa;hoa-335;335;Epée Flamboyante de Teebu;Teebu's Blazing Longsword;Épique;Teebus-Blazing-Longsword;101518
+hoa;hoa-336;336;Lame de Thrash;Thrash Blade;Rare;Thrash-Blade;101569
+hoa;hoa-337;337;Championne en Vrai-Argent;Truesilver Champion;Rare;Truesilver-Champion;101624
+hoa;hoa-338;338;Branche de l'Arbre-Monde;Twig of the World Tree;Rare;Twig-of-the-World-Tree;101628
+hoa;hoa-339;339;Faux d'Ame en Peine;Wraith Scythe;Rare;Wraith-Scythe;101743
+hoa;hoa-340;340;La Confrérie Défias;The Defias Brotherhood;Commune;The-Defias-Brotherhood;101535
+hoa;hoa-341;341;La Menace des Draconiens;Dragonkin Menace;Inhabituel;Dragonkin-Menace;100395
+hoa;hoa-342;342;Un diplomate a Disparu;The Missing Diplomat;Inhabituel;The-Missing-Diplomat;101549
+hoa;hoa-343;343;La Contre-Attaque !;Counterattack!;Inhabituel;Counterattack;100299
+hoa;hoa-344;344;Pour la Horde !;For the Horde!;Inhabituel;For-the-Horde;100529
+hoa;hoa-345;345;L'Assaut de Torek;Torek's Assault;Commune;Toreks-Assault;101592
+hoa;hoa-346;346;Yéti ? Y es-tu ?;Are We There, Yeti?;Inhabituel;Are-We-There-Yeti;100089
+hoa;hoa-347;347;La Bataille du Darrowshire;Battle of Darrowshire;Commune;Battle-of-Darrowshire;100135
+hoa;hoa-348;348;La Chasse au Gros Gibier;Big Game Hunter;Commune;Big-Game-Hunter;100151
+hoa;hoa-349;349;Racines de Feuillebleue;Blueleaf Tubers;Commune;Blueleaf-Tubers;100198
+hoa;hoa-350;350;A la poursuite d'A-mi 01;Chasing A-Me 01;Commune;Chasing-A-Me-01;100258
+hoa;hoa-351;351;Un Don de Laine;A Donation of Wool;Commune;A-Donation-of-Wool;100007
+hoa;hoa-352;352;En Rêves;In Dreams;Commune;In-Dreams;100709
+hoa;hoa-353;353;L'Antre de la Folie;Into the Maw of Madness;Commune;Into-the-Maw-of-Madness;100728
+hoa;hoa-354;354;C'est un Secret pour Tout le Monde;It's a Secret to Everybody;Commune;Its-a-Secret-to-Everybody;100738
+hoa;hoa-355;355;Les Animaux Exotiques de Kibler;Kibler's Exotic Pets;Commune;Kiblers-Exotic-Pets;100792
+hoa;hoa-356;356;Le Philtre d'Amour;The Love Potion;Commune;The-Love-Potion;101548
+hoa;hoa-357;357;la princesse Emprisonnée;The Princess Trapped;Commune;The-Princess-Trapped;101553
+hoa;hoa-358;358;Le Trésor Englouti;Sunken Treasure;Commune;Sunken-Treasure;101488
+hoa;hoa-359;359;La quête de Tooga;Tooga's Quest;Rare;Toogas-Quest;101590
+hoa;hoa-360;360;Une Surprise Vous Attend;Your Fortune Awaits You;Commune;Your-Fortune-Awaits-You;101761
+hoa;hoa-361;361;Géants rétrécis;Zapped Giants;Commune;Zapped-Giants;101766
+tdp;tdp-1;1;Anachorète Kalinna;Anchorite Kalinna;Inhabituel;Anchorite-Kalinna;100041
+tdp;tdp-2;2;Grumpherys;Grumpherys;Inhabituel;Grumpherys;100611
+tdp;tdp-3;3;Nathressa Sombremarche;Nathressa Darkstrider;Inhabituel;Nathressa-Darkstrider;101035
+tdp;tdp-4;4;Phadalus l'Initié;Phadalus the Enlightened;Inhabituel;Phadalus-the-Enlightened;101130
+tdp;tdp-5;5;Ruby Gemméclat;Ruby Gemsparkle;Inhabituel;Ruby-Gemsparkle;101132
+tdp;tdp-6;6;Savin Gardelumiére;Savin Lightguard;Inhabituel;Savin-Lightguard;101133
+tdp;tdp-7;7;Telrander;Telrander;Inhabituel;Telrander;101137
+tdp;tdp-8;8;Victoria jaton;Victoria Jaton;Inhabituel;Victoria-Jaton;101141
+tdp;tdp-9;9;Zénith Forçombre;Zenith Shadowforce;Inhabituel;Zenith-Shadowforce;101144
+tdp;tdp-10;10;Aleyah Naissance-de-l'aube;Aleyah Dawnborn;Inhabituel;Aleyah-Dawnborn;100030
+tdp;tdp-11;11;Azarak Sang-de-loup;Azarak Wolfsblood;Inhabituel;Azarak-Wolfsblood;100113
+tdp;tdp-12;12;Bulkas Cornesauvage;Bulkas Wildhorn;Inhabituel;Bulkas-Wildhorn;100228
+tdp;tdp-13;13;Daspien Danselame;Daspien Bladedancer;Inhabituel;Daspien-Bladedancer;100331
+tdp;tdp-14;14;Haruka Mandeciel;Haruka Skycaller;Inhabituel;Haruka-Skycaller;100641
+tdp;tdp-15;15;Ja'nah soigne Mojo;Mojo Mender Ja'nah;Inhabituel;Mojo-Mender-Janah;100995
+tdp;tdp-16;16;Morganis Sombreveine;Morganis Blackvein;Inhabituel;Morganis-Blackvein;101008
+tdp;tdp-17;17;Morova des sables;Morova of the Sands;Inhabituel;Morova-of-the-Sands;101013
+tdp;tdp-18;18;Pagatha Lieâme;Pagatha Soulbinder;Inhabituel;Pagatha-Soulbinder;101129
+tdp;tdp-19;19;Forme de Félin;Cat Form;Commune;Cat-Form;100244
+tdp;tdp-20;20;Griffe;Claw;Inhabituel;Claw;100277
+tdp;tdp-21;21;Cyclone;Cyclone;Commune;Cyclone;100323
+tdp;tdp-22;22;Coeur de fauve;Heart of the Wild;Rare;Heart-of-the-Wild;100651
+tdp;tdp-23;23;Forme de Sélénien;Moonkin Form;Rare;Moonkin-Form;101003
+tdp;tdp-24;24;Nature de la Bête;Nature of the Beast;Inhabituel;Nature-of-the-Beast;101041
+tdp;tdp-25;25;Majesté de la Nature;Nature's Majesty;Commune;Natures-Majesty;101042
+tdp;tdp-26;26;Griffure;Rake;Inhabituel;Rake;101223
+tdp;tdp-27;27;Changeforme Rapide;Swiftshift;Rare;Swiftshift;101501
+tdp;tdp-28;28;Epines;Thorns;Rare;Thorns;101567
+tdp;tdp-29;29;Forme de voyage;Travel Form;Rare;Travel-Form;101613
+tdp;tdp-30;30;Colère;Wrath;Commune;Wrath;101744
+tdp;tdp-31;31;Aspect de la Vipère;Aspect of the Viper;Rare;Aspect-of-the-Viper;100104
+tdp;tdp-32;32;Côtelettes;Chops;Inhabituel;Chops;100270
+tdp;tdp-33;33;Piège de Givre;Frost Trap;Rare;Frost-Trap;100546
+tdp;tdp-34;34;Chouchou;Hootie;Commune;Hootie;100683
+tdp;tdp-35;35;Piége d'immolation;Immolation Trap;Inhabituel;Immolation-Trap;100705
+tdp;tdp-36;36;Réflexe éclair;Lightning Reflexes;Rare;Lightning-Reflexes;100869
+tdp;tdp-37;37;A bout portant;Point Blank;Commune;Point-Blank;101176
+tdp;tdp-38;38;Protéger le Maître;Protect the Master;Inhabituel;Protect-the-Master;101199
+tdp;tdp-39;39;Engagement spirituel;Spirit Bond;Rare;Spirit-Bond;101446
+tdp;tdp-40;40;Trophée de Chasse;Trophy Kill;Commune;Trophy-Kill;101622
+tdp;tdp-41;41;Venimeux;Venomstrike;Rare;Venomstrike;101661
+tdp;tdp-42;42;Coupure d'Ailes;Wing Clip;Commune;Wing-Clip;101734
+tdp;tdp-43;43;Projectiles des arcanes;Arcane Missiles;Commune;Arcane-Missiles;100072
+tdp;tdp-44;44;Pouvoir des arcanes;Arcane Power;Rare;Arcane-Power;100073
+tdp;tdp-45;45;Arc de Flammes;Arc of Flame;Commune;Arc-of-Flame;100065
+tdp;tdp-46;46;Feu Virulent;Blistering Fire;Commune;Blistering-Fire;100179
+tdp;tdp-47;47;Eau Pétillante Invoquée;Conjured Sparkling Water;Inhabituel;Conjured-Sparkling-Water;100290
+tdp;tdp-48;48;Atténuation de la Magie;Dampen Magic;Inhabituel;Dampen-Magic;100324
+tdp;tdp-49;49;Congeler;Deep Freeze;Commune;Deep-Freeze;100346
+tdp;tdp-50;50;Evocation;Evocation;Rare;Evocation;100449
+tdp;tdp-51;51;Bloc de glace;Ice Block;Rare;Ice-Block;100698
+tdp;tdp-52;52;Bouclier de mana;Mana Shield;Rare;Mana-Shield;100922
+tdp;tdp-53;53;Brûlure;Scorch;Inhabituel;Scorch;101338
+tdp;tdp-54;54;Vol de sort;Spellsteal;Rare;Spellsteal;101443
+tdp;tdp-55;55;Bénédiction de liberté;Blessing of Freedom;Commune;Blessing-of-Freedom;100169
+tdp;tdp-56;56;Bénédiction de Sacrifice;Blessing of Sacrifice;Rare;Blessing-of-Sacrifice;100172
+tdp;tdp-57;57;Consécration;Consecration;Rare;Consecration;100291
+tdp;tdp-58;58;Marteau de courroux;Hammer of Wrath;Commune;Hammer-of-Wrath;100634
+tdp;tdp-59;59;Illumination;Illumination;Rare;Illumination;100702
+tdp;tdp-60;60;Infusion de Lumière;Infusion of Light;Commune;Infusion-of-Light;100715
+tdp;tdp-61;61;Imposition des mains;Lay on Hands;Rare;Lay-on-Hands;100838
+tdp;tdp-62;62;Juste Vengeance;Righteous Vengeance;Commune;Righteous-Vengeance;101275
+tdp;tdp-63;63;Sceau d'autorité;Seal of Command;Rare;Seal-of-Command;101344
+tdp;tdp-64;64;Sceau du croisé;Seal of the Crusader;Inhabituel;Seal-of-the-Crusader;101347
+tdp;tdp-65;65;Harmonisation Spirituelle;Spiritual Attunement;Inhabituel;Spiritual-Attunement;101448
+tdp;tdp-66;66;Défense Sans Faille;Undaunted Defense;Inhabituel;Undaunted-Defense;101640
+tdp;tdp-67;67;Lavage de cerveau;Brainwash;Rare;Brainwash;100212
+tdp;tdp-68;68;Esprit Clair;Clarity of Thought;Inhabituel;Clarity-of-Thought;100276
+tdp;tdp-69;69;Convalescence;Convalescence;Commune;Convalescence;100292
+tdp;tdp-70;70;Soins supérieurs;Greater Heal;Inhabituel;Greater-Heal;100599
+tdp;tdp-71;71;Feu intérieur;Inner Fire;Rare;Inner-Fire;100717
+tdp;tdp-72;72;Focalisation Améliorée;Inner Focus;Rare;Inner-Focus;100718
+tdp;tdp-73;73;Puits de Lumière;Lightwell;Rare;Lightwell;100872
+tdp;tdp-74;74;Brûlure de mana;Mana Burn;Rare;Mana-Burn;100920
+tdp;tdp-75;75;Vision télépathique;Mind Vision;Commune;Mind-Vision;100982
+tdp;tdp-76;76;Mot de pouvoir : bouclier;Power Word: Shield;Commune;Power-Word-Shield;101184
+tdp;tdp-77;77;Rénovation;Renew;Inhabituel;Renew;101249
+tdp;tdp-78;78;Mot de l'ombre : mort;Shadow Word: Death;Commune;Shadow-Word-Death;101371
+tdp;tdp-79;79;Embuscade;Ambush;Rare;Ambush;100032
+tdp;tdp-80;80;Déluge de Lames;Blade Flurry;Rare;Blade-Flurry;100157
+tdp;tdp-81;81;Distraction;Distract;Commune;Distract;100370
+tdp;tdp-82;82;Coup de pied;Kick;Rare;Kick;100793
+tdp;tdp-83;83;Maitre des Illusions;Master of Deception;Rare;Master-of-Deception;100953
+tdp;tdp-84;84;Poison de Distraction Mentale;Mind-numbing Poison;Inhabituel;Mind-numbing-Poison;100983
+tdp;tdp-85;85;Attaquer le Faible;Prey on the Weak;Commune;Prey-on-the-Weak;101192
+tdp;tdp-86;86;Dérober;Purloin;Commune;Purloin;101205
+tdp;tdp-87;87;Kriss;Shiv;Commune;Shiv;101400
+tdp;tdp-88;88;Massacre depuis les Ombres;Slaughter from the Shadows;Rare;Slaughter-from-the-Shadows;101423
+tdp;tdp-89;89;Débiter;Slice and Dice;Inhabituel;Slice-and-Dice;101424
+tdp;tdp-90;90;Disparition;Vanish;Inhabituel;Vanish;101656
+tdp;tdp-91;91;Esprit Ancestral;Ancestral Spirit;Commune;Ancestral-Spirit;100037
+tdp;tdp-92;92;Totem Elémentaire de Terre;Earth Elemental Totem;Rare;Earth-Elemental-Totem;100415
+tdp;tdp-93;93;Totem de nova de feu;Fire Nova Totem;Inhabituel;Fire-Nova-Totem;100502
+tdp;tdp-94;94;Horion de flammes;Flame Shock;Commune;Flame-Shock;100513
+tdp;tdp-95;95;Arme Langue de Feu;Flametongue Weapon;Inhabituel;Flametongue-Weapon;100518
+tdp;tdp-96;96;Totem de Grâce Aérienne;Grace of Air Totem;Rare;Grace-of-Air-Totem;100596
+tdp;tdp-97;97;Bouclier de Foudre;Lightning Shield;Rare;Lightning-Shield;100870
+tdp;tdp-98;98;Tempête de Foudre;Lightning Storm;Inhabituel;Lightning-Storm;100871
+tdp;tdp-99;99;Totem de Vague de Mana;Mana Tide Totem;Rare;Mana-Tide-Totem;100924
+tdp;tdp-100;100;Fureur et Apaisement;Shock and Soothe;Commune;Shock-and-Soothe;101401
+tdp;tdp-101;101;Frappe-Tempête;Stormstrike;Rare;Stormstrike;101473
+tdp;tdp-102;102;Regain de Vie;Surge of Life;Commune;Surge-of-Life;101492
+tdp;tdp-103;103;Malédiction des Langages;Curse of Tongues;Inhabituel;Curse-of-Tongues;100321
+tdp;tdp-104;104;Garde funeste;Doomguard;Rare;Doomguard;100380
+tdp;tdp-105;105;Oeil de Kilrogg;Eye of Kilrogg;Commune;Eye-of-Kilrogg;100459
+tdp;tdp-106;106;Gangrarmure;Fel Armor;Rare;Fel-Armor;100480
+tdp;tdp-107;107;Domination Corrompue;Fel Domination;Rare;Fel-Domination;100482
+tdp;tdp-108;108;Flammes Infernales;Hellfire;Rare;Hellfire;100657
+tdp;tdp-109;109;Morfiel;Morfiel;Inhabituel;Morfiel;101007
+tdp;tdp-110;110;Délices Mortels;Mortal Delights;Inhabituel;Mortal-Delights;101014
+tdp;tdp-111;111;Piztog;Piztog;Commune;Piztog;101169
+tdp;tdp-112;112;Sacrifice Rituel;Ritual Sacrifice;Commune;Ritual-Sacrifice;101287
+tdp;tdp-113;113;Brûlure de l'ombre;Shadowburn;Rare;Shadowburn;101373
+tdp;tdp-114;114;Déchire Âme;Shred Soul;Commune;Shred-Soul;101403
+tdp;tdp-115;115;Maîtrise de la Rage;Anger Management;Rare;Anger-Management;100054
+tdp;tdp-116;116;Rage Sanguinaire;Bloodrage;Rare;Bloodrage;100191
+tdp;tdp-117;117;Cri de Défi;Challenging Shout;Inhabituel;Challenging-Shout;100252
+tdp;tdp-118;118;Cri de Commandement;Commanding Shout;Commune;Commanding-Shout;100288
+tdp;tdp-119;119;Cruauté;Cruelty;Rare;Cruelty;100309
+tdp;tdp-120;120;Coup écrasant;Crushing Blow;Commune;Crushing-Blow;100313
+tdp;tdp-121;121;Interception;Intercept;Commune;Intercept;100724
+tdp;tdp-122;122;Champs de Mort;Killing Spree;Rare;Killing-Spree;100798
+tdp;tdp-123;123;Vengeance;Revenge;Inhabituel;Revenge;101270
+tdp;tdp-124;124;Heurtoir;Slam;Inhabituel;Slam;101422
+tdp;tdp-125;125;Coup de Tonnerre;Thunder Clap;Rare;Thunder-Clap;101572
+tdp;tdp-126;126;Aux Aguets;Vigilance;Commune;Vigilance;101668
+tdp;tdp-127;127;Ambidextrie;Dual Wield;Inhabituel;Dual-Wield;100408
+tdp;tdp-128;128;Diplomatie;Diplomacy;Inhabituel;Diplomacy;100367
+tdp;tdp-129;129;Maitre de l'Evasion;Escape Artist;Inhabituel;Escape-Artist;100443
+tdp;tdp-130;130;Présence Héroïque;Heroic Presence;Inhabituel;Heroic-Presence;100667
+tdp;tdp-131;131;Camouflage dans l'Ombre;Shadowmeld;Inhabituel;Shadowmeld;101377
+tdp;tdp-132;132;Forme de Pierre;Stoneform;Inhabituel;Stoneform;101467
+tdp;tdp-133;133;Torrent Arcanique;Arcane Torrent;Inhabituel;Arcane-Torrent;100076
+tdp;tdp-134;134;Berserk;Berserking;Inhabituel;Berserking;100146
+tdp;tdp-135;135;Fureur sanguinaire;Blood Fury;Inhabituel;Blood-Fury;100181
+tdp;tdp-136;136;Cannibalisme;Cannibalize;Inhabituel;Cannibalize;100238
+tdp;tdp-137;137;Choc Martial;War Stomp;Inhabituel;War-Stomp;101699
+tdp;tdp-138;138;Bateau pour Baie-du-Butin;Boat to Booty Bay;Épique;Boat-to-Booty-Bay;100202
+tdp;tdp-139;139;Blocage Désespéré;Desperate Block;Commune;Desperate-Block;100360
+tdp;tdp-140;140;Echos des Sables Changeants;Echoes of the Shifting Sands;Épique;Echoes-of-the-Shifting-Sands;100423
+tdp;tdp-141;141;Premier à tomber;First to Fall;Commune;First-to-Fall;100508
+tdp;tdp-142;142;Eclair d'acier;Flash of Steel;Commune;Flash-of-Steel;100526
+tdp;tdp-143;143;La Bonne aventure;Fortune Telling;Rare;Fortune-Telling;100537
+tdp;tdp-144;144;Conclusion Furieuse;Furious Resolve;Commune;Furious-Resolve;100553
+tdp;tdp-145;145;Légende du Mont Hyjal;Legend of Mount Hyjal;Rare;Legend-of-Mount-Hyjal;100846
+tdp;tdp-146;146;Leçons de Furtivité;Lessons in Lurking;Commune;Lessons-in-Lurking;100857
+tdp;tdp-147;147;Disfonctionnement;Malfunction;Commune;Malfunction;100917
+tdp;tdp-148;148;Repos et calme;Rest and Relaxation;Rare;Rest-and-Relaxation;101253
+tdp;tdp-149;149;Attaque Rapide;Swift Assault;Commune;Swift-Assault;101499
+tdp;tdp-150;150;Rebrousser Chemin;Turn Aside;Commune;Turn-Aside;101627
+tdp;tdp-151;151;Plans Déjoués;Unraveled Plans;Commune;Unraveled-Plans;101644
+tdp;tdp-152;152;Visiteur Indésirable;Unwelcome Visitor;Commune;Unwelcome-Visitor;101648
+tdp;tdp-153;153;Apprentie Merry;Apprentice Merry;Commune;Apprentice-Merry;100061
+tdp;tdp-154;154;Avanthera;Avanthera;Commune;Avanthera;100109
+tdp;tdp-155;155;Barnathrum, Seigneur de la Douleur;Barnathrum, Lord of Pain;Commune;Barnathrum-Lord-of-Pain;100129
+tdp;tdp-156;156;Bretander de la Griffe;Bretander of the Claw;Commune;Bretander-of-the-Claw;100219
+tdp;tdp-157;157;Frère Rhone;Brother Rhone;Commune;Brother-Rhone;100225
+tdp;tdp-158;158;Bubula del Kissel;Bubula del Kissel;Commune;Bubula-del-Kissel;100227
+tdp;tdp-159;159;Cerwyn;Cerwyn;Commune;Cerwyn;100248
+tdp;tdp-160;160;Broyeur Mangefer;"""""Chipper"""" Ironbane";Commune;Chipper-Ironbane;100266
+tdp;tdp-161;161;Sentinelles de Darnassus;Darnassus Sentinels;Commune;Darnassus-Sentinels;100329
+tdp;tdp-162;162;Durdin Mainmarteau;Durdin Hammerhand;Commune;Durdin-Hammerhand;100410
+tdp;tdp-163;163;Commandant Olinnae;Field Commander Olinnae;Inhabituel;Field-Commander-Olinnae;100493
+tdp;tdp-164;164;Gertha, La Vieille Bique;Gertha, The Old Crone;Inhabituel;Gertha-The-Old-Crone;100573
+tdp;tdp-165;165;Lune Dorée;Goldenmoon;Inhabituel;Goldenmoon;100588
+tdp;tdp-166;166;Gustaf Tirsûr;Gustaf Trueshot;Rare;Gustaf-Trueshot;100621
+tdp;tdp-167;167;Grande Prêtresse Tyrande Murmevent;High Priestess Tyrande Whisperwind;Épique;High-Priestess-Tyrande-Whisperwind;100676
+tdp;tdp-168;168;Ilandre Lancelune;Ilandre Moonspear;Rare;Ilandre-Moonspear;100701
+tdp;tdp-169;169;Ivus le Seigneur de la Forêt;Ivus the Forest Lord;Épique;Ivus-the-Forest-Lord;100739
+tdp;tdp-170;170;Jeleane Noctebrise;Jeleane Nightbreeze;Commune;Jeleane-Nightbreeze;100751
+tdp;tdp-171;171;Kal'ai l'Exaltant;Kal'ai the Uplifting;Rare;Kalai-the-Uplifting;100776
+tdp;tdp-172;172;Kallipssa;Kallipssa;Inhabituel;Kallipssa;100778
+tdp;tdp-173;173;Kavai le Vagabond;Kavai the Wanderer;Commune;Kavai-the-Wanderer;100786
+tdp;tdp-174;174;Korthas Barbegrise;Korthas Greybeard;Commune;Korthas-Greybeard;100811
+tdp;tdp-175;175;Dame Kath;Lady Kath;Inhabituel;Lady-Kath;100823
+tdp;tdp-176;176;Lilnas le Calme;Lilnas the Calm;Commune;Lilnas-the-Calm;100874
+tdp;tdp-177;177;"Luppo Sombre Fiasco "" Les Bons Tuyaux""";"""""Lowdown"""" Luppo Shadefizzle";Rare;Lowdown-Luppo-Shadefizzle;100890
+tdp;tdp-178;178;Lynda Steele;Lynda Steele;Commune;Lynda-Steele;100896
+tdp;tdp-179;179;Margaret Fowl;Margaret Fowl;Commune;Margaret-Fowl;100933
+tdp;tdp-180;180;Maréchal Reginald Windsor;Marshal Reginald Windsor;Épique;Marshal-Reginald-Windsor;100945
+tdp;tdp-181;181;Maître Mathias Shaw;Master Mathias Shaw;Épique;Master-Mathias-Shaw;100952
+tdp;tdp-182;182;Doucevoix Chantbourdon;Meekway Humzinger;Inhabituel;Meekway-Humzinger;100962
+tdp;tdp-183;183;Mineur Moggun;Miner Moggun;Commune;Miner-Moggun;100985
+tdp;tdp-184;184;Mya, Petit Dragon Querelleur;Mya, Dragonling Wrangler;Commune;Mya-Dragonling-Wrangler;101021
+tdp;tdp-185;185;Pithran Tirmithril;Pithran Mithrilshot;Inhabituel;Pithran-Mithrilshot;101168
+tdp;tdp-186;186;Primaliste Naseth;Primalist Naseth;Inhabituel;Primalist-Naseth;101196
+tdp;tdp-187;187;"Raul ""Doigts de Fée"" Maldren";"Raul """"Fingers"""" Maldren";Commune;Raul-Fingers-Maldren;101234
+tdp;tdp-188;188;Révérent Tobias;Reverend Tobias;Commune;Reverend-Tobias;101271
+tdp;tdp-189;189;Scaramanga;Scaramanga;Commune;Scaramanga;101333
+tdp;tdp-190;190;Séraphe l'Exalté;Seraph the Exalted;Rare;Seraph-the-Exalted;101359
+tdp;tdp-191;191;Forgeur Joseph Carroll;Steelsmith Joseph Carroll;Inhabituel;Steelsmith-Joseph-Carroll;101461
+tdp;tdp-192;192;Tim;Tim;Commune;Tim;101580
+tdp;tdp-193;193;Valanos;Valanos;Commune;Valanos;101651
+tdp;tdp-194;194;Vestia Abiectus;Vestia Abiectus;Commune;Vestia-Abiectus;101663
+tdp;tdp-195;195;redresseur de Torts Enkallus;Vindicator Enkallus;Commune;Vindicator-Enkallus;101675
+tdp;tdp-196;196;Gardienne Ravella;Warden Ravella;Commune;Warden-Ravella;101703
+tdp;tdp-197;197;Feu Follet;Wisp;Inhabituel;Wisp;101737
+tdp;tdp-198;198;Araelun;Araelun;Commune;Araelun;100063
+tdp;tdp-199;199;Bhenn Scrute-le-Ciel;Bhenn Checks-the-Sky;Commune;Bhenn-Checks-the-Sky;100150
+tdp;tdp-200;200;Gardiens des Hauts;Bluffwatchers;Commune;Bluffwatchers;100199
+tdp;tdp-201;201;Osjarrets;Boneshanks;Commune;Boneshanks;100206
+tdp;tdp-202;202;Branu Fleursauvage;Branu Wildbloom;Commune;Branu-Wildbloom;100213
+tdp;tdp-203;203;Clara Sépulcres;Clara Graves;Inhabituel;Clara-Graves;100275
+tdp;tdp-204;204;Sombre Clerc Ismantal;Dark Cleric Ismantal;Inhabituel;Dark-Cleric-Ismantal;100325
+tdp;tdp-205;205;Dayna Cousine-du-Soleil;Dayna Cousin-to-Sun;Commune;Dayna-Cousin-to-Sun;100333
+tdp;tdp-206;206;Debros Cousine-de-la-Lune;Debros Cousin-to-Moon;Commune;Debros-Cousin-to-Moon;100344
+tdp;tdp-207;207;Dramla Ploivie;Dramla Lifebender;Rare;Dramla-Lifebender;100402
+tdp;tdp-208;208;Elithys Orage-de-Feu;Elithys Firestorm;Commune;Elithys-Firestorm;100433
+tdp;tdp-209;209;Gamon;Gamon;Inhabituel;Gamon;100561
+tdp;tdp-210;210;Ghank;Ghank;Commune;Ghank;100574
+tdp;tdp-211;211;Ouin-Ouin;Greefer;Commune;Greefer;100604
+tdp;tdp-212;212;Grunt Baranka;Grunt Baranka;Commune;Grunt-Baranka;100612
+tdp;tdp-213;213;Gardienne Sabot-de-Pierre;Guardian Steppestrider;Commune;Guardian-Steppestrider;100616
+tdp;tdp-214;214;Haut Seigneur Saurfang;High Overlord Saurfang;Épique;High-Overlord-Saurfang;100675
+tdp;tdp-215;215;Ja'zaron;Ja'zaron;Commune;Jazaron;100743
+tdp;tdp-216;216;Julia Sépulcres;Julia Graves;Commune;Julia-Graves;100768
+tdp;tdp-217;217;Kalnuf Coeur d'Aigle;Kalnuf Eagleheart;Commune;Kalnuf-Eagleheart;100779
+tdp;tdp-218;218;Katsin Ligessang;Katsin Bloodoath;Commune;Katsin-Bloodoath;100785
+tdp;tdp-219;219;Koringar le Lourd;Koringar the Heavy;Inhabituel;Koringar-the-Heavy;100810
+tdp;tdp-220;220;Kralnor;Kralnor;Inhabituel;Kralnor;100812
+tdp;tdp-221;221;Leeza, Pilleuse de Tombe;Leeza, Tomb Robber;Commune;Leeza-Tomb-Robber;100845
+tdp;tdp-222;222;Lokholar le Seigneur de Glace;Lokholar the Ice Lord;Épique;Lokholar-the-Ice-Lord;100884
+tdp;tdp-223;223;Magran Fierspas;Magran Proudstep;Commune;Magran-Proudstep;100914
+tdp;tdp-224;224;Morik;Morik;Commune;Morik;101009
+tdp;tdp-225;225;Naolin Feusolaire;Naolin Sunsurge;Rare;Naolin-Sunsurge;101031
+tdp;tdp-226;226;Nyn'jah;Nyn'jah;Commune;Nynjah;101061
+tdp;tdp-227;227;Voltigeur Zarg;Outrider Zarg;Commune;Outrider-Zarg;101092
+tdp;tdp-228;228;peste Mur-de-Chair;Plagueborn Meatwall;Inhabituel;Plagueborn-Meatwall;101172
+tdp;tdp-229;229;Reine Sylvanas Coursevent;Queen Sylvanas Windrunner;Épique;Queen-Sylvanas-Windrunner;101210
+tdp;tdp-230;230;Ra'chee;Ra'chee;Commune;Rachee;101214
+tdp;tdp-231;231;Rexxar;Rexxar;Épique;Rexxar;101272
+tdp;tdp-232;232;Eclaireuse Omerrta;Scout Omerrta;Commune;Scout-Omerrta;101339
+tdp;tdp-233;233;Soeur Pourrir;Sister Rot;Commune;Sister-Rot;101414
+tdp;tdp-234;234;Garde de Pierre Rashun;Stone Guard Rashun;Rare;Stone-Guard-Rashun;101465
+tdp;tdp-235;235;Tanwa le Tireur d'Elite;Tanwa the Marksman;Inhabituel;Tanwa-the-Marksman;101513
+tdp;tdp-236;236;Thysta Flagellesprit;Thysta Spiritlasher;Inhabituel;Thysta-Spiritlasher;101578
+tdp;tdp-237;237;Tiril Cavalier de l'Aube;Tiril Dawnrider;Commune;Tiril-Dawnrider;101585
+tdp;tdp-238;238;Tyrus Sheynathren;Tyrus Sheynathren;Inhabituel;Tyrus-Sheynathren;101633
+tdp;tdp-239;239;Vanda Fille-du-Ciel;Vanda Skydaughter;Commune;Vanda-Skydaughter;101655
+tdp;tdp-240;240;Hurleguerre Zin'bawa;Warcaller Zin'bawa;Rare;Warcaller-Zinbawa;101701
+tdp;tdp-241;241;Maître de Guerre Hork;Warmaster Hork;Rare;Warmaster-Hork;101709
+tdp;tdp-242;242;Waz'luk;Waz'luk;Commune;Wazluk;101720
+tdp;tdp-243;243;Robot réparateur 74A;Field Repair Bot 74A;Inhabituel;Field-Repair-Bot-74A;100494
+tdp;tdp-244;244;Roi Mukla;King Mukla;Rare;King-Mukla;100803
+tdp;tdp-245;245;Surveillant Huilepoing;Overseer Oilfist;Commune;Overseer-Oilfist;101093
+tdp;tdp-246;246;Balafré;Stitches;Épique;Stitches;101464
+tdp;tdp-247;247;Egide du Dieu Sanglant;Aegis of the Blood God;Épique;Aegis-of-the-Blood-God;100022
+tdp;tdp-248;248;Défenseur de l'Aube d'Argent;Argent Defender;Inhabituel;Argent-Defender;100091
+tdp;tdp-249;249;Ceinture de l'Archimage;Belt of the Archmage;Rare;Belt-of-the-Archmage;100141
+tdp;tdp-250;250;Brassards de L'Eclipse;Bracers of the Eclipse;Rare;Bracers-of-the-Eclipse;100209
+tdp;tdp-251;251;Chapeau de Feutre Cramoisi;Crimson Felt Hat;Inhabituel;Crimson-Felt-Hat;100303
+tdp;tdp-252;252;Couronne de Destruction;Crown of Destruction;Rare;Crown-of-Destruction;100307
+tdp;tdp-253;253;Bottes en Mailles Elfiques;Elven Chain Boots;Inhabituel;Elven-Chain-Boots;100434
+tdp;tdp-254;254;L'Objet Inébranlable;The Immovable Object;Inhabituel;The-Immovable-Object;101545
+tdp;tdp-255;255;Crispins du Magicrâne;Magiskull Cuffs;Inhabituel;Magiskull-Cuffs;100900
+tdp;tdp-256;256;Ceinture de l'Agresseur;Mugger's Belt;Inhabituel;Muggers-Belt;101016
+tdp;tdp-257;257;Bouclier de l'Observateur;Observer's Shield;Inhabituel;Observers-Shield;101065
+tdp;tdp-258;258;Ceinturon d'Assaut;Onslaught Girdle;Rare;Onslaught-Girdle;101074
+tdp;tdp-259;259;Cuirasse Ornée en Adamantium;Ornate Adamantium Breastplate;Inhabituel;Ornate-Adamantium-Breastplate;101089
+tdp;tdp-260;260;Souliers du Loup Terrifiant;Pads of the Dread Wolf;Inhabituel;Pads-of-the-Dread-Wolf;101147
+tdp;tdp-261;261;Protège-Bras du Sadique;Vambraces of the Sadist;Inhabituel;Vambraces-of-the-Sadist;101653
+tdp;tdp-262;262;Garde-Poignets du Vrai Vol;Wristguards of True Flight;Inhabituel;Wristguards-of-the-True-Flight;101750
+tdp;tdp-263;263;Sac de Sales Tours de Jin'do;Jin'do's Bag of Whammies;Rare;Jindos-Bag-of-Whammies;100755
+tdp;tdp-264;264;Mauvais Oeil de Jin'do;Jin'do's Evil Eye;Rare;Jindos-Evil-Eye;100756
+tdp;tdp-265;265;Potion de Soins Majeure;Major Healing Potion;Inhabituel;Major-Healing-Potion;100915
+tdp;tdp-266;266;Rose de Pénélope;Penelope's Rose;Inhabituel;Penelopes-Rose;101158
+tdp;tdp-267;267;Eclairs de Ramstein;Ramstein's Lightning Bolts;Inhabituel;Ramsteins-Lightning-Bolts;101228
+tdp;tdp-268;268;Anneau des Non-Vivants;Ring of the Unliving;Épique;Ring-of-the-Unliving;101281
+tdp;tdp-269;269;Pierre de Transe;Trance Stone;Inhabituel;Trance-Stone;101611
+tdp;tdp-270;270;Anathème;Anathema;Rare;Anathema;100036
+tdp;tdp-271;271;Corbeau Noir;Blackcrow;Inhabituel;Blackcrow;100156
+tdp;tdp-272;272;Hachette en Gangrefer;Fel Iron Hatchet;Inhabituel;Fel-Iron-Hatchet;100484
+tdp;tdp-273;273;Trucidante;Felstriker;Épique;Felstriker;100488
+tdp;tdp-274;274;Destructeur de Nains Gurubashi;Gurubashi Dwarf Destroyer;Rare;Gurubashi-Dwarf-Destroyer;100618
+tdp;tdp-275;275;Hallebarde de Châtiment;Halberd of Smiting;Inhabituel;Halberd-of-Smiting;100627
+tdp;tdp-276;276;Déchireur de l'Enfer;Hellreaver;Inhabituel;Hellreaver;100659
+tdp;tdp-277;277;Jugement de Jin'do;Jin'do's Judgement;Rare;Jindos-Judgement;100757
+tdp;tdp-278;278;Le Lobotomiseur;The Lobotomizer;Inhabituel;The-Lobotomizer;101547
+tdp;tdp-279;279;Lok'delar, Bâton des Gardiens Anciens;Lok'delar, Stave of the Ancient Keepers;Rare;Lokdelar-Stave-of-the-Ancient-Keepers;100883
+tdp;tdp-280;280;Cimeterre des Traqueurs de Nexus;Scimitar of the Nexus Stalkers;Inhabituel;Scimitar-of-the-Nexus-Stalkers;101337
+tdp;tdp-281;281;Silencieuse;Silent Fang;Inhabituel;Silent-Fang;101407
+tdp;tdp-282;282;Bâton de Domination;Staff of Dominance;Rare;Staff-of-Dominance;101454
+tdp;tdp-283;283;Lame-Tonnerre, Epée Bénie du Cherchevent;Thunderfury, Blessed Blade of the Windseeker;Épique;Thunderfury-Blessed-Blade-of-the-Windseeker;101573
+tdp;tdp-284;284;Larme de Chaos;Touch of Chaos;Rare;Touch-of-Chaos;101600
+tdp;tdp-285;285;La Force Irrésistible;The Unstoppable Force;Inhabituel;The-Unstoppable-Force;101563
+tdp;tdp-286;286;Marteau de Guerre;Viking Warhammer;Inhabituel;Viking-Warhammer;101669
+tdp;tdp-287;287;Volonté d'Arlokk;Will of Arlokk;Inhabituel;Will-of-Arlokk;101729
+tdp;tdp-288;288;Zin'Rokh, Destructeur de Mondes;Zin'rokh, Destroyer of Worlds;Épique;Zinrokh-Destroyer-of-Worlds;101769
+tdp;tdp-289;289;La couronne de la terre;Crown of the Earth;Commune;Crown-of-the-Earth;100308
+tdp;tdp-290;290;Inoculation;Inoculation;Commune;Inoculation;100720
+tdp;tdp-291;291;Chasse à l'homme;Manhunt;Commune;Manhunt;100931
+tdp;tdp-292;292;Opération Recombobulation;Operation Recombobulation;Rare;Operation-Recombobulation;101082
+tdp;tdp-293;293;La Bière Parfaite;The Perfect Stout;Commune;The-Perfect-Stout;101552
+tdp;tdp-294;294;Nettoyage selon Raene;Raene's Cleansing;Commune;Raenes-Cleansing;101216
+tdp;tdp-295;295;Les Malheurs d'un Réfugié;A Refugee's Quandary;Commune;A-Refugees-Quandary;100010
+tdp;tdp-296;296;Les reliques d'Eveil;The Relics of Wakening;Rare;The-Relics-of-Wakening;101555
+tdp;tdp-297;297;Sauvez les Rescapés!;Rescue the Survivors!;Rare;Rescue-the-Survivors;101250
+tdp;tdp-298;298;La réserve Volée de Tundra MacGrann;Tundra MacGrann's Stolen Stash;Rare;Tundra-MacGranns-Stolen-Stash;101626
+tdp;tdp-299;299;"On recherche : ""Lardeur""";"Wanted: """"Hogger""""";Rare;Wanted-Hogger;101697
+tdp;tdp-300;300;Felendren le Banni;Felendren the Banished;Rare;Felendren-the-Banished;100487
+tdp;tdp-301;301;Les Moulins Hantés;The Haunted Mills;Rare;The-Haunted-Mills;101543
+tdp;tdp-302;302;Ennemis cachés;Hidden Enemies;Commune;Hidden-Enemies;100670
+tdp;tdp-303;303;Péons paresseux;Lazy Peons;Commune;Lazy-Peons;100839
+tdp;tdp-304;304;Une Peste Nouvelle;A New Plague;Commune;A-New-Plague;100009
+tdp;tdp-305;305;Eau Empoisonnée;Poison Water;Commune;Poison-Water;101178
+tdp;tdp-306;306;Le rite de Vision;Rite of Vision;Rare;Rite-of-Vision;101285
+tdp;tdp-307;307;Les possessions de Solanian;Solanian's Belongings;Commune;Solanians-Belongings;101433
+tdp;tdp-308;308;L' Epreuve de la foi;Test of Faith;Commune;Test-of-Faith;101525
+tdp;tdp-309;309;Déjouer l'Agression des Kolkar;Thwarting Kolkar Aggression;Commune;Twarting-Kolkar-Aggression;101577
+tdp;tdp-310;310;Zalazane;Zalazane;Rare;Zalazane;101764
+tdp;tdp-311;311;Hélas, Andorhal;Alas, Andorhal;Inhabituel;Alas-Andorhal;100026
+tdp;tdp-312;312;A Vol d'Oiseau;As the Crow Flies;Commune;As-the-Crow-Flies;100098
+tdp;tdp-313;313;Le Bâtonnet Divino-Matic;Divino-matic Rod;Commune;Divino-matic-Rod;100375
+tdp;tdp-314;314;Un don de soie;A Donation of Silk;Commune;A-Donation-of-Silk;100006
+tdp;tdp-315;315;L'Equilibre se Meurt;The Dying Balance;Commune;The-Dying-Balance;101536
+tdp;tdp-316;316;Finkle Einhorn, à Votre Service !;Finkle Einhorn, At Your Service!;Commune;Finkle-Einhorn-At-Your-Service;100498
+tdp;tdp-317;317;Les vertes collines de Strangleronces;The Green Hills of Stranglethorn;Commune;The-Green-Hills-of-Stranglethorn;101541
+tdp;tdp-318;318;Samophlange;Samophlange;Inhabituel;Samophlange;101323
+tdp;tdp-319;319;Les chaudrons du Fléau;The Scourge Cauldrons;Commune;The-Scourge-Cauldrons;101557
+foo;foo-1;1;Diacre Marcus Toussaint;Deacon Markus Hallow;Inhabituel;Deacon-Markus-Hallow;100335
+foo;foo-2;2;Barbak Briserotule;Fillet, Kneecapper Extraordinaire;Inhabituel;Fillet-Kneecapper-Extraordinaire;100495
+foo;foo-3;3;Kana Nassis;Kana Nassis;Inhabituel;Kana-Nassis;100780
+foo;foo-4;4;Mazar;Mazar;Inhabituel;Mazar;100959
+foo;foo-5;5;Moala Lieuse-de-Pierre;Moala Stonebinder;Inhabituel;Moala-Stonebinder;100991
+foo;foo-6;6;Ozzati;Ozzati;Inhabituel;Ozzati;101145
+foo;foo-7;7;Rotun Dextre-Dague;Rotun Daggerhand;Inhabituel;Rotun-Daggerhand;101297
+foo;foo-8;8;Thatia Portevérité;Thatia Truthbringer;Inhabituel;Thatia-Truthbringer;101529
+foo;foo-9;9;Yanna Dai'shalan;Yanna Dai'shalan;Inhabituel;Yanna-Daishalan;101757
+foo;foo-10;10;Luc Broie-Sabot;Cul Rendhoof;Inhabituel;Cul-Rendhoof;100316
+foo;foo-11;11;Exaura Protége-Crypte;Exaura the Cryptkeeper;Inhabituel;Exaura-the-Cryptkeeper;100451
+foo;foo-12;12;Harrigan Fracassâme;Harrigan Soulsunder;Inhabituel;Harrigan-Soulsunder;100640
+foo;foo-13;13;Indalamar;Indalamar;Inhabituel;Indalamar;100711
+foo;foo-14;14;Ojo'mon Façonne Mojo;Mojo Shaper Ojo'mon;Inhabituel;Mojo-Shaper-Ojomon;100996
+foo;foo-15;15;Nathadan;Nathadan;Inhabituel;Nathadan;101034
+foo;foo-16;16;Ona Tirauciel;Ona Skyshot;Inhabituel;Ona-Skyshot;101071
+foo;foo-17;17;Raesa Astre-de-l'aube;Raesa Morningstar;Inhabituel;Raesa-Morningstar;101217
+foo;foo-18;18;Zomm Brisespoir;Zomm Hopeslayer;Inhabituel;Zomm-Hopeslayer;101770
+foo;foo-19;19;Appel de la Nature;Call of the Wild;Commune;Call-of-the-Wild;100236
+foo;foo-20;20;Rugissement Démoralisant;Demoralizing Roar;Rare;Demoralizing-Roar;100357
+foo;foo-21;21;Forme de Vol;Flight Form;Inhabituel;Flight-Form;100527
+foo;foo-22;22;Force de la Nature;Force of Nature;Rare;Force-of-Nature;100533
+foo;foo-23;23;Fleur de vie;Lifebloom;Commune;Lifebloom;100866
+foo;foo-24;24;Eclat Lunaire;Moonfire;Rare;Moonfire;101002
+foo;foo-25;25;Roder;Prowl;Inhabituel;Prowl;101200
+foo;foo-26;26;Arbre de Vie;Tree of Life;Rare;Tree-of-Life;101616
+foo;foo-27;27;Zéphyr;Zephyr;Commune;Zephyr;101768
+foo;foo-28;28;Aspect du Singe;Aspect of the Monkey;Inhabituel;Aspect-of-the-Monkey;100103
+foo;foo-29;29;Piège Givrant;Freezing Trap;Commune;Freezing-Trap;100539
+foo;foo-30;30;Ordre de Tuer;Kill Command;Inhabituel;Kill-Command;100797
+foo;foo-31;31;Détournement;Misdirection;Rare;Misdirection;100988
+foo;foo-32;32;Eclat Nocturne;Nightfire;Rare;Nightfire;101057
+foo;foo-33;33;Promptitude;Readiness;Rare;Readiness;101239
+foo;foo-34;34;Shelly;Shelly;Commune;Shelly;101395
+foo;foo-35;35;Fléche-Bâillon;Silencing Shot;Rare;Silencing-Shot;101406
+foo;foo-36;36;Tir Opportuniste;Take the Shot;Commune;Take-the-Shot;101511
+foo;foo-37;37;Amplification de la Magie;Amplify Magic;Inhabituel;Amplify-Magic;100033
+foo;foo-38;38;Déflagration des Arcanes;Arcane Blast;Commune;Arcane-Blast;100066
+foo;foo-39;39;Souffle du Dragon;Dragon's Breath;Rare;Dragons-Breath;100394
+foo;foo-40;40;Tomber à l'Eau;Fizzle;Inhabituel;Fizzle;100509
+foo;foo-41;41;Captation de Givre;Frost Funnel;Commune;Frost-Funnel;100543
+foo;foo-42;42;Jade de Mana;Mana Jade;Commune;Mana-Jade;100921
+foo;foo-43;43;Mégamorph;Megamorph;Rare;Megamorph;100965
+foo;foo-44;44;Armure de la Fournaise;Molten Armor;Rare;Molten-Armor;100998
+foo;foo-45;45;Lenteur;Slow;Rare;Slow;101425
+foo;foo-46;46;Bouclier du Vengeur;Avenger's Shield;Rare;Avengers-Shield;100110
+foo;foo-47;47;Bénédiction de la Divinité;Blessing of Divinity;Commune;Blessing-of-Divinity;100168
+foo;foo-48;48;Illumination Divine;Divine Illumination;Rare;Divine-Illumination;100372
+foo;foo-49;49;Protégé par la Lumière;Guarded by the Light;Commune;Guarded-by-the-Light;100614
+foo;foo-50;50;Marteau du Vertueux;Hammer of the Righteous;Commune;Hammer-of-the-Righteous;100633
+foo;foo-51;51;Rédemption;Redemption;Inhabituel;Redemption;101242
+foo;foo-52;52;Défense Vertueuse;Righteous Defense;Inhabituel;Righteous-Defense;101274
+foo;foo-53;53;Sceau de Sang;Seal of Blood;Rare;Seal-of-Blood;101343
+foo;foo-54;54;Sceau de Vengeance;Seal of Vengeance;Rare;Seal-of-Vengeance;101348
+foo;foo-55;55;Soins de lien;Binding Heal;Commune;Binding-Heal;100153
+foo;foo-56;56;Flammes Sacrées;Holy Fire;Inhabituel;Holy-Fire;100678
+foo;foo-57;57;Dissipation de Masse;Mass Dispel;Inhabituel;Mass-Dispel;100948
+foo;foo-58;58;Apaisement;Mind Soothe;Commune;Mind-Soothe;100980
+foo;foo-59;59;Pacte des Ombres;Pact of Shadow;Rare;Pact-of-Shadow;101146
+foo;foo-60;60;Suppression de la Douleur;Pain Suppression;Rare;Pain-Suppression;101149
+foo;foo-61;61;Ombrefiel;Shadowfiend;Rare;Shadowfiend;101374
+foo;foo-62;62;Déchirure de l'Âme;Soul Rend;Commune;Soul-Rend;101437
+foo;foo-63;63;Toucher Vampirique;Vampiric Touch;Rare;Vampiric-Touch;101654
+foo;foo-64;64;Poison Anesthésiant;Anesthetic Poison;Commune;Anesthetic-Poison;100052
+foo;foo-65;65;Décoction Mortelle;Deadly Brew;Inhabituel;Deadly-Brew;100336
+foo;foo-66;66;Envenimer;Envenom;Rare;Envenom;100440
+foo;foo-67;67;Sales Tours;Filthy Tricks;Rare;Filthy-Tricks;100496
+foo;foo-68;68;Garrot;Garrote;Inhabituel;Garrote;100565
+foo;foo-69;69;Canif;Jackknife;Commune;Jackknife;100745
+foo;foo-70;70;Estropier;Mutilate;Rare;Mutilate;101020
+foo;foo-71;71;Vol à la Tire;Pick Pocket;Commune;Pick-Pocket;101165
+foo;foo-72;72;Attaques Surprises;Surprise Attacks;Rare;Surprise-Attacks;101493
+foo;foo-73;73;Furie Sanguinaire;Bloodlust;Inhabituel;Bloodlust;100190
+foo;foo-74;74;Salve de Guérison;Chain Heal;Commune;Chain-Heal;100250
+foo;foo-75;75;Bouclier de Terre;Earth Shield;Rare;Earth-Shield;100417
+foo;foo-76;76;Horion de Terre;Earth Shock;Rare;Earth-Shock;100418
+foo;foo-77;77;Totem élémentaire de Feu;Fire Elemental Totem;Commune;Fire-Elemental-Totem;100501
+foo;foo-78;78;Héroïsme;Heroism;Inhabituel;Heroism;100669
+foo;foo-79;79;Arc de Vie;Life Arc;Commune;Life-Arc;100863
+foo;foo-80;80;Rage du Chaman;Shamanistic Rage;Rare;Shamanistic-Rage;101383
+foo;foo-81;81;Totem de Séisme;Tremor Totem;Rare;Tremor-Totem;101618
+foo;foo-82;82;Furia;Angrida;Commune;Angrida;100055
+foo;foo-83;83;Voile Mortel;Death Coil;Inhabituel;Death-Coil;100339
+foo;foo-84;84;Hukkath;Hukkath;Rare;Hukkath;100691
+foo;foo-85;85;Immolation;Immolate;Commune;Immolate;100704
+foo;foo-86;86;Incinérer;Incinerate;Inhabituel;Incinerate;100710
+foo;foo-87;87;Jarre d'Âme;Jar Soul;Commune;Jar-Soul;100748
+foo;foo-88;88;Furie de l'Ombre;Shadowfury;Rare;Shadowfury;101376
+foo;foo-89;89;Brise-Âme;Soulshatter;Rare;Soulshatter;101439
+foo;foo-90;90;Affliction Instable;Unstable Affliction;Rare;Unstable-Affliction;101646
+foo;foo-91;91;Rage Berserker;Berserker Rage;Rare;Berserker-Rage;100144
+foo;foo-92;92;Dévaster;Devastate;Rare;Devastate;100362
+foo;foo-93;93;Brise-Genou;Hamstring;Commune;Hamstring;100635
+foo;foo-94;94;Intervention;Intervene;Commune;Intervene;100726
+foo;foo-95;95;Cri de Ralliement;Rallying Shout;Inhabituel;Rallying-Shout;101225
+foo;foo-96;96;Saccager;Rampage;Rare;Rampage;101227
+foo;foo-97;97;Renvoi de Sort;Spell Reflection;Inhabituel;Spell-Reflection;101441
+foo;foo-98;98;Puissance des Armes;Strength of Arms;Rare;Strength-of-Arms;101475
+foo;foo-99;99;Ivresse de la Victoire;Victory Rush;Commune;Victory-Rush;101667
+foo;foo-100;100;Préparatif de Bataille;"Battle """"Preparations""""";Inhabituel;Battle-Preparations;100134
+foo;foo-101;101;Temps Mort;A Break in the Action;Inhabituel;A-Break-in-the-Action;100004
+foo;foo-102;102;Course au Cadavre;Corpse Run;Épique;Corpse-Run;100297
+foo;foo-103;103;Bréche Défensive;Defensive Breach;Commune;Defensive-Breach;100348
+foo;foo-104;104;Explosions !;Explosions!;Commune;Explosions;100456
+foo;foo-105;105;Gombo Gobelin;Goblin Gumbo;Rare;Goblin-Gumbo;100584
+foo;foo-106;106;Parti Pêcher;Gone Fishin';Rare;Gone-Fishin;100591
+foo;foo-107;107;Charité bien Ordonnée;Greed Before Need;Épique;Greed-Before-Need;100603
+foo;foo-108;108;Coffre au Trésor;Treasure Chest;Inhabituel;Treasure-Chest;101614
+foo;foo-109;109;Triomphe Ultime;Ultimate Triumph;Commune;Ultimate-Triumph;101637
+foo;foo-110;110;Andiss Leboucher;Andiss Butcherson;Inhabituel;Andiss-Butcherson;100048
+foo;foo-111;111;Bitties;Bitties;Inhabituel;Bitties;100154
+foo;foo-112;112;Breanna Mèreverte;Breanna Greenmother;Rare;Breanna-Greenmother;100217
+foo;foo-113;113;Caddrick Von Styler;Caddrick Von Styler;Rare;Caddrick-Von-Styler;100235
+foo;foo-114;114;Celee Gelécrou;Celee Cogfreeze;Rare;Celee-Cogfreeze;100246
+foo;foo-115;115;Christopher le Dévot;Christopher the Devout;Commune;Christopher-the-Devout;100271
+foo;foo-116;116;Enfea Contha;Enfea Contha;Rare;Enfea-Contha;100436
+foo;foo-117;117;Garde-Paix de l'Exodar;Exodar Peacekeepers;Commune;Exodar-Peacekeepers;100454
+foo;foo-118;118;Fugu;Fugu;Rare;Fugu;100551
+foo;foo-119;119;Guruvan;Guruvan;Inhabituel;Guruvan;100619
+foo;foo-120;120;Hailey Bonenfant;Hailey Goodchilde;Commune;Hailey-Goodchilde;100625
+foo;foo-121;121;Celui-qui-n'a-pas-de-vie;"""""He Who Has No Life""""";Épique;He-Who-Has-No-Life;100000
+foo;foo-122;122;Izza Fileflamme;Izza Spindleflame;Commune;Izza-Spindleflame;100742
+foo;foo-123;123;Joailler Zanaz;Jewelcrafter Zanaz;Commune;Jewelcrafter-Zanaz;100753
+foo;foo-124;124;Josiah King;Josiah King;Commune;Josiah-King;100762
+foo;foo-125;125;Jubilée Arcétincelant;Jubilee Arcspark;Rare;Jubilee-Arcspark;100763
+foo;foo-126;126;Krenig Garde-Âme;Krenig Soulguard;Commune;Krenig-Soulguard;100813
+foo;foo-127;127;Kulvo Poing-de-Jade;Kulvo Jadefist;Commune;Kulvo-Jadefist;100818
+foo;foo-128;128;"Magraff ""Oeil-de-Moineau"" Marteau-de-Fer";"Magraff """"Sparroweye"""" Ironhammer";Inhabituel;Magraff-Sparroweye-Ironhammer;100913
+foo;foo-129;129;Marylin des Voeux Sacrés;Marilyn of the Sacred Vows;Commune;Marilyn-of-the-Sacred-Vows;100934
+foo;foo-130;130;Miandra;Miandra;Rare;Miandra;100974
+foo;foo-131;131;Nalkas;Nalkas;Commune;Nalkas;101029
+foo;foo-132;132;Narmak Cabestan-Funeste;Narmak Doomratchet;Rare;Narmak-Doomratchet;101032
+foo;foo-133;133;Neeka;Neeka;Commune;Neeka;101046
+foo;foo-134;134;Nesmend Brise-Ténèbres;Nesmend Darkbreaker;Inhabituel;Nesmend-Darkbreaker;101051
+foo;foo-135;135;Norrund Arpente-Bosquet;Norrund Grovewalker;Commune;Norrund-Grovewalker;101060
+foo;foo-136;136;Parren Tirombre;Parren Shadowshot;Inhabituel;Parren-Shadowshot;101154
+foo;foo-137;137;Porto;Porto;Commune;Porto;101181
+foo;foo-138;138;Prophète Velen;Prophet Velen;Épique;Prophet-Velen;101198
+foo;foo-139;139;Ranthus Adler;Ranthus Adler;Commune;Ranthus-Adler;101231
+foo;foo-140;140;Rodrigo;Rodrigo;Commune;Rodrigo;101292
+foo;foo-141;141;Sal Traqueur-Sinistre;Sal Grimstalker;Commune;Sal-Grimstalker;101319
+foo;foo-142;142;Savina Cielgris;Savina Greysky;Commune;Savina-Greysky;101332
+foo;foo-143;143;Maitresse d'Ombre Jezebel Hawke;Shadowmistress Jezebel Hawke;Inhabituel;Shadowmistress-Jezebel-Hawke;101378
+foo;foo-144;144;Maître-Bricoleur Suprétincelle;Tinkmaster Overspark;Épique;Tinkmaster-Overspark;101584
+foo;foo-145;145;Tomadae la Magnifique;Tomadae the Magnificent;Inhabituel;Tomadae-the-Magnificent;101588
+foo;foo-146;146;Trogun Laforge;Trogun Smith;Commune;Trogun-Smith;101621
+foo;foo-147;147;Tyler Pontfaucon;Tyler Falconbridge;Inhabituel;Tyler-Falconbridge;101631
+foo;foo-148;148;Ubel le Sourcilleux;Ubel Sternbrow;Inhabituel;Ubel-Sternbrow;101634
+foo;foo-149;149;Unen Rataan;Unen Rataan;Commune;Unen-Rataan;101641
+foo;foo-150;150;Redresseur de Tort Borovon;Vindicator Borovon;Rare;Vindicator-Borovon;101673
+foo;foo-151;151;Archidruide Hamuul Totem-Runique;Archdruid Hamuul Runetotem;Épique;Archdruid-Hamuul-Runetotem;100087
+foo;foo-152;152;Ash'ergi;Ash'ergi;Commune;Ashergi;100099
+foo;foo-153;153;Borlis Brode;Borlis Brode;Inhabituel;Borlis-Brode;100208
+foo;foo-154;154;Broan Cours-au-combat;Broan Charges-the-Fight;Inhabituel;Broan-Charges-the-Fight;100221
+foo;foo-155;155;Drusenna la Vigilante;Drusenna the Vigilant;Inhabituel;Drusenna-the-Vigilant;100407
+foo;foo-156;156;Erytheis;Erytheis;Commune;Erytheis;100442
+foo;foo-157;157;E'sad;E'sad;Inhabituel;Esad;100412
+foo;foo-158;158;Ez'trin;Ez'trin;Inhabituel;Eztrin;100462
+foo;foo-159;159;Faesha Traqueflammes;Faesha Firestalker;Inhabituel;Faesha-Firestalker;100467
+foo;foo-160;160;Gahrunt Crocs-Crasseux;Gahrunt Foulfang;Inhabituel;Gahrunt-Foulfang;100557
+foo;foo-161;161;Garell Strout;Garell Strout;Inhabituel;Garell-Strout;100562
+foo;foo-162;162;Gor'gar;Gor'gar;Rare;Gorgar;100592
+foo;foo-163;163;Hurlorn Chasseur-de-Guerre;Hurlorn Battlechaser;Commune;Hurlorn-Battlechaser;100696
+foo;foo-164;164;Jazmin l'Assoifée de Sang;Jazmin Bloodlove;Commune;Jazmin-Bloodlove;100750
+foo;foo-165;165;Jon Saccage;Jon Reaver;Commune;Jon-Reaver;100759
+foo;foo-166;166;Kagella Marcombre;Kagella Shadowmark;Commune;Kagella-Shadowmark;100773
+foo;foo-167;167;Karrok Ouvrentaille;Karrok Scarrend;Commune;Karrok-Scarrend;100783
+foo;foo-168;168;Kelvor Grande-Bravoure;Kelvor Valorshine;Commune;Kelvor-Valorshine;100789
+foo;foo-169;169;Kiani De'nara;Kiani De'nara;Rare;Kiani-Denara;100791
+foo;foo-170;170;Lessa l'Eveil;Lessa the Awakener;Rare;Lessa-the-Awakener;100855
+foo;foo-171;171;Lor'themar Theron;Lor'themar Theron;Épique;Lorthemar-Theron;100885
+foo;foo-172;172;Magistrice Maelnerana;Magistrix Maelnerana;Inhabituel;Magistrix-Maelnerana;100906
+foo;foo-173;173;Malistra la Maîtresse des Démons;Malistra the Demonmistress;Inhabituel;Malistra-the-Demonmistress;100918
+foo;foo-174;174;Manthos le Recousu;Manthos the Recently Sewn;Inhabituel;Manthos-the-Recently-Sewn;100932
+foo;foo-175;175;Mordotz;Mordotz;Épique;Mordotz;101006
+foo;foo-176;176;Morlug Esclavâme;Morlug Soulslaver;Rare;Morlug-Soulslaver;101010
+foo;foo-177;177;Mustang Sally;Mustang Sally;Commune;Mustang-Sally;101019
+foo;foo-178;178;Najan Lieur-d'Esprit;Najan Spiritbinder;Commune;Najan-Spiritbinder;101027
+foo;foo-179;179;Nala Traque-la-Nuit;Nala Stalks-the-Night;Inhabituel;Nala-Stalks-the-Night;101028
+foo;foo-180;180;Nalonae;Nalonae;Commune;Nalonae;101030
+foo;foo-181;181;Un-Millier-de-Batailles;One-Thousand-Battles;Commune;One-Thousand-Battles;101073
+foo;foo-182;182;Rek'gar;Rek'gar;Commune;Rekgar;101246
+foo;foo-183;183;Shawn of the Dead;Shawn of the Dead;Rare;Shawn-of-the-Dead;101391
+foo;foo-184;184;Sentinelles de Lune-d'Argent;Silvermoon Sentinels;Commune;Silvermoon-Sentinels;101408
+foo;foo-185;185;Snarl Soufflenfer;Snarl Hellwind;Inhabituel;Snarl-Hellwind;101430
+foo;foo-186;186;Snig Museaufarouche;Snig Feralsnout;Commune;Snig-Feralsnout;101432
+foo;foo-187;187;Sus'vayin;Sus'vayin;Commune;Susvayin;101496
+foo;foo-188;188;Tempête, Fils-des-Orages;Tempest, Son-of-Storms;Rare;Tempest-Son-of-Storms;101521
+foo;foo-189;189;Tez Tez le Trocoeil;Tez Tez the Patchmonger;Commune;Tez-Tez-the-Patchmonger;101527
+foo;foo-190;190;Uglund Montedéclin;Uglund Duskrider;Commune;Uglund-Duskrider;101635
+foo;foo-191;191;Vorden Sombre-Présage;Vorden the Shadowbringer;Rare;Vorden-the-Shadowbringer;101689
+foo;foo-192;192;Chen Brune-d'Orage;Chen Stormstout;Épique;Chen-Stormstout;100262
+foo;foo-193;193;Tigre Spectral;Spectral Tiger;Rare;Spectral-Tiger;101440
+foo;foo-194;194;Défendeur de l'Héritage Aldori;Aldori Legacy Defender;Inhabituel;Aldori-Legacy-Defender;100029
+foo;foo-195;195;Garde-Jambes de Plaques Funestes;Doomplate Legguards;Épique;Doomplate-Legguards;100382
+foo;foo-196;196;Gréves en Ecailles Emeraude;Emerald-Scale Greaves;Rare;Emerald-Scale-Greaves;100435
+foo;foo-197;197;Bottes de guérisseur Miraculeux;Faith Healer's Boots;Épique;Faith-Healers-Boots;100468
+foo;foo-198;198;Gantelets de Justification;Gauntlets of Vindication;Rare;Gauntlets-of-Vindication;100568
+foo;foo-199;199;Culotte Gravée au Mana;Mana-Etched Pantaloons;Rare;Mana-Etched-Pantaloons;100926
+foo;foo-200;200;Bottes de Maître Canonnier;Master Cannoneer Boots;Inhabituel;Master-Cannoneer-Boots;100951
+foo;foo-201;201;Bottes du Marcheur Sélénien;Moonstrider Boots;Commune;Moonstrider-Boots;101005
+foo;foo-202;202;Espauliers du Vol Cramoisi;Pauldrons of the Crimson Flight;Épique;Pauldrons-of-the-Crimson-Flight;101157
+foo;foo-203;203;Gantelets Prédateurs;Predatory Gloves;Rare;Predatory-Gloves;101188
+foo;foo-204;204;Bottes de Rapidité de Chasseur Céleste;Sky-Hunter Swift Boots;Inhabituel;Sky-Hunter-Swift-Boots;101419
+foo;foo-205;205;Targe de Briseur de Sort;Spellbreaker's Buckler;Rare;Spellbreakers-Buckler;101442
+foo;foo-206;206;Protége-Epaule Dorés par le Soleil;Sun-Gilded Shouldercaps;Inhabituel;Sun-Gilded-Shouldercaps;101483
+foo;foo-207;207;Lien de Crochebois;Warpwood Binding;Rare;Warpwood-Binding;101711
+foo;foo-208;208;Boulier des Probabilités Aggressives;Abacus of Violent Odds;Épique;Abacus-of-Violent-Odds;100013
+foo;foo-209;209;Bague du général des Forestiers;Band of the Ranger-General;Rare;Band-of-the-Ranger-General;100122
+foo;foo-210;210;Bijou de Connaissance;Burst of Knowledge;Rare;Burst-of-Knowledge;100233
+foo;foo-211;211;Sautoir de la Pensée Fluide;Choker of Fluid Thought;Rare;Choker-of-Fluid-Thought;100267
+foo;foo-212;212;Bague de Focalisation Elémentaire;Elemental Focus Band;Rare;Elemental-Focus-Band;100429
+foo;foo-213;213;Grande Epée des Visions Lugubres;Greatsword of Forlorn Visions;Rare;Greatsword-of-Forlorn-Visions;100601
+foo;foo-214;214;Marteau du Grand Croisé;Hammer of the Grand Crusader;Inhabituel;Hammer-of-the-Grand-Crusader;100632
+foo;foo-215;215;Epée Changeante de Latro;Latro's Shifting Sword;Inhabituel;Latros-Shifting-Sword;100830
+foo;foo-216;216;Marteau-Tempête Ouvragé;Masterwork Stormhammer;Rare;Masterwork-Stormhammer;100955
+foo;foo-217;217;Déchireuse des Infinités;Reaver of the Infinites;Épique;Reaver-of-the-Infinites;101240
+foo;foo-218;218;Bâton de Vie à Crête Serpentine;Serpentcrest Life-Staff;Inhabituel;Serpentcrest-Life-Staff;101361
+foo;foo-219;219;Lance Sonique;Sonic Spear;Inhabituel;Sonic-Spear;101434
+foo;foo-220;220;Bâton des Ruines;Staff of the Ruins;Inhabituel;Staff-of-the-Ruins;101455
+foo;foo-221;221;Stellaris;Stellaris;Inhabituel;Stellaris;101463
+foo;foo-222;222;Arc du Phénix Solfurie;Sunfury Bow of the Phoenix;Inhabituel;Sunfury-Bow-of-the-Phoenix;101486
+foo;foo-223;223;L'Epée des Mille Vérités;Sword of a Thousand Truths;Épique;Sword-of-a-Thousand-Truths;101503
+foo;foo-224;224;Fusil de Précision Téléscopique;Telescopic Sharprifle;Rare;Telescopic-Sharprifle;101519
+foo;foo-225;225;Tranche-Temps;Timeslicer;Inhabituel;Timeslicer;101582
+foo;foo-226;226;Epine de Brise Dimension;Warp Splinter's Thorn;Inhabituel;Warp-Splinters-Thorn;101710
+foo;foo-227;227;La Rançon de Corki;Corki's Ransom;Commune;Corkis-Ransom;100296
+foo;foo-228;228;Le Totem de Coo;Totem of Coo;Commune;Totem-of-Coo;101594
+foo;foo-229;229;Etendards au Vent...;Standards and Practices;Commune;Standards-and-Practices;101457
+foo;foo-230;230;Une Punition Expéditive;Swift Discipline;Commune;Swift-Discipline;101500
+foo;foo-231;231;Frère Contre Frère;Brother Against Brother;Inhabituel;Brother-Against-Brother;100224
+foo;foo-232;232;Un Don de Tisse-Mage;A Donation of Mageweave;Commune;A-Donation-of-Mageweave;100005
+foo;foo-233;233;La Nourriture de Lar'korwi;The Fare of Lar'korwi;Rare;The-Fare-of-Larkorwi;101538
+foo;foo-234;234;La Flamme Parfaite;The Flawless Flame;Commune;The-Flawless-Flame;101539
+foo;foo-235;235;Gahz'ridian;Gahz'ridian;Commune;Gahzridian;100558
+foo;foo-236;236;En Cas d'Urgence;In Case of Emergency . . .;Rare;In-Case-of-Emergency-;100708
+foo;foo-237;237;Le Rassemblement des Kodos;Kodo Roundup;Commune;Kodo-Roundup;100808
+foo;foo-238;238;Le Chef des Ecailles-Sanglantes;Leader of the Bloodscale;Commune;Leader-of-the-Bloodscale;100841
+foo;foo-239;239;Perdu !;Lost!;Rare;Lost;100889
+foo;foo-240;240;Au Rebut pour les Draeneï;One Draenei's Junk . . .;Commune;One-Draeneis-Junk-;101072
+foo;foo-241;241;Allié des Grumegueules;Timbermaw Ally;Inhabituel;Timbermaw-Ally;101581
+foo;foo-242;242;Au Service de Kum'isha;To Serve Kum'isha;Commune;To-Serve-Kumisha;101587
+foo;foo-243;243;Le Plus Gros des Gibiers;The Ultimate Bloodsport;Rare;The-Ultimate-Bloodsport;101561
+foo;foo-244;244;Les Marcheurs du Vide Sauvages;Voidwalkers Gone Wild;Inhabituel;Voidwalkers-Gone-Wild;101684
+foo;foo-245;245;Que se pass-t-il au Fourré Cénarien ?;What's Wrong at Cenarion Thicket?;Commune;Whats-Wrong-at-Cenarion-Thicket;101723
+foo;foo-246;246;Quand Smokey Chante, Je Deviens Violent;When Smokey Sings, I Get Violent;Rare;When-Smokey-Sings-I-Get-Violent;101724
+dow;dow-1;1;Connétable Lamedor;Grand Marshal Goldensword;Inhabituel;Grand-Marshal-Goldensword;108108
+dow;dow-2;2;Seigneur Benjamin Superbe;Lord Benjamin Tremendouson;Inhabituel;Lord-Benjamin-Tremendouson;108109
+dow;dow-3;3;Martiana Déchiresprit;Martiana the Mindwrench;Inhabituel;Martiana-the-Mindwrench;108110
+dow;dow-4;4;Griffechène;Oakenclaw;Inhabituel;Oakenclaw;108111
+dow;dow-5;5;Scrute Cherchevice;Pidge Filthfinder;Inhabituel;Pidge-Filthfinder;108112
+dow;dow-6;6;Shaii, Stratège Suprême;Shaii, Strategist Supreme;Inhabituel;Shaii-Strategist-Supreme;108113
+dow;dow-7;7;Tisse-Sort Jihan;Spellweaver Jihan;Inhabituel;Spellweaver-Jihan;108114
+dow;dow-8;8;Ombrage;Umbrage;Inhabituel;Umbrage;108115
+dow;dow-9;9;Zorin du Tête-Tonnerre;Zorin of the Thunderhead;Inhabituel;Zorin-of-the-Thunderhead;108116
+dow;dow-10;10;Tripesporc l'Empaleur;Boarguts the Impaler;Inhabituel;Boarguts-the-Impaler;108117
+dow;dow-11;11;Justice Feuaveugle;Justice Blindburn;Inhabituel;Justice-Blindburn;108118
+dow;dow-12;12;La Longuevue;The Longeye;Inhabituel;The-Longeye;108119
+dow;dow-13;13;Maleo le Flou;Maleo the Blur;Inhabituel;Maleo-the-Blur;108120
+dow;dow-14;14;Shalu Brisorage;Shalu Stormshatter;Inhabituel;Shalu-Stormshatter;108121
+dow;dow-15;15;Sinthya Stupéfée;Sinthya Flabberghast;Inhabituel;Sinthya-Flabberghast;108122
+dow;dow-16;16;Spiritualiste Suairesoleil;Spiritualist Sunshroud;Inhabituel;Spiritualist-Sunshroud;108123
+dow;dow-17;17;Turane Pactâme;Turane Soulpact;Inhabituel;Turane-Soulpact;108124
+dow;dow-18;18;Velindra Sépulcre;Velindra Sepulchre;Inhabituel;Velindra-Sepulchre;108125
+dow;dow-19;19;Forme Aquatique;Aquatic Form;Rare;Aquatic-Form;108126
+dow;dow-20;20;Communion Céleste;Celestial Communion;Inhabituel;Celestial-Communion;108127
+dow;dow-21;21;Dérobade;Cower;Inhabituel;Cower;108128
+dow;dow-22;22;Charge Farouche;Feral Charge;Rare;Feral-Charge;108129
+dow;dow-23;23;Hibernation;Hibernate;Commune;Hibernate;108130
+dow;dow-24;24;Vie de la Terre;Life of the Land;Rare;Life-of-the-Land;108131
+dow;dow-25;25;Maître Instinct;Master Instinct;Commune;Master-Instinct;108132
+dow;dow-26;26;Sélenembrase;Moonflare;Inhabituel;Moonflare;108133
+dow;dow-27;27;Vider les Étables;Empty the Stables;Rare;Empty-the-Stables;108134
+dow;dow-28;28;Fofolle;Hissy;Rare;Hissy;108135
+dow;dow-29;29;Marque du Chasseur;Hunter's Mark;Inhabituel;Hunters-Mark;108136
+dow;dow-30;30;Ressource;Resourcefulness;Rare;Resourcefulness;108137
+dow;dow-31;31;tir de précision;Snipe;Commune;Snipe;108138
+dow;dow-32;32;Tir Réflexe;Sudden Shot;Inhabituel;Sudden-Shot;108139
+dow;dow-33;33;Retour de Lame;Turn the Blade;Commune;Turn-the-Blade;108140
+dow;dow-34;34;Zip;Zip;Inhabituel;Zip;108141
+dow;dow-35;35;Roulés à la Cannelle Invoqués;Conjured Cinnamon Roll;Inhabituel;Conjured-Cinnamon-Roll;108142
+dow;dow-36;36;Javelot de Glace;Ice Lance;Commune;Ice-Lance;108143
+dow;dow-37;37;Déni Mystique;Mystic Denial;Rare;Mystic-Denial;108144
+dow;dow-38;38;Présence Spirituelle;Presence of Mind;Rare;Presence-of-Mind;108145
+dow;dow-39;39;Dissipation Pyroclastique;Pyroclastic Consumption;Rare;Pyroclastic-Consumption;108146
+dow;dow-40;40;Suppression de Sort;Spell Suppression;Commune;Spell-Suppression;108147
+dow;dow-41;41;Dissipation Temporaire;Temporary Dissipation;Inhabituel;Temporary-Dissipation;108148
+dow;dow-42;42;Transfiguration;Transfigure;Inhabituel;Transfigure;108149
+dow;dow-43;43;Aura de justesse;Aura of Accuracy;Rare;Aura-of-Accuracy;108150
+dow;dow-44;44;Bénédiction des Épreuves;Blessing of Trials;Inhabituel;Blessing-of-Trials;108151
+dow;dow-45;45;Inquisition;Crusader Strike;Rare;Crusader-Strike;108152
+dow;dow-46;46;Lumière Inspirante;Inspiring Light;Commune;Inspiring-Light;108153
+dow;dow-47;47;Pénitence;Penance;Rare;Penance;108154
+dow;dow-48;48;Vendetta;Reprisal;Inhabituel;Reprisal;108155
+dow;dow-49;49;Sceau de Justice;Seal of Justice;Inhabituel;Seal-of-Justice;108156
+dow;dow-50;50;Sceau de Piété;Seal of Righteousness;Commune;Seal-of-Righteousness;108157
+dow;dow-51;51;Grâce de l'Aube;Dawn's Grace;Inhabituel;Dawns-Grace;108158
+dow;dow-52;52;Équilibre;Equalize;Rare;Equalize;108159
+dow;dow-53;53;Exaspération;Exasperate;Inhabituel;Exasperate;108160
+dow;dow-54;54;Misère;Misery;Rare;Misery;108161
+dow;dow-55;55;Précognition;Precognition;Rare;Precognition;108162
+dow;dow-56;56;Mot de l'Ombre : Angoisse;Shadow Word: Anguish;Commune;Shadow-Word-Anguish;108163
+dow;dow-57;57;Sublimation;Sublimate;Inhabituel;Sublimate;108164
+dow;dow-58;58;Vrilles Vampiriques;Vampiric Tendrils;Commune;Vampiric-Tendrils;108165
+dow;dow-59;59;Coup-de-Grâce;Deathblow;Inhabituel;Deathblow;108166
+dow;dow-60;60;Détection des Pièges;Detect Traps;Rare;Detect-Traps;108167
+dow;dow-61;61;Union;Gang Up;Commune;Gang-Up;108168
+dow;dow-62;62;Nerfs d'Acier;Nerves of Steel;Rare;Nerves-of-Steel;108169
+dow;dow-63;63;Poison Pernicieux;Pernicious Poison;Inhabituel;Pernicious-Poison;108170
+dow;dow-64;64;Rançonner;Ransack;Rare;Ransack;108171
+dow;dow-65;65;Achever les Faibles;Slay the Feeble;Commune;Slay-the-Feeble;108172
+dow;dow-66;66;Explosion d'Adrénaline;Surge of Adrenaline;Inhabituel;Surge-of-Adrenaline;108173
+dow;dow-67;67;Énergisé;Energized;Commune;Energized;108174
+dow;dow-68;68;Chaîne d'Éclairs Supérieure;Greater Chain Lightning;Rare;Greater-Chain-Lightning;108175
+dow;dow-69;69;Totem de Glèbe;Grounding Totem;Inhabituel;Grounding-Totem;108176
+dow;dow-70;70;Surcharge de Foudre;Lightning Overload;Rare;Lightning-Overload;108177
+dow;dow-71;71;Conduit Naturel;Natural Conduit;Commune;Natural-Conduit;108178
+dow;dow-72;72;Totem Primaire;Primal Totem;Inhabituel;Primal-Totem;108179
+dow;dow-73;73;Respiration Aquatique;Water Breathing;Rare;Water-Breathing;108180
+dow;dow-74;74;Totem de Tempête Hivernale;Winterstorm Totem;Inhabituel;Winterstorm-Totem;108181
+dow;dow-75;75;Malédiction de Faiblesse;Curse of Fatigue;Inhabituel;Curse-of-Fatigue;108182
+dow;dow-76;76;Drain de Volonté;Drain Will;Commune;Drain-Will;108183
+dow;dow-77;77;Abyssal Esclave;Enslaved Abyssal;Rare;Enslaved-Abyssal;108184
+dow;dow-78;78;Gakmat;Gakmat;Inhabituel;Gakmat;108185
+dow;dow-79;79;Pluie d'Ombre;Rain of Shadow;Inhabituel;Rain-of-Shadow;108186
+dow;dow-80;80;Levée de Malédiction;Suspended Curse;Commune;Suspended-Curse;108187
+dow;dow-81;81;Respiration Interminable;Unending Breath;Rare;Unending-Breath;108188
+dow;dow-82;82;Puissance Impie;Unholy Power;Rare;Unholy-Power;108189
+dow;dow-83;83;Équilibre Parfait;Absolute Poise;Inhabituel;Absolute-Poise;108190
+dow;dow-84;84;Tactiques de Bataille;Battle Tactics;Rare;Battle-Tactics;108191
+dow;dow-85;85;Décapiter;Behead;Commune;Behead;108192
+dow;dow-86;86;Cri d'Endurance;Enduring Shout;Inhabituel;Enduring-Shout;108193
+dow;dow-87;87;Menace;Menace;Commune;Menace;108194
+dow;dow-88;88;Provocation;Taunt;Inhabituel;Taunt;108195
+dow;dow-89;89;Guerre d'Usure;War of Attrition;Rare;War-of-Attrition;108196
+dow;dow-90;90;Maîtrise des Armes;Weapon Mastery;Rare;Weapon-Mastery;108197
+dow;dow-91;91;Pointes d'Arcanes;Arcane Spikes;Commune;Arcane-Spikes;108198
+dow;dow-92;92;Rituel Sanglant;Bloody Ritual;Commune;Bloody-Ritual;108199
+dow;dow-93;93;Vaillante Défense;Courageous Defense;Commune;Courageous-Defense;108200
+dow;dow-94;94;Ombre Rampante;Creeping Shadow;Commune;Creeping-Shadow;108201
+dow;dow-95;95;Démolition;Demolish;Commune;Demolish;108202
+dow;dow-96;96;Vue Perçante;Eagle Sight;Commune;Eagle-Sight;108203
+dow;dow-97;97;Flammes Dévorantes;Engulfing Blaze;Commune;Engulfing-Blaze;108204
+dow;dow-98;98;Le Feu et La Glace;Fire and Ice;Commune;Fire-and-Ice;108205
+dow;dow-99;99;Immobiliser;Immobilize;Commune;Immobilize;108206
+dow;dow-100;100;Perte de Contrôle;Lose Control;Commune;Lose-Control;108207
+dow;dow-101;101;Désastre Naturel;Natural Disaster;Commune;Natural-Disaster;108208
+dow;dow-102;102;Nature Déchaînée;Nature Unleashed;Commune;Nature-Unleashed;108209
+dow;dow-103;103;Revitaliser;Revitalize;Commune;Revitalize;108210
+dow;dow-104;104;Pierre de Renouveau;Revival Stone;Commune;Revival-Stone;108211
+dow;dow-105;105;Ricochet de Sort;Spell Ricochet;Commune;Spell-Ricochet;108212
+dow;dow-106;106;Sphère de Divinité;Sphere of Divinity;Commune;Sphere-of-Divinity;108213
+dow;dow-107;107;Bong !;Thud!;Commune;Thud;108214
+dow;dow-108;108;Basculer;Topple;Commune;Topple;108215
+dow;dow-109;109;J'te Poutre !;Owned!;Rare;Owned;108216
+dow;dow-110;110;Pandamonium !;Pandamonium!;Rare;Pandamonium;108217
+dow;dow-111;111;Crack Dance;Slashdance;Inhabituel;Slashdance;108218
+dow;dow-112;112;Al'lanora;Al'lanora;Inhabituel;Allanora;108219
+dow;dow-113;113;Anguar Barbe-de-Givre;Anguar Frostbeard;Commune;Anguar-Frostbeard;108220
+dow;dow-114;114;Braeden Lamenuit;Braeden Nightblade;Commune;Braeden-Nightblade;108221
+dow;dow-115;115;Brelnor Toresprit;Brelnor Mindbender;Inhabituel;Brelnor-Mindbender;108222
+dow;dow-116;116;Catarina Clark;Catarina Clark;Commune;Catarina-Clark;108223
+dow;dow-117;117;Directeur de Recherches Kartos;Chief Researcher Kartos;Rare;Chief-Researcher-Kartos;108224
+dow;dow-118;118;Consul Rhys Lorgrand;Consul Rhys Lorgrand;Rare;Consul-Rhys-Lorgrand;108225
+dow;dow-119;119;Cymbre Vogombre;Cymbre Shadowdrifter;Commune;Cymbre-Shadowdrifter;108226
+dow;dow-120;120;Daniel Soortan;Daniel Soortan;Commune;Daniel-Soortan;108227
+dow;dow-121;121;Durgrin Pontfer;Durgrin Ironedge;Commune;Durgrin-Ironedge;108228
+dow;dow-122;122;Élémentaliste Psyrin;Elementalist Psyrin;Commune;Elementalist-Psyrin;108229
+dow;dow-123;123;Émissaire Aiden LeNoir;Envoy Aiden LeNoir;Commune;Envoy-Aiden-LeNoir;108230
+dow;dow-124;124;Emissaire Samantha Dillon;Envoy Samantha Dillon;Commune;Envoy-Samantha-Dillon;108231
+dow;dow-125;125;Arrzig Vacillécrou;Errzig Cogflicker;Commune;Errzig-Cogflicker;108232
+dow;dow-126;126;Falcore;Falcore;Commune;Falcore;108233
+dow;dow-127;127;Maître des Griffons Gryth Thurden;Gryth Thurden, Gryphon Master;Inhabituel;Gryth-Thurden-Gryphon-Master;108234
+dow;dow-128;128;Les Frères Mainmasse;The Hammerhand Brothers;Commune;The-Hammerhand-Brothers;108235
+dow;dow-129;129;Helena Feudémon;Helena Demonfire;Rare;Helena-Demonfire;108236
+dow;dow-130;130;Grand Bricoleur Mekkanivelle;High Tinker Mekkatorque;Épique;High-Tinker-Mekkatorque;108237
+dow;dow-131;131;Keward Pierresel;Keward Rocksalt;Commune;Keward-Rocksalt;108238
+dow;dow-132;132;Kinivus;Kinivus;Commune;Kinivus;108239
+dow;dow-133;133;Lanthus de la Forêt;Lanthus of the Forest;Commune;Lanthus-of-the-Forest;108240
+dow;dow-134;134;Lolly la Crédule;Lolly the Unsuspecting;Rare;Lolly-the-Unsuspecting;108241
+dow;dow-135;135;Loraala;Loraala;Commune;Loraala;108242
+dow;dow-136;136;Magnus Grandtonneau;Magnus Longbarrel;Commune;Magnus-Longbarrel;108243
+dow;dow-137;137;Meganna Callaghan;Meganna Callaghan;Commune;Meganna-Callaghan;108244
+dow;dow-138;138;Mollie Brillecoeur;Mollie Brightheart;Commune;Mollie-Brightheart;108245
+dow;dow-139;139;Ninoo de la Lumière;Ninoo of the Light;Commune;Ninoo-of-the-Light;108246
+dow;dow-140;140;Rayne Aidesauvage;Rayne Savageboon;Commune;Rayne-Savageboon;108247
+dow;dow-141;141;Ryno le Court;Ryno the Short;Inhabituel;Ryno-the-Short;108248
+dow;dow-142;142;Forgelâme Hanso;Swordsmith Hanso;Commune;Swordsmith-Hanso;108249
+dow;dow-143;143;Bricoleur Art Sextan;Tinker Art Seaclock;Commune;Tinker-Art-Seaclock;108250
+dow;dow-144;144;Bricoleuse Bixy Bleue;Tinker Bixy Blue;Commune;Tinker-Bixy-Blue;108251
+dow;dow-145;145;Bricoleur Brûleflop;Tinker Burnfizzle;Commune;Tinker-Burnfizzle;108252
+dow;dow-146;146;Bricoleur Casey Boingpêne;Tinker Casey Springlock;Commune;Tinker-Casey-Springlock;108253
+dow;dow-147;147;Tonks la Tenace;Tonks the Tenacious;Commune;Tonks-the-Tenacious;108254
+dow;dow-148;148;Gardarbre Tolven;Treewarden Tolven;Commune;Treewarden-Tolven;108255
+dow;dow-149;149;Tully Tomberuse;Tully Fiddlewit;Inhabituel;Tully-Fiddlewit;108256
+dow;dow-150;150;Virkaltor;Virkaltor;Commune;Virkaltor;108257
+dow;dow-151;151;Weldon Barov;Weldon Barov;Épique;Weldon-Barov;108258
+dow;dow-152;152;Woodsie Chantefeuille;Woodsie Leafsong;Commune;Woodsie-Leafsong;108259
+dow;dow-153;153;Wyler Vise-Juste;Wyler Surestrike;Commune;Wyler-Surestrike;108260
+dow;dow-154;154;Zempre, Grâce d'Elune;Zempre, Grace of Elune;Rare;Zempre-Grace-of-Elune;108261
+dow;dow-155;155;Zophos;Zophos;Commune;Zophos;108262
+dow;dow-156;156;ALAMO;ALAMO;Rare;ALAMO;108263
+dow;dow-157;157;Alexi Barov;Alexi Barov;Épique;Alexi-Barov;108264
+dow;dow-158;158;Boum PLeinetête;Boum Headshot;Commune;Boum-Headshot;108265
+dow;dow-159;159;Cairne Sabot-de-Sang;Cairne Bloodhoof;Épique;Cairne-Bloodhoof;108266
+dow;dow-160;160;Centurion Addisyn;Centurion Addisyn;Commune;Centurion-Addisyn;108267
+dow;dow-161;161;Directrice de Recherches Amereldine;Chief Researcher Amereldine;Rare;Chief-Researcher-Amereldine;108268
+dow;dow-162;162;Cromarius Sombrepoing;Cromarius Blackfist;Commune;Cromarius-Blackfist;108269
+dow;dow-163;163;Darbun Coeur-des-Steppes;Darbun Steppeheart;Commune;Darbun-Steppeheart;108270
+dow;dow-164;164;Défenseur Kaniya;Defender Kaniya;Commune;Defender-Kaniya;108271
+dow;dow-165;165;Auspice-Funeste Din'ju;Doomsayer Din'ju;Rare;Doomsayer-Dinju;108272
+dow;dow-166;166;Elizabeth Crowley;Elizabeth Crowley;Commune;Elizabeth-Crowley;108273
+dow;dow-167;167;Erindae Montefeu;Erindae Firestrider;Commune;Erindae-Firestrider;108274
+dow;dow-168;168;Gatlin Nuagesciel;Gatlin Clouds-the-Sky;Commune;Gatlin-Clouds-the-Sky;108275
+dow;dow-169;169;Geoffrey Kimble;Geoffrey Kimble;Commune;Geoffrey-Kimble;108276
+dow;dow-170;170;Himul Longuemarche;Himul Longstrider;Commune;Himul-Longstrider;108277
+dow;dow-171;171;Horkin Figuelustre;Horkin Figluster;Commune;Horkin-Figluster;108278
+dow;dow-172;172;Jack Coor;Jack Coor;Commune;Jack-Coor;108279
+dow;dow-173;173;Jee'zee;Jee'zee;Commune;Jeezee;108280
+dow;dow-174;174;Jil'ti;Jil'ti;Inhabituel;Jilti;108281
+dow;dow-175;175;Johnny Rotten;Johnny Rotten;Inhabituel;Johnny-Rotten;108282
+dow;dow-176;176;Kileana Sombrefeu;Kileana Darkblaze;Commune;Kileana-Darkblaze;108283
+dow;dow-177;177;Kirga Gardeterre;Kirga Earthguard;Commune;Kirga-Earthguard;108284
+dow;dow-178;178;Kray'zin Brochefeu;Kray'zin Firetusk;Rare;Krayzin-Firetusk;108285
+dow;dow-179;179;Dorn Soignevie;Lifemender Dorn;Commune;Lifemender-Dorn;108286
+dow;dow-180;180;Logor Sombrepoing;Logor Blackfist;Commune;Logor-Blackfist;108287
+dow;dow-181;181;Malicieuse Mallina;Malicious Mallina;Inhabituel;Malicious-Mallina;108288
+dow;dow-182;182;Michael Garrett, Éleveur de Chauve-Souris;Michael Garrett, Bat Handler;Inhabituel;Michael-Garrett-Bat-Handler;108289
+dow;dow-183;183;Maîtresse Naila Brûleflamme;Mistress Naila Flameburst;Commune;Mistress-Naila-Flameburst;108290
+dow;dow-184;184;Mortok;Mortok;Commune;Mortok;108291
+dow;dow-185;185;Munkin Sombrepoing;Munkin Blackfist;Commune;Munkin-Blackfist;108292
+dow;dow-186;186;Nok'tal le Sauvage;Nok'tal the Savage;Commune;Noktal-the-Savage;108293
+dow;dow-187;187;Orion;Orion;Commune;Orion;108294
+dow;dow-188;188;Trembleterre Razek Sabot-de-Guerre;Quakelord Razek Warhoof;Rare;Quakelord-Razek-Warhoof;108295
+dow;dow-189;189;Rensarth Ombresol;Rensarth Shadowsun;Commune;Rensarth-Shadowsun;108296
+dow;dow-190;190;Roktar Sombrepoing;Roktar Blackfist;Commune;Roktar-Blackfist;108297
+dow;dow-191;191;Rula Sombrepoing;Rula Blackfist;Commune;Rula-Blackfist;108298
+dow;dow-192;192;Sanva;Sanva;Commune;Sanva;108299
+dow;dow-193;193;Sarn Trembleterre;Sarn Earthtrembler;Commune;Sarn-Earthtrembler;108300
+dow;dow-194;194;Sepirion;Sepirion;Inhabituel;Sepirion;108301
+dow;dow-195;195;Taa Db'oue;Skumm Bag'go;Commune;Skumm-Baggo;108302
+dow;dow-196;196;Sorga la Vive;Sorga the Swift;Commune;Sorga-the-Swift;108303
+dow;dow-197;197;Tourmenteur Emek;Tormentor Emek;Commune;Tormentor-Emek;108304
+dow;dow-198;198;Zari'zari;Zari'zari;Commune;Zarizari;108305
+dow;dow-199;199;Zi'mo;Zi'mo;Commune;Zimo;108306
+dow;dow-200;200;Dagg'um Ty'gor;Dagg'um Ty'gor;Inhabituel;Daggum-Tygor;108307
+dow;dow-201;201;Winnie Rouge-Sang;The Red Bearon;Rare;The-Red-Bearon;108308
+dow;dow-202;202;Vixton Sifflepince;Vixton Pinchwhistle;Épique;Vixton-Pinchwhistle;108309
+dow;dow-203;203;Masque de Mort Amani;Amani Mask of Death;Rare;Amani-Mask-of-Death;108310
+dow;dow-204;204;Chaussure en Suédine Bleue;Blue Suede Shoes;Inhabituel;Blue-Suede-Shoes;108311
+dow;dow-205;205;Bottes du Résistant;Boots of the Resilient;Inhabituel;Boots-of-the-Resilient;108312
+dow;dow-206;206;Cape de Puissance Dominée;Cloak of Subjugated Power;Rare;Cloak-of-Subjugated-Power;108313
+dow;dow-207;207;Brassards de Traqueuse Sylvestre;Forest Stalker's Bracers;Inhabituel;Forest-Stalkers-Bracers;108314
+dow;dow-208;208;Ceinturon des Confins Foudroyés;Girdle of the Blasted Reaches;Inhabituel;Girdle-of-the-Blasted-Reaches;108315
+dow;dow-209;209;Tenue de Parade du Gladiateur;Gladiator's Regalia;Épique;Gladiators-Regalia;108316
+dow;dow-210;210;Robe de la Mascarade;Masquerade Gown;Rare;Masquerade-Gown;108317
+dow;dow-211;211;Tenue de Combat du Gladiateur Impitoyable;Merciless Gladiator's Battlegear;Épique;Merciless-Gladiators-Battlegear;108318
+dow;dow-212;212;Cape Sauvage Mok'nathal;Mok'Nathal Wildercloak;Inhabituel;MokNathal-Wildercloak;108319
+dow;dow-213;213;Bottes Tabi de Nyn'jah;Nyn'jah's Tabi Boots;Rare;Nynjahs-Tabi-Boots;108320
+dow;dow-214;214;Cuirasse du Carnage en Écailles;Scaled Breastplate of Carnage;Rare;Scaled-Breastplate-of-Carnage;108321
+dow;dow-215;215;Habits du Gladiateur Vengeur;Vengeful Gladiator's Vestments;Épique;Vengeful-Gladiators-Vestments;108322
+dow;dow-216;216;Petit Dragon en Arcanite;Arcanite Dragonling;Inhabituel;Arcanite-Dragonling;108323
+dow;dow-217;217;Rune de Transformation;Rune of Metamorphosis;Inhabituel;Rune-of-Metamorphosis;108324
+dow;dow-218;218;Pendentif de Vétéran;Veteran's Pendant;Rare;Veterans-Pendant;108325
+dow;dow-219;219;Médaillon de l'Alliance;Medallion of the Alliance;Inhabituel;Medallion-of-the-Alliance;108326
+dow;dow-220;220;Médaillon de la Horde;Medallion of the Horde;Inhabituel;Medallion-of-the-Horde;108327
+dow;dow-221;221;Amnistie Noire;Black Amnesty;Rare;Black-Amnesty;108328
+dow;dow-222;222;Cherche-Sang;Bloodseeker;Rare;Bloodseeker;108329
+dow;dow-223;223;Baguette de Sorcier en Diamant Bleu;Blue Diamond Witchwand;Inhabituel;Blue-Diamond-Witchwand;108330
+dow;dow-224;224;Marteau Forgé à Froid;Cold Forged Hammer;Rare;Cold-Forged-Hammer;108331
+dow;dow-225;225;Lame du Continuum;Continuum Blade;Rare;Continuum-Blade;108332
+dow;dow-226;226;Garde de Givre;Frostguard;Inhabituel;Frostguard;108333
+dow;dow-227;227;Sorcelame de Gladiateur;Gladiator's Spellblade;Rare;Gladiators-Spellblade;108334
+dow;dow-228;228;Lance de Glace Barbelée;Ice Barbed Spear;Rare;Ice-Barbed-Spear;108335
+dow;dow-229;229;Justice de la Lumière;Light's Justice;Inhabituel;Lights-Justice;108336
+dow;dow-230;230;Lohn'goron, Arc du Coeur-Fendu;Lohn'goron, Bow of the Torn-heart;Inhabituel;Lohngoron-Bow-of-the-Torn-Heart;108337
+dow;dow-231;231;Merciless Gladiator's Greats;Merciless Gladiator's Greatsword;Rare;Merciless-Gladiators-Greatsword;108338
+dow;dow-232;232;Plaie-du-Néant;Netherbane;Inhabituel;Netherbane;108339
+dow;dow-233;233;La Parole d'Honneur;The Oathkeeper;Épique;The-Oathkeeper;108340
+dow;dow-234;234;Le Bâton des mondes Jumeaux;The Staff of Twin Worlds;Épique;The-Staff-of-Twin-Worlds;108341
+dow;dow-235;235;Casseur d'Os du Gladiateur Vengeur;Vengeful Gladiator's Bonecracker;Rare;Vengeful-Gladiators-Bonecracker;108342
+dow;dow-236;236;Baguette de Froid Mordant;Wand of Biting Cold;Inhabituel;Wand-of-Biting-Cold;108343
+dow;dow-237;237;Dague Électrifiée;Electrified Dagger;Inhabituel;Electrified-Dagger;108344
+dow;dow-238;238;Lame Glaciaire;Glacial Blade;Inhabituel;Glacial-Blade;108345
+dow;dow-239;239;Fonder de Nouveau Avant-Postes;Establishing New Outposts;Commune;Establishing-New-Outposts;108346
+dow;dow-240;240;La défense de Halaa;In Defense of Halaa;Commune;In-Defense-of-Halaa;108347
+dow;dow-241;241;L'ordre Doit être Rétabli;Order Must Be Restored;Commune;Order-Must-Be-Restored;108348
+dow;dow-242;242;Renforcer nos Défenses;Bolstering Our Defenses;Commune;Bolstering-Our-Defenses;108349
+dow;dow-243;243;Ennemis, Anciens et Nouveaux;Enemies, Old and New;Commune;Enemies-Old-and-New;108350
+dow;dow-244;244;Le message Final pour les Marteaux-Hardis;The Final Message to the Wildhammer;Commune;The-Final-Message-to-the-Wildhammer;108351
+dow;dow-245;245;Le Maître de l'Arène;Arena Master;Commune;Arena-Master;108352
+dow;dow-246;246;Corruption de la Terre et de la Graine;Corruption of Earth and Seed;Commune;Corruption-of-Earth-and-Seed;108353
+dow;dow-247;247;le Dernier Barov;The Last Barov;Commune;The-Last-Barov;108354
+dow;dow-248;248;La Poudre de Cristal d'Oshu'gun;Oshu'gun Crystal Powder;Commune;Oshugun-Crystal-Powder;108355
+dow;dow-249;249;L'Outreterre, C'est Nul !;Outland Sucks!;Commune;Outland-Sucks;108356
+dow;dow-250;250;Une Graine Rare;A Rare Bean;Commune;A-Rare-Bean;108357
+dow;dow-251;251;La Vengeance est un Plat ...;Revenge is Tasty;Commune;Revenge-Is-Tasty;108358
+dow;dow-252;252;Passer le Désert au Peigne Fin;Scouring the Desert;Commune;Scouring-the-Desert;108359
+dow;dow-253;253;Le Dur Labeur des Autres;Someone Else's Hard Work Pays Off;Rare;Someone-Elses-Hard-Work-Pays-Off;108360
+dow;dow-254;254;Une Soupe Pour l'Âme;Soup for the Soul;Commune;Soup-for-the-Soul;108361
+dow;dow-255;255;Les Esprits d'Auchindoun;Spirits of Auchindoun;Commune;Spirits-of-Auchindoun;108362
+dow;dow-256;256;un Ragoût Très Épicé;Super Hot Stew;Commune;Super-Hot-Stew;108363
+dow;dow-257;257;Darnassus;Darnassus;Rare;Darnassus;108364
+dow;dow-258;258;Austrivage;Southshore;Inhabituel;Southshore;108365
+dow;dow-259;259;Hurlevent;Stormwind City;Rare;Stormwind-City;108366
+dow;dow-260;260;Village de Sen'jin;Sen'jin Village;Rare;Senjin-Village;108367
+dow;dow-261;261;Moulin-de-Tarren;Tarren Mill;Inhabituel;Tarren-Mill;108368
+dow;dow-262;262;Pitons du Tonnerre;Thunder Bluff;Rare;Thunder-Bluff;108369
+dow;dow-263;263;Les Tours des Esprits d'Auchindoun;Auchindoun Spirit Towers;Inhabituel;Auchindoun-Spirit-Towers;108370
+dow;dow-264;264;Halaa;Halaa;Inhabituel;Halaa;108371
+dow;dow-265;265;Citadelle des Flammes Infernales;Hellfire Citadel;Commune;Hellfire-Citadel;108372
+dow;dow-266;266;Silithus;Silithus;Rare;Silithus;108373
+dow;dow-267;267;Tours des Maleterres de l'Est;Towers of Eastern Plaguelands;Commune;Towers-of-Eastern-Plaguelands;108374
+dow;dow-268;268;Ruines des Flèches Jumelles;Twin Spire Ruins;Commune;Twin-Spire-Ruins;108375
+foh;foh-1;1;Katianna la Voilée;Katianna the Shrouded;Inhabituel;Katianna-the-Shrouded;109042
+foh;foh-2;2;Keward le Ravageur;Keward the Ravager;Inhabituel;Keward-the-Ravager;109043
+foh;foh-3;3;Kinivus le Focalisé;Kinivus the Focused;Inhabituel;Kinivus-the-Focused;109044
+foh;foh-4;4;Lanthus le Guérisseur;Lanthus the Restorer;Inhabituel;Lanthus-the-Restorer;109045
+foh;foh-5;5;Lorrala L'Algide;Loraala the Frigid;Inhabituel;Loraala-the-Frigid;109046
+foh;foh-6;6;Magnus le Démuni;Magnus the Depriver;Inhabituel;Magnus-the-Depriver;109047
+foh;foh-7;7;Meganna la Traqueuse;Meganna the Stalker;Inhabituel;Meganna-the-Stalker;109048
+foh;foh-8;8;Ryno le Malfaisant;Ryno the Wicked;Inhabituel;Ryno-the-Wicked;109049
+foh;foh-9;9;Zophos le Vengeur;Zophos the Vengeful;Inhabituel;Zophos-the-Vengeful;109050
+foh;foh-10;10;Addisyn l'intouchable;Addisyn the Untouchable;Inhabituel;Addisyn-the-Untouchable;109051
+foh;foh-11;11;Boum la Sanguinaire;Boum the Bloodseeker;Inhabituel;Boum-the-Bloodseeker;109052
+foh;foh-12;12;Dorn le Tranquile;Dorn the Tranquil;Inhabituel;Dorn-the-Tranquil;109053
+foh;foh-13;13;Emek le Juste;Emek the Equalizer;Inhabituel;Emek-the-Equalizer;109054
+foh;foh-14;14;Kaniya l'Inébranlable;Kaniya the Steadfast;Inhabituel;Kaniya-the-Steadfast;109055
+foh;foh-15;15;Kileana l'Infernale;Kileana the Inferno;Inhabituel;Kileana-the-Inferno;109056
+foh;foh-16;16;Sepirion le Confiant;Sepirion the Poised;Inhabituel;Sepirion-the-Poised;109057
+foh;foh-17;17;Skumm la Pilleuse;Skumm the Pillager;Inhabituel;Skumm-the-Pillager;109058
+foh;foh-18;18;Zi'mo le Puissant;Zi'mo the Empowered;Inhabituel;Zimo-the-Empowered;109059
+foh;foh-19;19;Eclat Céleste;Celestial Shard;Inhabituel;Celestial-Shard;109060
+foh;foh-20;20;Convocation;Convocation;Rare;Convocation;109061
+foh;foh-21;21;Grizzly Défenseur;Grizzly Defender;Rare;Grizzly-Defender;109062
+foh;foh-22;22;Augure de Clarté;Omen of Clarity;Rare;Omen-of-Clarity;109063
+foh;foh-23;23;tactiques de la Meute;Pack Tactics;Inhabituel;Pack-Tactics;109064
+foh;foh-24;24;Rétablissement;Regrowth;Commune;Regrowth;109065
+foh;foh-25;25;Roncétouffe;Tanglevine;Commune;Tanglevine;109066
+foh;foh-26;26;Croustille;Crusty;Commune;Crusty;109067
+foh;foh-27;27;Dundee;Dundee;Rare;Dundee;109068
+foh;foh-28;28;Piège Explosif;Explosive Trap;Inhabituel;Explosive-Trap;109069
+foh;foh-29;29;Intimidation;Intimidation;Rare;Intimidation;109070
+foh;foh-30;30;Attaque Planifiée;Planned Assault;Rare;Planned-Assault;109071
+foh;foh-31;31;Recharger;Reload;Inhabituel;Reload;109072
+foh;foh-32;32;Traquer;Track Hidden;Commune;Track-Hidden;109073
+foh;foh-33;33;Fragiliser;Brittilize;Commune;Brittilize;109074
+foh;foh-34;34;Froid Eternel;Everlasting Cold;Commune;Everlasting-Cold;109075
+foh;foh-35;35;Barbelures de Glace;Ice Barbs;Rare;Ice-Barbs;109076
+foh;foh-36;36;Veines Glaciales;Icy Veins;Rare;Icy-Veins;109077
+foh;foh-37;37;Fissure de Néant;Nether Fissure;Inhabituel;Nether-Fissure;109078
+foh;foh-38;38;Brasier Assourdissant;Roaring Blaze;Inhabituel;Roaring-Blaze;109079
+foh;foh-39;39;Embraser;Set Ablaze;Rare;Set-Ablaze;109080
+foh;foh-40;40;Défense bénie;Blessed Defense;Commune;Blessed-Defense;109081
+foh;foh-41;41;Bénédiction des Rois;Blessing of Kings;Rare;Blessing-of-Kings;109082
+foh;foh-42;42;Aura de Concentration;Concentration Aura;Inhabituel;Concentration-Aura;109083
+foh;foh-43;43;Convertir;Convert;Inhabituel;Convert;109084
+foh;foh-44;44;Frappe Sainte;Holy Strike;Commune;Holy-Strike;109085
+foh;foh-45;45;Aura de Résolution;Resolute Aura;Rare;Resolute-Aura;109086
+foh;foh-46;46;Prière Réconfortante;Uplifting Prayer;Rare;Uplifting-Prayer;109087
+foh;foh-47;47;Foi Aveugle;Blind Faith;Rare;Blind-Faith;109088
+foh;foh-48;48;Brouillard Corrosif;Mist of Corrosion;Commune;Mist-of-Corrosion;109089
+foh;foh-49;49;Lumière Incendiaire;Searing Light;Rare;Searing-Light;109090
+foh;foh-50;50;Un Avant-Goût de Divinité;A Taste of Divinity;Rare;A-Taste-of-Divinity;109091
+foh;foh-51;51;Dîme;Tithe;Inhabituel;Tithe;109092
+foh;foh-52;52;Front Uni;United Front;Commune;United-Front;109093
+foh;foh-53;53;Domination Vampirique;Vampiric Dominance;Inhabituel;Vampiric-Dominance;109094
+foh;foh-54;54;Cambriolage;Burgle;Rare;Burgle;109095
+foh;foh-55;55;Carnage;Carnage;Inhabituel;Carnage;109096
+foh;foh-56;56;Armes Cachées;Hidden Weaponry;Commune;Hidden-Weaponry;109097
+foh;foh-57;57;Coup aux Reins;Kidney Shot;Rare;Kidney-Shot;109098
+foh;foh-58;58;Fourvoyé;Lead Astray;Commune;Lead-Astray;109099
+foh;foh-59;59;Rupture;Rupture;Inhabituel;Rupture;109100
+foh;foh-60;60;Impitoyable;Ruthlessness;Rare;Ruthlessness;109101
+foh;foh-61;61;Expiation en Chaîne;Chain Purge;Inhabituel;Chain-Purge;109102
+foh;foh-62;62;Rafale Terrestre;Earthen Flurry;Commune;Earthen-Flurry;109103
+foh;foh-63;63;Armes Elémentaires;Elemental Weapons;Rare;Elemental-Weapons;109104
+foh;foh-64;64;Totem à la Hachette;Hatchet Totem;Rare;Hatchet-Totem;109105
+foh;foh-65;65;Etincelle;Spark;Inhabituel;Spark;109106
+foh;foh-66;66;Totem Ouragonde;Wavestorm Totem;Commune;Wavestorm-Totem;109107
+foh;foh-67;67;Imprégnation Furie des Vents;Windfury Infusion;Rare;Windfury-Infusion;109108
+foh;foh-68;68;Contrecoup;Backlash;Rare;Backlash;109109
+foh;foh-69;69;Calciner;Cremate;Commune;Cremate;109110
+foh;foh-70;70;Malédiction des Eléments;Curse of the Elements;Rare;Curse-of-the-Elements;109111
+foh;foh-71;71;Malédiction de Langueur;Curse of Weakness;Commune;Curse-of-Weakness;109112
+foh;foh-72;72;Dominer;Dominate;Inhabituel;Dominate;109113
+foh;foh-73;73;Hesriana;Hesriana;Rare;Hesriana;109114
+foh;foh-74;74;Pierre d'Âme;Soulstone;Inhabituel;Soulstone;109115
+foh;foh-75;75;Saignement;Bleed;Commune;Bleed;109116
+foh;foh-76;76;Frénésie Sanglante;Blood Frenzy;Rare;Blood-Frenzy;109117
+foh;foh-77;77;Dommages Collatéraux;Collateral Damage;Inhabituel;Collateral-Damage;109118
+foh;foh-78;78;Clefs de l'Armurerie;Keys to the Armory;Rare;Keys-to-the-Armory;109119
+foh;foh-79;79;Fulgurance;Overpower;Rare;Overpower;109120
+foh;foh-80;80;Abandon Téméraire;Reckless Abandon;Inhabituel;Reckless-Abandon;109121
+foh;foh-81;81;Tranché en Deux;Split Open;Commune;Split-Open;109122
+foh;foh-82;82;Protection des Arcanes;Arcane Warding;Commune;Arcane-Warding;109123
+foh;foh-83;83;Célérité;Celerity;Commune;Celerity;109124
+foh;foh-84;84;Essence de Guérison;Essence of Mending;Commune;Essence-of-Mending;109125
+foh;foh-85;85;Cri Fortifiant;Fortifying Shout;Commune;Fortifying-Shout;109126
+foh;foh-86;86;Vents Algides;Frigid Winds;Commune;Frigid-Winds;109127
+foh;foh-87;87;No Man's Land;No Man's Land;Commune;No-Mans-Land;109128
+foh;foh-88;88;Epinglé;Pin;Commune;Pin;109129
+foh;foh-89;89;Vengeance Sacrificielle;Sacrificial Vengeance;Commune;Sacrificial-Vengeance;109130
+foh;foh-90;90;Trait Hurlant;Screeching Shot;Commune;Screeching-Shot;109131
+foh;foh-91;91;Voie de Cénarius;Path of Cenarius;Inhabituel;Path-of-Cenarius;109132
+foh;foh-92;92;Adam Eternum;Adam Eternum;Rare;Adam-Eternum;109133
+foh;foh-93;93;Baelgond Graçâme;Baelgond Soulgrace;Inhabituel;Baelgond-Soulgrace;109134
+foh;foh-94;94;"""Tranchemains"" Spigotglup";"""""Bladehands"""" Spigotgulp";Commune;Bladehands-Spigotgulp;109135
+foh;foh-95;95;Corvus Promaethon;Corvus Promaethon;Inhabituel;Corvus-Promaethon;109136
+foh;foh-96;96;Darok Frappaçier;Darok Steelstrike;Inhabituel;Darok-Steelstrike;109137
+foh;foh-97;97;Dimzer le Prestidigitateur;Dimzer the Prestidigitator;Rare;Dimzer-the-Prestidigitator;109138
+foh;foh-98;98;Durgle Wizzledab;Durgle Wizzledab;Commune;Durgle-Wizzledab;109139
+foh;foh-99;99;Endina la Chassée;Endina the Hunted;Commune;Endina-the-Hunted;109140
+foh;foh-100;100;Gromble le Doué;Gromble the Apt;Inhabituel;Gromble-the-Apt;109141
+foh;foh-101;101;Grudum, Garde Trésor;Grudum, Trove Guardian;Commune;Grudum-Trove-Guardian;109142
+foh;foh-102;102;Illiyana Braselune;Illiyana Moonblaze;Épique;Illiyana-Moonblaze;109143
+foh;foh-103;103;Iravar;Iravar;Inhabituel;Iravar;109144
+foh;foh-104;104;Jonas Targan;Jonas Targan;Commune;Jonas-Targan;109145
+foh;foh-105;105;Lairin la Résistante;Lairin the Grounded;Commune;Lairin-the-Grounded;109146
+foh;foh-106;106;Larrington Zarus;Larrington Zarus;Rare;Larrington-Zarus;109147
+foh;foh-107;107;Maeryl Frappefeuille;Maeryl Leafstrike;Commune;Maeryl-Leafstrike;109148
+foh;foh-108;108;Marundal l'Apparenté;Marundal the Kindred;Rare;Marundal-the-Kindred;109149
+foh;foh-109;109;Mayla le Mouchard;Mayla Finksputter;Commune;Mayla-Finksputter;109150
+foh;foh-110;110;Modric Barbedrue;Modric Sternbeard;Commune;Modric-Sternbeard;109151
+foh;foh-111;111;Naan le Dévoué;Naan the Selfless;Commune;Naan-the-Selfless;109152
+foh;foh-112;112;Noxel Cachesuaire;Noxel Shroudhaggle;Commune;Noxel-Shroudhaggle;109153
+foh;foh-113;113;Orlund;Orlund;Commune;Orlund;109154
+foh;foh-114;114;Quenlan Viebénie;Quenlan Lifeboon;Commune;Quenlan-Lifeboon;109155
+foh;foh-115;115;Guardien Royal Jameson;Royal Guardian Jameson;Rare;Royal-Guardian-Jameson;109156
+foh;foh-116;116;Skaduzzle;Skaduzzle;Commune;Skaduzzle;109157
+foh;foh-117;117;Spéléologue Maddocks;Spelunker Maddocks;Rare;Spelunker-Maddocks;109158
+foh;foh-118;118;Vanndar Foudrepique;Vanndar Stormpike;Épique;Vanndar-Stormpike;109159
+foh;foh-119;119;Vurkeran;Vurkeran;Commune;Vurkeran;109160
+foh;foh-120;120;Zumbly Tripotéclat;Zumbly Fiddlespark;Commune;Zumbly-Fiddlespark;109161
+foh;foh-121;121;Chevalier de Sang Haeleth;Blood Knight Haeleth;Commune;Blood-Knight-Haeleth;109162
+foh;foh-122;122;Gardesang Denissa;Bloodwatcher Denissa;Commune;Bloodwatcher-Denissa;109163
+foh;foh-123;123;Charkov;Charkov;Commune;Charkov;109164
+foh;foh-124;124;Dannon Spellsurge;Dannon Spellsurge;Commune;Dannon-Spellsurge;109165
+foh;foh-125;125;Archonte Ténébreux Farrum;Dark Archon Farrum;Inhabituel;Dark-Archon-Farrum;109166
+foh;foh-126;126;Nécrotraqueur Leanna;Deathstalker Leanna;Commune;Deathstalker-Leanna;109167
+foh;foh-127;127;Dethvir le Malveillant;Dethvir the Malignant;Rare;Dethvir-the-Malignant;109168
+foh;foh-128;128;Drek'Thar;Drek'Thar;Épique;DrekThar;109169
+foh;foh-129;129;Ancien Narando;Elder Narando;Commune;Elder-Narando;109170
+foh;foh-130;130;Grugthar Coupelame;Grugthar Sharpblade;Commune;Grugthar-Sharpblade;109171
+foh;foh-131;131;Iku'tak;Iku'tak;Commune;Ikutak;109172
+foh;foh-132;132;Keldor le Perdu;Keldor the Lost;Rare;Keldor-the-Lost;109173
+foh;foh-133;133;Kelm Hargunth;Kelm Hargunth;Épique;Kelm-Hargunth;109174
+foh;foh-134;134;Eclate Mojo Shakko;Mojo Masher Shakko;Commune;Mojo-Masher-Shakko;109175
+foh;foh-135;135;Eclate Mojo Ven'dango;Mojo Masher Ven'dango;Commune;Mojo-Masher-Vendango;109176
+foh;foh-136;136;Morkad Dentspointues;Morkad Sharptooth;Commune;Morkad-Sharptooth;109177
+foh;foh-137;137;Nathaniel Voran;Nathaniel Voran;Commune;Nathaniel-Voran;109178
+foh;foh-138;138;Nazguk Langagite;Nazguk Sharptongue;Rare;Nazguk-Sharptongue;109179
+foh;foh-139;139;Traceplaine Marun;Plainsrunner Marun;Commune;Plainsrunner-Marun;109180
+foh;foh-140;140;Gardeplaine Taro;Plainswatcher Taro;Rare;Plainswatcher-Taro;109181
+foh;foh-141;141;Rakasa Pleurvent;Rakasa Mournewind;Commune;Rakasa-Mournewind;109182
+foh;foh-142;142;Samuel Harrison;Samuel Harrison;Commune;Samuel-Harrison;109183
+foh;foh-143;143;Eclaireur Kurgo;Scout Kurgo;Commune;Scout-Kurgo;109184
+foh;foh-144;144;Sergeant Pugg;Sergeant Pugg;Inhabituel;Sergeant-Pugg;109185
+foh;foh-145;145;Siaranna la Fragile;Siaranna the Fickle;Rare;Siaranna-the-Fickle;109186
+foh;foh-146;146;Sivandra Sombredésir;Sivandra Darklust;Commune;Sivandra-Darklust;109187
+foh;foh-147;147;Frappevent Larun;Windstriker Larun;Rare;Windstriker-Larun;109188
+foh;foh-148;148;Yula la Juste;Yula the Fair;Inhabituel;Yula-the-Fair;109189
+foh;foh-149;149;Zalan Ragevent;Zalan Ragewind;Commune;Zalan-Ragewind;109190
+foh;foh-150;150;"Bindo ""Attaque Sournoise"" Fignobombe";"""""Backstab"""" Bindo Gearbomb";Épique;Backstab-Bindo-Gearbomb;109191
+foh;foh-151;151;Das Grobe Huhn;El Pollo Grande;Rare;El-Pollo-Grande;109192
+foh;foh-152;152;Arbrobole;Treebole;Épique;Treebole;109193
+foh;foh-153;153;Brassards de Berserker;Berserker Bracers;Rare;Berserker-Bracers;109194
+foh;foh-154;154;Gantelets Poing-d'Os;Bonefist Gauntlets;Inhabituel;Bonefist-Gauntlets;109195
+foh;foh-155;155;Rempart de l'Empire Amani;Bulwark of the Amani Empire;Rare;Bulwark-of-the-Amani-Empire;109196
+foh;foh-156;156;Bourse de ceinture de Don Alejandro;Don Alejandro's Money Belt;Rare;Don-Alejandros-Money-Belt;109197
+foh;foh-157;157;Manchettes de Dryade;Dryad's Wrist Bindings;Inhabituel;Dryads-Wrist-Bindings;109198
+foh;foh-158;158;Sanctuaire de Gladiateur;Gladiator's Sanctuary;Épique;Gladiators-Sanctuary;109199
+foh;foh-159;159;Poignes de Damnation;Grips of Damnation;Inhabituel;Grips-of-Damnation;109200
+foh;foh-160;160;Garde-Jambes de Tireur d'Elite;Marksman's Legguards;Inhabituel;Marksmans-Legguards;109201
+foh;foh-161;161;Grande Tenue de Gladiateur Impitoyable;Merciless Gladiator's Raiment;Épique;Merciless-Gladiators-Raiment;109202
+foh;foh-162;162;Trembleterre du Gladiateur Vengeur;Vengeful Gladiator's Earthshaker;Épique;Vengeful-Gladiators-Earthshaker;109203
+foh;foh-163;163;Ceinture de Vétéran en Tisse-Effroi;Veteran's Dreadweave Belt;Rare;Veterans-Dreadweave-Belt;109204
+foh;foh-164;164;Garde-Poignets de Messager du Vent;Windtalker's Wristguards;Rare;Windtalkers-Wristguards;109205
+foh;foh-165;165;Bracelet des Bénédictions Infinies;Bangle of Endless Blessings;Rare;Bangle-of-Endless-Blessings;109206
+foh;foh-166;166;Pinata;Piñata;Rare;Piata;109207
+foh;foh-167;167;Insigne Foudrepique;Stormpike Insignia;Inhabituel;Stormpike-Insignia;109208
+foh;foh-168;168;insigne Loup-de-Givre;Frostwolf Insignia;Inhabituel;Frostwolf-Insignia;109209
+foh;foh-169;169;Apôtre d'Argus;Apostle of Argus;Inhabituel;Apostle-of-Argus;109210
+foh;foh-170;170;Pisto-vapeur en Arcanite;Arcanite Steam-Pistol;Inhabituel;Arcanite-Steam-Pistol;109211
+foh;foh-171;171;Assommoir Etourdisseur;Blackout Truncheon;Rare;Blackout-Truncheon;109212
+foh;foh-172;172;Maillefeu de Destruction;Firemaul of Destruction;Inhabituel;Firemaul-of-Destruction;109213
+foh;foh-173;173;Maillet de Gladiateur;Gladiator's Maul;Rare;Gladiators-Maul;109214
+foh;foh-174;174;Sancoeur;Heartless;Inhabituel;Heartless;109215
+foh;foh-175;175;Tranchecoeur;Heartrazor;Inhabituel;Heartrazor;109216
+foh;foh-176;176;Fin de l'Espoir;Hope Ender;Rare;Hope-Ender;109217
+foh;foh-177;177;Jin'rohk, la Grande Apocalypse;Jin'rohk, The Great Apocalypse;Épique;Jinrohk-The-Great-Apocalypse;109218
+foh;foh-178;178;Martelet du Gladiateur Impitoyable;Merciless Gladiator's Gavel;Rare;Merciless-Gladiators-Gavel;109219
+foh;foh-179;179;Arbalète Faucon-d'Acier;Steelhawk Crossbow;Rare;Steelhawk-Crossbow;109220
+foh;foh-180;180;Fendoir du Gladiateur Vengeur;Vengeful Gladiator's Cleaver;Rare;Vengeful-Gladiators-Cleaver;109221
+foh;foh-181;181;Baguette du Focalisateur Prismatique;Wand of Prismatic Focus;Inhabituel;Wand-of-Prismatic-Focus;109222
+foh;foh-182;182;Laméfice Maudite du Wub;Wub's Cursed Hexblade;Rare;Wubs-Cursed-Hexblade;109223
+foh;foh-183;183;bâton Crépitant;Crackling Staff;Inhabituel;Crackling-Staff;109224
+foh;foh-184;184;hallebarde Forgée en Enfer;Hellforged Halberd;Rare;Hellforged-Halberd;109225
+foh;foh-185;185;Lance Noircie;Blackened Spear;Rare;Blackened-Spear;109226
+foh;foh-186;186;Bâton Blanchi;Whiteout Staff;Inhabituel;Whiteout-Staff;109227
+foh;foh-187;187;Appel aux Armes: vallée d'Alterac;Call to Arms: Alterac Valley;Commune;Call-to-Arms-Alterac-Valley;109228
+foh;foh-188;188;Appel aux Armes: Bassin d'Arathi;Call to Arms: Arathi Basin;Commune;Call-to-Arms-Arathi-Basin;109229
+foh;foh-189;189;Appel aux Armes: Oeil du Cyclone;Call to Arms: Eye of the Storm;Commune;Call-to-Arms-Eye-of-the-Storm;109230
+foh;foh-190;190;Appel aux Armes: Goulet des Chanteguerres;Call to Arms: Warsong Gulch;Commune;Call-to-Arms-Warsong-Gulch;109231
+foh;foh-191;191;Prendre une Mine;Capture a Mine;Commune;Capture-a-Mine;109232
+foh;foh-192;192;Désarmer les Mines;Defusing the Threat;Commune;Defusing-the-Threat;109233
+foh;foh-193;193;L'Oeil du Commandement;The Eye of Command;Commune;The-Eye-of-Command;109234
+foh;foh-194;194;Au Coeur des Cauchemars;In Nightmares;Inhabituel;In-Nightmares;109235
+foh;foh-195;195;Héros de Légende;Legendary Heroes;Commune;Legendary-Heroes;109236
+foh;foh-196;196;Montrer sa Valeur;Proving Grounds;Commune;Proving-Grounds;109237
+foh;foh-197;197;Ascension et Reconnaissance;Rise and Be Recognized;Commune;Rise-and-Be-Recognized;109238
+foh;foh-198;198;Cartes sur Table;Showdown;Rare;Showdown;109239
+foh;foh-199;199;Tours et Fortins;Towers and Bunkers;Commune;Towers-and-Bunkers;109240
+foh;foh-200;200;Des Efforts Concertés;Concerted Efforts;Commune;Concerted-Efforts;109241
+foh;foh-201;201;Pour un Grand Honneur;For Great Honor;Commune;For-Great-Honor;109242
+foh;foh-202;202;Vallée d'Alterac;Alterac Valley;Commune;Alterac-Valley;109243
+foh;foh-203;203;Bassin d'Arathi;Arathi Basin;Commune;Arathi-Basin;109244
+foh;foh-204;204;Oeil du Cyclone;Eye of the Storm;Commune;Eye-of-the-Storm;109245
+foh;foh-205;205;Goulet des Chanteguerres;Warsong Gulch;Commune;Warsong-Gulch;109246
+foh;foh-206;206;Gnomeregan;Gnomeregan;Rare;Gnomeregan;109247
+foh;foh-207;207;Forgefer;Ironforge;Rare;Ironforge;109248
+foh;foh-208;208;Fossoyeuse;Undercity;Rare;Undercity;109249

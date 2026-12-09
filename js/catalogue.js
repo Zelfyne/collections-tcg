@@ -13,6 +13,7 @@ export const LICENCES = {
   pokemon: 'Pokémon',
   magic: 'Magic',
   topps: 'Topps',
+  wow: 'World of Warcraft',
 };
 
 async function getJSON(url) {
