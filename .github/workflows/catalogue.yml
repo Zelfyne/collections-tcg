@@ -4,6 +4,10 @@ on:
   schedule:
     # chaque nuit, après la publication des price guides Cardmarket (~00:30 UTC)
     - cron: "37 2 * * *"
+    # créneaux de secours : GitHub retarde ou saute parfois les lancements programmés ;
+    # ils ne font rien si le catalogue du jour est déjà construit
+    - cron: "17 6 * * *"
+    - cron: "47 10 * * *"
   workflow_dispatch:
     inputs:
       full:
@@ -33,19 +37,31 @@ jobs:
         with:
           ref: main  # dernière version de main (pas le commit qui a déclenché le travail, parfois déjà dépassé)
 
+      - name: Catalogue du jour déjà construit ?
+        id: deja
+        if: github.event_name == 'schedule'
+        run: |
+          d=$(python3 -c "import json; print(json.load(open('data/index.json')).get('date', ''))")
+          echo "Catalogue actuel : $d"
+          if [ "$d" = "$(date -u +%Y-%m-%d)" ]; then echo "fait=1" >> "$GITHUB_OUTPUT"; echo "Déjà à jour, rien à faire."; fi
+
       - uses: actions/setup-python@v6
+        if: steps.deja.outputs.fait != '1'
         with:
           python-version: "3.12"
 
       - name: Construire le catalogue
+        if: steps.deja.outputs.fait != '1'
         run: python catalogue/build.py ${{ inputs.full && '--full' || '' }}
 
       - name: Volume des fichiers produits
+        if: steps.deja.outputs.fait != '1'
         run: |
           du -sh data/catalogue data/prices data/history
           echo "Fichiers : $(find data -type f | wc -l)"
 
       - name: Commiter les données
+        if: steps.deja.outputs.fait != '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
