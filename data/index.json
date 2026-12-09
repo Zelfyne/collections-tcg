@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-09T20:34:05Z",
+"generated": "2026-12-09T20:51:05Z",
 "date": "2026-12-09",
 "priceGuides": {
 "pokemon": "2026-12-09T01:36:00+0100",
@@ -3631,7 +3631,7 @@
 "logo": "",
 "symbol": "",
 "priced": 319,
-"v": "3a240572b6",
+"v": "a85579c348",
 "pv": "127ae3c313",
 "months": [
 "2026-12"
@@ -3649,8 +3649,26 @@
 "logo": "",
 "symbol": "",
 "priced": 246,
-"v": "d60115bda0",
+"v": "44599159fd",
 "pv": "e9be28b97e",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "ill",
+"name": "The Hunt for Illidan",
+"serie": "Burning Crusade",
+"releaseDate": "2008-06-01",
+"official": 252,
+"total": 252,
+"cards": 252,
+"logo": "",
+"symbol": "",
+"priced": 252,
+"v": "a5c9db4be5",
+"pv": "e00d4c6963",
 "months": [
 "2026-12"
 ]
@@ -3685,8 +3703,44 @@
 "logo": "",
 "symbol": "",
 "priced": 208,
-"v": "d48f76e518",
+"v": "21811a5d8f",
 "pv": "42b76e9195",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "icc",
+"name": "Icecrown",
+"serie": "Scourgewar",
+"releaseDate": "2010-09-01",
+"official": 220,
+"total": 220,
+"cards": 220,
+"logo": "",
+"symbol": "",
+"priced": 220,
+"v": "247c276d60",
+"pv": "1e20722b37",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "tod",
+"name": "Twilight of the Dragons",
+"serie": "Worldbreaker",
+"releaseDate": "2011-07-01",
+"official": 220,
+"total": 220,
+"cards": 220,
+"logo": "",
+"symbol": "",
+"priced": 220,
+"v": "1cc73028a0",
+"pv": "599c9c0844",
 "months": [
 "2026-12"
 ]
