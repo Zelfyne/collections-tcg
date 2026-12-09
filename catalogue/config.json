@@ -179,7 +179,7 @@
     }
   },
   "wow": {
-    "_doc": "World of Warcraft TCG : cartes = sources/wow_cards.csv (numéros et raretés : jeu de données cardcarp-wow, MIT-0 ; noms VF : fichier de suivi), prix = Cardmarket price_guide_2, images = scans anglais de wowcards.info",
+    "_doc": "World of Warcraft TCG : cartes = sources/wow_cards.csv (numéros et raretés : jeu de données cardcarp-wow, MIT-0 ; noms VF : fichier de suivi, sinon noms anglais de Cardmarket), prix = Cardmarket price_guide_2, images = scans anglais de wowcards.info",
     "sets": {
       "hoa": {
         "name": "Heroes of Azeroth",
@@ -210,6 +210,24 @@
         "serie": "Drums of War",
         "releaseDate": "2009-06-01",
         "scans": "honor"
+      },
+      "ill": {
+        "name": "The Hunt for Illidan",
+        "serie": "Burning Crusade",
+        "releaseDate": "2008-06-01",
+        "scans": "illidan"
+      },
+      "icc": {
+        "name": "Icecrown",
+        "serie": "Scourgewar",
+        "releaseDate": "2010-09-01",
+        "scans": "icecrown"
+      },
+      "tod": {
+        "name": "Twilight of the Dragons",
+        "serie": "Worldbreaker",
+        "releaseDate": "2011-07-01",
+        "scans": "twilight"
       }
     }
   }
