@@ -43,7 +43,7 @@ export function detectKind(head) {
   return null;
 }
 
-const LIC = { pokemon: 'pokemon', 'pokémon': 'pokemon', pkm: 'pokemon', magic: 'magic', mtg: 'magic', topps: 'topps', wow: 'wow', warcraft: 'wow', 'world of warcraft': 'wow' };
+const LIC = { pokemon: 'pokemon', 'pokémon': 'pokemon', pkm: 'pokemon', magic: 'magic', mtg: 'magic', topps: 'topps', wow: 'wow', warcraft: 'wow', 'world of warcraft': 'wow', swu: 'swu', 'star wars unlimited': 'swu', 'star wars': 'swu' };
 const licOf = (s) => LIC[norm(s)] || LIC[norm(s).split(/\s/)[0]] || null;
 
 const LANG = { fr: 'fr', francais: 'fr', french: 'fr', en: 'en', anglais: 'en', english: 'en', jp: 'ja', ja: 'ja', japonais: 'ja',
@@ -60,10 +60,12 @@ export function matchVariant(card, version, licence) {
   const main = mainVariant(card);
   const v = norm(version);
   if (!v || ['standard', 'normale', 'normal', 'non holo', 'base'].includes(v)) {
-    if (licence === 'magic' || licence === 'wow') return vs.find((x) => x.k === 'normal') || main;
+    if (licence === 'magic' || licence === 'wow' || licence === 'swu') return vs.find((x) => x.k === 'normal') || main;
     return main;
   }
-  if (licence === 'magic' || licence === 'topps' || licence === 'wow') {
+  if (licence === 'magic' || licence === 'topps' || licence === 'wow' || licence === 'swu') {
+    const same = vs.find((x) => flat(x.label) === flat(v));
+    if (same) return same;
     if (/foil|brillant/.test(v)) return vs.find((x) => x.k === (/grav|etch/.test(v) ? 'etched' : 'foil')) || vs.find((x) => x.k === 'etched' || x.k === 'foil') || null;
     return vs.find((x) => flat(x.label) === flat(v)) || null;
   }

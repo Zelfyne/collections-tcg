@@ -3,9 +3,9 @@
 import { sb, auth } from './store.js';
 import { loadIndex, loadSet, loadPrices, loadHistoryMonth } from './catalogue.js';
 
-export const LANGS = { pokemon: ['fr', 'en', 'ja'], magic: ['fr', 'en'], topps: ['fr'], wow: ['fr', 'en'] };
+export const LANGS = { pokemon: ['fr', 'en', 'ja'], magic: ['fr', 'en'], topps: ['fr'], wow: ['fr', 'en'], swu: ['fr', 'en'] };
 export const LANG_LABEL = { fr: 'FR', en: 'EN', ja: 'JP', de: 'DE', it: 'IT', es: 'ES', pt: 'PT', ko: 'KO', zh: 'ZH' };
-export const DEFAULT_MODE = { pokemon: 'base', magic: 'master', topps: 'base', wow: 'base' };
+export const DEFAULT_MODE = { pokemon: 'base', magic: 'master', topps: 'base', wow: 'base', swu: 'base' };
 
 const keyRow = (r) => `${r.licence}|${r.extension}|${r.carte}|${r.variante}|${r.langue}`;
 export const setKey = (licence, id) => `${licence}/${id}`;
@@ -256,7 +256,7 @@ export async function mySets() {
       tracked: isTracked(licence, id),
     });
   }
-  const lo = { pokemon: 0, magic: 1, wow: 2, topps: 3 };
+  const lo = { pokemon: 0, magic: 1, swu: 2, wow: 3, topps: 4 };
   return out.sort((a, b) => (lo[a.licence] ?? 9) - (lo[b.licence] ?? 9) || (b.releaseDate || '').localeCompare(a.releaseDate || '') || a.name.localeCompare(b.name));
 }
 

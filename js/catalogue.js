@@ -14,6 +14,7 @@ export const LICENCES = {
   magic: 'Magic',
   topps: 'Topps',
   wow: 'World of Warcraft',
+  swu: 'Star Wars Unlimited',
 };
 
 async function getJSON(url) {
@@ -112,6 +113,8 @@ export async function loadHistoryMonth(licence, id, month) {
 export function imageUrl(card, quality = 'low') {
   if (!card?.img) return '';
   if (card.img.includes('assets.tcgdex.net')) return `${card.img}/${quality === 'low' ? 'low' : 'high'}.webp`;
+  // catalogue officiel Star Wars Unlimited : miniature de 200 px pour les grilles (l'image « card » pèse ~200 Ko)
+  if (quality === 'low' && card.img.includes('cdn.starwarsunlimited.com')) return card.img.replace(/(\/|%2F)card_/, '$1xxsmall_');
   if (quality === 'low') return card.img.replace('/normal/', '/small/');
   return card.img;
 }

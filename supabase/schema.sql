@@ -11,7 +11,7 @@
 create table if not exists public.possessions (
   id          bigint generated always as identity primary key,
   user_id     uuid not null default auth.uid() references auth.users (id) on delete cascade,
-  licence     text not null check (licence in ('pokemon', 'magic', 'topps', 'wow')),
+  licence     text not null check (licence ~ '^[a-z]{2,12}$'),
   extension   text not null,                 -- id TCGdex / code Scryfall / code Topps / code de série perso
   carte       text not null,                 -- id de la carte (ex. me01-001, hob-12, cal2025-05)
   variante    text not null default '',      -- clé de variante du catalogue (normal, reverse, foil…)
@@ -28,7 +28,7 @@ create index if not exists possessions_user_ext on public.possessions (user_id, 
 create table if not exists public.extensions_suivies (
   id          bigint generated always as identity primary key,
   user_id     uuid not null default auth.uid() references auth.users (id) on delete cascade,
-  licence     text not null check (licence in ('pokemon', 'magic', 'topps', 'wow')),
+  licence     text not null check (licence ~ '^[a-z]{2,12}$'),
   extension   text not null,
   nom         text,
   source      text,                          -- tcgdex, scryfall, topps, perso…
@@ -47,7 +47,7 @@ create table if not exists public.series_perso (
   user_id     uuid not null default auth.uid() references auth.users (id) on delete cascade,
   code        text not null,                 -- ex. cal2025
   nom         text not null,
-  licence     text not null check (licence in ('pokemon', 'magic', 'topps', 'wow')),
+  licence     text not null check (licence ~ '^[a-z]{2,12}$'),
   updated_at  timestamptz not null default now(),
   unique (user_id, code)
 );
@@ -71,7 +71,7 @@ create table if not exists public.series_perso_cartes (
 create table if not exists public.prix_manuels (
   id          bigint generated always as identity primary key,
   user_id     uuid not null default auth.uid() references auth.users (id) on delete cascade,
-  licence     text not null check (licence in ('pokemon', 'magic', 'topps', 'wow')),
+  licence     text not null check (licence ~ '^[a-z]{2,12}$'),
   extension   text not null,
   carte       text not null,
   variante    text not null default '',

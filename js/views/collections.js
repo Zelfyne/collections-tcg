@@ -230,7 +230,7 @@ export async function viewSet(licence, id) {
   node.querySelector('#trk')?.addEventListener('change', async (e) => {
     e.target.blur();
     try {
-      await setSuivie(licence, id, { suivie: e.target.checked, nom: sd.name, source: sd.perso ? 'perso' : ({ pokemon: 'tcgdex', magic: 'scryfall', topps: 'topps', wow: 'cardmarket' })[licence] });
+      await setSuivie(licence, id, { suivie: e.target.checked, nom: sd.name, source: sd.perso ? 'perso' : ({ pokemon: 'tcgdex', magic: 'scryfall', topps: 'topps', wow: 'cardmarket', swu: 'starwarsunlimited' })[licence] });
       toast(e.target.checked ? 'Extension suivie' : 'Extension retirée du suivi');
     } catch (err) { toast(`Échec : ${err.message}`); }
   });

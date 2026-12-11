@@ -850,11 +850,32 @@ def build_wow(guide: dict) -> list[dict]:
         log(f"  {sid:10} {len(out):4} cartes (WoW)")
     return entries
 
+# ---------------------------------------------------------------- Star Wars Unlimited
+def build_swu(guide: dict) -> list[dict]:
+    """Star Wars Unlimited : sources/swu/<id>.json (cartes, noms et images FR du catalogue officiel,
+    identifiants Cardmarket par version), prix Cardmarket (jeu n° 21)."""
+    entries = []
+    for sid, conf in CONFIG.get("swu", {}).get("sets", {}).items():
+        src = load_json(ROOT / "sources" / "swu" / f"{sid}.json")
+        if not src:
+            log(f"  SWU {sid} : pas de liste (sources/swu/{sid}.json)")
+            continue
+        meta = {"licence": "swu", "id": sid, "name": conf["name"], "serie": conf.get("serie", ""),
+                "releaseDate": conf.get("releaseDate", ""), "official": len(src["cards"]), "total": len(src["cards"]),
+                "logo": "", "symbol": "", "cards": src["cards"]}
+        write_if_changed(DATA / "catalogue" / "swu" / f"{sid}.json", dump(meta))
+        entry = finish_set(meta, guide, wow_price)
+        if conf.get("nameEn"):
+            entry["nameEn"] = conf["nameEn"]
+        entries.append(entry)
+        log(f"  {sid:10} {len(src['cards']):4} cartes (SWU)")
+    return entries
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--full", action="store_true", help="rafraîchir toutes les cartes Pokémon")
-    ap.add_argument("--only", choices=["pokemon", "magic", "topps", "wow"], help="une seule licence")
+    ap.add_argument("--only", choices=["pokemon", "magic", "topps", "wow", "swu"], help="une seule licence")
     ap.add_argument("--sets", help="liste d'extensions (séparées par des virgules), pour tester")
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
@@ -880,6 +901,11 @@ def main():
         guides["wow"] = created2
         log("World of Warcraft :")
         entries += build_wow(g2)
+    if args.only in (None, "swu"):
+        g21, created21 = load_price_guide(21)
+        guides["swu"] = created21
+        log("Star Wars Unlimited :")
+        entries += build_swu(g21)
 
     # Passage partiel : conserver les extensions non reconstruites
     if only_sets is None and args.only is None:
