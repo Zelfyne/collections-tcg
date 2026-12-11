@@ -1,10 +1,11 @@
 {
-"generated": "2026-12-11T03:54:55Z",
+"generated": "2026-12-11T22:53:57Z",
 "date": "2026-12-11",
 "priceGuides": {
 "pokemon": "2026-12-11T02:42:31+0100",
 "magic": "2026-12-11T02:42:26+0100",
-"wow": "2026-12-11T02:42:43+0100"
+"wow": "2026-12-11T02:42:43+0100",
+"swu": "2026-12-11T02:42:40+0100"
 },
 "sets": [
 {
@@ -3554,6 +3555,25 @@
 "2026-12"
 ],
 "nameEn": "Delta Reign"
+},
+{
+"licence": "swu",
+"id": "twi",
+"name": "Crépuscule de la République",
+"serie": "Star Wars Unlimited",
+"releaseDate": "2024-11-08",
+"official": 257,
+"total": 257,
+"cards": 257,
+"logo": "",
+"symbol": "",
+"priced": 257,
+"v": "0e34c1f0e4",
+"pv": "89afa5b914",
+"months": [
+"2026-12"
+],
+"nameEn": "Twilight of the Republic"
 },
 {
 "licence": "topps",
