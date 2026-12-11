@@ -20,9 +20,17 @@ let colQ = '';
 const closedKey = 'ctcg-blocs-fermes';
 const closedBlocs = () => { try { return new Set(JSON.parse(localStorage.getItem(closedKey) || '[]')); } catch (e) { return new Set(); } };
 
+/** Prix d'une carte pour mes listes : la plus chère des versions que je possède (Hyperspace Foil, reverse…),
+ *  sinon la version principale. */
+function ownedPrice(sd, c) {
+  let best = -1;
+  for (const r of ownedRows(sd, c.id)) if (r.quantite > 0) best = Math.max(best, priceOf(sd, c, r.variante));
+  return best >= 0 ? best : priceOf(sd, c, mainVariant(c).k);
+}
+
 function tileHtml({ s, sd, st }) {
   const best = sd.cards.filter((c) => cardQty(sd, c.id) > 0)
-    .map((c) => ({ c, p: priceOf(sd, c, mainVariant(c).k) })).sort((a, b) => b.p - a.p).slice(0, 3);
+    .map((c) => ({ c, p: ownedPrice(sd, c) })).sort((a, b) => b.p - a.p).slice(0, 3);
   return `<a class="tile" href="${setHref(s)}" data-q="${esc(fold(`${s.name} ${s.nameEn || ''} ${sd.serie || s.serie} ${s.id}`))}"><b style="font-size:18px">${esc(s.name)}</b>${s.tracked ? (st.mode === 'master' ? '<span class="badge y">master set</span>' : '') : '<span class="badge">non suivie</span>'}
     <span class="cap" style="font-size:14px"><span>${st.own} / ${st.total} ${st.mode === 'master' ? 'versions' : 'cartes'} · ${Math.floor(st.pc)} %</span><b class="num">${st.value ? esc(eur(st.value)) : ''}</b></span>
     <span class="bar" style="display:block"><i style="width:${st.pc}%"></i></span>
@@ -99,9 +107,9 @@ export async function viewCollections() {
         if (qty > 0 && (hasAll(fold(c.name), q) || fold(c.num) === q.replace(/^0+/, '') || fold(c.num) === q)) hits.push({ sd, c, qty });
       }
     }
-    hits.sort((a, b) => priceOf(b.sd, b.c, mainVariant(b.c).k) - priceOf(a.sd, a.c, mainVariant(a.c).k));
+    hits.sort((a, b) => ownedPrice(b.sd, b.c) - ownedPrice(a.sd, a.c));
     res.innerHTML = hits.length ? `<p class="lbl">Cartes de ma collection · ${hits.length}</p>${hits.slice(0, 40).map(({ sd, c, qty }) => {
-      const p = priceOf(sd, c, mainVariant(c).k);
+      const p = ownedPrice(sd, c);
       return cardRow(sd, c, `${esc(sd.name)} · n° ${esc(c.num)} · ×${qty}`, `<b class="num">${p ? esc(eur(p)) : ''}</b>`);
     }).join('')}${hits.length > 40 ? `<p class="note">… et ${hits.length - 40} autres : précisez la recherche.</p>` : ''}` : '';
   };
@@ -189,12 +197,14 @@ export async function viewSet(licence, id) {
       const pns = c.variants.map((v) => v.pn).filter(Boolean);
       return !q || hasAll(fold(`${c.name} ${c.num} ${c.fam || ''} ${c.nameEn || ''}`), q) || c.num.replace(/^0+/, '') === q || pns.includes(q);
     });
-    if (V.sort === 'prix') list = list.slice().sort((a, b) => priceOf(sd, b, mainVariant(b).k) - priceOf(sd, a, mainVariant(a).k));
+    // sans version choisie : prix de ma version la plus chère si je possède la carte, sinon de la version principale
+    const gridPrice = (c) => (V.ver ? priceOf(sd, c, (variantFor(c) || mainVariant(c)).k) : ownedPrice(sd, c));
+    if (V.sort === 'prix') list = list.slice().sort((a, b) => gridPrice(b) - gridPrice(a));
     grid.innerHTML = list.map((c) => {
       // avec une version choisie dans la barre, la grille montre cette version : possédée, manquante ou inexistante
       const v = variantFor(c);
       const n = V.ver ? (v ? verQty(c, v.k) : 0) : cardQty(sd, c.id);
-      const p = priceOf(sd, c, (v || mainVariant(c)).k);
+      const p = gridPrice(c);
       // master set : versions possédées / versions à avoir (pastille « 1/3 », verte quand tout y est)
       let mv = '';
       if (mode === 'master' && !V.ver) {
