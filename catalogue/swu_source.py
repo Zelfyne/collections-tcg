@@ -100,14 +100,17 @@ def main(code):
         if h:
             hid = hyp_ids[0] if hyp_ids else (by_exp[cmx["promo"]].get(key) or [None])[0]
             lab = "Hyperspace"
-            variants.append({"k": "hyperspace", "label": lab, "type": "hyperspace", "cm": hid})
+            # numéro imprimé de la version (« pn ») quand il sort de la série de base : 353 pour l'Hyperspace du n° 80
+            pn = {"pn": str(h["cardNumber"])} if h["cardNumber"] > a["cardCount"] else {}
+            variants.append({"k": "hyperspace", "label": lab, "type": "hyperspace", "cm": hid, **pn})
             if h.get("hasFoil"):
-                variants.append({"k": "hyperspace-foil", "label": lab.replace("Hyperspace", "Hyperspace Foil"), "type": "hyperspace", "cm": hid, "cmf": "foil"})
+                variants.append({"k": "hyperspace-foil", "label": lab.replace("Hyperspace", "Hyperspace Foil"), "type": "hyperspace", "cm": hid, "cmf": "foil", **pn})
         s = extra.get((num, a["title"]), {}).get("Showcase")
         if s:
             # Cardmarket range le Showcase avec l'Hyperspace du même leader : identifiant le plus élevé ; foil uniquement
             sid = hyp_ids[-1] if len(hyp_ids) > 1 else None
-            variants.append({"k": "showcase", "label": "Showcase", "type": "showcase", "cm": sid, "cmf": "foil"})
+            variants.append({"k": "showcase", "label": "Showcase", "type": "showcase", "cm": sid, "cmf": "foil",
+                             **({"pn": str(s["cardNumber"])} if s["cardNumber"] > a["cardCount"] else {})})
         for v in variants:
             if not v.get("cm"):
                 v.pop("cm", None)

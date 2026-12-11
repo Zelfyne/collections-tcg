@@ -185,7 +185,9 @@ export async function viewSet(licence, id) {
       // master set : « Manquantes » = au moins une version manquante
       if (V.filt === 'miss' && (mode === 'master' ? masterVariants(sd, c).every((x) => verQty(c, x.k) > 0) : n)) return false;
       if (V.filt === 'dbl' && n < 2) return false;
-      return !q || hasAll(fold(`${c.name} ${c.num} ${c.fam || ''} ${c.nameEn || ''}`), q) || c.num.replace(/^0+/, '') === q;
+      // numéros imprimés des versions (Hyperspace 353, Showcase 268…) compris
+      const pns = c.variants.map((v) => v.pn).filter(Boolean);
+      return !q || hasAll(fold(`${c.name} ${c.num} ${c.fam || ''} ${c.nameEn || ''}`), q) || c.num.replace(/^0+/, '') === q || pns.includes(q);
     });
     if (V.sort === 'prix') list = list.slice().sort((a, b) => priceOf(sd, b, mainVariant(b).k) - priceOf(sd, a, mainVariant(a).k));
     grid.innerHTML = list.map((c) => {
@@ -308,7 +310,10 @@ function openBulk(sd, ver = '') {
     for (const w of want) {
       const card = findByNum(sd, w);
       if (!card) { bad.push(w); continue; }
-      const v = label ? card.variants.find((x) => x.label === label) : mainVariant(card);
+      // numéro d'une version (Hyperspace 353) : cette version, sauf si une autre est choisie dans le menu
+      const pnv = card.variants.filter((x) => x.pn && +x.pn === +w);
+      const byPn = pnv.find((x) => !x.cmf) || pnv[0];
+      const v = label ? card.variants.find((x) => x.label === label) : byPn || mainVariant(card);
       if (!v) { noVar.push(w); continue; }
       done.push([card.id, v.k, getQty(sd.licence, sd.id, card.id, v.k, lang)]);
       addQty(sd.licence, sd.id, card.id, v.k, lang, 1);
@@ -330,6 +335,7 @@ function findByNum(sd, w) {
   const lw = w.toLowerCase();
   return sd.cards.find((c) => c.num.toLowerCase() === lw)
     || (/^\d+$/.test(w) ? sd.cards.find((c) => /^\d+$/.test(c.num) && +c.num === +w) : null)
-    || sd.cards.find((c) => c.id.toLowerCase() === lw);
+    || sd.cards.find((c) => c.id.toLowerCase() === lw)
+    || (/^\d+$/.test(w) ? sd.cards.find((c) => c.variants.some((v) => v.pn && +v.pn === +w)) : null);
 }
 

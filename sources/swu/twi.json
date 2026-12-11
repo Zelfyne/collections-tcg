@@ -27,21 +27,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795742
+"cm": 795742,
+"pn": "276"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795742,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "276"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796089,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "258"
 }
 ],
 "nameEn": "Nala Se, Clone Engineer"
@@ -72,21 +75,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795743
+"cm": 795743,
+"pn": "277"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795743,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "277"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796090,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "259"
 }
 ],
 "nameEn": "Nute Gunray, Vindictive Viceroy"
@@ -117,21 +123,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795744
+"cm": 795744,
+"pn": "278"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795744,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "278"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796092,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "260"
 }
 ],
 "nameEn": "Obi-Wan Kenobi, Patient Mentor"
@@ -162,21 +171,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795745
+"cm": 795745,
+"pn": "279"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795745,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "279"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796093,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "261"
 }
 ],
 "nameEn": "Yoda, Sensing Darkness"
@@ -207,21 +219,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795746
+"cm": 795746,
+"pn": "280"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795746,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "280"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796095,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "262"
 }
 ],
 "nameEn": "Count Dooku, Face of the Confederacy"
@@ -252,21 +267,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795747
+"cm": 795747,
+"pn": "281"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795747,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "281"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796097,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "263"
 }
 ],
 "nameEn": "Wat Tambor, Techno Union Foreman"
@@ -297,21 +315,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795748
+"cm": 795748,
+"pn": "282"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795748,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "282"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796098,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "264"
 }
 ],
 "nameEn": "Captain Rex, Fighting For His Brothers"
@@ -342,21 +363,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795749
+"cm": 795749,
+"pn": "283"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795749,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "283"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796100,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "265"
 }
 ],
 "nameEn": "Padmé Amidala, Serving the Republic"
@@ -387,21 +411,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795750
+"cm": 795750,
+"pn": "284"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795750,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "284"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796102,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "266"
 }
 ],
 "nameEn": "Maul, A Rival in Darkness"
@@ -432,21 +459,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795751
+"cm": 795751,
+"pn": "285"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795751,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "285"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796104,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "267"
 }
 ],
 "nameEn": "Pre Vizsla, Pursuing the Throne"
@@ -491,7 +521,8 @@
 "label": "Showcase",
 "type": "showcase",
 "cm": 796105,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "268"
 }
 ],
 "nameEn": "Ahsoka Tano, Snips"
@@ -522,21 +553,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795752
+"cm": 795752,
+"pn": "287"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795752,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "287"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796107,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "269"
 }
 ],
 "nameEn": "Anakin Skywalker, What it Takes to Win"
@@ -567,21 +601,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795753
+"cm": 795753,
+"pn": "288"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795753,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "288"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796110,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "270"
 }
 ],
 "nameEn": "Mace Windu, Vaapad Form Master"
@@ -612,21 +649,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795755
+"cm": 795755,
+"pn": "289"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795755,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "289"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796111,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "271"
 }
 ],
 "nameEn": "Asajj Ventress, Unparalleled Adversary"
@@ -671,7 +711,8 @@
 "label": "Showcase",
 "type": "showcase",
 "cm": 796113,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "272"
 }
 ],
 "nameEn": "General Grievous, General of the Droid Armies"
@@ -702,21 +743,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795757
+"cm": 795757,
+"pn": "291"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795757,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "291"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796114,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "273"
 }
 ],
 "nameEn": "Jango Fett, Concealing the Conspiracy"
@@ -747,21 +791,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795758
+"cm": 795758,
+"pn": "292"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795758,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "292"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796116,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "274"
 }
 ],
 "nameEn": "Chancellor Palpatine, Playing Both Sides"
@@ -792,21 +839,24 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795759
+"cm": 795759,
+"pn": "293"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795759,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "293"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
 "cm": 796117,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "275"
 }
 ],
 "nameEn": "Quinlan Vos, Sticking the Landing"
@@ -837,14 +887,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795763
+"cm": 795763,
+"pn": "294"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795763,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "294"
 }
 ]
 },
@@ -874,14 +926,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795764
+"cm": 795764,
+"pn": "295"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795764,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "295"
 }
 ]
 },
@@ -911,14 +965,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795768
+"cm": 795768,
+"pn": "296"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795768,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "296"
 }
 ],
 "nameEn": "The Crystal City"
@@ -949,14 +1005,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795772
+"cm": 795772,
+"pn": "297"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795772,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "297"
 }
 ],
 "nameEn": "Droid Manufactory"
@@ -987,14 +1045,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795774
+"cm": 795774,
+"pn": "298"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795774,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "298"
 }
 ],
 "nameEn": "Lair of Grievous"
@@ -1025,14 +1085,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795777
+"cm": 795777,
+"pn": "299"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795777,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "299"
 }
 ]
 },
@@ -1062,14 +1124,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795780
+"cm": 795780,
+"pn": "300"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795780,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "300"
 }
 ],
 "nameEn": "Shadow Collective Camp"
@@ -1100,14 +1164,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795781
+"cm": 795781,
+"pn": "301"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795781,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "301"
 }
 ],
 "nameEn": "KCM Mining Facility"
@@ -1138,14 +1204,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795783
+"cm": 795783,
+"pn": "302"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795783,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "302"
 }
 ],
 "nameEn": "The Nest"
@@ -1176,14 +1244,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795786
+"cm": 795786,
+"pn": "303"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795786,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "303"
 }
 ],
 "nameEn": "Petranaki Arena"
@@ -1214,14 +1284,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795787
+"cm": 795787,
+"pn": "518"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795787,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "518"
 }
 ],
 "nameEn": "Level 1313"
@@ -1252,14 +1324,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795791
+"cm": 795791,
+"pn": "519"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795791,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "519"
 }
 ],
 "nameEn": "Pyke Palace"
@@ -1290,14 +1364,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795794
+"cm": 795794,
+"pn": "304"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795794,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "304"
 }
 ],
 "nameEn": "Rune Haako, Scheming Second"
@@ -1328,14 +1404,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795795
+"cm": 795795,
+"pn": "305"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795795,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "305"
 }
 ],
 "nameEn": "Wartime Trade Official"
@@ -1366,14 +1444,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795797
+"cm": 795797,
+"pn": "306"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795797,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "306"
 }
 ],
 "nameEn": "Calculating MagnaGuard"
@@ -1404,14 +1484,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795798
+"cm": 795798,
+"pn": "307"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795798,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "307"
 }
 ],
 "nameEn": "General Grievous, Trophy Collector"
@@ -1442,14 +1524,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795799
+"cm": 795799,
+"pn": "308"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795799,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "308"
 }
 ],
 "nameEn": "Morgan Elsbeth, Keeper of Many Secrets"
@@ -1480,14 +1564,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795800
+"cm": 795800,
+"pn": "309"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795800,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "309"
 }
 ],
 "nameEn": "Devastating Gunship"
@@ -1518,14 +1604,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795801
+"cm": 795801,
+"pn": "310"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795801,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "310"
 }
 ],
 "nameEn": "Droideka Security"
@@ -1556,14 +1644,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795802
+"cm": 795802,
+"pn": "311"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795802,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "311"
 }
 ],
 "nameEn": "Providence Destroyer"
@@ -1594,14 +1684,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795803
+"cm": 795803,
+"pn": "312"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795803,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "312"
 }
 ],
 "nameEn": "Malevolence, Grievous's Secret Weapon"
@@ -1632,14 +1724,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795804
+"cm": 795804,
+"pn": "313"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795804,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "313"
 }
 ],
 "nameEn": "A Fine Addition"
@@ -1670,14 +1764,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795806
+"cm": 795806,
+"pn": "314"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795806,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "314"
 }
 ],
 "nameEn": "Lethal Crackdown"
@@ -1708,14 +1804,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795807
+"cm": 795807,
+"pn": "315"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795807,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "315"
 }
 ],
 "nameEn": "Barriss Offee, Unassuming Apprentice"
@@ -1746,14 +1844,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795808
+"cm": 795808,
+"pn": "316"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795808,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "316"
 }
 ],
 "nameEn": "Outspoken Representative"
@@ -1784,14 +1884,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795810
+"cm": 795810,
+"pn": "317"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795810,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "317"
 }
 ],
 "nameEn": "Kashyyyk Defender"
@@ -1822,14 +1924,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795812
+"cm": 795812,
+"pn": "318"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795812,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "318"
 }
 ],
 "nameEn": "41st Elite Corps"
@@ -1860,14 +1964,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795813
+"cm": 795813,
+"pn": "319"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795813,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "319"
 }
 ],
 "nameEn": "Captain Typho, Protecting the Senator"
@@ -1898,14 +2004,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795814
+"cm": 795814,
+"pn": "320"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795814,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "320"
 }
 ],
 "nameEn": "Satine Kryze, Committed to Peace"
@@ -1936,14 +2044,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795816
+"cm": 795816,
+"pn": "321"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795816,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "321"
 }
 ],
 "nameEn": "Obi-Wan's Aethersprite, This is Why I Hate Flying"
@@ -1974,14 +2084,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795817
+"cm": 795817,
+"pn": "322"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795817,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "322"
 }
 ],
 "nameEn": "Knight of the Republic"
@@ -2012,14 +2124,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795818
+"cm": 795818,
+"pn": "323"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795818,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "323"
 }
 ],
 "nameEn": "Luminara Unduli, Soft-Spoken Master"
@@ -2050,14 +2164,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795819
+"cm": 795819,
+"pn": "324"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795819,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "324"
 }
 ],
 "nameEn": "For The Republic"
@@ -2088,14 +2204,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795820
+"cm": 795820,
+"pn": "325"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795820,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "325"
 }
 ],
 "nameEn": "Hello There"
@@ -2126,14 +2244,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795821
+"cm": 795821,
+"pn": "326"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795821,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "326"
 }
 ],
 "nameEn": "Finn, On the Run"
@@ -2164,14 +2284,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795823
+"cm": 795823,
+"pn": "327"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795823,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "327"
 }
 ],
 "nameEn": "Duchess's Champion"
@@ -2202,14 +2324,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795824
+"cm": 795824,
+"pn": "328"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795824,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "328"
 }
 ],
 "nameEn": "Equalize"
@@ -2240,14 +2364,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795825
+"cm": 795825,
+"pn": "329"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795825,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "329"
 }
 ],
 "nameEn": "Compassionate Senator"
@@ -2278,14 +2404,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795827
+"cm": 795827,
+"pn": "330"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795827,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "330"
 }
 ],
 "nameEn": "Warrior Drone"
@@ -2316,14 +2444,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795828
+"cm": 795828,
+"pn": "331"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795828,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "331"
 }
 ],
 "nameEn": "Padawan Starfighter"
@@ -2354,14 +2484,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795830
+"cm": 795830,
+"pn": "332"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795830,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "332"
 }
 ],
 "nameEn": "Royal Guard Attaché"
@@ -2392,14 +2524,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795831
+"cm": 795831,
+"pn": "333"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795831,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "333"
 }
 ],
 "nameEn": "Trade Federation Shuttle"
@@ -2430,14 +2564,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795832
+"cm": 795832,
+"pn": "334"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795832,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "334"
 }
 ],
 "nameEn": "Infantry of the 212th"
@@ -2468,14 +2604,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795833
+"cm": 795833,
+"pn": "335"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795833,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "335"
 }
 ],
 "nameEn": "Daughter of Dathomir"
@@ -2506,14 +2644,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795834
+"cm": 795834,
+"pn": "336"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795834,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "336"
 }
 ],
 "nameEn": "Vulture Interceptor Wing"
@@ -2544,14 +2684,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795835
+"cm": 795835,
+"pn": "337"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795835,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "337"
 }
 ],
 "nameEn": "Ki-Adi-Mundi, Composed and Confident"
@@ -2582,14 +2724,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795836
+"cm": 795836,
+"pn": "338"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795836,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "338"
 }
 ],
 "nameEn": "Falchion Ion Tank"
@@ -2620,14 +2764,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795838
+"cm": 795838,
+"pn": "339"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795838,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "339"
 }
 ],
 "nameEn": "Multi-Troop Transport"
@@ -2658,14 +2804,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795839
+"cm": 795839,
+"pn": "340"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795839,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "340"
 }
 ],
 "nameEn": "The Zillo Beast, Awoken From The Depths"
@@ -2696,14 +2844,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795841
+"cm": 795841,
+"pn": "341"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795841,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "341"
 }
 ],
 "nameEn": "Foresight"
@@ -2734,14 +2884,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795842
+"cm": 795842,
+"pn": "342"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795842,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "342"
 }
 ],
 "nameEn": "Roger Roger"
@@ -2772,14 +2924,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795843
+"cm": 795843,
+"pn": "343"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795843,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "343"
 }
 ],
 "nameEn": "Perilous Position"
@@ -2810,14 +2964,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795845
+"cm": 795845,
+"pn": "344"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795845,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "344"
 }
 ],
 "nameEn": "Unshakeable Will"
@@ -2848,14 +3004,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795846
+"cm": 795846,
+"pn": "345"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795846,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "345"
 }
 ],
 "nameEn": "I Have the High Ground"
@@ -2886,14 +3044,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795848
+"cm": 795848,
+"pn": "346"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795848,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "346"
 }
 ],
 "nameEn": "Grievous Reassembly"
@@ -2924,14 +3084,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795849
+"cm": 795849,
+"pn": "347"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795849,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "347"
 }
 ],
 "nameEn": "Guarding the Way"
@@ -2962,14 +3124,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795851
+"cm": 795851,
+"pn": "348"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795851,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "348"
 }
 ],
 "nameEn": "Disruptive Burst"
@@ -3000,14 +3164,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795852
+"cm": 795852,
+"pn": "349"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795852,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "349"
 }
 ],
 "nameEn": "Death by Droids"
@@ -3038,14 +3204,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795853
+"cm": 795853,
+"pn": "350"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795853,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "350"
 }
 ],
 "nameEn": "Vanquish"
@@ -3076,14 +3244,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795855
+"cm": 795855,
+"pn": "351"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795855,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "351"
 }
 ],
 "nameEn": "The Invasion of Christophsis"
@@ -3114,14 +3284,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795857
+"cm": 795857,
+"pn": "352"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795857,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "352"
 }
 ],
 "nameEn": "Confederate Courier"
@@ -3152,14 +3324,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795858
+"cm": 795858,
+"pn": "353"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795858,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "353"
 }
 ],
 "nameEn": "Poggle the Lesser, Archduke of the Stalgasin Hive"
@@ -3190,14 +3364,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795860
+"cm": 795860,
+"pn": "354"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795860,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "354"
 }
 ],
 "nameEn": "Droid Commando"
@@ -3228,14 +3404,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795861
+"cm": 795861,
+"pn": "355"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795861,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "355"
 }
 ],
 "nameEn": "MagnaGuard Wing Leader"
@@ -3304,14 +3482,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795863
+"cm": 795863,
+"pn": "356"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795863,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "356"
 }
 ],
 "nameEn": "Kraken, Confederate Tactician"
@@ -3342,14 +3522,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795864
+"cm": 795864,
+"pn": "357"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795864,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "357"
 }
 ],
 "nameEn": "Kalani, Analytical General"
@@ -3380,14 +3562,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795865
+"cm": 795865,
+"pn": "358"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795865,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "358"
 }
 ],
 "nameEn": "Admiral Trench, Holding the Line"
@@ -3418,14 +3602,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795866
+"cm": 795866,
+"pn": "359"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795866,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "359"
 }
 ],
 "nameEn": "Separatist Super Tank"
@@ -3456,14 +3642,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795868
+"cm": 795868,
+"pn": "360"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795868,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "360"
 }
 ],
 "nameEn": "Reprocess"
@@ -3494,14 +3682,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795869
+"cm": 795869,
+"pn": "361"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795869,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "361"
 }
 ],
 "nameEn": "Consolidation of Power"
@@ -3532,14 +3722,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795870
+"cm": 795870,
+"pn": "362"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795870,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "362"
 }
 ],
 "nameEn": "Echo, Valiant ARC Trooper"
@@ -3570,14 +3762,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795871
+"cm": 795871,
+"pn": "363"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795871,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "363"
 }
 ],
 "nameEn": "Republic Tactical Officer"
@@ -3608,14 +3802,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795872
+"cm": 795872,
+"pn": "364"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795872,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "364"
 }
 ],
 "nameEn": "Admiral Yularen, Advising Caution"
@@ -3646,14 +3842,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795873
+"cm": 795873,
+"pn": "365"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795873,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "365"
 }
 ],
 "nameEn": "Advanced Recon Commando"
@@ -3684,14 +3882,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795875
+"cm": 795875,
+"pn": "366"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795875,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "366"
 }
 ],
 "nameEn": "Shaak Ti, Unity Wins Wars"
@@ -3722,14 +3922,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795876
+"cm": 795876,
+"pn": "367"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795876,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "367"
 }
 ],
 "nameEn": "Pelta Supply Frigate"
@@ -3760,14 +3962,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795878
+"cm": 795878,
+"pn": "368"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795878,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "368"
 }
 ],
 "nameEn": "Aayla Secura, Master of the Blade"
@@ -3836,14 +4040,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795879
+"cm": 795879,
+"pn": "369"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795879,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "369"
 }
 ],
 "nameEn": "Republic Defense Carrier"
@@ -3874,14 +4080,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795881
+"cm": 795881,
+"pn": "370"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795881,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "370"
 }
 ],
 "nameEn": "Synchronized Strike"
@@ -3912,14 +4120,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795882
+"cm": 795882,
+"pn": "371"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795882,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "371"
 }
 ],
 "nameEn": "Petition the Senate"
@@ -3950,14 +4160,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795884
+"cm": 795884,
+"pn": "372"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795884,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "372"
 }
 ],
 "nameEn": "Mas Amedda, Vice Chair"
@@ -3988,14 +4200,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795885
+"cm": 795885,
+"pn": "373"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795885,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "373"
 }
 ],
 "nameEn": "Manufactured Soldiers"
@@ -4026,14 +4240,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795886
+"cm": 795886,
+"pn": "374"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795886,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "374"
 }
 ],
 "nameEn": "Pyrrhic Assault"
@@ -4064,14 +4280,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795887
+"cm": 795887,
+"pn": "375"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795887,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "375"
 }
 ],
 "nameEn": "Obedient Vanguard"
@@ -4102,14 +4320,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795889
+"cm": 795889,
+"pn": "376"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795889,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "376"
 }
 ],
 "nameEn": "Steadfast Senator"
@@ -4140,14 +4360,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795890
+"cm": 795890,
+"pn": "377"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795890,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "377"
 }
 ],
 "nameEn": "Coruscant Guard"
@@ -4203,14 +4425,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795892
+"cm": 795892,
+"pn": "378"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795892,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "378"
 }
 ],
 "nameEn": "Ryloth Militia"
@@ -4241,14 +4465,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795894
+"cm": 795894,
+"pn": "379"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795894,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "379"
 }
 ],
 "nameEn": "501st Liberator"
@@ -4279,14 +4505,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795895
+"cm": 795895,
+"pn": "380"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795895,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "380"
 }
 ],
 "nameEn": "Huyang, Enduring Instructor"
@@ -4317,14 +4545,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795897
+"cm": 795897,
+"pn": "381"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795897,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "381"
 }
 ],
 "nameEn": "Republic ARC-170"
@@ -4355,14 +4585,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795898
+"cm": 795898,
+"pn": "382"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795898,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "382"
 }
 ],
 "nameEn": "Subjugating Starfighter"
@@ -4393,14 +4625,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795900
+"cm": 795900,
+"pn": "383"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795900,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "383"
 }
 ],
 "nameEn": "B2 Legionnaires"
@@ -4431,14 +4665,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795901
+"cm": 795901,
+"pn": "384"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795901,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "384"
 }
 ],
 "nameEn": "Clone Commander Cody, Commanding the 212th"
@@ -4469,14 +4705,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795903
+"cm": 795903,
+"pn": "385"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795903,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "385"
 }
 ],
 "nameEn": "Osi Sobeck, Warden of the Citadel"
@@ -4507,14 +4745,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795904
+"cm": 795904,
+"pn": "386"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795904,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "386"
 }
 ]
 },
@@ -4544,14 +4784,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795906
+"cm": 795906,
+"pn": "387"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795906,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "387"
 }
 ],
 "nameEn": "Baktoid Spider Droid"
@@ -4582,14 +4824,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795907
+"cm": 795907,
+"pn": "388"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795907,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "388"
 }
 ],
 "nameEn": "Gor, Grievous's Pet"
@@ -4620,14 +4864,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795909
+"cm": 795909,
+"pn": "389"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795909,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "389"
 }
 ],
 "nameEn": "Nameless Valor"
@@ -4658,14 +4904,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795910
+"cm": 795910,
+"pn": "390"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795910,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "390"
 }
 ],
 "nameEn": "Strategic Acumen"
@@ -4696,14 +4944,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795912
+"cm": 795912,
+"pn": "391"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795912,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "391"
 }
 ],
 "nameEn": "General's Blade"
@@ -4734,14 +4984,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795914
+"cm": 795914,
+"pn": "392"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795914,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "392"
 }
 ],
 "nameEn": "Squad Support"
@@ -4822,14 +5074,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795915
+"cm": 795915,
+"pn": "393"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795915,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "393"
 }
 ],
 "nameEn": "The Clone Wars"
@@ -4860,14 +5114,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795917
+"cm": 795917,
+"pn": "394"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795917,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "394"
 }
 ],
 "nameEn": "Encouraging Leadership"
@@ -4898,14 +5154,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795918
+"cm": 795918,
+"pn": "395"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795918,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "395"
 }
 ],
 "nameEn": "Resupply"
@@ -4936,14 +5194,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795919
+"cm": 795919,
+"pn": "396"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795919,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "396"
 }
 ],
 "nameEn": "Take Captive"
@@ -4974,14 +5234,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795921
+"cm": 795921,
+"pn": "397"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795921,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "397"
 }
 ],
 "nameEn": "In Defense of Kamino"
@@ -5012,14 +5274,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795923
+"cm": 795923,
+"pn": "398"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795923,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "398"
 }
 ],
 "nameEn": "Bo-Katan Kryze, Death Watch Lieutenant"
@@ -5050,14 +5314,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795924
+"cm": 795924,
+"pn": "399"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795924,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "399"
 }
 ],
 "nameEn": "OOM-Series Officer"
@@ -5088,14 +5354,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795926
+"cm": 795926,
+"pn": "400"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795926,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "400"
 }
 ],
 "nameEn": "Confederate Tri-Fighter"
@@ -5126,14 +5394,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795927
+"cm": 795927,
+"pn": "401"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795927,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "401"
 }
 ],
 "nameEn": "B1 Attack Platform"
@@ -5164,14 +5434,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795928
+"cm": 795928,
+"pn": "402"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795928,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "402"
 }
 ],
 "nameEn": "Asajj Ventress, Count Dooku's Assassin"
@@ -5202,14 +5474,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795930
+"cm": 795930,
+"pn": "403"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795930,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "403"
 }
 ],
 "nameEn": "Darth Maul, Revenge At Last"
@@ -5240,14 +5514,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795931
+"cm": 795931,
+"pn": "404"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795931,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "404"
 }
 ],
 "nameEn": "Squadron of Vultures"
@@ -5278,14 +5554,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795933
+"cm": 795933,
+"pn": "405"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795933,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "405"
 }
 ],
 "nameEn": "Savage Opress, Monster"
@@ -5316,14 +5594,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795935
+"cm": 795935,
+"pn": "406"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795935,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "406"
 }
 ],
 "nameEn": "Count Dooku, Fallen Jedi"
@@ -5354,14 +5634,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795936
+"cm": 795936,
+"pn": "407"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795936,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "407"
 }
 ],
 "nameEn": "Corner the Prey"
@@ -5392,14 +5674,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795938
+"cm": 795938,
+"pn": "408"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795938,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "408"
 }
 ],
 "nameEn": "Self-Destruct"
@@ -5430,14 +5714,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795939
+"cm": 795939,
+"pn": "409"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795939,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "409"
 }
 ],
 "nameEn": "Soldier of the 501st"
@@ -5468,14 +5754,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795940
+"cm": 795940,
+"pn": "410"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795940,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "410"
 }
 ],
 "nameEn": "Anakin's Interceptor, Where the Fun Begins"
@@ -5506,14 +5794,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795941
+"cm": 795941,
+"pn": "411"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795941,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "411"
 }
 ],
 "nameEn": "Jyn Erso, Stardust"
@@ -5544,14 +5834,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795942
+"cm": 795942,
+"pn": "412"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795942,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "412"
 }
 ],
 "nameEn": "Batch Brothers"
@@ -5582,14 +5874,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795943
+"cm": 795943,
+"pn": "413"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795943,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "413"
 }
 ],
 "nameEn": "Jesse, Hard-Fighting Patriot"
@@ -5620,14 +5914,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795944
+"cm": 795944,
+"pn": "414"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795944,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "414"
 }
 ],
 "nameEn": "Steela Gerrera, Beloved Tactician"
@@ -5696,14 +5992,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795945
+"cm": 795945,
+"pn": "415"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795945,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "415"
 }
 ],
 "nameEn": "Senatorial Corvette"
@@ -5734,14 +6032,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795946
+"cm": 795946,
+"pn": "416"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795946,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "416"
 }
 ],
 "nameEn": "Low Altitude Gunship"
@@ -5772,14 +6072,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795947
+"cm": 795947,
+"pn": "417"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795947,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "417"
 }
 ],
 "nameEn": "Saw Gerrera, Resistance is Not Terrorism"
@@ -5810,14 +6112,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795948
+"cm": 795948,
+"pn": "418"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795948,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "418"
 }
 ],
 "nameEn": "Resolute, Under Anakin's Command"
@@ -5848,14 +6152,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795950
+"cm": 795950,
+"pn": "419"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795950,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "419"
 }
 ],
 "nameEn": "Mace Windu's Lightsaber"
@@ -5886,14 +6192,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795951
+"cm": 795951,
+"pn": "420"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795951,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "420"
 }
 ],
 "nameEn": "Bold Resistance"
@@ -5924,14 +6232,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795952
+"cm": 795952,
+"pn": "421"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795952,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "421"
 }
 ],
 "nameEn": "Mister Bones, I Performed Violence"
@@ -5962,14 +6272,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795953
+"cm": 795953,
+"pn": "422"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795953,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "422"
 }
 ],
 "nameEn": "Twice the Pride"
@@ -6000,14 +6312,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795954
+"cm": 795954,
+"pn": "423"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795954,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "423"
 }
 ],
 "nameEn": "Unlimited Power"
@@ -6038,14 +6352,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795955
+"cm": 795955,
+"pn": "424"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795955,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "424"
 }
 ],
 "nameEn": "Disaffected Senator"
@@ -6076,14 +6392,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795956
+"cm": 795956,
+"pn": "425"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795956,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "425"
 }
 ],
 "nameEn": "Clone Heavy Gunner"
@@ -6114,14 +6432,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795957
+"cm": 795957,
+"pn": "426"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795957,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "426"
 }
 ],
 "nameEn": "Dendup's Loyalist"
@@ -6152,14 +6472,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795958
+"cm": 795958,
+"pn": "427"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795958,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "427"
 }
 ],
 "nameEn": "Vanguard Droid Bomber"
@@ -6190,14 +6512,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795959
+"cm": 795959,
+"pn": "428"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795959,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "428"
 }
 ],
 "nameEn": "Bold Recon Commando"
@@ -6228,14 +6552,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795960
+"cm": 795960,
+"pn": "429"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795960,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "429"
 }
 ],
 "nameEn": "Reckless Torrent"
@@ -6266,14 +6592,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795961
+"cm": 795961,
+"pn": "430"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795961,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "430"
 }
 ],
 "nameEn": "Relentless Rocket Droid"
@@ -6304,14 +6632,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795962
+"cm": 795962,
+"pn": "431"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795962,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "431"
 }
 ],
 "nameEn": "Hevy, Staunch Martyr"
@@ -6342,14 +6672,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795963
+"cm": 795963,
+"pn": "432"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795963,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "432"
 }
 ],
 "nameEn": "Kit Fisto, The Smiling Jedi"
@@ -6380,14 +6712,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795964
+"cm": 795964,
+"pn": "433"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795964,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "433"
 }
 ],
 "nameEn": "Aurra Sing, Crackshot Sniper"
@@ -6418,14 +6752,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795965
+"cm": 795965,
+"pn": "434"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795965,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "434"
 }
 ],
 "nameEn": "Heavy Persuader Tank"
@@ -6456,14 +6792,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795966
+"cm": 795966,
+"pn": "435"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795966,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "435"
 }
 ],
 "nameEn": "Old Access Codes"
@@ -6494,14 +6832,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795967
+"cm": 795967,
+"pn": "436"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795967,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "436"
 }
 ],
 "nameEn": "Clone Cohort"
@@ -6532,14 +6872,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795968
+"cm": 795968,
+"pn": "437"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795968,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "437"
 }
 ],
 "nameEn": "Daring Raid"
@@ -6570,14 +6912,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795969
+"cm": 795969,
+"pn": "438"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795969,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "438"
 }
 ],
 "nameEn": "Grenade Strike"
@@ -6608,14 +6952,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795970
+"cm": 795970,
+"pn": "439"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795970,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "439"
 }
 ],
 "nameEn": "Grim Resolve"
@@ -6646,14 +6992,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795971
+"cm": 795971,
+"pn": "440"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795971,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "440"
 }
 ],
 "nameEn": "Blood Sport"
@@ -6709,14 +7057,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795972
+"cm": 795972,
+"pn": "441"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795972,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "441"
 }
 ],
 "nameEn": "Strategic Analysis"
@@ -6747,14 +7097,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795973
+"cm": 795973,
+"pn": "442"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795973,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "442"
 }
 ],
 "nameEn": "Caught in the Crossfire"
@@ -6785,14 +7137,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795974
+"cm": 795974,
+"pn": "443"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795974,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "443"
 }
 ],
 "nameEn": "Guerilla Insurgency"
@@ -6823,14 +7177,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795975
+"cm": 795975,
+"pn": "444"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795975,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "444"
 }
 ],
 "nameEn": "Planetary Invasion"
@@ -6861,14 +7217,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795976
+"cm": 795976,
+"pn": "445"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795976,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "445"
 }
 ],
 "nameEn": "Soulless One, Customized for Grievous"
@@ -6937,14 +7295,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795977
+"cm": 795977,
+"pn": "446"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795977,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "446"
 }
 ],
 "nameEn": "Elite P-38 Starfighter"
@@ -6975,14 +7335,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795979
+"cm": 795979,
+"pn": "447"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795979,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "447"
 }
 ],
 "nameEn": "Infiltrating Demolisher"
@@ -7013,14 +7375,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795981
+"cm": 795981,
+"pn": "448"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795981,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "448"
 }
 ],
 "nameEn": "Rush Clovis, Banking Clan Scion"
@@ -7051,14 +7415,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795982
+"cm": 795982,
+"pn": "449"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795982,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "449"
 }
 ],
 "nameEn": "Tactical Droid Commander"
@@ -7089,14 +7455,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795983
+"cm": 795983,
+"pn": "450"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795983,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "450"
 }
 ],
 "nameEn": "Ziro the Hutt, Colorful Schemer"
@@ -7127,14 +7495,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795984
+"cm": 795984,
+"pn": "451"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795984,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "451"
 }
 ],
 "nameEn": "San Hill, Chairman of the Banking Clan"
@@ -7165,14 +7535,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795986
+"cm": 795986,
+"pn": "452"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795986,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "452"
 }
 ],
 "nameEn": "Cad Bane, Hostage Taker"
@@ -7203,14 +7575,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795987
+"cm": 795987,
+"pn": "453"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795987,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "453"
 }
 ],
 "nameEn": "Wartime Profiteering"
@@ -7241,14 +7615,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795989
+"cm": 795989,
+"pn": "454"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795989,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "454"
 }
 ],
 "nameEn": "Unnatural Life"
@@ -7279,14 +7655,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795990
+"cm": 795990,
+"pn": "455"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795990,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "455"
 }
 ],
 "nameEn": "On the Doorstep"
@@ -7317,14 +7695,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795992
+"cm": 795992,
+"pn": "456"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795992,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "456"
 }
 ],
 "nameEn": "Wolf Pack Escort"
@@ -7355,14 +7735,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795993
+"cm": 795993,
+"pn": "457"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795993,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "457"
 }
 ],
 "nameEn": "Padmé Amidala, Pursuing Peace"
@@ -7393,14 +7775,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795994
+"cm": 795994,
+"pn": "458"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795994,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "458"
 }
 ],
 "nameEn": "R2-D2, Full of Solutions"
@@ -7431,14 +7815,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795996
+"cm": 795996,
+"pn": "459"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795996,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "459"
 }
 ],
 "nameEn": "Ahsoka Tano, Always Ready For Trouble"
@@ -7469,14 +7855,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795998
+"cm": 795998,
+"pn": "460"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795998,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "460"
 }
 ],
 "nameEn": "Sabine Wren, You Can Count On Me"
@@ -7507,14 +7895,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795999
+"cm": 795999,
+"pn": "461"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 795999,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "461"
 }
 ],
 "nameEn": "Plo Koon, Koh-to-yah!"
@@ -7545,14 +7935,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796001
+"cm": 796001,
+"pn": "462"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796001,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "462"
 }
 ],
 "nameEn": "Republic Attack Pod"
@@ -7583,14 +7975,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796002
+"cm": 796002,
+"pn": "463"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796002,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "463"
 }
 ],
 "nameEn": "Enfys Nest, Champion of Justice"
@@ -7621,14 +8015,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796004
+"cm": 796004,
+"pn": "464"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796004,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "464"
 }
 ],
 "nameEn": "Clear the Field"
@@ -7659,14 +8055,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796005
+"cm": 796005,
+"pn": "465"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796005,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "465"
 }
 ],
 "nameEn": "Creative Thinking"
@@ -7697,14 +8095,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796007
+"cm": 796007,
+"pn": "466"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796007,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "466"
 }
 ],
 "nameEn": "Aid from the Innocent"
@@ -7735,14 +8135,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796009
+"cm": 796009,
+"pn": "467"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796009,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "467"
 }
 ],
 "nameEn": "Jar Jar Binks, Foolish Gungan"
@@ -7773,14 +8175,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796010
+"cm": 796010,
+"pn": "468"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796010,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "468"
 }
 ],
 "nameEn": "Chancellor Palpatine, Wartime Chancellor"
@@ -7811,14 +8215,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796011
+"cm": 796011,
+"pn": "469"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796011,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "469"
 }
 ],
 "nameEn": "Impropriety Among Thieves"
@@ -7849,14 +8255,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796013
+"cm": 796013,
+"pn": "470"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796013,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "470"
 }
 ],
 "nameEn": "Clone Dive Trooper"
@@ -7887,14 +8295,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796014
+"cm": 796014,
+"pn": "471"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796014,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "471"
 }
 ],
 "nameEn": "Independent Senator"
@@ -7925,14 +8335,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796016
+"cm": 796016,
+"pn": "472"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796016,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "472"
 }
 ],
 "nameEn": "B1 Security Team"
@@ -7963,14 +8375,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796017
+"cm": 796017,
+"pn": "473"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796017,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "473"
 }
 ],
 "nameEn": "Favorable Delegate"
@@ -8001,14 +8415,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796018
+"cm": 796018,
+"pn": "474"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796018,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "474"
 }
 ],
 "nameEn": "Hotshot V-Wing"
@@ -8039,14 +8455,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796020
+"cm": 796020,
+"pn": "475"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796020,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "475"
 }
 ],
 "nameEn": "Lux Bonteri, Renegade Separatist"
@@ -8077,14 +8495,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796021
+"cm": 796021,
+"pn": "476"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796021,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "476"
 }
 ],
 "nameEn": "Sly Moore, Secretive Advisor"
@@ -8115,14 +8535,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796023
+"cm": 796023,
+"pn": "477"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796023,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "477"
 }
 ],
 "nameEn": "Freelance Assassin"
@@ -8153,14 +8575,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796024
+"cm": 796024,
+"pn": "478"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796024,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "478"
 }
 ],
 "nameEn": "Sanctioner's Shuttle"
@@ -8191,14 +8615,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796026
+"cm": 796026,
+"pn": "479"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796026,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "479"
 }
 ],
 "nameEn": "Hidden Sharpshooter"
@@ -8229,14 +8655,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796027
+"cm": 796027,
+"pn": "480"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796027,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "480"
 }
 ],
 "nameEn": "Geonosis Patrol Fighter"
@@ -8267,14 +8695,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796028
+"cm": 796028,
+"pn": "481"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796028,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "481"
 }
 ],
 "nameEn": "Fives, In Search of Truth"
@@ -8305,14 +8735,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796030
+"cm": 796030,
+"pn": "482"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796030,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "482"
 }
 ],
 "nameEn": "Tri-Droid Suppressor"
@@ -8343,14 +8775,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796031
+"cm": 796031,
+"pn": "483"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796031,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "483"
 }
 ],
 "nameEn": "Droid Cohort"
@@ -8381,14 +8815,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796032
+"cm": 796032,
+"pn": "484"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796032,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "484"
 }
 ],
 "nameEn": "On Top of Things"
@@ -8419,14 +8855,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796034
+"cm": 796034,
+"pn": "485"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796034,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "485"
 }
 ],
 "nameEn": "Shadowed Intentions"
@@ -8457,14 +8895,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796035
+"cm": 796035,
+"pn": "486"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796035,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "486"
 }
 ],
 "nameEn": "In Pursuit"
@@ -8495,14 +8935,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796037
+"cm": 796037,
+"pn": "487"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796037,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "487"
 }
 ],
 "nameEn": "Political Pressure"
@@ -8533,14 +8975,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796038
+"cm": 796038,
+"pn": "488"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796038,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "488"
 }
 ],
 "nameEn": "Unmasking the Conspiracy"
@@ -8571,14 +9015,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796040
+"cm": 796040,
+"pn": "489"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796040,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "489"
 }
 ],
 "nameEn": "Breaking In"
@@ -8609,14 +9055,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796041
+"cm": 796041,
+"pn": "490"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796041,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "490"
 }
 ],
 "nameEn": "Now There Are Two of Them"
@@ -8672,14 +9120,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796043
+"cm": 796043,
+"pn": "491"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796043,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "491"
 }
 ],
 "nameEn": "Prisoner of War"
@@ -8710,14 +9160,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796045
+"cm": 796045,
+"pn": "492"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796045,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "492"
 }
 ],
 "nameEn": "Droid Starfighter"
@@ -8786,14 +9238,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796047
+"cm": 796047,
+"pn": "493"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796047,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "493"
 }
 ],
 "nameEn": "Super Battle Droid"
@@ -8824,14 +9278,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796048
+"cm": 796048,
+"pn": "494"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796048,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "494"
 }
 ],
 "nameEn": "Dwarf Spider Droid"
@@ -8862,14 +9318,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796049
+"cm": 796049,
+"pn": "495"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796049,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "495"
 }
 ],
 "nameEn": "Patrolling AAT"
@@ -8900,14 +9358,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796051
+"cm": 796051,
+"pn": "496"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796051,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "496"
 }
 ],
 "nameEn": "Hailfire Tank"
@@ -8938,14 +9398,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796052
+"cm": 796052,
+"pn": "497"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796052,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "497"
 }
 ],
 "nameEn": "The Invisible Hand, Imposing Flagship"
@@ -8976,14 +9438,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796053
+"cm": 796053,
+"pn": "498"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796053,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "498"
 }
 ],
 "nameEn": "Battle Droid Legion"
@@ -9052,14 +9516,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796055
+"cm": 796055,
+"pn": "499"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796055,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "499"
 }
 ],
 "nameEn": "Droid Deployment"
@@ -9090,14 +9556,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796056
+"cm": 796056,
+"pn": "500"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796056,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "500"
 }
 ],
 "nameEn": "Merciless Contest"
@@ -9128,14 +9596,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796057
+"cm": 796057,
+"pn": "501"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796057,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "501"
 }
 ],
 "nameEn": "Execute Order 66"
@@ -9204,14 +9674,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796059
+"cm": 796059,
+"pn": "502"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796059,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "502"
 }
 ],
 "nameEn": "Phase I Clone Trooper"
@@ -9242,14 +9714,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796060
+"cm": 796060,
+"pn": "503"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796060,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "503"
 }
 ],
 "nameEn": "Phase II Clone Trooper"
@@ -9280,14 +9754,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796061
+"cm": 796061,
+"pn": "504"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796061,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "504"
 }
 ],
 "nameEn": "Republic Commando"
@@ -9318,14 +9794,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796062
+"cm": 796062,
+"pn": "505"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796062,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "505"
 }
 ],
 "nameEn": "Eta-2 Light Interceptor"
@@ -9356,14 +9834,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796063
+"cm": 796063,
+"pn": "506"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796063,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "506"
 }
 ],
 "nameEn": "Armored Saber Tank"
@@ -9394,14 +9874,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796064
+"cm": 796064,
+"pn": "507"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796064,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "507"
 }
 ],
 "nameEn": "Tranquility, Inspiring Flagship"
@@ -9432,14 +9914,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796066
+"cm": 796066,
+"pn": "508"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796066,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "508"
 }
 ],
 "nameEn": "AT-TE Vanguard"
@@ -9508,14 +9992,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796067
+"cm": 796067,
+"pn": "509"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796067,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "509"
 }
 ],
 "nameEn": "Heroes on Both Sides"
@@ -9546,14 +10032,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796069
+"cm": 796069,
+"pn": "510"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796069,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "510"
 }
 ],
 "nameEn": "Sword and Shield Maneuver"
@@ -9584,14 +10072,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796070
+"cm": 796070,
+"pn": "511"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796070,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "511"
 }
 ],
 "nameEn": "Drop In"
@@ -9622,14 +10112,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796072
+"cm": 796072,
+"pn": "512"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796072,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "512"
 }
 ],
 "nameEn": "Aggrieved Parliamentarian"
@@ -9660,14 +10152,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796073
+"cm": 796073,
+"pn": "513"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796073,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "513"
 }
 ],
 "nameEn": "Headhunter Squadron"
@@ -9698,14 +10192,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796074
+"cm": 796074,
+"pn": "514"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796074,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "514"
 }
 ],
 "nameEn": "Volunteer Soldier"
@@ -9736,14 +10232,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796076
+"cm": 796076,
+"pn": "515"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796076,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "515"
 }
 ],
 "nameEn": "Brain Invaders"
@@ -9774,14 +10272,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796077
+"cm": 796077,
+"pn": "516"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796077,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "516"
 }
 ],
 "nameEn": "Hold-Out Blaster"
@@ -9812,14 +10312,16 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796079
+"cm": 796079,
+"pn": "517"
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
 "cm": 796079,
-"cmf": "foil"
+"cmf": "foil",
+"pn": "517"
 }
 ],
 "nameEn": "Private Manufacturing"

@@ -57,7 +57,7 @@ export async function openCard(licence, ext, cardId) {
     node.querySelector('#steps').innerHTML = card.variants.map((v) => {
       const q = getQty(licence, ext, card.id, v.k, lang);
       const p = priceOf(sd, card, v.k);
-      return `<div class="step ${q ? 'has' : ''}"><span>${esc(v.label)}<small>${p ? esc(eur(p)) : '—'}${v.main ? ' · principale' : ''}</small></span>
+      return `<div class="step ${q ? 'has' : ''}"><span>${esc(v.label)}<small>${v.pn ? `n° ${esc(v.pn)} · ` : ''}${p ? esc(eur(p)) : '—'}${v.main ? ' · principale' : ''}</small></span>
         <button data-v="${esc(v.k)}" data-d="-1" aria-label="Retirer" ${auth.user && q ? '' : 'disabled'}>−</button><output>${q}</output>
         <button data-v="${esc(v.k)}" data-d="1" aria-label="Ajouter" ${auth.user ? '' : 'disabled'}>+</button></div>`;
     }).join('');
