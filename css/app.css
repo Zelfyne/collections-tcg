@@ -149,6 +149,8 @@ label.field-label { display: block; font-size: 13px; color: var(--mute); margin:
 .tag.y { background: var(--yl); }
 .step { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
 .step span { flex: 1; line-height: 1.25; }
+.step .vl { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.step .vl.on { font-weight: 700; text-decoration-style: solid; }
 .step span small { display: block; color: var(--mute); font-size: 12px; }
 .step button { width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); font-size: 22px; cursor: pointer; flex: none; }
 .step output { width: 2em; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }

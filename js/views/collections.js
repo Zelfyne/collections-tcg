@@ -28,13 +28,28 @@ function ownedPrice(sd, c) {
   return best >= 0 ? best : priceOf(sd, c, mainVariant(c).k);
 }
 
+/** Illustration à montrer : celle de la version donnée, sinon de ma version la plus chère quand les versions ont
+ *  leur propre illustration (One Piece : parallèles, SP), sinon celle de la carte. */
+function look(sd, c, k) {
+  if (!c.variants.some((v) => v.img)) return c;
+  if (!k) {
+    let best = -1;
+    for (const r of ownedRows(sd, c.id)) {
+      const p = priceOf(sd, c, r.variante);
+      if (r.quantite > 0 && p > best) { best = p; k = r.variante; }
+    }
+  }
+  const img = c.variants.find((v) => v.k === k)?.img;
+  return img ? { ...c, img } : c;
+}
+
 function tileHtml({ s, sd, st }) {
   const best = sd.cards.filter((c) => cardQty(sd, c.id) > 0)
     .map((c) => ({ c, p: ownedPrice(sd, c) })).sort((a, b) => b.p - a.p).slice(0, 3);
   return `<a class="tile" href="${setHref(s)}" data-q="${esc(fold(`${s.name} ${s.nameEn || ''} ${sd.serie || s.serie} ${s.id}`))}"><b style="font-size:18px">${esc(s.name)}</b>${s.tracked ? (st.mode === 'master' ? '<span class="badge y">master set</span>' : '') : '<span class="badge">non suivie</span>'}
     <span class="cap" style="font-size:14px"><span>${st.own} / ${st.total} ${st.mode === 'master' ? 'versions' : 'cartes'} · ${Math.floor(st.pc)} %</span><b class="num">${st.value ? esc(eur(st.value)) : ''}</b></span>
     <span class="bar" style="display:block"><i style="width:${st.pc}%"></i></span>
-    ${best.length ? `<span class="fan">${best.map((o) => `<span>${thumb(o.c)}</span>`).join('')}</span>` : ''}</a>`;
+    ${best.length ? `<span class="fan">${best.map((o) => `<span>${thumb(look(sd, o.c))}</span>`).join('')}</span>` : ''}</a>`;
 }
 
 export async function viewCollections() {
@@ -180,7 +195,7 @@ export async function viewSet(licence, id) {
         .map(([m, l]) => `<button data-quick="${m}" aria-pressed="${V.quick === m}">${l}</button>`).join('')}</div>
       <button class="btn y" id="bulk" aria-label="Ajouter par numéros">+ N°</button></div>` : ''}
     <p class="note">${sd.licence === 'topps' ? 'Pas de visuel officiel ni de cote automatique pour Topps : prix à saisir dans la fiche de la carte.'
-      : sd.perso ? 'Série personnelle : images et prix de la carte d\'origine.' : `Prix Cardmarket (tendance)${sd.licence === 'wow' ? ' · scans anglais de wowcards.info' : ''} · ${esc(sd.serie || '')}${sd.releaseDate ? ` · sortie le ${esc(dateFr(sd.releaseDate))}` : ''}.`}
+      : sd.perso ? 'Série personnelle : images et prix de la carte d\'origine.' : `Prix Cardmarket (tendance)${({ wow: ' · scans anglais de wowcards.info', op: ' · scans anglais de Limitless TCG' })[sd.licence] || ''} · ${esc(sd.serie || '')}${sd.releaseDate ? ` · sortie le ${esc(dateFr(sd.releaseDate))}` : ''}.`}
       ${tracked ? '' : ' Extension non suivie : hors calcul de complétion dans Compléter.'}</p>
   </section>`);
 
@@ -214,7 +229,7 @@ export async function viewSet(licence, id) {
           mv = `<span class="mv ${got === vs.length ? 'ok' : ''}">${got}/${vs.length}</span>`;
         }
       }
-      return `<button class="pk ${n ? '' : 'no'} ${v ? '' : 'nv'}" data-card="${esc(`${licence}/${id}/${c.id}`)}" aria-label="${esc(`${c.name} n° ${c.num}`)}">${thumb(c)}
+      return `<button class="pk ${n ? '' : 'no'} ${v ? '' : 'nv'}" data-card="${esc(`${licence}/${id}/${c.id}`)}" aria-label="${esc(`${c.name} n° ${c.num}`)}">${thumb(look(sd, c, V.ver ? v?.k : null))}
         <span class="nb">${esc(c.num)}</span>${n > 1 ? `<span class="qty">×${n}</span>` : ''}${mv}
         <span class="cap"><span>${esc(c.num)}</span><b class="num">${p ? esc(eur(p)) : ''}</b></span></button>`;
     }).join('') || '<p class="empty">Aucune carte</p>';
@@ -242,7 +257,7 @@ export async function viewSet(licence, id) {
   node.querySelector('#trk')?.addEventListener('change', async (e) => {
     e.target.blur();
     try {
-      await setSuivie(licence, id, { suivie: e.target.checked, nom: sd.name, source: sd.perso ? 'perso' : ({ pokemon: 'tcgdex', magic: 'scryfall', topps: 'topps', wow: 'cardmarket', swu: 'starwarsunlimited' })[licence] });
+      await setSuivie(licence, id, { suivie: e.target.checked, nom: sd.name, source: sd.perso ? 'perso' : ({ pokemon: 'tcgdex', magic: 'scryfall', topps: 'topps', wow: 'cardmarket', swu: 'starwarsunlimited', op: 'onepiece' })[licence] });
       toast(e.target.checked ? 'Extension suivie' : 'Extension retirée du suivi');
     } catch (err) { toast(`Échec : ${err.message}`); }
   });
@@ -313,8 +328,9 @@ function openBulk(sd, ver = '') {
     const lang = node.querySelector('#bl')?.value || langs[0];
     const want = [];
     for (const tok of node.querySelector('#nums').value.split(/[\s,;]+/).filter(Boolean)) {
-      const m = tok.match(/^([A-Za-z]*)(\d+)-\1?(\d+)$/);
-      if (m) { for (let n = +m[2]; n <= +m[3] && n - m[2] < 500; n++) want.push(m[1] + n); } else want.push(tok);
+      // « 45-48 » est une plage ; en One Piece, « OP06-119 » ou « EB04-1 » est un numéro de carte
+      const m = !(sd.licence === 'op' && /[a-z]/i.test(tok)) && tok.match(/^([A-Za-z]*)(\d+)-\1?(\d+)$/);
+      if (m && +m[2] <= +m[3]) { for (let n = +m[2]; n <= +m[3] && n - m[2] < 500; n++) want.push(m[1] + n); } else want.push(tok);
     }
     const done = [], bad = [], noVar = [];
     for (const w of want) {
@@ -346,6 +362,15 @@ function findByNum(sd, w) {
   return sd.cards.find((c) => c.num.toLowerCase() === lw)
     || (/^\d+$/.test(w) ? sd.cards.find((c) => /^\d+$/.test(c.num) && +c.num === +w) : null)
     || sd.cards.find((c) => c.id.toLowerCase() === lw)
-    || (/^\d+$/.test(w) ? sd.cards.find((c) => c.variants.some((v) => v.pn && +v.pn === +w)) : null);
+    || (/^\d+$/.test(w) ? sd.cards.find((c) => c.variants.some((v) => v.pn && +v.pn === +w)) : null)
+    || codeNum(sd, w);
+}
+
+/** One Piece : « 1 » ou « eb04-1 » pour OP09-001 / EB04-001 (sans les zéros ; sans préfixe, celui de l'extension). */
+function codeNum(sd, w) {
+  const m = w.match(/^(?:([a-z]+\d+)-?)?0*(\d+)$/i);
+  if (!m) return null;
+  const pre = (m[1] || sd.id).toLowerCase();
+  return sd.cards.find((c) => { const k = c.num.toLowerCase().match(/^([a-z]+\d+)-0*(\d+)$/); return k && k[1] === pre && +k[2] === +m[2]; }) || null;
 }
 

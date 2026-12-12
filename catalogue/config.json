@@ -244,5 +244,85 @@
         "nameEn": "Twilight of the Republic"
       }
     }
+  },
+  "op": {
+    "_doc": "One Piece Card Game : cartes = sources/op/<id>.json (générées par catalogue/op_source.py depuis la liste officielle française ; images Limitless TCG, scans anglais), prix = Cardmarket price_guide_18. Le français existe depuis OP-09.",
+    "sets": {
+      "op09": {
+        "name": "Les Nouveaux Empereurs (OP-09)",
+        "serie": "Booster",
+        "releaseDate": "2025-02-07",
+        "nameEn": "Emperors in the New World (OP-09)"
+      },
+      "op10": {
+        "name": "Sang Royal (OP-10)",
+        "serie": "Booster",
+        "releaseDate": "2025-04-25",
+        "nameEn": "Royal Blood (OP-10)"
+      },
+      "eb02": {
+        "name": "Anime 25th Collection (EB-02)",
+        "serie": "Extra Booster",
+        "releaseDate": "2025-05-30"
+      },
+      "op11": {
+        "name": "Des Poings Vifs comme l'Éclair (OP-11)",
+        "serie": "Booster",
+        "releaseDate": "2025-06-20",
+        "nameEn": "A Fist of Divine Speed (OP-11)"
+      },
+      "op12": {
+        "name": "L'Héritage du Maître (OP-12)",
+        "serie": "Booster",
+        "releaseDate": "2025-08-22",
+        "nameEn": "Legacy of the Master (OP-12)"
+      },
+      "op13": {
+        "name": "Successeurs (OP-13)",
+        "serie": "Booster",
+        "releaseDate": "2025-11-07",
+        "nameEn": "Carrying on His Will (OP-13)"
+      },
+      "op14": {
+        "name": "Les Sept de la Mer d'Azur (OP14-EB04)",
+        "serie": "Booster",
+        "releaseDate": "2026-01-30",
+        "nameEn": "The Azure Sea's Seven (OP14-EB04)"
+      },
+      "eb03": {
+        "name": "One Piece Heroines Edition (EB-03)",
+        "serie": "Extra Booster",
+        "releaseDate": "2026-02-20"
+      },
+      "op15": {
+        "name": "Aventure sur l'Île de Dieu (OP15-EB04)",
+        "serie": "Booster",
+        "releaseDate": "2026-04-03",
+        "nameEn": "Adventure on Kami's Island (OP15-EB04)"
+      },
+      "op16": {
+        "name": "L'Heure de la Bataille Décisive (OP-16)",
+        "serie": "Booster",
+        "releaseDate": "2026-06-12",
+        "nameEn": "The Time of Battle (OP-16)"
+      },
+      "op17": {
+        "name": "Les Guerriers les plus Puissants au Monde (OP-17)",
+        "serie": "Booster",
+        "releaseDate": "2026-08-28",
+        "nameEn": "The World's Strongest Warriors (OP-17)"
+      },
+      "eb05": {
+        "name": "One Piece Heroines Edition vol.2 (EB-05)",
+        "serie": "Extra Booster",
+        "releaseDate": "2026-10-30"
+      },
+      "op18": {
+        "name": "La Domination de Dieu (OP-18)",
+        "serie": "Booster",
+        "releaseDate": "2026-11-20",
+        "nameEn": "The Dominance of God (OP-18)"
+      }
+    }
   }
 }

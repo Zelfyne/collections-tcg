@@ -7,6 +7,7 @@ import {
 import { esc, eur, eurOr, pct, html, thumb, openSheet, sparkline, toast } from '../ui.js';
 
 let lang = null;
+const kvHtml = (kv) => kv.map(([l, v]) => `<div><b>${esc(eur(v))}</b><span>${esc(l)}</span></div>`).join('');
 
 export async function openCard(licence, ext, cardId) {
   const sd = await getSetData(licence, ext);
@@ -21,18 +22,28 @@ export async function openCard(licence, ext, cardId) {
   const allLangs = [...langs, ...extraLangs];
 
   const main = mainVariant(card);
-  const d = priceDetail(sd, card, main.k) || (sd.perso ? sd.prices.p[card.id]?.[main.k] : null);
-  const [ref, trend, avg1, avg7, avg30, low] = d || [];
   const foil = licence === 'magic' ? card.variants.find((v) => v.k === 'foil' && v !== main) : null;
-  const kv = [
-    ['Tendance', trend], ['Moy. 7 j', avg7], ['Moy. 30 j', avg30], ['Moy. 1 j', avg1], ['Plus bas', low],
-    foil && ['Foil', priceOf(sd, card, 'foil')],
-  ].filter((x) => x && x[1]);
-  if (!kv.length && ref) kv.push(['Référence', ref]);
+  // prix détaillés d'une version (la principale, ou celle dont l'illustration est affichée)
+  const detail = (k) => {
+    const d = priceDetail(sd, card, k) || (sd.perso ? sd.prices.p[card.id]?.[k] : null);
+    const [ref, trend, avg1, avg7, avg30, low] = d || [];
+    const kv = [
+      ['Tendance', trend], ['Moy. 7 j', avg7], ['Moy. 30 j', avg30], ['Moy. 1 j', avg1], ['Plus bas', low],
+      k === main.k && foil && ['Foil', priceOf(sd, card, 'foil')],
+    ].filter((x) => x && x[1]);
+    if (!kv.length && ref) kv.push(['Référence', ref]);
+    return { ref, trend, avg30, kv };
+  };
+  const { ref, trend, avg30, kv } = detail(main.k);
+  // illustrations propres à chaque version (One Piece : parallèles, SP) : la fiche s'ouvre sur la plus chère que je possède
+  const vimg = card.variants.some((v) => v.img);
+  const imgOf = (k) => card.variants.find((v) => v.k === k)?.img || card.img;
+  const own = vimg ? owned.filter((r) => card.variants.some((v) => v.k === r.variante)).sort((a, b) => priceOf(sd, card, b.variante) - priceOf(sd, card, a.variante)) : [];
+  let shown = own[0]?.variante || main.k;
   const manual = db.prixManuels.get(`${licence}/${ext}/${card.id}/${main.k}`) ?? db.prixManuels.get(`${licence}/${ext}/${card.id}/`);
 
   const node = html(`<div>
-    <div class="fc"><div>${thumb(card, 'high')}</div><div>
+    <div class="fc"><div id="fcim">${thumb({ ...card, img: imgOf(shown) }, 'high')}</div><div>
       <h3>${esc(card.name)}</h3>
       <p class="lbl">${esc(sd.name)} · n° ${esc(card.num)}<br>${esc(card.rarity)}${card.det ? ` · ${esc(card.det)}` : ''}${card.fam && card.fam !== card.name ? ` · ${esc(card.fam)}` : ''}</p>
       ${card.nameEn ? `<p class="note">${esc(card.nameEn)}</p>` : ''}
@@ -45,7 +56,7 @@ export async function openCard(licence, ext, cardId) {
     ${licence === 'topps' || (!kv.length && auth.user)
       ? `<label class="lbl" for="mp" style="display:block;margin-top:14px">Prix estimé (saisi à la main)</label>
          <div class="tools" style="padding-top:4px"><input class="inp" id="mp" inputmode="decimal" placeholder="ex. 2,50" style="width:10em" value="${manual != null ? esc(String(manual).replace('.', ',')) : ''}"><span>€</span></div>`
-      : `<div class="kv">${kv.map(([l, v]) => `<div><b>${esc(eur(v))}</b><span>${esc(l)}</span></div>`).join('')}</div>`}
+      : `<p class="lbl" id="kvv" style="margin:14px 0 -6px" hidden></p><div class="kv" id="kv">${kvHtml(kv)}</div>`}
     <h2 style="margin-top:16px">Mes exemplaires</h2>
     ${allLangs.length > 1 ? `<div class="chips" style="padding-top:0">${allLangs.map((l) => `<button class="chip" data-lang="${l}" aria-pressed="${l === lang}">${LANG_LABEL[l] || l.toUpperCase()}</button>`).join('')}</div>` : ''}
     <div id="steps"></div>
@@ -53,11 +64,24 @@ export async function openCard(licence, ext, cardId) {
     ${auth.user ? '' : '<p class="note">Connectez-vous pour enregistrer vos exemplaires.</p>'}
     <button class="btn ghost block" data-close style="margin-top:14px">Fermer</button></div>`);
 
+  // prix de la version affichée (sa ligne de versions est en gras)
+  const showPrices = () => {
+    const kvEl = node.querySelector('#kv');
+    if (!kvEl) return;
+    const d = detail(shown);
+    kvEl.innerHTML = kvHtml(d.kv.length ? d.kv : []) || '<p class="note">Pas de prix pour cette version.</p>';
+    const lab = node.querySelector('#kvv');
+    lab.hidden = shown === main.k;
+    lab.textContent = `Prix de la version ${card.variants.find((v) => v.k === shown)?.label || ''}`;
+  };
+  if (shown !== main.k) showPrices();
+
   const drawSteps = () => {
     node.querySelector('#steps').innerHTML = card.variants.map((v) => {
       const q = getQty(licence, ext, card.id, v.k, lang);
       const p = priceOf(sd, card, v.k);
-      return `<div class="step ${q ? 'has' : ''}"><span>${esc(v.label)}<small>${v.pn ? `n° ${esc(v.pn)} · ` : ''}${p ? esc(eur(p)) : '—'}${v.main ? ' · principale' : ''}</small></span>
+      const lab = vimg ? `<a class="vl${v.k === shown ? ' on' : ''}" data-show="${esc(v.k)}" role="button" tabindex="0">${esc(v.label)}</a>` : esc(v.label);
+      return `<div class="step ${q ? 'has' : ''}"><span>${lab}<small>${v.pn ? `n° ${esc(v.pn)} · ` : ''}${p ? esc(eur(p)) : '—'}${v.main ? ' · principale' : ''}</small></span>
         <button data-v="${esc(v.k)}" data-d="-1" aria-label="Retirer" ${auth.user && q ? '' : 'disabled'}>−</button><output>${q}</output>
         <button data-v="${esc(v.k)}" data-d="1" aria-label="Ajouter" ${auth.user ? '' : 'disabled'}>+</button></div>`;
     }).join('');
@@ -75,6 +99,14 @@ export async function openCard(licence, ext, cardId) {
   drawSteps();
 
   node.addEventListener('click', (e) => {
+    const sh = e.target.closest('[data-show]');
+    if (sh) {
+      shown = sh.dataset.show;
+      node.querySelector('#fcim').innerHTML = thumb({ ...card, img: imgOf(shown) }, 'high');
+      showPrices();
+      drawSteps();
+      return;
+    }
     const b = e.target.closest('button');
     if (!b) return;
     if (b.dataset.lang) {

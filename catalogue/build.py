@@ -851,31 +851,43 @@ def build_wow(guide: dict) -> list[dict]:
     return entries
 
 # ---------------------------------------------------------------- Star Wars Unlimited
-def build_swu(guide: dict) -> list[dict]:
-    """Star Wars Unlimited : sources/swu/<id>.json (cartes, noms et images FR du catalogue officiel,
-    identifiants Cardmarket par version), prix Cardmarket (jeu n° 21)."""
+def build_sourced(lic: str, label: str, guide: dict) -> list[dict]:
+    """Extensions dont la liste est générée à la main dans sources/<licence>/<id>.json (cartes, noms, images,
+    identifiants Cardmarket par version) : prix Cardmarket ajoutés ici."""
     entries = []
-    for sid, conf in CONFIG.get("swu", {}).get("sets", {}).items():
-        src = load_json(ROOT / "sources" / "swu" / f"{sid}.json")
+    for sid, conf in CONFIG.get(lic, {}).get("sets", {}).items():
+        src = load_json(ROOT / "sources" / lic / f"{sid}.json")
         if not src:
-            log(f"  SWU {sid} : pas de liste (sources/swu/{sid}.json)")
+            log(f"  {label} {sid} : pas de liste (sources/{lic}/{sid}.json)")
             continue
-        meta = {"licence": "swu", "id": sid, "name": conf["name"], "serie": conf.get("serie", ""),
+        meta = {"licence": lic, "id": sid, "name": conf["name"], "serie": conf.get("serie", ""),
                 "releaseDate": conf.get("releaseDate", ""), "official": len(src["cards"]), "total": len(src["cards"]),
                 "logo": "", "symbol": "", "cards": src["cards"]}
-        write_if_changed(DATA / "catalogue" / "swu" / f"{sid}.json", dump(meta))
+        write_if_changed(DATA / "catalogue" / lic / f"{sid}.json", dump(meta))
         entry = finish_set(meta, guide, wow_price)
         if conf.get("nameEn"):
             entry["nameEn"] = conf["nameEn"]
         entries.append(entry)
-        log(f"  {sid:10} {len(src['cards']):4} cartes (SWU)")
+        log(f"  {sid:10} {len(src['cards']):4} cartes ({label})")
     return entries
+
+
+def build_swu(guide: dict) -> list[dict]:
+    """Star Wars Unlimited : sources/swu/<id>.json (catalogue officiel en français, catalogue/swu_source.py),
+    prix Cardmarket (jeu n° 21)."""
+    return build_sourced("swu", "SWU", guide)
+
+
+def build_op(guide: dict) -> list[dict]:
+    """One Piece Card Game : sources/op/<id>.json (liste officielle française, images Limitless,
+    catalogue/op_source.py), prix Cardmarket (jeu n° 18)."""
+    return build_sourced("op", "One Piece", guide)
 
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--full", action="store_true", help="rafraîchir toutes les cartes Pokémon")
-    ap.add_argument("--only", choices=["pokemon", "magic", "topps", "wow", "swu"], help="une seule licence")
+    ap.add_argument("--only", choices=["pokemon", "magic", "topps", "wow", "swu", "op"], help="une seule licence")
     ap.add_argument("--sets", help="liste d'extensions (séparées par des virgules), pour tester")
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
@@ -906,6 +918,11 @@ def main():
         guides["swu"] = created21
         log("Star Wars Unlimited :")
         entries += build_swu(g21)
+    if args.only in (None, "op"):
+        g18, created18 = load_price_guide(18)
+        guides["op"] = created18
+        log("One Piece :")
+        entries += build_op(g18)
 
     # Passage partiel : conserver les extensions non reconstruites
     if only_sets is None and args.only is None:

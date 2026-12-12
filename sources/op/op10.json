@@ -1,0 +1,2501 @@
+{
+"code": "OP10",
+"cards": [
+{
+"id": "op10-op09-034",
+"num": "OP09-034",
+"name": "Perona",
+"rarity": "Treasure rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-034_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Treasure rare",
+"type": "tr",
+"main": 1,
+"cm": 817152
+}
+]
+},
+{
+"id": "op10-op10-001",
+"num": "OP10-001",
+"name": "Smoker",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817002
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817003,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-001_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-002",
+"num": "OP10-002",
+"name": "César Clown",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817004
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817005,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-002_p1_EN.webp"
+}
+],
+"nameEn": "Caesar Clown"
+},
+{
+"id": "op10-op10-003",
+"num": "OP10-003",
+"name": "Sugar",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817006
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817007,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-003_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-004",
+"num": "OP10-004",
+"name": "Vergo",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817008
+}
+]
+},
+{
+"id": "op10-op10-005",
+"num": "OP10-005",
+"name": "Sanji",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817009
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817010,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-005_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-006",
+"num": "OP10-006",
+"name": "César Clown",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-006_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817011
+}
+],
+"nameEn": "Caesar Clown"
+},
+{
+"id": "op10-op10-007",
+"num": "OP10-007",
+"name": "Soldat de César",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-007_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817014
+}
+],
+"nameEn": "Ceaser Soldier"
+},
+{
+"id": "op10-op10-008",
+"num": "OP10-008",
+"name": "Scotch",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-008_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817013
+}
+]
+},
+{
+"id": "op10-op10-009",
+"num": "OP10-009",
+"name": "Smiley",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-009_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817015
+}
+]
+},
+{
+"id": "op10-op10-010",
+"num": "OP10-010",
+"name": "Chadros Higelyges (Barbe Brune)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-010_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817016
+}
+],
+"nameEn": "Chadros.Higelyges (Brownbeard)"
+},
+{
+"id": "op10-op10-011",
+"num": "OP10-011",
+"name": "Tony-Tony Chopper",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-011_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817017
+}
+],
+"nameEn": "Tony Tony.Chopper"
+},
+{
+"id": "op10-op10-012",
+"num": "OP10-012",
+"name": "Dragon numéro treize",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-012_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817018
+}
+],
+"nameEn": "Dragon Number Thirteen"
+},
+{
+"id": "op10-op10-013",
+"num": "OP10-013",
+"name": "Nami",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-013_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817019
+}
+]
+},
+{
+"id": "op10-op10-014",
+"num": "OP10-014",
+"name": "Franky",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-014_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817020
+}
+]
+},
+{
+"id": "op10-op10-015",
+"num": "OP10-015",
+"name": "Mocha",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-015_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817021
+}
+]
+},
+{
+"id": "op10-op10-016",
+"num": "OP10-016",
+"name": "Monet",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-016_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817022
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817023,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-016_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-017",
+"num": "OP10-017",
+"name": "Rock",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-017_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817024
+}
+]
+},
+{
+"id": "op10-op10-018",
+"num": "OP10-018",
+"name": "Igloo renforcé",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-018_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817025
+}
+],
+"nameEn": "Ten-Layer Igloo"
+},
+{
+"id": "op10-op10-019",
+"num": "OP10-019",
+"name": "Trépas divin",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-019_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817026
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817027,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-019_p1_EN.webp"
+}
+],
+"nameEn": "Divine Departure"
+},
+{
+"id": "op10-op10-020",
+"num": "OP10-020",
+"name": "Gum Gum Soucoupe volante",
+"rarity": "Peu commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-020_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817028
+}
+],
+"nameEn": "Gum-Gum UFO"
+},
+{
+"id": "op10-op10-021",
+"num": "OP10-021",
+"name": "Punk Hazard",
+"rarity": "Commune",
+"cat": "Lieu",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-021_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817029
+}
+]
+},
+{
+"id": "op10-op10-022",
+"num": "OP10-022",
+"name": "Trafalgar Law",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-022_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817030
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817031,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-022_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-023",
+"num": "OP10-023",
+"name": "Issho",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-023_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817032
+}
+]
+},
+{
+"id": "op10-op10-024",
+"num": "OP10-024",
+"name": "Edward Newgate",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-024_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817033
+}
+],
+"nameEn": "Edward.Newgate"
+},
+{
+"id": "op10-op10-025",
+"num": "OP10-025",
+"name": "Ener",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-025_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817034
+}
+],
+"nameEn": "Enel"
+},
+{
+"id": "op10-op10-026",
+"num": "OP10-026",
+"name": "Kinémon",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-026_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817035
+}
+],
+"nameEn": "Kin'emon"
+},
+{
+"id": "op10-op10-027",
+"num": "OP10-027",
+"name": "Kinémon",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-027_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817036
+}
+],
+"nameEn": "Kin'emon"
+},
+{
+"id": "op10-op10-028",
+"num": "OP10-028",
+"name": "Momonosuké Kozuki",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-028_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817037
+}
+],
+"nameEn": "Kouzuki Momonosuke"
+},
+{
+"id": "op10-op10-029",
+"num": "OP10-029",
+"name": "Dracule Mihawk",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-029_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817038
+}
+]
+},
+{
+"id": "op10-op10-030",
+"num": "OP10-030",
+"name": "Smoker",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-030_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817039
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817040,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-030_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-031",
+"num": "OP10-031",
+"name": "Sengoku",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-031_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817041
+}
+]
+},
+{
+"id": "op10-op10-032",
+"num": "OP10-032",
+"name": "Tashigi",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-032_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817042
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817043,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-032_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-033",
+"num": "OP10-033",
+"name": "Nami",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-033_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817044
+}
+]
+},
+{
+"id": "op10-op10-034",
+"num": "OP10-034",
+"name": "Franky",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-034_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817045
+}
+]
+},
+{
+"id": "op10-op10-035",
+"num": "OP10-035",
+"name": "Brook",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-035_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817046
+}
+]
+},
+{
+"id": "op10-op10-036",
+"num": "OP10-036",
+"name": "Perona",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-036_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817047
+}
+]
+},
+{
+"id": "op10-op10-037",
+"num": "OP10-037",
+"name": "Lim",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-037_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817048
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817049,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-037_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-038",
+"num": "OP10-038",
+"name": "Roronoa Zoro",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-038_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817050
+}
+]
+},
+{
+"id": "op10-op10-039",
+"num": "OP10-039",
+"name": "Gum Gum Dragon Fire Pistol Twister Star",
+"rarity": "Peu commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-039_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817051
+}
+],
+"nameEn": "Gum-Gum Dragon Fire Pistol Twister Star"
+},
+{
+"id": "op10-op10-040",
+"num": "OP10-040",
+"name": "Les faibles ne peuvent pas choisir leur mort",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-040_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817052
+}
+],
+"nameEn": "The Weak Do Not Have the Right to Choose How They Die"
+},
+{
+"id": "op10-op10-041",
+"num": "OP10-041",
+"name": "Radio Knife",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-041_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817053
+}
+]
+},
+{
+"id": "op10-op10-042",
+"num": "OP10-042",
+"name": "Usopp",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-042_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817054
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817055,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-042_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-043",
+"num": "OP10-043",
+"name": "Bully",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-043_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817056
+}
+],
+"nameEn": "Moocy"
+},
+{
+"id": "op10-op10-044",
+"num": "OP10-044",
+"name": "Kabu",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-044_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817057
+}
+],
+"nameEn": "Cub"
+},
+{
+"id": "op10-op10-045",
+"num": "OP10-045",
+"name": "Cavendish",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-045_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817058
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817059,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-045_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-046",
+"num": "OP10-046",
+"name": "Kyros",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-046_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817060
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817061,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-046_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-047",
+"num": "OP10-047",
+"name": "Koala",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-047_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817062
+}
+]
+},
+{
+"id": "op10-op10-048",
+"num": "OP10-048",
+"name": "Sai",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-048_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817063
+}
+]
+},
+{
+"id": "op10-op10-049",
+"num": "OP10-049",
+"name": "Sabo",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-049_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817064
+}
+]
+},
+{
+"id": "op10-op10-050",
+"num": "OP10-050",
+"name": "Hajrudin",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-050_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817065
+}
+]
+},
+{
+"id": "op10-op10-051",
+"num": "OP10-051",
+"name": "Hack",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-051_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817066
+}
+]
+},
+{
+"id": "op10-op10-052",
+"num": "OP10-052",
+"name": "Bartolomeo",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-052_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817067
+}
+]
+},
+{
+"id": "op10-op10-053",
+"num": "OP10-053",
+"name": "Bee Anne",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-053_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817068
+}
+],
+"nameEn": "Bian"
+},
+{
+"id": "op10-op10-054",
+"num": "OP10-054",
+"name": "Blue Gilly",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-054_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817069
+}
+]
+},
+{
+"id": "op10-op10-055",
+"num": "OP10-055",
+"name": "Marco",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-055_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817070
+}
+]
+},
+{
+"id": "op10-op10-056",
+"num": "OP10-056",
+"name": "Manshelly",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-056_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817071
+}
+],
+"nameEn": "Mansherry"
+},
+{
+"id": "op10-op10-057",
+"num": "OP10-057",
+"name": "Léo",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-057_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817072
+}
+],
+"nameEn": "Leo"
+},
+{
+"id": "op10-op10-058",
+"num": "OP10-058",
+"name": "Rebecca",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-058_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817073
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817074,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-058_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-059",
+"num": "OP10-059",
+"name": "Laissez-moi... vous... montrer... le chemin !!",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-059_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817075
+}
+],
+"nameEn": "Fo...llow...Me...and...I...Will...Gui...de...You"
+},
+{
+"id": "op10-op10-060",
+"num": "OP10-060",
+"name": "Barri Barri Bullet",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-060_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817076
+}
+],
+"nameEn": "Barrier-Barrier Pistol"
+},
+{
+"id": "op10-op10-061",
+"num": "OP10-061",
+"name": "Technique spéciale bille longue distance, étoile psyché",
+"rarity": "Peu commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-061_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817077
+}
+],
+"nameEn": "Special Long-Range Attack!! Bagworm"
+},
+{
+"id": "op10-op10-062",
+"num": "OP10-062",
+"name": "Violette",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-062_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817078
+}
+],
+"nameEn": "Violet"
+},
+{
+"id": "op10-op10-063",
+"num": "OP10-063",
+"name": "Sanji Vinsmoke",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-063_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817079
+}
+],
+"nameEn": "Vinsmoke Sanji"
+},
+{
+"id": "op10-op10-064",
+"num": "OP10-064",
+"name": "Soldat clone",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-064_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817080
+}
+],
+"nameEn": "Clone Soldier"
+},
+{
+"id": "op10-op10-065",
+"num": "OP10-065",
+"name": "Sugar",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-065_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817081
+}
+]
+},
+{
+"id": "op10-op10-066",
+"num": "OP10-066",
+"name": "Jora",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-066_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817082
+}
+],
+"nameEn": "Giolla"
+},
+{
+"id": "op10-op10-067",
+"num": "OP10-067",
+"name": "Señor Pink",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-067_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817083
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817084,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-067_p1_EN.webp"
+}
+],
+"nameEn": "Senor Pink"
+},
+{
+"id": "op10-op10-068",
+"num": "OP10-068",
+"name": "Diamante",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-068_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817085
+}
+]
+},
+{
+"id": "op10-op10-069",
+"num": "OP10-069",
+"name": "Fighting Fish",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-069_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817086
+}
+]
+},
+{
+"id": "op10-op10-070",
+"num": "OP10-070",
+"name": "Trébol",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-070_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817087
+}
+],
+"nameEn": "Trebol"
+},
+{
+"id": "op10-op10-071",
+"num": "OP10-071",
+"name": "Don Quijote Doflamingo",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-071_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817088
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817089,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-071_p1_EN.webp"
+}
+],
+"nameEn": "Donquixote Doflamingo"
+},
+{
+"id": "op10-op10-072",
+"num": "OP10-072",
+"name": "Don Quijote Rosinante",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-072_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817090
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817091,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-072_p1_EN.webp"
+}
+],
+"nameEn": "Donquixote Rosinante"
+},
+{
+"id": "op10-op10-073",
+"num": "OP10-073",
+"name": "Buffalo",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-073_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817092
+}
+]
+},
+{
+"id": "op10-op10-074",
+"num": "OP10-074",
+"name": "Pica",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-074_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817093
+}
+]
+},
+{
+"id": "op10-op10-075",
+"num": "OP10-075",
+"name": "Foxy",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-075_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817094
+}
+]
+},
+{
+"id": "op10-op10-076",
+"num": "OP10-076",
+"name": "Baby 5",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-076_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817095
+}
+]
+},
+{
+"id": "op10-op10-077",
+"num": "OP10-077",
+"name": "Bellamy",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-077_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817096
+}
+]
+},
+{
+"id": "op10-op10-078",
+"num": "OP10-078",
+"name": "Alors ne vous avisez plus jamais de vous moquer d'eux...",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-078_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817097
+}
+],
+"nameEn": "I Do Not Forgive Those Who Laugh at My Family!!!"
+},
+{
+"id": "op10-op10-079",
+"num": "OP10-079",
+"name": "God Thread",
+"rarity": "Peu commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-079_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817098
+}
+]
+},
+{
+"id": "op10-op10-080",
+"num": "OP10-080",
+"name": "Little Black Bears",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-080_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817099
+}
+]
+},
+{
+"id": "op10-op10-081",
+"num": "OP10-081",
+"name": "Usopp",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-081_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817100
+}
+]
+},
+{
+"id": "op10-op10-082",
+"num": "OP10-082",
+"name": "Kuzan",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-082_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817101
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817102,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-082_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-083",
+"num": "OP10-083",
+"name": "Momonosuké Kozuki",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-083_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817103
+}
+],
+"nameEn": "Kouzuki Momonosuke"
+},
+{
+"id": "op10-op10-084",
+"num": "OP10-084",
+"name": "Sanjuan Wolf",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-084_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817104
+}
+],
+"nameEn": "Sanjuan.Wolf"
+},
+{
+"id": "op10-op10-085",
+"num": "OP10-085",
+"name": "Jesus Burgess",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-085_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817105
+}
+]
+},
+{
+"id": "op10-op10-086",
+"num": "OP10-086",
+"name": "Shiliew",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-086_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817106
+}
+],
+"nameEn": "Shiryu"
+},
+{
+"id": "op10-op10-087",
+"num": "OP10-087",
+"name": "Tony-Tony Chopper",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-087_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817107
+}
+],
+"nameEn": "Tony Tony.Chopper"
+},
+{
+"id": "op10-op10-088",
+"num": "OP10-088",
+"name": "Nami",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-088_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817108
+}
+]
+},
+{
+"id": "op10-op10-089",
+"num": "OP10-089",
+"name": "Nico Robin",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-089_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817109
+}
+]
+},
+{
+"id": "op10-op10-090",
+"num": "OP10-090",
+"name": "Franky",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-090_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817110
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817111,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-090_p1_EN.webp"
+}
+]
+},
+{
+"id": "op10-op10-091",
+"num": "OP10-091",
+"name": "Brook",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-091_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817112
+}
+]
+},
+{
+"id": "op10-op10-092",
+"num": "OP10-092",
+"name": "Perona",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-092_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817113
+}
+]
+},
+{
+"id": "op10-op10-093",
+"num": "OP10-093",
+"name": "Don Quijote Saint Homing",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-093_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817114
+}
+],
+"nameEn": "Saint Homing"
+},
+{
+"id": "op10-op10-094",
+"num": "OP10-094",
+"name": "Ryuma",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-094_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817115
+}
+]
+},
+{
+"id": "op10-op10-095",
+"num": "OP10-095",
+"name": "Roronoa Zoro",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-095_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817116
+}
+]
+},
+{
+"id": "op10-op10-096",
+"num": "OP10-096",
+"name": "Disons que les sept grands corsaires ne nous sont plus d'aucune utilité !!",
+"rarity": "Peu commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-096_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817117
+}
+],
+"nameEn": "There’s No Longer Any Need for the Seven Warlords of the Sea!!!"
+},
+{
+"id": "op10-op10-097",
+"num": "OP10-097",
+"name": "Gum Gum Rhino Schneider",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-097_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817118
+}
+],
+"nameEn": "Gum-Gum Rhino Schneider"
+},
+{
+"id": "op10-op10-098",
+"num": "OP10-098",
+"name": "Libération",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-098_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817119
+}
+],
+"nameEn": "Liberation"
+},
+{
+"id": "op10-op10-099",
+"num": "OP10-099",
+"name": "Eustass \"Captain\" Kidd",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-099_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817120
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817121,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-099_p1_EN.webp"
+}
+],
+"nameEn": "Eustass\"Captain\"Kid"
+},
+{
+"id": "op10-op10-100",
+"num": "OP10-100",
+"name": "Inazuma",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-100_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817122
+}
+]
+},
+{
+"id": "op10-op10-101",
+"num": "OP10-101",
+"name": "Urouge",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-101_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817123
+}
+]
+},
+{
+"id": "op10-op10-102",
+"num": "OP10-102",
+"name": "Emporio Ivankov",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-102_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817124
+}
+],
+"nameEn": "Emporio.Ivankov"
+},
+{
+"id": "op10-op10-103",
+"num": "OP10-103",
+"name": "Capone \"Gang\" Bege",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-103_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817125
+}
+],
+"nameEn": "Capone\"Gang\"Bege"
+},
+{
+"id": "op10-op10-104",
+"num": "OP10-104",
+"name": "Caribou",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-104_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817126
+}
+]
+},
+{
+"id": "op10-op10-105",
+"num": "OP10-105",
+"name": "Cavendish",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-105_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817127
+}
+]
+},
+{
+"id": "op10-op10-106",
+"num": "OP10-106",
+"name": "Killer",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-106_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817128
+}
+]
+},
+{
+"id": "op10-op10-107",
+"num": "OP10-107",
+"name": "Jewelry Bonney",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-107_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817129
+}
+]
+},
+{
+"id": "op10-op10-108",
+"num": "OP10-108",
+"name": "Scratchmen Apoo",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-108_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817130
+}
+]
+},
+{
+"id": "op10-op10-109",
+"num": "OP10-109",
+"name": "Basil Hawkins",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-109_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817131
+}
+]
+},
+{
+"id": "op10-op10-110",
+"num": "OP10-110",
+"name": "Heat et Wire",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-110_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817132
+}
+],
+"nameEn": "Heat & Wire"
+},
+{
+"id": "op10-op10-111",
+"num": "OP10-111",
+"name": "Monkey D. Luffy",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-111_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817133
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817134,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-111_p1_EN.webp"
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "op10-op10-112",
+"num": "OP10-112",
+"name": "Eustass \"Captain\" Kidd",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-112_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817135
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817136,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-112_p1_EN.webp"
+}
+],
+"nameEn": "Eustass\"Captain\"Kid"
+},
+{
+"id": "op10-op10-113",
+"num": "OP10-113",
+"name": "Roronoa Zoro",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-113_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817137
+}
+]
+},
+{
+"id": "op10-op10-114",
+"num": "OP10-114",
+"name": "X-Drake",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-114_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817138
+}
+],
+"nameEn": "X.Drake"
+},
+{
+"id": "op10-op10-115",
+"num": "OP10-115",
+"name": "À bientôt... dans le \"Nouveau Monde\"",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-115_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817139
+}
+],
+"nameEn": "Let's Meet Again in the New World"
+},
+{
+"id": "op10-op10-116",
+"num": "OP10-116",
+"name": "Damned Punk",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-116_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817140
+}
+]
+},
+{
+"id": "op10-op10-117",
+"num": "OP10-117",
+"name": "ROOM",
+"rarity": "Peu commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-117_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817141
+}
+]
+},
+{
+"id": "op10-op10-118",
+"num": "OP10-118",
+"name": "Monkey D. Luffy",
+"rarity": "Secrète rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-118_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817142
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817143,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-118_p1_EN.webp"
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "op10-op10-119",
+"num": "OP10-119",
+"name": "Trafalgar Law",
+"rarity": "Secrète rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-119_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 817144
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 817145,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-119_p1_EN.webp"
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel",
+"cm": 817146,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-119_p2_EN.webp"
+}
+]
+},
+{
+"id": "op10-eb01-056",
+"num": "EB01-056",
+"name": "Charlotte Flampée",
+"rarity": "SP",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/EB01/EB01-056_p2_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "SP",
+"type": "sp",
+"main": 1,
+"cm": 816999
+}
+],
+"nameEn": "Charlotte Flampe"
+},
+{
+"id": "op10-op07-021",
+"num": "OP07-021",
+"name": "Urouge",
+"rarity": "SP",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP07/OP07-021_p1_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "SP",
+"type": "sp",
+"main": 1,
+"cm": 817000
+}
+]
+},
+{
+"id": "op10-st12-012",
+"num": "ST12-012",
+"name": "Charlotte Pudding",
+"rarity": "SP",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST12/ST12-012_p1_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "SP",
+"type": "sp",
+"main": 1,
+"cm": 817147
+}
+]
+},
+{
+"id": "op10-st14-003",
+"num": "ST14-003",
+"name": "Sanji",
+"rarity": "SP",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-003_p1_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "SP",
+"type": "sp",
+"main": 1,
+"cm": 817148
+}
+]
+},
+{
+"id": "op10-st15-002",
+"num": "ST15-002",
+"name": "Edward Newgate",
+"rarity": "SP",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST15/ST15-002_p1_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "SP",
+"type": "sp",
+"main": 1,
+"cm": 817149
+}
+],
+"nameEn": "Edward.Newgate"
+},
+{
+"id": "op10-st18-001",
+"num": "ST18-001",
+"name": "Usohachi",
+"rarity": "SP",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST18/ST18-001_p1_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "SP",
+"type": "sp",
+"main": 1,
+"cm": 817150
+}
+],
+"nameEn": "Uso-Hachi"
+}
+]
+}

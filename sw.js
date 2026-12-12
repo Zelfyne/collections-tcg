@@ -5,7 +5,7 @@
  * - Images des cartes (TCGdex, Scryfall) : cache d'abord, conservées pour le hors-ligne.
  * - Supabase et le reste : réseau direct.
  */
-const VERSION = 'v18';
+const VERSION = 'v19';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
@@ -64,7 +64,7 @@ self.addEventListener('message', (e) => {
   if (e.data === 'version') e.ports[0]?.postMessage(VERSION);
 });
 
-const IMG_HOSTS = new Set(['assets.tcgdex.net', 'assets.pokemon.com', 'cards.scryfall.io', 'svgs.scryfall.io', 'www.wowcards.info', 'cdn.starwarsunlimited.com']);
+const IMG_HOSTS = new Set(['assets.tcgdex.net', 'assets.pokemon.com', 'cards.scryfall.io', 'svgs.scryfall.io', 'www.wowcards.info', 'cdn.starwarsunlimited.com', 'limitlesstcg.nyc3.cdn.digitaloceanspaces.com']);
 
 self.addEventListener('fetch', (e) => {
   const req = e.request;

@@ -15,6 +15,7 @@ export const LICENCES = {
   topps: 'Topps',
   wow: 'World of Warcraft',
   swu: 'Star Wars Unlimited',
+  op: 'One Piece',
 };
 
 async function getJSON(url) {

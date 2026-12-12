@@ -43,7 +43,7 @@ export function detectKind(head) {
   return null;
 }
 
-const LIC = { pokemon: 'pokemon', 'pokémon': 'pokemon', pkm: 'pokemon', magic: 'magic', mtg: 'magic', topps: 'topps', wow: 'wow', warcraft: 'wow', 'world of warcraft': 'wow', swu: 'swu', 'star wars unlimited': 'swu', 'star wars': 'swu' };
+const LIC = { pokemon: 'pokemon', 'pokémon': 'pokemon', pkm: 'pokemon', magic: 'magic', mtg: 'magic', topps: 'topps', wow: 'wow', warcraft: 'wow', 'world of warcraft': 'wow', swu: 'swu', 'star wars unlimited': 'swu', 'star wars': 'swu', op: 'op', 'one piece': 'op', onepiece: 'op', optcg: 'op' };
 const licOf = (s) => LIC[norm(s)] || LIC[norm(s).split(/\s/)[0]] || null;
 
 const LANG = { fr: 'fr', francais: 'fr', french: 'fr', en: 'en', anglais: 'en', english: 'en', jp: 'ja', ja: 'ja', japonais: 'ja',
@@ -60,12 +60,14 @@ export function matchVariant(card, version, licence) {
   const main = mainVariant(card);
   const v = norm(version);
   if (!v || ['standard', 'normale', 'normal', 'non holo', 'base'].includes(v)) {
-    if (licence === 'magic' || licence === 'wow' || licence === 'swu') return vs.find((x) => x.k === 'normal') || main;
+    if (licence === 'magic' || licence === 'wow' || licence === 'swu' || licence === 'op') return vs.find((x) => x.k === 'normal') || main;
     return main;
   }
-  if (licence === 'magic' || licence === 'topps' || licence === 'wow' || licence === 'swu') {
-    const same = vs.find((x) => flat(x.label) === flat(v));
+  if (licence === 'magic' || licence === 'topps' || licence === 'wow' || licence === 'swu' || licence === 'op') {
+    const same = vs.find((x) => flat(x.label) === flat(v) || x.k === flat(v));
     if (same) return same;
+    // One Piece : « AA », « alt art », « parallel » = première parallèle
+    if (licence === 'op' && /^(aa|alt|parallel)/.test(v)) return vs.find((x) => x.type === 'parallel') || null;
     if (/foil|brillant/.test(v)) return vs.find((x) => x.k === (/grav|etch/.test(v) ? 'etched' : 'foil')) || vs.find((x) => x.k === 'etched' || x.k === 'foil') || null;
     return vs.find((x) => flat(x.label) === flat(v)) || null;
   }
@@ -152,7 +154,9 @@ export async function analyseCollection(rows, onProgress = () => {}) {
     if (!card) {
       const candidates = [r.extension, cid.replace(/-[^-]+$/, '')].filter(Boolean);
       for (const ext of candidates) {
-        const info = idx.sets.find((s) => s.licence === licence && (s.id === ext || s.id.toLowerCase() === ext.toLowerCase() || (s.aliases || []).includes(ext)));
+        // One Piece : « OP-13 », « OP13 » ou « OP14-EB04 » pour op13 / op14
+        const opId = licence === 'op' ? ext.toLowerCase().replace(/-/g, '').replace(/eb04$/, '') : null;
+        const info = idx.sets.find((s) => s.licence === licence && (s.id === ext || s.id.toLowerCase() === ext.toLowerCase() || s.id === opId || (s.aliases || []).includes(ext)));
         if (!info) continue;
         sd = await getSetData(licence, info.id).catch(() => null);
         if (!sd) continue;
