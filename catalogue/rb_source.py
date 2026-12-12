@@ -110,7 +110,9 @@ def build(sid, en, fr, size, prods):
                 sp, n, suf = code(x)
                 i = group.index(x)
                 if x is base:
-                    v = {"k": "normal", "label": "Normale", "type": "normal", "main": 1}
+                    # rares et épiques n'existent qu'en foil : une seule version, appelée « Foil » (clé « normal »)
+                    foil_only = rar_id not in ("common", "uncommon")
+                    v = {"k": "normal", "label": "Foil" if foil_only else "Normale", "type": "foil" if foil_only else "normal", "main": 1}
                 elif sp:
                     v = {"k": f"sp{n}", "label": "Spéciale", "type": "special"}
                 elif suf in ("a", "*"):
