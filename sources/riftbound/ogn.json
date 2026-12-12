@@ -1,0 +1,7356 @@
+{
+"code": "OGN",
+"cards": [
+{
+"id": "ogn-1",
+"num": "1",
+"name": "Blazing Scorcher",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/15ed971e4029a92b362a81ccadf309fb81e40b81-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845712
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845712,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-2",
+"num": "2",
+"name": "Brazen Buccaneer",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d481971f7560e7235e7d6934767da18daa019eff-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845880
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845880,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-3",
+"num": "3",
+"name": "Chemtech Enforcer",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/19dcf211457d9c9c6e9ea0cd32af76c2c92a3160-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845881
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845881,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-4",
+"num": "4",
+"name": "Cleave",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/95d476a1e88ff547fb846149619177bc7e3cea9f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845883
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845883,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-5",
+"num": "5",
+"name": "Disintegrate",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a27374ac3a81f3dfefb43c3c3237c23b4883cb5a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845884
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845884,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-6",
+"num": "6",
+"name": "Flame Chompers",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1f6f5ebd18e5daac30d62626fddd785c4b457c2b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845885
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845885,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-7",
+"num": "7",
+"name": "Fury Rune",
+"rarity": "Commun",
+"cat": "Rune",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845886
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845886,
+"cmf": "foil"
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "7a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ad4076f432f42212ac0f739cfaa20a2d56bb918d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 845887,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-8",
+"num": "8",
+"name": "Get Excited!",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2906c932c482af17fbb2979a8c42a6992f95d6a6-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845888
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845888,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-9",
+"num": "9",
+"name": "Hextech Ray",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1e7d12693822c38377ddc8f15db23e2f9b6d560a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845889
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845889,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-10",
+"num": "10",
+"name": "Legion Rearguard",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/aedece01c7792c689050460db1670e6b9b15b61f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845890
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845890,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-11",
+"num": "11",
+"name": "Magma Wurm",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f6565b15f65f538804e6a56623c8aa2eedeffc22-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845891
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845891,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-12",
+"num": "12",
+"name": "Noxus Hopeful",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845892
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845892,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-13",
+"num": "13",
+"name": "Pouty Poro",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845893
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845893,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-14",
+"num": "14",
+"name": "Sky Splitter",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/01faae468720dd5bf5e3fe12ba56c01af70263be-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 845894
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 845894,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-15",
+"num": "15",
+"name": "Captain Farron",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4c65e2cae6748590f589ad8b26bc5a20c0d770c2-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847128
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847128,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-16",
+"num": "16",
+"name": "Dangerous Duo",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3c02ea9e438d407c739276b788e015ac93843651-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847129
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847129,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-17",
+"num": "17",
+"name": "Iron Ballista",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9b5cfe757b6067994e17e284eba46433880a1461-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847131
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847131,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-18",
+"num": "18",
+"name": "Noxus Saboteur",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b78f0c822cb984db24ac3f1956cc8c10f8f88b22-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847133
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847133,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-19",
+"num": "19",
+"name": "Raging Soul",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/037647d0decc94ff4a5d53b11cf36afe9d849533-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847134
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847134,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-20",
+"num": "20",
+"name": "Scrapyard Champion",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/10f096d2b469fd73329386e5efe88c9bec667d7c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847135
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847135,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-21",
+"num": "21",
+"name": "Sun Disc",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/146d7514f15e6674f471f3aa9c3fadf22c0b634b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847136
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847136,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-22",
+"num": "22",
+"name": "Thermo Beam",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/88661e852b864491e6d7f5f087caf4263f61c361-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847137
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847137,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-23",
+"num": "23",
+"name": "Unlicensed Armory",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1a80bedd893d9024fc90f108da36b4fd1d496ad6-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847138
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847138,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-24",
+"num": "24",
+"name": "Void Seeker",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847139
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847139,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-25",
+"num": "25",
+"name": "Blind Fury",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d74ba4998df9348408f1400090a0b0737c675fbd-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847140,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-26",
+"num": "26",
+"name": "Brynhir Thundersong",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44e805aa0f2928acf1156eef692403df319b333a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847141,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-27",
+"num": "27",
+"name": "Darius, Trifarian",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847142,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "27a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a0b20c3898e2e0e357a4a70ee47ec951adfc3ce0-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847143,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-28",
+"num": "28",
+"name": "Draven, Showboat",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7600d6cea66e8146ea2202f72cb9035cb44608a3-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847144,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-29",
+"num": "29",
+"name": "Falling Star",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847145,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-30",
+"num": "30",
+"name": "Jinx, Demolitionist",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d6cac988aa7798945e550eba6841d3993868c4a4-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847146,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "30a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/15834f1d0179e8f00a4555aaa02e371a55844604-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847147,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-31",
+"num": "31",
+"name": "Raging Firebrand",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9566fc064c098bd7f3540f3074dc6353c7ca5663-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847148,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-32",
+"num": "32",
+"name": "Ravenborn Tome",
+"rarity": "Rare",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/81f968126026635e5b9a2fa1048fc979fcd13a1d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847149,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-33",
+"num": "33",
+"name": "Shakedown",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ab71d92c94bf609e2fa6efc8fec06fe1e8b10108-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847150,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-34",
+"num": "34",
+"name": "Tryndamere, Barbarian",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/124c93495c927be1baea03fdacf6c7b283cf8b6c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847151,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-35",
+"num": "35",
+"name": "Vayne, Hunter",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b38a22e6f4bfaa8589f32754a7466fe5214e81b5-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847152,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-36",
+"num": "36",
+"name": "Vi, Destructive",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847153,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-37",
+"num": "37",
+"name": "Immortal Phoenix",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b623ae985bf5f362b6d8d4a17e9b8146aeae3c3-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847154,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-38",
+"num": "38",
+"name": "Kadregrin the Infernal",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/733c32b1fccc7e2983cbb3586358152f90a6df04-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847155,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-39",
+"num": "39",
+"name": "Kai'Sa, Survivor",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847156,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "39a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1afde9afb47444a2bb455965f0f1b40ad2650cf6-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847157,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-40",
+"num": "40",
+"name": "Seal of Rage",
+"rarity": "Épique",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fbdd14adb40b0ca46b89f476a356fa21413d812e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847158,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-41",
+"num": "41",
+"name": "Volibear, Furious",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c9165d49b8caae9a856433cd5151e8b368eb80b5-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847159,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "41a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bddcfd0d2897f615555ca6bcf597fb057743545c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847160,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-42",
+"num": "42",
+"name": "Calm Rune",
+"rarity": "Commun",
+"cat": "Rune",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847161
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847161,
+"cmf": "foil"
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "42a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5f47f606b0a9570f1d8d5688126b716b1382cdf9-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847162,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-43",
+"num": "43",
+"name": "Charm",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847163
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847163,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-44",
+"num": "44",
+"name": "Clockwork Keeper",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/417e606418349bb25d4b07d460fa043ad85f2778-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847164
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847164,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-45",
+"num": "45",
+"name": "Defy",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847165
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847165,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-46",
+"num": "46",
+"name": "En Garde",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847166
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847166,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-47",
+"num": "47",
+"name": "Find Your Center",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cd9d798b496fdce133c5b0106d636a230b6e7ebe-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847167
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847167,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-48",
+"num": "48",
+"name": "Meditation",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7103336ab0d7f7bebdaa4155e4258d8d9beb06de-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847168
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847168,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-49",
+"num": "49",
+"name": "Playful Phantom",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3171ef8c7968b0dfe088725b9721b19d175bdb1e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847169
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847169,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-50",
+"num": "50",
+"name": "Rune Prison",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/21867baeaced3c22cda5f40f6b6c9a8dad4b7042-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847170
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847170,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-51",
+"num": "51",
+"name": "Solari Shieldbearer",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9387ea6480c9fd6991760b07a178c07a5fcf1c57-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847171
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847171,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-52",
+"num": "52",
+"name": "Stalwart Poro",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847172
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847172,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-53",
+"num": "53",
+"name": "Stand United",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4d10570e70a998de520d4baba254c3b726caa4f0-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847173
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847173,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-54",
+"num": "54",
+"name": "Sunlit Guardian",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/28bce7a662b9008f65565300f828d98790a641e1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847174
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847174,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-55",
+"num": "55",
+"name": "Wielder of Water",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5b38a7758705bd739caf07b5c0c49482a4a23015-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847175
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847175,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-56",
+"num": "56",
+"name": "Adaptatron",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a3ddb00a2a872eaceb96469739531414aa27455d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847176
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847176,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-57",
+"num": "57",
+"name": "Block",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/36f7352e715fe073631ed85be41408c9a38ab865-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847177
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847177,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-58",
+"num": "58",
+"name": "Discipline",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847178
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847178,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-59",
+"num": "59",
+"name": "Eclipse Herald",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bbe4fec278b8960681f97da658dc2f06ee46c4bd-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847179
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847179,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-60",
+"num": "60",
+"name": "Mask of Foresight",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/03824709acbb4151d13b083a842c4702a3e61221-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847180
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847180,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-61",
+"num": "61",
+"name": "Poro Herder",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/166b718a8517fcceac7e7d4f6acbc4fa0bbc2c55-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847181
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847181,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-62",
+"num": "62",
+"name": "Reinforce",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5bb4ce960c7636dac103c560a2e2f4e32f9d5390-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847182
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847182,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-63",
+"num": "63",
+"name": "Spirit's Refuge",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/26d5e54580d1f17ed6c35a66ac6a90ce56c99ec8-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847183
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847183,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-64",
+"num": "64",
+"name": "Wind Wall",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/72c4dbe48d06916c847dab40340e5f05228fadfe-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847184
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847184,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-65",
+"num": "65",
+"name": "Wizened Elder",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b98797789ad7e3a6cf52126b82a42ec6f269bb7-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847185
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847185,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-66",
+"num": "66",
+"name": "Ahri, Alluring",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fabbcc2f83f397cf07299236a702db05a151053b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847186,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "66a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/018ef85ca20f19dcf9bedd9cec995b8f96654650-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847187,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-67",
+"num": "67",
+"name": "Blitzcrank, Impassive",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847188,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-68",
+"num": "68",
+"name": "Caitlyn, Patrolling",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/51e6bacf25d19e7c391367ff107efb9e0b9f1ff5-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847189,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-69",
+"num": "69",
+"name": "Last Stand",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9062d372d299c5c6a0c679f0ff07ba71590ca5f1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847190,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-70",
+"num": "70",
+"name": "Mageseeker Warden",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ae844b929f817cdf76fe40c7bf5d5fc02062bdac-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847191,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-71",
+"num": "71",
+"name": "Party Favors",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fddcef3c55663c5d6856f6d039d19cacfd64abb5-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847192,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-72",
+"num": "72",
+"name": "Solari Shrine",
+"rarity": "Rare",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/139a6d1c62a717bab4cdd75926e7f4aba6efb15d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847193,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-73",
+"num": "73",
+"name": "Sona, Harmonious",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8582f6430821fb912fcb3619c5ce9405f254cb2f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847194,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-74",
+"num": "74",
+"name": "Taric, Protector",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7d08e3f64401cb87b8a0564a1cbe6fc94aee03a7-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847195,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-75",
+"num": "75",
+"name": "Tasty Faefolk",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/65f69ca9a1087deb12e91fb6fdee7b6efd0c088f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847196,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-76",
+"num": "76",
+"name": "Yasuo, Remorseful",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1643a6c93626884c93363557e1a483642bda6c45-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847197,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "76a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/90d75d15da665dc96db000876c42e10221189c9b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847198,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-77",
+"num": "77",
+"name": "Zhonya's Hourglass",
+"rarity": "Rare",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847199,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-78",
+"num": "78",
+"name": "Lee Sin, Ascetic",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c6cc55639ad87cf9c8a74d6b3e5292d0b192c9b8-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847200,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "78a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/62b2dbd9df23815b609ecb6ebd82b89a61552561-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847201,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-79",
+"num": "79",
+"name": "Leona, Zealot",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3bd1e924bec41b0f733fc8b93dc8918ce5a53ba4-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847202,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "79a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4207494e77bfa61bdb9b1dd37b54d6401cd91826-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847203,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-80",
+"num": "80",
+"name": "Mystic Reversal",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/298fe91f9d76086b7d77880e11016ed46389b61b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847204,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-81",
+"num": "81",
+"name": "Seal of Focus",
+"rarity": "Épique",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/288c300c4e4cb10ecfe6c3cbb543d0636b306852-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847205,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-82",
+"num": "82",
+"name": "Whiteflame Protector",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a5cdd793736f915fa1b4ea388af66de7b2bc00cb-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847206,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-83",
+"num": "83",
+"name": "Consult the Past",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/198d950d3933972273ec714e9264cbd563ea6920-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847207
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847207,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-84",
+"num": "84",
+"name": "Eager Apprentice",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cf6d5447ff3634d8c2c0216cb2e5802fb5ca0b2e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847208
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847208,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-85",
+"num": "85",
+"name": "Falling Comet",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eaaf300a07d5b2927fe9a601d70f2a01b512cc7e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847209
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847209,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-86",
+"num": "86",
+"name": "Jeweled Colossus",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/775bea14038165fd9feb15c796ed84aa00a032e1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847210
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847210,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-87",
+"num": "87",
+"name": "Lecturing Yordle",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/62e22370dac35c18de21efbfce9c86ca821e9105-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847211
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847211,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-88",
+"num": "88",
+"name": "Mega-Mech",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f71db7b62798a2a10a1ab0d293c26ac9dd163c6a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847212
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847212,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-89",
+"num": "89",
+"name": "Mind Rune",
+"rarity": "Commun",
+"cat": "Rune",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847213
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847213,
+"cmf": "foil"
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "89a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c819ce0d1bd5f7619b686dccea5df23abb6e5b95-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847214,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-90",
+"num": "90",
+"name": "Orb of Regret",
+"rarity": "Commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fd883b646d1a3cdb1a03b0c19dc62c92ca552f4f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847215
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847215,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-91",
+"num": "91",
+"name": "Pit Crew",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8023223b55adc44bafe1f8c5f305d3dde6f6d114-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847216
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847216,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-92",
+"num": "92",
+"name": "Riptide Rex",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e09bf1fb6d72da31d415ea31ae7413fe7f02d650-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847217
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847217,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-93",
+"num": "93",
+"name": "Smoke Screen",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847218
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847218,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-94",
+"num": "94",
+"name": "Sprite Call",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ab3db48dcbb12b01151d3a08c2412020380b7ca5-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847219
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847219,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-95",
+"num": "95",
+"name": "Stupefy",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/837a5976192bbf8bdb4086429802167548ecc119-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847220
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847220,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-96",
+"num": "96",
+"name": "Watchful Sentry",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d84da2c62b1e218a0a74b227c49ce8a953918ebd-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847221
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847221,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-97",
+"num": "97",
+"name": "Blastcone Fae",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fac53b2216490c99ad7ce11dc5e663a692d6c104-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847222
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847222,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-98",
+"num": "98",
+"name": "Energy Conduit",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f0e0a67e9e9b1d45d12d248df78b4e643b70bdc1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847223
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847223,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-99",
+"num": "99",
+"name": "Garbage Grabber",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/199f21237aeee2582904463a15ec62ce29452c10-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847224
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847224,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-100",
+"num": "100",
+"name": "Gemcraft Seer",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4b6965bd592a5f602ab932094d677b6c85b2372b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847225
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847225,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-101",
+"num": "101",
+"name": "Mushroom Pouch",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ef5b3125fda91c0d0a02b7e6dfb7d3d5bafa8bd0-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847226
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847226,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-102",
+"num": "102",
+"name": "Portal Rescue",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bafb4c68fa9a3eb71fecd0cdffb9e20b9f68d532-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847227
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847227,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-103",
+"num": "103",
+"name": "Ravenbloom Student",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847228
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847228,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-104",
+"num": "104",
+"name": "Retreat",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/71ecf6c06d3110a81ac0f01c726c06921f479a13-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847229
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847229,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-105",
+"num": "105",
+"name": "Singularity",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/792edce1a64d4a92740aa3fa240e21e161513944-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847230
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847230,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-106",
+"num": "106",
+"name": "Sprite Mother",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/65c06528f88de1ac207b382d4830ccfdd08a2d12-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847231
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847231,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-107",
+"num": "107",
+"name": "Ava Achiever",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/93e91aa99eb09baa68dd95b0013a89d9ffde5240-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847232,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-108",
+"num": "108",
+"name": "Convergent Mutation",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/61d414fc67ff52b9082e282e628dd0916afd8454-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847233,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-109",
+"num": "109",
+"name": "Dr. Mundo, Expert",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cf51fe8bedf5139e8cc1fc062969949ea7b121f0-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847234,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-110",
+"num": "110",
+"name": "Ekko, Recurrent",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/65da19325b6def53d33c07bc1aa8f91fd2f1e723-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847235,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-111",
+"num": "111",
+"name": "Heimerdinger, Inventor",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5b14a5f9d567c90329c151a8cc72d870b47b1434-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847244,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-112",
+"num": "112",
+"name": "Kai'Sa, Evolutionary",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fc4ee60eaedd5c56a9222fd07482b6a86b11baa4-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847246,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "112a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e1868d991c27741ba802d19597e8e8a60cad54bf-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847250,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-113",
+"num": "113",
+"name": "Malzahar, Fanatic",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ba1fa3a18b1c2ff132ad536577e53deb49bce1f9-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847252,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-114",
+"num": "114",
+"name": "Progress Day",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b15f479a8f29e31b6e4c06cf2d7c8cb8630073ef-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847255,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-115",
+"num": "115",
+"name": "Promising Future",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1ea5e7e50aaecee0b2ee2657d3c829dff0718fba-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847256,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-116",
+"num": "116",
+"name": "Thousand-Tailed Watcher",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847257,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-117",
+"num": "117",
+"name": "Viktor, Innovator",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/35be0b10f13611b4f5d828f2a79001036ab57ba1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847258,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "117a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/76fe9587af5c6b07513294f171acb02a729424d1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847259,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-118",
+"num": "118",
+"name": "Wraith of Echoes",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/10785ab5267ca3ff2dea081d8d18ba47c3858517-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847262,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-119",
+"num": "119",
+"name": "Ahri, Inquisitive",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cfa28e1abcac1db780d11e82985e13ee5978290d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847263,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "119a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fdee4dc133661bd28a7ee8b9d5a2dda647e72a86-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847265,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-120",
+"num": "120",
+"name": "Seal of Insight",
+"rarity": "Épique",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9ee0dc0221f83d569e0f458374e40f7238f306c2-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847267,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-121",
+"num": "121",
+"name": "Teemo, Strategist",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b05f31bf744972983f61a9f5801b4ffd68fb9ebf-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847268,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "121a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e01afd8b5d5fd468264c2152c080eb4d1625e2aa-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847270,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-122",
+"num": "122",
+"name": "Time Warp",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b97bbcf3cf6cb6e5f4baaa1bfbb85dc860eb950b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847271,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-123",
+"num": "123",
+"name": "Unchecked Power",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c44cd1f6f41144c770ac79f10e5ae75f0c6d6435-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847273,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-124",
+"num": "124",
+"name": "Arena Bar",
+"rarity": "Commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/519306d1d4a36f2d54fe0982268a197a257f5e5d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847274
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847274,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-125",
+"num": "125",
+"name": "Bilgewater Bully",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/474f66ffa1ecebd9e0341d644cb82a3b8135eece-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847276
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847276,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-126",
+"num": "126",
+"name": "Body Rune",
+"rarity": "Commun",
+"cat": "Rune",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847277
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847277,
+"cmf": "foil"
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "126a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/67369703383e87aa05be48537ab4c3bf9b718b31-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847279,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-127",
+"num": "127",
+"name": "Cannon Barrage",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/07ef531829e5c6084a8d31044ebd783a9266f59e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847281
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847281,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-128",
+"num": "128",
+"name": "Challenge",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847283
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847283,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-129",
+"num": "129",
+"name": "Confront",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/691a38a7c344fdb5ee86e34d41321d99754286a7-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847284
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847284,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-130",
+"num": "130",
+"name": "Crackshot Corsair",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9106ab084e02d7a489cb351e98112e5833b0bb11-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847286
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847286,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-131",
+"num": "131",
+"name": "Dune Drake",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ba18bf4a5fa9777a0cb5ae69cc7e6f049bbceaa0-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847287
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847287,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-132",
+"num": "132",
+"name": "First Mate",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/85e2b436ea482d53563cc5fa955f2a867ee6c32f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847289
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847289,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-133",
+"num": "133",
+"name": "Flurry of Blades",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c72f872e7e71b55b2074c5be4f2d7a44fa6fafca-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847290
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847290,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-134",
+"num": "134",
+"name": "Mobilize",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cb22153e84ce250192b8e6e75e7f4dc0b66a728c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847291
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847291,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-135",
+"num": "135",
+"name": "Pakaa Cub",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/156a66d7d44165367cc5a470fb35c86f337f9429-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847292
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847292,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-136",
+"num": "136",
+"name": "Pit Rookie",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ec19eeaee85c7e5669387a3f6ccb7718f5a0f570-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847293
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847293,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-137",
+"num": "137",
+"name": "Stormclaw Ursine",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/137e5a1faec1c8b26a5a0abc7802f6461cc725c8-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847294
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847294,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-138",
+"num": "138",
+"name": "Catalyst of Aeons",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4753707323ab6f9ac572c097f29f2f76ac62f54f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847295
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847295,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-139",
+"num": "139",
+"name": "Cithria of Cloudfield",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6f0931db65e25e0a8d8351ffb97f8deed5dc0aa9-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847296
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847296,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-140",
+"num": "140",
+"name": "Herald of Scales",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/be49bceea1d328769774fb4daac4732861f6e4fd-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847297
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847297,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-141",
+"num": "141",
+"name": "Kinkou Monk",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/648b22c6f419ee55723247bbf4c3ac10f0be9ab5-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847298
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847298,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-142",
+"num": "142",
+"name": "Mountain Drake",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8a9c1d334b217e9bd0b23dfca2054de4d0b90ff1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847299
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847299,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-143",
+"num": "143",
+"name": "Pirate's Haven",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1991b64d58cbd3698574f44b404f7a88d6403134-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847300
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847300,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-144",
+"num": "144",
+"name": "Spoils of War",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b8d59d015d6b8e15822b360447fcb364e14d550f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847301
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847301,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-145",
+"num": "145",
+"name": "Unyielding Spirit",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847302
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847302,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-146",
+"num": "146",
+"name": "Wallop",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7bbd2eb8ce224e1872a1c920d7c64d796b2355cd-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847303
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847303,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-147",
+"num": "147",
+"name": "Wildclaw Shaman",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7abc938fee4ba397f52c8ea60d350857a7517b0c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847304
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847304,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-148",
+"num": "148",
+"name": "Anivia, Primal",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ca1a56035333e31b3a04d67ee9131bb4d533e5db-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847305,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-149",
+"num": "149",
+"name": "Carnivorous Snapvine",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5ceaec3452d623931b5ac93d0af26b180b9646de-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847306,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-150",
+"num": "150",
+"name": "Kraken Hunter",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/51aab4710d000a9c1e665a37ef8c919ff11b0282-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847307,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-151",
+"num": "151",
+"name": "Lee Sin, Centered",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eca1aec1304de9c237751eb0aeed620b9ad0408e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847308,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "151a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/58cb8ce0d8507f81ce69643f81c8fe306e7027d9-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847310,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-152",
+"num": "152",
+"name": "Mistfall",
+"rarity": "Rare",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1cedf0dcd6c4a44ae867e9f04f9f179d9b91c357-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847311,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-153",
+"num": "153",
+"name": "Overt Operation",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/69dba13c930ba3962851346d2bc6cbeb4ca48455-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847313,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-154",
+"num": "154",
+"name": "Primal Strength",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dfd910a9836cd36340d0ffdb5fe8cb92a1069963-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847317,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-155",
+"num": "155",
+"name": "Qiyana, Victorious",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/90d1a07ef0c6c8282e6eee77e479254f50752eb2-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847318,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-156",
+"num": "156",
+"name": "Sabotage",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847319,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-157",
+"num": "157",
+"name": "Udyr, Wildman",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2e461e5d05b5ee86e47a425c42c6f3b3c12bc4cf-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847320,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-158",
+"num": "158",
+"name": "Volibear, Imposing",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bcb15f95f4a72f8b070a3b1cd54e6482fe1a4b3e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847321,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "158a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b6f34f716e8344b6efce064e70836db43174d134-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847322,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-159",
+"num": "159",
+"name": "Warwick, Hunter",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fcbf878905001fa81858e9f081346fd05425f264-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847323,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-160",
+"num": "160",
+"name": "Dazzling Aurora",
+"rarity": "Épique",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c023856a50c75058465f283d181277ce265ba108-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847324,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-161",
+"num": "161",
+"name": "Deadbloom Predator",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/112b4b3847b26ea2d245ac0976717d109be7b032-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847325,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-162",
+"num": "162",
+"name": "Miss Fortune, Captain",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3c7b219245cd6c6ee835974dd74771bc605289de-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847326,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "162a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/59e6958678f7564717c249149bd3ce2e2677346b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847327,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-163",
+"num": "163",
+"name": "Seal of Strength",
+"rarity": "Épique",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/415644b2798348e3d7198ec900cc40aaa4eb8bdf-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847328,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-164",
+"num": "164",
+"name": "Sett, Brawler",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/00ddd4d478f2e49e18a60ed67f4d1452041b7da3-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847329,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "164a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7f408b7e4b9f4c0b2077e7e3c4b79cf000d39729-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847330,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-165",
+"num": "165",
+"name": "Cemetery Attendant",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6bbbe6923105c53fc6b2a44430db940e009609b6-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847331
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847331,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-166",
+"num": "166",
+"name": "Chaos Rune",
+"rarity": "Commun",
+"cat": "Rune",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847332
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847332,
+"cmf": "foil"
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "166a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/017c29ed6d9ee9f6b108bb6d65cefa3b6eb9e2c7-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847333,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-167",
+"num": "167",
+"name": "Ember Monk",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0441f70a7acc377d8cbe08559b7a2fc3139c903b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847334
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847334,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-168",
+"num": "168",
+"name": "Fight or Flight",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847335
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847335,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-169",
+"num": "169",
+"name": "Gust",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847336
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847336,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-170",
+"num": "170",
+"name": "Morbid Return",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/33b5ca4e580b94f2056bd884a4a35e8c630920a2-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847337
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847337,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-171",
+"num": "171",
+"name": "Mystic Poro",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/11af57d045768e886d05e1c0933b0d57cb1e459d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847338
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847338,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-172",
+"num": "172",
+"name": "Rebuke",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847339
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847339,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-173",
+"num": "173",
+"name": "Ride the Wind",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847340
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847340,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-174",
+"num": "174",
+"name": "Sai Scout",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eab1fc8c95931519319c4c80681a261d75214c48-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847341
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847341,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-175",
+"num": "175",
+"name": "Shipyard Skulker",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/000634f32b897638760b82e5365961f6d85bc0cb-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847342
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847342,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-176",
+"num": "176",
+"name": "Sneaky Deckhand",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6f95b6aac293d8e477192281df47d8466da502bf-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847343
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847343,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-177",
+"num": "177",
+"name": "Stealthy Pursuer",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ab23fd84badd67e9981512acbe6c3e9a8f97f42d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847344
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847344,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-178",
+"num": "178",
+"name": "Undercover Agent",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3e4e318c0cc97b13646ee454da71046a09236e47-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847345
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847345,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-179",
+"num": "179",
+"name": "Acceptable Losses",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b2b470bab1ae511ab9de0b1ce576e2050532a081-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847346
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847346,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-180",
+"num": "180",
+"name": "Fading Memories",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a2b366942f1a7ec1f4bd3c1b17e10356214705d7-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847347
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847347,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-181",
+"num": "181",
+"name": "Pack of Wonders",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a0830f326c49abe7fb1d3c9787e7ce5d7b776eec-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847348
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847348,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-182",
+"num": "182",
+"name": "Scrapheap",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/198088dda16a95186a597433c3a62e8d982e666c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847349
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847349,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-183",
+"num": "183",
+"name": "Stacked Deck",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847350
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847350,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-184",
+"num": "184",
+"name": "The Syren",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cafdd212b542243e10e5fac587616ab77e3d9cf1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847351
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847351,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-185",
+"num": "185",
+"name": "Traveling Merchant",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847352
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847352,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-186",
+"num": "186",
+"name": "Treasure Trove",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/682f5ee828ede4dbaf428cd0666db64ee8bae722-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847353
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847353,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-187",
+"num": "187",
+"name": "Whirlwind",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/24f5e0a8811b5a0e0930c0f6476600e2a37a5f93-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847354
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847354,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-188",
+"num": "188",
+"name": "Zaunite Bouncer",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0f4e8258e3920e4a4654cfe74faf8c266f2aa5dd-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847355
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847355,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-189",
+"num": "189",
+"name": "Kayn, Unleashed",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a1ce0e784264748f170bebb3b26a09a7f55efe0f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847356,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-190",
+"num": "190",
+"name": "Kog'Maw, Caustic",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1ba2b780619714f2bf97597a180f3b118f4faf55-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847357,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-191",
+"num": "191",
+"name": "Maddened Marauder",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0f3a2ab8e5894e0dd1b625ee29f3304e7832ef9a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847358,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-192",
+"num": "192",
+"name": "Mindsplitter",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8753058698cff6455da6cccd13a7fe901a164051-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847359,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-193",
+"num": "193",
+"name": "Miss Fortune, Buccaneer",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e6ff9ad3d6e2b96ff76cda4c7bc75415c1cdcced-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847360,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "193a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d59acaa72a43446ab71b55e77be11c6a25f2c70b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847361,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-194",
+"num": "194",
+"name": "Nocturne, Horrifying",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/19a751364bc6eb5297596e8733d0d30a1111ac78-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847362,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-195",
+"num": "195",
+"name": "Rhasa the Sunderer",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e34fe8a9ee533dee99f96b4e6677d1edbd6a262d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847363,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-196",
+"num": "196",
+"name": "Soulgorger",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/439c4fa7c8c47cba41df8bce3fe3c8068d297382-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847364,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-197",
+"num": "197",
+"name": "Teemo, Scout",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ca8a2e11dd78dd09ad1c9ad3a23e5699254b947e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847365,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "197a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d627a50f92239ae79d1d69dd3632ce24984b5d7f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847366,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-198",
+"num": "198",
+"name": "The Harrowing",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6914034f56dd50ab37df26e3541c997479bb5a6d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847367,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-199",
+"num": "199",
+"name": "Tideturner",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847368,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-200",
+"num": "200",
+"name": "Twisted Fate, Gambler",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9eff1a038528c4d633196f13259670d84b74c2a8-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847369,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-201",
+"num": "201",
+"name": "Invert Timelines",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b916326fdcf61af4630d953c7540a4aa97e6db01-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847370,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-202",
+"num": "202",
+"name": "Jinx, Rebel",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a7fe105f40df66525be51bd18e25506945a7b027-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847371,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "202a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/abc74c66790343cc23e6b9d3e036e84847a0cd0a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847372,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-203",
+"num": "203",
+"name": "Possession",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f26462174fd01407f25f7d49a70862d2b9af35cc-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847373,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-204",
+"num": "204",
+"name": "Seal of Discord",
+"rarity": "Épique",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dd8433e77e46ca77aaf0be35d1774218d9a2f037-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847374,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-205",
+"num": "205",
+"name": "Yasuo, Windrider",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f5ba378ce4dad16d17e001814e091d5f484f2681-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847375,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "205a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/35f7ca6802af48585af55d23cf7675a8922d8535-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847376,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-206",
+"num": "206",
+"name": "Back to Back",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7f5585dcd3e9c7866e3b99cb169a0404ea4c010f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847377
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847377,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-207",
+"num": "207",
+"name": "Call to Glory",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ced53bc3fb15f263471067fc3868295b09e62a07-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847378
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847378,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-208",
+"num": "208",
+"name": "Cruel Patron",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c1c2c08fa0032a245c1ffee6ba29fff2826bd468-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847379
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847379,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-209",
+"num": "209",
+"name": "Cull the Weak",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/49338a4b31727c6ef50e7dbc54e7004dcd2b6f4c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847380
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847380,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-210",
+"num": "210",
+"name": "Daring Poro",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847381
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847381,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-211",
+"num": "211",
+"name": "Faithful Manufactor",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b41107b7456a2a38d203983b1e504e3789d6b6ea-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847382
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847382,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-212",
+"num": "212",
+"name": "Forge of the Future",
+"rarity": "Commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8e6a76d28590bcd835b0a9a1e806fe0fa6883141-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847383
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847383,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-213",
+"num": "213",
+"name": "Hidden Blade",
+"rarity": "Commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0437ab8a0b67f43ef5483a103bbae9e57fd05822-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847384
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847384,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-214",
+"num": "214",
+"name": "Order Rune",
+"rarity": "Commun",
+"cat": "Rune",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847385
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847385,
+"cmf": "foil"
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "214a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/597309b387c2dae1711114f57615da000afa9e12-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847386,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-215",
+"num": "215",
+"name": "Petty Officer",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/29e062c4a38c0be12056568a2f8563557e2611c6-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847387
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847387,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-216",
+"num": "216",
+"name": "Soaring Scout",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/75b6ce420888035b566c3795cabe0999a9a918b0-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847388
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847388,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-217",
+"num": "217",
+"name": "Trifarian Gloryseeker",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/19ad6a0e743b56021b9651a2105034a488e172e8-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847389
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847389,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-218",
+"num": "218",
+"name": "Vanguard Captain",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f0c9ddb2af7a0d4991938cf1e3058eb0f5d2e357-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847390
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847390,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-219",
+"num": "219",
+"name": "Vanguard Sergeant",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6bcff5c718cfcff1c2466bf5e1a2a1ea9a9cf09b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847391
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847391,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-220",
+"num": "220",
+"name": "Facebreaker",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b7cddc717b886bb955b900ffaae4db9154a19280-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847393
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847393,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-221",
+"num": "221",
+"name": "Imperial Decree",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fc6ab617f1ce20c82ed76dc6446d42d416c08b34-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847394
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847394,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-222",
+"num": "222",
+"name": "Noxian Drummer",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/45a69adf92b6951c8c8fa974273c22aade312068-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847396
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847396,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-223",
+"num": "223",
+"name": "Peak Guardian",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bb56433bc032fd31a957923c43babc48b66db24c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847397
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847397,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-224",
+"num": "224",
+"name": "Salvage",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847398
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847398,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-225",
+"num": "225",
+"name": "Solari Chief",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/02fd791fdaa7d1c63221655e889fb412de103ca2-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847400
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847400,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-226",
+"num": "226",
+"name": "Spectral Matron",
+"rarity": "Peu commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c8aebd03c8722d485ebfc38774488778c756ff5c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847401
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847401,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-227",
+"num": "227",
+"name": "Symbol of the Solari",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d4f746c396df48623ef8a4df763b5deb47f59339-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847402
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847402,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-228",
+"num": "228",
+"name": "Vanguard Helm",
+"rarity": "Peu commun",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9718c666cbf789a572760c826d0a06b26b787ae5-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847403
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847403,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-229",
+"num": "229",
+"name": "Vengeance",
+"rarity": "Peu commun",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a21e2ffee47ecdd1575bf48edb8c2a84722cc6b9-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847405
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847405,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-230",
+"num": "230",
+"name": "Albus Ferros",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ec0be8d2a79196b689fccf9ee42ce8baa7e9c35e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847407,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-231",
+"num": "231",
+"name": "Commander Ledros",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1183be5effc6275f17da09b983feb36632752af4-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847408,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-232",
+"num": "232",
+"name": "Fiora, Victorious",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/24d4d1997e6a5b145412e402fc69399d590ecda0-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847409,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-233",
+"num": "233",
+"name": "Grand Strategem",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bda7514aefa94ac3f368690cdd2d0f955d44c089-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847411,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-234",
+"num": "234",
+"name": "Harnessed Dragon",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/00bc15bc1c2f5b8e6d1713819998df1c04864dcb-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847412,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-235",
+"num": "235",
+"name": "Karma, Channeler",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/aca8664b334f2fa40cc7bae2811dd4e1b4f06388-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847413,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-236",
+"num": "236",
+"name": "Karthus, Eternal",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/df3497ce6a602da554813340f572240675c7f0e2-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847415,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-237",
+"num": "237",
+"name": "King's Edict",
+"rarity": "Rare",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ec1b8b98e1ca7a34939322883309c71605bb8bc5-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847416,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-238",
+"num": "238",
+"name": "Leona, Determined",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/39a1e121031cfb4bdb009b071ed5d70411966cd9-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847417,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "238a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d875ba2f24cb181949a8e7d67403562121ed2f59-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847418,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-239",
+"num": "239",
+"name": "Machine Evangel",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ad15d4ff89548e83dcede9b209b12233652cf3a1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847420,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-240",
+"num": "240",
+"name": "Sett, Kingpin",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bd43f1dcef824b66f1af994b59b961fc3705f9c3-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847421,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "240a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/010bbd89c60c57dc508f6b22201d31bb188f84d6-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847423,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-241",
+"num": "241",
+"name": "Shen, Kinkou",
+"rarity": "Rare",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/25f3a9fa33201278ebf475b2d02dae8c0c0cb20c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847424,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-242",
+"num": "242",
+"name": "Baited Hook",
+"rarity": "Épique",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b4e6a1e32878a7d5fe4e40869c83e47ea08de7c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847425,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-243",
+"num": "243",
+"name": "Darius, Executioner",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b71cf13a07074a6eccbe88ae6c74133d989cb68-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847426,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "243a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/901b198f0f684b550120150516525e87c31c819f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847427,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-244",
+"num": "244",
+"name": "Divine Judgment",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/995778eea2e24fdc62ade38c2baa25b9f1e6ab79-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847428,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-245",
+"num": "245",
+"name": "Seal of Unity",
+"rarity": "Épique",
+"cat": "Équipement",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e6fbd41d69bc0d235ea7993d2e9fa74e75e17dff-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847435,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-246",
+"num": "246",
+"name": "Viktor, Leader",
+"rarity": "Épique",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ab390d6d074c3f07abba000cc166faa1796ec464-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847437,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "alt",
+"label": "Art alternatif",
+"type": "alt",
+"pn": "246a",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9e8fa6a391cc97854d705a98a39f8fe503327cff-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847439,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-247",
+"num": "247",
+"name": "Kai'Sa, Daughter of the Void",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847440,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "299",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/494da571f68be9a5c3252d29942be3b65fdf347a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847499,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "299*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7f1a3d58b29fbe64e6749cb434b27f1683af44c9-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847500,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-248",
+"num": "248",
+"name": "Icathian Rain, Kai'Sa",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8df37f633d3da734f3f2d85808a7cb9eadec1b04-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847448,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-249",
+"num": "249",
+"name": "Volibear, Relentless Storm",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8ef9c1827ccbba313d4591275e831854afffa5b1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847449,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "300",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ebc087beeeee8ad97900df6cea9588faca20e704-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847501,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "300*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8375b4e6a06cb631411f2483b8f327a5c399531e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847502,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-250",
+"num": "250",
+"name": "Stormbringer, Volibear",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d86c4137cc7f77f103cd7d6228125df8cb9a54e1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847450,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-251",
+"num": "251",
+"name": "Jinx, Loose Cannon",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f57c14381b126e9f5a7b5bc4913151cb24c14fc3-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847451,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "301",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f5ba26dbbdf7e6566da6105705961faa4281b229-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847503,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "301*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f59922f26e859d4d55665cdea31dc4486a51f8f9-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847504,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-252",
+"num": "252",
+"name": "Super Mega Death Rocket!, Jinx",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/95d6fd4d7944e759cfe7ee5e208fa329b719333b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847452,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-253",
+"num": "253",
+"name": "Darius, Hand of Noxus",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5b9a904048b7fb936377844ec2d31564b7fedf81-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847453,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "302",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/25eb3dc5314d820709c7e387ff39157a7ce5786e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847505,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "302*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/31f3c975c6f5693f6567b0ebdb66bd4dd92d730b-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847506,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-254",
+"num": "254",
+"name": "Noxian Guillotine, Darius",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/57f646b0393b58b657cfabf66357d9fc4a34e046-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847454,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-255",
+"num": "255",
+"name": "Ahri, Nine-Tailed Fox",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/56457c7986d3f140b7123a988149cc30a83493a7-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847455,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "303",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/61adbb176d1411897ce7da2dffa59cff83d7b724-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847507,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "303*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d86f84496bd22127c2a27cafed1cdd43a33e426a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847508,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-256",
+"num": "256",
+"name": "Fox-Fire, Ahri",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7ad9d6a46a1c54080d54950a0044da3a82e32b45-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847456,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-257",
+"num": "257",
+"name": "Lee Sin, Blind Monk",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ffe064e002d3b9a366748eb85102a769b2545835-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847457,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "304",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9be93da2451deace7b088bc8602111b52f07dec1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847509,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "304*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8f4aece187415c84b23481fde374e8f62bee9d5a-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847510,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-258",
+"num": "258",
+"name": "Dragon's Rage, Lee Sin",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7f4cbd4fb340cc13b3fbe0ec0db706464d9b29f4-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847458,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-259",
+"num": "259",
+"name": "Yasuo, Unforgiven",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/33e3d5596de0f560087d40414d62b8245d1dbb0d-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847459,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "305",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/67ad0177cc581dab6b26b31bcebbb977182db4e2-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847511,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "305*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9f4a6e3376aa46927c9b5f3542897f64813f87ef-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847512,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-260",
+"num": "260",
+"name": "Last Breath, Yasuo",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e7e6dc840210124825f787095541a66ae5cea178-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847460,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-261",
+"num": "261",
+"name": "Leona, Radiant Dawn",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/822b8bc7987a47498550708b18ef166b121fd620-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847461,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "306",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/24bd133b939a66bdcea5dd086eb9fb044cc217d0-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847513,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "306*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bd526a0f9177aaa9ec575add7d02e72b46520070-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847514,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-262",
+"num": "262",
+"name": "Zenith Blade, Leona",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a572f0bc3ed1bd47c5759d36f5b951b15338e57e-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847462,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-263",
+"num": "263",
+"name": "Teemo, Swift Scout",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9723181e3392bb61c2aabc804a44f7b0558cedf1-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847463,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "307",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6920e5ffbb1b9d83cd9c5654a41a15bcd71080d7-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847515,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "307*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f19125ee6e636db4430c632315241d17cdb9d232-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847516,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-264",
+"num": "264",
+"name": "Guerilla Warfare, Teemo",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3a1f70e49f1fdbac907a3395f517e96717e8afea-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847464,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-265",
+"num": "265",
+"name": "Viktor, Herald of the Arcane",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847465,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "308",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/815ad66fd8dcd1e7d8a3055adda2f15ac1de46b6-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847517,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "308*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e345a5fc347e6a5835f2afa33492058fdbfcb169-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847518,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-266",
+"num": "266",
+"name": "Siphon Power, Viktor",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b449170ba312711c82708d1fea2b044822ce5eaa-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847466,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-267",
+"num": "267",
+"name": "Miss Fortune, Bounty Hunter",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e0635cebc3dd8ee5355dbbc090ca27ebeacebad7-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847467,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "309",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/176dcf6b64da2d9cf368726bab6c5d69bf417c5f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847519,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "309*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2079fc05334384c1263864cc4143220dd6caa3e6-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847520,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-268",
+"num": "268",
+"name": "Bullet Time, Miss Fortune",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/96ed7f6b121a7f46003534393350838efe2776f0-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847468,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-269",
+"num": "269",
+"name": "Sett, The Boss",
+"rarity": "Rare",
+"cat": "Légende",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b132becb843b2cf418cb110ead64758f49f51554-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847469,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "overnumbered",
+"label": "Overnumbered",
+"type": "overnumbered",
+"pn": "310",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eb76a0e355544b73420ce5b24af5bc736fffe25c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847521,
+"cmf": "foil",
+"cmo": 1
+},
+{
+"k": "signature",
+"label": "Signature",
+"type": "signature",
+"pn": "310*",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6e8efcd343dfd37d9d108243a86c2a5a6412f698-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"cm": 847522,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-270",
+"num": "270",
+"name": "Showstopper, Sett",
+"rarity": "Épique",
+"cat": "Sort",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c9b6f7a7cca1589fb53276f74ac8bc547b31e5ec-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847470,
+"cmf": "foil",
+"cmo": 1
+}
+]
+},
+{
+"id": "ogn-271",
+"num": "271",
+"name": "Recruit (DE)",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7c3362dc6e6e6fb724ef31b061a44d2976f5b01f-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil"
+}
+]
+},
+{
+"id": "ogn-272",
+"num": "272",
+"name": "Recruit (NX)",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c168ca334739090a060710dfc440982c3462ac8c-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil"
+}
+]
+},
+{
+"id": "ogn-273",
+"num": "273",
+"name": "Recruit (ZN)",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d93ec9a524a2989b9d7ef23c6fc02e8ce39959c2-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil"
+}
+]
+},
+{
+"id": "ogn-274",
+"num": "274",
+"name": "Sprite",
+"rarity": "Commun",
+"cat": "Unité",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/055892752559d2d3d32e76f491a7a0b540e1a669-744x1039.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847474
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847474,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-275",
+"num": "275",
+"name": "Altar to Unity",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2392529560dc9af72596c6fc65b4c0356bbc44d1-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847475
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847475,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-276",
+"num": "276",
+"name": "Aspirant's Climb",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9301593f3800e68427469d38181b578a672473c3-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847476
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847476,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-277",
+"num": "277",
+"name": "Back-Alley Bar",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3e9f659a32e390b45bc87a01bdd6af4a8a3565f7-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847477
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847477,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-278",
+"num": "278",
+"name": "Bandle Tree",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/538f93a34006c4afaddb890cbc75b4db222f1783-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847478
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847478,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-279",
+"num": "279",
+"name": "Fortified Position",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/45363bbd907f4f3717868cb04b3cfed814b3bb32-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847479
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847479,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-280",
+"num": "280",
+"name": "Grove of the God-Willow",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1574863000ab23d69cbd388a32b1a09f29f78d5f-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847480
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847480,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-281",
+"num": "281",
+"name": "Hallowed Tomb",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2f29ea42fb3e1c8ce05d2e82f2a2fe0d45851953-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847481
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847481,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-282",
+"num": "282",
+"name": "Monastery of Hirana",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8767d9ed30e2873d3fa1045f973be229da56175d-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847482
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847482,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-283",
+"num": "283",
+"name": "Navori Fighting Pit",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c03ed3ddf8b764963e4b0745e86a12a5ebcef2a3-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847483
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847483,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-284",
+"num": "284",
+"name": "Obelisk of Power",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/649437d1dec8abcaae4fbbef64f06b8b679a8c2f-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847484
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847484,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-285",
+"num": "285",
+"name": "Reaver's Row",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/364af10bac81e6ffb8658b0dc0db551608d207ce-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847485
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847485,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-286",
+"num": "286",
+"name": "Reckoner's Arena",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6b7d867487efcbefa8c3d67043a839497ec50388-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847486
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847486,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-287",
+"num": "287",
+"name": "Sigil of the Storm",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9b795e7a2af421aabc01dc6f35c0b5d547fe3c0e-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847487
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847487,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-288",
+"num": "288",
+"name": "Startipped Peak",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/05adde1d8ab40e2a2f832a89ac5c9174ee78796f-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847488
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847488,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-289",
+"num": "289",
+"name": "Targon's Peak",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6ff1b34ad231645910f670496e1662de0b545a44-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847489
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847489,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-290",
+"num": "290",
+"name": "The Arena's Greatest",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2afd8bdfdd42b1595af0746a6c6b92879ac770d6-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847490
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847490,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-291",
+"num": "291",
+"name": "The Candlelit Sanctum",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f14fe78f2b7f3909eadb07bce24bd582e190653d-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847491
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847491,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-292",
+"num": "292",
+"name": "The Dreaming Tree",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/82a30070a1461db889539b4b4b3c678990e19b6c-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847492
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847492,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-293",
+"num": "293",
+"name": "The Grand Plaza",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f9ca8d04cb269ad99bca7e6dae874cad1bec336a-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847493
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847493,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-294",
+"num": "294",
+"name": "Trifarian War Camp",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3788cf718e716e35a7fa20ec1dc56991644e6484-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847494
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847494,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-295",
+"num": "295",
+"name": "Vilemaw's Lair",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f374b90a0bec11a5f423e7d4ebd869ab1a146471-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847495
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847495,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-296",
+"num": "296",
+"name": "Void Gate",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/14a52a367fd41fd84745e050e62d1f281f733467-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847496
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847496,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-297",
+"num": "297",
+"name": "Windswept Hillock",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/aba557a4053fd76c6aa95b2b907ec682bad70d9f-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847497
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847497,
+"cmf": "foil"
+}
+]
+},
+{
+"id": "ogn-298",
+"num": "298",
+"name": "Zaun Warrens",
+"rarity": "Peu commun",
+"cat": "Champ de bataille",
+"img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/458ee40086c77b43b98c2decbaf33a4aa2359bb9-1038x744.png?accountingTag=RB&w=600&fm=webp",
+"imgLang": "en",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 847498
+},
+{
+"k": "foil",
+"label": "Foil",
+"type": "foil",
+"cm": 847498,
+"cmf": "foil"
+}
+]
+}
+]
+}

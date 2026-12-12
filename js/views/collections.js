@@ -195,7 +195,7 @@ export async function viewSet(licence, id) {
         .map(([m, l]) => `<button data-quick="${m}" aria-pressed="${V.quick === m}">${l}</button>`).join('')}</div>
       <button class="btn y" id="bulk" aria-label="Ajouter par numéros">+ N°</button></div>` : ''}
     <p class="note">${sd.licence === 'topps' ? 'Pas de visuel officiel ni de cote automatique pour Topps : prix à saisir dans la fiche de la carte.'
-      : sd.perso ? 'Série personnelle : images et prix de la carte d\'origine.' : `Prix Cardmarket (tendance)${({ wow: ' · scans anglais de wowcards.info', op: ' · scans anglais de Limitless TCG' })[sd.licence] || ''} · ${esc(sd.serie || '')}${sd.releaseDate ? ` · sortie le ${esc(dateFr(sd.releaseDate))}` : ''}.`}
+      : sd.perso ? 'Série personnelle : images et prix de la carte d\'origine.' : `Prix Cardmarket (tendance)${({ wow: ' · scans anglais de wowcards.info', op: ' · scans anglais de Limitless TCG', riftbound: ' · noms et images en anglais (galerie officielle)' })[sd.licence] || ''} · ${esc(sd.serie || '')}${sd.releaseDate ? ` · sortie le ${esc(dateFr(sd.releaseDate))}` : ''}.`}
       ${tracked ? '' : ' Extension non suivie : hors calcul de complétion dans Compléter.'}</p>
   </section>`);
 
@@ -257,7 +257,7 @@ export async function viewSet(licence, id) {
   node.querySelector('#trk')?.addEventListener('change', async (e) => {
     e.target.blur();
     try {
-      await setSuivie(licence, id, { suivie: e.target.checked, nom: sd.name, source: sd.perso ? 'perso' : ({ pokemon: 'tcgdex', magic: 'scryfall', topps: 'topps', wow: 'cardmarket', swu: 'starwarsunlimited', op: 'onepiece' })[licence] });
+      await setSuivie(licence, id, { suivie: e.target.checked, nom: sd.name, source: sd.perso ? 'perso' : ({ pokemon: 'tcgdex', magic: 'scryfall', topps: 'topps', wow: 'cardmarket', swu: 'starwarsunlimited', op: 'onepiece', riftbound: 'playriftbound' })[licence] });
       toast(e.target.checked ? 'Extension suivie' : 'Extension retirée du suivi');
     } catch (err) { toast(`Échec : ${err.message}`); }
   });

@@ -372,5 +372,44 @@
         "nameEn": "The Dominance of God (OP-18)"
       }
     }
+  },
+  "riftbound": {
+    "_doc": "Riftbound (League of Legends TCG) : cartes = sources/riftbound/<id>.json (générées par catalogue/rb_source.py depuis la galerie officielle playriftbound.com, en anglais), prix = Cardmarket price_guide_22. Dates de sortie françaises (feuille de route officielle).",
+    "sets": {
+      "ogn": {
+        "name": "Origines",
+        "serie": "Riftbound",
+        "releaseDate": "2026-05-29",
+        "nameEn": "Origins"
+      },
+      "ogs": {
+        "name": "Premiers pas",
+        "serie": "Riftbound",
+        "releaseDate": "2026-05-29",
+        "nameEn": "Proving Grounds"
+      },
+      "sfd": {
+        "name": "Armes spirituelles",
+        "serie": "Riftbound",
+        "releaseDate": "2026-07-31",
+        "nameEn": "Spiritforged"
+      },
+      "unl": {
+        "name": "Déchaînement",
+        "serie": "Riftbound",
+        "releaseDate": "2026-07-31",
+        "nameEn": "Unleashed"
+      },
+      "ven": {
+        "name": "Vendetta",
+        "serie": "Riftbound",
+        "releaseDate": "2026-10-23"
+      },
+      "rad": {
+        "name": "Radiance",
+        "serie": "Riftbound",
+        "releaseDate": "2026-10-23"
+      }
+    }
   }
 }

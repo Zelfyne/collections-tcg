@@ -888,11 +888,16 @@ def build_op(guide: dict) -> list[dict]:
     catalogue/op_source.py), prix Cardmarket (jeu n° 18)."""
     return build_sourced("op", "One Piece", guide)
 
+
+def build_riftbound(guide: dict) -> list[dict]:
+    """Riftbound : sources/riftbound/<id>.json (galerie officielle, catalogue/rb_source.py), prix Cardmarket (jeu n° 22)."""
+    return build_sourced("riftbound", "Riftbound", guide)
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--full", action="store_true", help="rafraîchir toutes les cartes Pokémon")
-    ap.add_argument("--only", choices=["pokemon", "magic", "topps", "wow", "swu", "op"], help="une seule licence")
+    ap.add_argument("--only", choices=["pokemon", "magic", "topps", "wow", "swu", "op", "riftbound"], help="une seule licence")
     ap.add_argument("--sets", help="liste d'extensions (séparées par des virgules), pour tester")
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
@@ -928,6 +933,11 @@ def main():
         guides["op"] = created18
         log("One Piece :")
         entries += build_op(g18)
+    if args.only in (None, "riftbound"):
+        g22, created22 = load_price_guide(22)
+        guides["riftbound"] = created22
+        log("Riftbound :")
+        entries += build_riftbound(g22)
 
     # Passage partiel : conserver les extensions non reconstruites
     if only_sets is None and args.only is None:
