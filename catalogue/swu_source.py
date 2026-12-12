@@ -53,8 +53,6 @@ VERSIONS = {
     "Serialized Prestige": ("prestige-serial", "Prestige numérotée", "prestige"),
 }
 FOILS = {"Standard Foil", "Hyperspace Foil", "Showcase", "Foil Prestige", "Serialized Prestige"}
-# numéro imprimé d'une version foil = celui de la version non foil correspondante
-PRINTED = {"Hyperspace Foil": "Hyperspace", "Foil Prestige": "Standard Prestige", "Serialized Prestige": "Standard Prestige"}
 
 
 def get(url):
@@ -150,10 +148,11 @@ def main(code, prods):
         for t in types:
             k, label, typ = VERSIONS[t]
             v = {"k": k, "label": label, "type": typ}
-            # numéro imprimé de la version (« pn ») quand il sort de la série de base : 353 pour l'Hyperspace du n° 80
-            pa = vers.get(PRINTED.get(t, t)) or vers[t]
-            if t != "Standard Foil" and pa["cardNumber"] > size:
-                v["pn"] = str(pa["cardNumber"])
+            # numéro imprimé de la version (« pn ») quand il sort de la série de base, tel que le donne le catalogue
+            # officiel : 353 pour l'Hyperspace (et l'Hyperspace Foil) du n° 80 de TWI ; à partir de JTL, les foils ont
+            # leur propre numéro (SEC n° 99 : Foil 609, Hyperspace 363, Hyperspace Foil 855)
+            if vers[t]["cardNumber"] > size:
+                v["pn"] = str(vers[t]["cardNumber"])
             if t == "Serialized Prestige":
                 v["num"] = 1
             # illustration propre aux versions qui en changent (Hyperspace, Showcase, Prestige)
