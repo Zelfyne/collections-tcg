@@ -237,11 +237,59 @@
   "swu": {
     "_doc": "Star Wars Unlimited : cartes = sources/swu/<code>.json (générées par catalogue/swu_source.py depuis le catalogue officiel, en français), prix = Cardmarket price_guide_21",
     "sets": {
+      "sor": {
+        "name": "Étincelle de Rébellion",
+        "serie": "Star Wars Unlimited",
+        "releaseDate": "2024-03-08",
+        "nameEn": "Spark of Rebellion"
+      },
+      "shd": {
+        "name": "Ombres de la Galaxie",
+        "serie": "Star Wars Unlimited",
+        "releaseDate": "2024-07-12",
+        "nameEn": "Shadows of the Galaxy"
+      },
       "twi": {
         "name": "Crépuscule de la République",
         "serie": "Star Wars Unlimited",
         "releaseDate": "2024-11-08",
         "nameEn": "Twilight of the Republic"
+      },
+      "jtl": {
+        "name": "Passage en Vitesse Lumière",
+        "serie": "Star Wars Unlimited",
+        "releaseDate": "2025-03-14",
+        "nameEn": "Jump to Lightspeed"
+      },
+      "lof": {
+        "name": "Légendes de la Force",
+        "serie": "Star Wars Unlimited",
+        "releaseDate": "2025-07-11",
+        "nameEn": "Legends of the Force"
+      },
+      "sec": {
+        "name": "Secrets du Pouvoir",
+        "serie": "Star Wars Unlimited",
+        "releaseDate": "2025-11-07",
+        "nameEn": "Secrets of Power"
+      },
+      "law": {
+        "name": "Sans Foi ni Loi",
+        "serie": "Star Wars Unlimited",
+        "releaseDate": "2026-03-13",
+        "nameEn": "A Lawless Time"
+      },
+      "ash": {
+        "name": "Cendres de l'Empire",
+        "serie": "Star Wars Unlimited",
+        "releaseDate": "2026-07-17",
+        "nameEn": "Ashes of the Empire"
+      },
+      "hmw": {
+        "name": "Mondes Natals",
+        "serie": "Star Wars Unlimited",
+        "releaseDate": "2026-10-09",
+        "nameEn": "Homeworlds"
       }
     }
   },

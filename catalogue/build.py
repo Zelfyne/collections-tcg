@@ -810,7 +810,12 @@ WOWCARDS = "https://www.wowcards.info/scans/{folder}/en/{num}_{slug}.jpg"
 
 
 def wow_price(v: dict, entry: dict | None, card: dict) -> list[float]:
-    return cm_prices(entry, "-foil" if v.get("cmf") else "")
+    out = cm_prices(entry, "-foil" if v.get("cmf") else "")
+    # produit Cardmarket propre à une version foil (SWU : Hyperspace Foil, Prestige…) : les vendeurs ne cochent
+    # pas toujours « foil » ; sans prix foil, on prend le prix du produit
+    if v.get("cmo") and not out[0]:
+        out = cm_prices(entry)
+    return out
 
 
 def build_wow(guide: dict) -> list[dict]:

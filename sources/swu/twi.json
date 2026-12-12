@@ -17,34 +17,21 @@
 "cm": 795182
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795182,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795742,
-"pn": "276"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795742,
-"cmf": "foil",
-"pn": "276"
+"pn": "276",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302276_FR_Nala_Se_Leader_43a5ea5860.png",
+"cm": 795742
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "258",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303258_FR_Nala_Se_Leader_dae9d7f8a2.png",
 "cm": 796089,
-"cmf": "foil",
-"pn": "258"
+"cmf": "foil"
 }
 ],
 "nameEn": "Nala Se, Clone Engineer"
@@ -65,34 +52,21 @@
 "cm": 793176
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 793176,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795743,
-"pn": "277"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795743,
-"cmf": "foil",
-"pn": "277"
+"pn": "277",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302277_FR_Nute_Gunray_Leader_cbb197a697.png",
+"cm": 795743
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "259",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303259_FR_Nute_Gunray_Leader_6537e49eb1.png",
 "cm": 796090,
-"cmf": "foil",
-"pn": "259"
+"cmf": "foil"
 }
 ],
 "nameEn": "Nute Gunray, Vindictive Viceroy"
@@ -113,34 +87,21 @@
 "cm": 787729
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 787729,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795744,
-"pn": "278"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795744,
-"cmf": "foil",
-"pn": "278"
+"pn": "278",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302278_FR_Obi_Wan_Kenobi_Leader_1c78e97f41.png",
+"cm": 795744
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "260",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303260_FR_Obi_Wan_Kenobi_Leader_6716f2279a.png",
 "cm": 796092,
-"cmf": "foil",
-"pn": "260"
+"cmf": "foil"
 }
 ],
 "nameEn": "Obi-Wan Kenobi, Patient Mentor"
@@ -161,34 +122,21 @@
 "cm": 793542
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 793542,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795745,
-"pn": "279"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795745,
-"cmf": "foil",
-"pn": "279"
+"pn": "279",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302279_FR_Yoda_Leader_3e27bf4227.png",
+"cm": 795745
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "261",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303261_FR_Yoda_Leader_c483711af2.png",
 "cm": 796093,
-"cmf": "foil",
-"pn": "261"
+"cmf": "foil"
 }
 ],
 "nameEn": "Yoda, Sensing Darkness"
@@ -209,34 +157,21 @@
 "cm": 789977
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 789977,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795746,
-"pn": "280"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795746,
-"cmf": "foil",
-"pn": "280"
+"pn": "280",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302280_FR_Comte_Dooku_Leader_e6d3a94bb6.png",
+"cm": 795746
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "262",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303262_FR_Comte_Dooku_Leader_9d4c846ab4.png",
 "cm": 796095,
-"cmf": "foil",
-"pn": "262"
+"cmf": "foil"
 }
 ],
 "nameEn": "Count Dooku, Face of the Confederacy"
@@ -257,34 +192,21 @@
 "cm": 795183
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795183,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795747,
-"pn": "281"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795747,
-"cmf": "foil",
-"pn": "281"
+"pn": "281",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302281_FR_Wat_Tambor_Leader_0e72dd2848.png",
+"cm": 795747
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "263",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303263_FR_Wat_Tambor_Leader_648689e1fc.png",
 "cm": 796097,
-"cmf": "foil",
-"pn": "263"
+"cmf": "foil"
 }
 ],
 "nameEn": "Wat Tambor, Techno Union Foreman"
@@ -305,34 +227,21 @@
 "cm": 795222
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795222,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795748,
-"pn": "282"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795748,
-"cmf": "foil",
-"pn": "282"
+"pn": "282",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302282_FR_Capitaine_Rex_Leader_0b62889927.png",
+"cm": 795748
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "264",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303264_FR_Capitaine_Rex_Leader_b6754bb236.png",
 "cm": 796098,
-"cmf": "foil",
-"pn": "264"
+"cmf": "foil"
 }
 ],
 "nameEn": "Captain Rex, Fighting For His Brothers"
@@ -353,34 +262,21 @@
 "cm": 787732
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 787732,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795749,
-"pn": "283"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795749,
-"cmf": "foil",
-"pn": "283"
+"pn": "283",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302283_FR_Padme_Amidala_Leader_a3f3095313.png",
+"cm": 795749
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "265",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303265_FR_Padme_Amidala_Leader_b9135d3804.png",
 "cm": 796100,
-"cmf": "foil",
-"pn": "265"
+"cmf": "foil"
 }
 ],
 "nameEn": "Padmé Amidala, Serving the Republic"
@@ -401,34 +297,21 @@
 "cm": 787734
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 787734,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795750,
-"pn": "284"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795750,
-"cmf": "foil",
-"pn": "284"
+"pn": "284",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302284_FR_Maul_Leader_76272d266a.png",
+"cm": 795750
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "266",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303266_FR_Maul_Leader_67a4bfdbe5.png",
 "cm": 796102,
-"cmf": "foil",
-"pn": "266"
+"cmf": "foil"
 }
 ],
 "nameEn": "Maul, A Rival in Darkness"
@@ -449,34 +332,21 @@
 "cm": 795228
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795228,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795751,
-"pn": "285"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795751,
-"cmf": "foil",
-"pn": "285"
+"pn": "285",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302285_FR_Pre_Vizsla_Leader_aa2d2d6994.png",
+"cm": 795751
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "267",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303267_FR_Pre_Vizsla_Leader_5007cd36e2.png",
 "cm": 796104,
-"cmf": "foil",
-"pn": "267"
+"cmf": "foil"
 }
 ],
 "nameEn": "Pre Vizsla, Pursuing the Throne"
@@ -497,32 +367,20 @@
 "cm": 787735
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 787735,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0304001_FR_Ahoska_Tano_Leader_89f174d99c.png",
 "cm": 796081
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 796081,
-"cmf": "foil"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "268",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303268_FR_Ahsoka_Tano_Leader_9badf6d96a.png",
 "cm": 796105,
-"cmf": "foil",
-"pn": "268"
+"cmf": "foil"
 }
 ],
 "nameEn": "Ahsoka Tano, Snips"
@@ -543,34 +401,21 @@
 "cm": 793543
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 793543,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795752,
-"pn": "287"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795752,
-"cmf": "foil",
-"pn": "287"
+"pn": "287",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302287_FR_Anakin_Skywalker_Leader_cc385ac180.png",
+"cm": 795752
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "269",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303269_FR_Anakin_Skywalker_Leader_a46c7bba67.png",
 "cm": 796107,
-"cmf": "foil",
-"pn": "269"
+"cmf": "foil"
 }
 ],
 "nameEn": "Anakin Skywalker, What it Takes to Win"
@@ -591,34 +436,21 @@
 "cm": 789979
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 789979,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795753,
-"pn": "288"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795753,
-"cmf": "foil",
-"pn": "288"
+"pn": "288",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302288_FR_Mace_Windu_Leader_6355e83202.png",
+"cm": 795753
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "270",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303270_FR_Mace_Windu_Leader_62f0824e90.png",
 "cm": 796110,
-"cmf": "foil",
-"pn": "270"
+"cmf": "foil"
 }
 ],
 "nameEn": "Mace Windu, Vaapad Form Master"
@@ -639,34 +471,21 @@
 "cm": 793544
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 793544,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795755,
-"pn": "289"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795755,
-"cmf": "foil",
-"pn": "289"
+"pn": "289",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302289_FR_Asajj_Ventress_Leader_dd212c6c69.png",
+"cm": 795755
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "271",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303271_FR_Asajj_Ventress_Leader_0ec12eadec.png",
 "cm": 796111,
-"cmf": "foil",
-"pn": "271"
+"cmf": "foil"
 }
 ],
 "nameEn": "Asajj Ventress, Unparalleled Adversary"
@@ -687,32 +506,20 @@
 "cm": 787737
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 787737,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0304002_FR_General_Grievous_Leader_d298898c28.png",
 "cm": 796083
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 796083,
-"cmf": "foil"
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "272",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303272_FR_General_Grievous_Leader_7671850c4c.png",
 "cm": 796113,
-"cmf": "foil",
-"pn": "272"
+"cmf": "foil"
 }
 ],
 "nameEn": "General Grievous, General of the Droid Armies"
@@ -733,34 +540,21 @@
 "cm": 789981
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 789981,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795757,
-"pn": "291"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795757,
-"cmf": "foil",
-"pn": "291"
+"pn": "291",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302291_FR_Jango_Fett_Leader_cba33cfdab.png",
+"cm": 795757
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "273",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303273_FR_Gango_Fett_Leader_5c0e4cc131.png",
 "cm": 796114,
-"cmf": "foil",
-"pn": "273"
+"cmf": "foil"
 }
 ],
 "nameEn": "Jango Fett, Concealing the Conspiracy"
@@ -781,34 +575,21 @@
 "cm": 795230
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795230,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795758,
-"pn": "292"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795758,
-"cmf": "foil",
-"pn": "292"
+"pn": "292",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302292_FR_Chancelier_Palpatine_Leader_dc6187eb19.png",
+"cm": 795758
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "274",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303274_FR_Chancelier_Palpatine_Leader_831f62cae1.png",
 "cm": 796116,
-"cmf": "foil",
-"pn": "274"
+"cmf": "foil"
 }
 ],
 "nameEn": "Chancellor Palpatine, Playing Both Sides"
@@ -829,34 +610,21 @@
 "cm": 793177
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 793177,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795759,
-"pn": "293"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795759,
-"cmf": "foil",
-"pn": "293"
+"pn": "293",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302293_FR_Quinlan_Vos_Leader_d46dab0872.png",
+"cm": 795759
 },
 {
 "k": "showcase",
 "label": "Showcase",
 "type": "showcase",
+"pn": "275",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0303275_FR_Quinlan_Voss_Leader_57f5e85fbd.png",
 "cm": 796117,
-"cmf": "foil",
-"pn": "275"
+"cmf": "foil"
 }
 ],
 "nameEn": "Quinlan Vos, Sticking the Landing"
@@ -887,16 +655,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795763,
-"pn": "294"
+"pn": "294",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302294_FR_Pau_City_Base_71282c3434.png",
+"cm": 795763
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "294",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332294_FR_Pau_City_Base_6333cd064b.png",
 "cm": 795763,
-"cmf": "foil",
-"pn": "294"
+"cmf": "foil"
 }
 ]
 },
@@ -916,26 +686,12 @@
 "cm": 795231
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795231,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795764,
-"pn": "295"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795764,
-"cmf": "foil",
-"pn": "295"
+"pn": "295",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302295_FR_Sundari_Base_3036ee650b.png",
+"cm": 795764
 }
 ]
 },
@@ -955,26 +711,12 @@
 "cm": 795232
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795232,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795768,
-"pn": "296"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795768,
-"cmf": "foil",
-"pn": "296"
+"pn": "296",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302296_FR_Crystal_City_Base_1c66ba1cc8.png",
+"cm": 795768
 }
 ],
 "nameEn": "The Crystal City"
@@ -1005,16 +747,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795772,
-"pn": "297"
+"pn": "297",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302297_FR_Usine_de_Droides_Base_5134d2b698.png",
+"cm": 795772
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "297",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332297_FR_Usine_de_Droides_Base_626b0441f3.png",
 "cm": 795772,
-"cmf": "foil",
-"pn": "297"
+"cmf": "foil"
 }
 ],
 "nameEn": "Droid Manufactory"
@@ -1035,26 +779,12 @@
 "cm": 795233
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795233,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795774,
-"pn": "298"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795774,
-"cmf": "foil",
-"pn": "298"
+"pn": "298",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302298_FR_Antre_de_Grievous_Base_3673d28409.png",
+"cm": 795774
 }
 ],
 "nameEn": "Lair of Grievous"
@@ -1075,26 +805,12 @@
 "cm": 795234
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795234,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795777,
-"pn": "299"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795777,
-"cmf": "foil",
-"pn": "299"
+"pn": "299",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302299_FR_Tipoca_City_Base_6ee505f95a.png",
+"cm": 795777
 }
 ]
 },
@@ -1124,16 +840,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795780,
-"pn": "300"
+"pn": "300",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302300_FR_Camp_du_Collectif_des_Ombres_Base_09acac50cc.png",
+"cm": 795780
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "300",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332300_FR_Camp_du_Collectif_des_Ombres_Base_a9c342ddba.png",
 "cm": 795780,
-"cmf": "foil",
-"pn": "300"
+"cmf": "foil"
 }
 ],
 "nameEn": "Shadow Collective Camp"
@@ -1154,26 +872,12 @@
 "cm": 795235
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795235,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795781,
-"pn": "301"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795781,
-"cmf": "foil",
-"pn": "301"
+"pn": "301",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302301_FR_Complexe_Minier_de_Klegger_Corp_Base_175a96298c.png",
+"cm": 795781
 }
 ],
 "nameEn": "KCM Mining Facility"
@@ -1194,26 +898,12 @@
 "cm": 795236
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795236,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795783,
-"pn": "302"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795783,
-"cmf": "foil",
-"pn": "302"
+"pn": "302",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302302_FR_La_Ruche_Base_aa805e9681.png",
+"cm": 795783
 }
 ],
 "nameEn": "The Nest"
@@ -1244,16 +934,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795786,
-"pn": "303"
+"pn": "303",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302303_FR_Arene_de_Petranaki_Base_9944523ec7.png",
+"cm": 795786
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "303",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332303_FR_Arene_de_Petranaki_Base_ece11ee645.png",
 "cm": 795786,
-"cmf": "foil",
-"pn": "303"
+"cmf": "foil"
 }
 ],
 "nameEn": "Petranaki Arena"
@@ -1274,26 +966,12 @@
 "cm": 795237
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795237,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795787,
-"pn": "518"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795787,
-"cmf": "foil",
-"pn": "518"
+"pn": "518",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302518_FR_Niveau_1313_Base_725dc79db5.png",
+"cm": 795787
 }
 ],
 "nameEn": "Level 1313"
@@ -1314,26 +992,12 @@
 "cm": 795238
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795238,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795791,
-"pn": "519"
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 795791,
-"cmf": "foil",
-"pn": "519"
+"pn": "519",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302519_FR_Palais_Pyke_Base_935dae310e.png",
+"cm": 795791
 }
 ],
 "nameEn": "Pyke Palace"
@@ -1364,16 +1028,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795794,
-"pn": "304"
+"pn": "304",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302304_FR_Rune_Haako_a56d5e21de.png",
+"cm": 795794
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "304",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332304_FR_Rune_Haako_8b2d7c2591.png",
 "cm": 795794,
-"cmf": "foil",
-"pn": "304"
+"cmf": "foil"
 }
 ],
 "nameEn": "Rune Haako, Scheming Second"
@@ -1404,16 +1070,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795795,
-"pn": "305"
+"pn": "305",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302305_FR_Responsable_Commercial_de_Guerre_799bc7644a.png",
+"cm": 795795
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "305",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332305_FR_Responsable_Commercial_de_Guerre_0c9de744b6.png",
 "cm": 795795,
-"cmf": "foil",
-"pn": "305"
+"cmf": "foil"
 }
 ],
 "nameEn": "Wartime Trade Official"
@@ -1444,16 +1112,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795797,
-"pn": "306"
+"pn": "306",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302306_FR_Magna_Garde_Calculateur_f320cd63f4.png",
+"cm": 795797
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "306",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332306_FR_Magna_Garde_Calculateur_53c18487fa.png",
 "cm": 795797,
-"cmf": "foil",
-"pn": "306"
+"cmf": "foil"
 }
 ],
 "nameEn": "Calculating MagnaGuard"
@@ -1484,16 +1154,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795798,
-"pn": "307"
+"pn": "307",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302307_FR_General_Grievous_e54248374d.png",
+"cm": 795798
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "307",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332307_FR_General_Grievous_c23faa245f.png",
 "cm": 795798,
-"cmf": "foil",
-"pn": "307"
+"cmf": "foil"
 }
 ],
 "nameEn": "General Grievous, Trophy Collector"
@@ -1524,16 +1196,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795799,
-"pn": "308"
+"pn": "308",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302308_FR_Morgan_Elsbeth_bf86c60997.png",
+"cm": 795799
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "308",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332308_FR_Morgan_Elsbeth_9184e39349.png",
 "cm": 795799,
-"cmf": "foil",
-"pn": "308"
+"cmf": "foil"
 }
 ],
 "nameEn": "Morgan Elsbeth, Keeper of Many Secrets"
@@ -1564,16 +1238,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795800,
-"pn": "309"
+"pn": "309",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302309_FR_Canonniere_Devastatrice_f6e353067d.png",
+"cm": 795800
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "309",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332309_FR_Canonniere_Devastatrice_371885f1be.png",
 "cm": 795800,
-"cmf": "foil",
-"pn": "309"
+"cmf": "foil"
 }
 ],
 "nameEn": "Devastating Gunship"
@@ -1604,16 +1280,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795801,
-"pn": "310"
+"pn": "310",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302310_FR_Droideka_de_Securite_645fcd4a5f.png",
+"cm": 795801
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "310",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332310_FR_Droideka_de_Securite_46cf59a4b8.png",
 "cm": 795801,
-"cmf": "foil",
-"pn": "310"
+"cmf": "foil"
 }
 ],
 "nameEn": "Droideka Security"
@@ -1644,16 +1322,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795802,
-"pn": "311"
+"pn": "311",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302311_FR_Destroyer_Providence_a6b5e0b2a4.png",
+"cm": 795802
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "311",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332311_FR_Destroyer_Providence_7a8d2e7128.png",
 "cm": 795802,
-"cmf": "foil",
-"pn": "311"
+"cmf": "foil"
 }
 ],
 "nameEn": "Providence Destroyer"
@@ -1684,16 +1364,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795803,
-"pn": "312"
+"pn": "312",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302312_FR_Le_Malveillant_b2b56685d3.png",
+"cm": 795803
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "312",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332312_FR_Le_Malveillant_7dc376bcc2.png",
 "cm": 795803,
-"cmf": "foil",
-"pn": "312"
+"cmf": "foil"
 }
 ],
 "nameEn": "Malevolence, Grievous's Secret Weapon"
@@ -1724,16 +1406,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795804,
-"pn": "313"
+"pn": "313",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302313_FR_Un_Bel_Ajout_b485a36bbf.png",
+"cm": 795804
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "313",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332313_FR_Un_Bel_Ajout_4afd2c3959.png",
 "cm": 795804,
-"cmf": "foil",
-"pn": "313"
+"cmf": "foil"
 }
 ],
 "nameEn": "A Fine Addition"
@@ -1764,16 +1448,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795806,
-"pn": "314"
+"pn": "314",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302314_FR_Repression_Meurtriere_d321651059.png",
+"cm": 795806
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "314",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332314_FR_Repression_Meurtriere_9e0f7cfadb.png",
 "cm": 795806,
-"cmf": "foil",
-"pn": "314"
+"cmf": "foil"
 }
 ],
 "nameEn": "Lethal Crackdown"
@@ -1804,16 +1490,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795807,
-"pn": "315"
+"pn": "315",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302315_FR_Barriss_Offee_0f4b16dbd7.png",
+"cm": 795807
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "315",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332315_FR_Barriss_Offee_8e135c7f28.png",
 "cm": 795807,
-"cmf": "foil",
-"pn": "315"
+"cmf": "foil"
 }
 ],
 "nameEn": "Barriss Offee, Unassuming Apprentice"
@@ -1844,16 +1532,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795808,
-"pn": "316"
+"pn": "316",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302316_FR_Deleguee_Vehemente_8372be0110.png",
+"cm": 795808
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "316",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332316_FR_Deleguee_Vehemente_0e3ac8da05.png",
 "cm": 795808,
-"cmf": "foil",
-"pn": "316"
+"cmf": "foil"
 }
 ],
 "nameEn": "Outspoken Representative"
@@ -1884,16 +1574,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795810,
-"pn": "317"
+"pn": "317",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302317_FR_Defenseur_de_Kashyyyk_61fd9dca20.png",
+"cm": 795810
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "317",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332317_FR_Defenseur_de_Kashyyyk_73e58671ca.png",
 "cm": 795810,
-"cmf": "foil",
-"pn": "317"
+"cmf": "foil"
 }
 ],
 "nameEn": "Kashyyyk Defender"
@@ -1924,16 +1616,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795812,
-"pn": "318"
+"pn": "318",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302318_FR_41e_Corps_d_Elite_4f441b3918.png",
+"cm": 795812
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "318",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332318_FR_41e_Corps_d_Elite_074c78c71d.png",
 "cm": 795812,
-"cmf": "foil",
-"pn": "318"
+"cmf": "foil"
 }
 ],
 "nameEn": "41st Elite Corps"
@@ -1964,16 +1658,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795813,
-"pn": "319"
+"pn": "319",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302319_FR_Capitaine_Typho_9708db168b.png",
+"cm": 795813
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "319",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332319_FR_Capitaine_Typho_fff8005186.png",
 "cm": 795813,
-"cmf": "foil",
-"pn": "319"
+"cmf": "foil"
 }
 ],
 "nameEn": "Captain Typho, Protecting the Senator"
@@ -2004,16 +1700,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795814,
-"pn": "320"
+"pn": "320",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302320_FR_Satine_Kryze_acba03a705.png",
+"cm": 795814
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "320",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332320_FR_Satine_Kryze_b509932f4e.png",
 "cm": 795814,
-"cmf": "foil",
-"pn": "320"
+"cmf": "foil"
 }
 ],
 "nameEn": "Satine Kryze, Committed to Peace"
@@ -2044,16 +1742,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795816,
-"pn": "321"
+"pn": "321",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302321_FR_Aethersprite_d_Obi_Wan_eed006ddf7.png",
+"cm": 795816
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "321",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332321_FR_Aethersprite_d_Obi_Wan_56cd77ca2b.png",
 "cm": 795816,
-"cmf": "foil",
-"pn": "321"
+"cmf": "foil"
 }
 ],
 "nameEn": "Obi-Wan's Aethersprite, This is Why I Hate Flying"
@@ -2084,16 +1784,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795817,
-"pn": "322"
+"pn": "322",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302322_FR_Chevalier_de_la_Republique_454573e0eb.png",
+"cm": 795817
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "322",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332322_FR_Chevalier_de_la_Republique_a2f5f842f7.png",
 "cm": 795817,
-"cmf": "foil",
-"pn": "322"
+"cmf": "foil"
 }
 ],
 "nameEn": "Knight of the Republic"
@@ -2124,16 +1826,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795818,
-"pn": "323"
+"pn": "323",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302323_FR_Luminara_Unduli_f67ecd67fa.png",
+"cm": 795818
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "323",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332323_FR_Luminara_Unduli_a5be87c948.png",
 "cm": 795818,
-"cmf": "foil",
-"pn": "323"
+"cmf": "foil"
 }
 ],
 "nameEn": "Luminara Unduli, Soft-Spoken Master"
@@ -2164,16 +1868,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795819,
-"pn": "324"
+"pn": "324",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302324_FR_Pour_la_Republique_226049d8d4.png",
+"cm": 795819
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "324",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332324_FR_Pour_la_Republique_80c86d9e05.png",
 "cm": 795819,
-"cmf": "foil",
-"pn": "324"
+"cmf": "foil"
 }
 ],
 "nameEn": "For The Republic"
@@ -2204,16 +1910,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795820,
-"pn": "325"
+"pn": "325",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302325_FR_Bien_Le_Bonjour_35e46c04c6.png",
+"cm": 795820
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "325",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332325_FR_Bien_Le_Bonjour_36a998d96f.png",
 "cm": 795820,
-"cmf": "foil",
-"pn": "325"
+"cmf": "foil"
 }
 ],
 "nameEn": "Hello There"
@@ -2244,16 +1952,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795821,
-"pn": "326"
+"pn": "326",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302326_FR_Finn_d119fd9d83.png",
+"cm": 795821
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "326",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332326_FR_Finn_6395bf2584.png",
 "cm": 795821,
-"cmf": "foil",
-"pn": "326"
+"cmf": "foil"
 }
 ],
 "nameEn": "Finn, On the Run"
@@ -2284,16 +1994,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795823,
-"pn": "327"
+"pn": "327",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302327_FR_Champion_de_la_Duchesse_ba53c413f7.png",
+"cm": 795823
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "327",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332327_FR_Champion_de_la_Duchesse_c3bb3be44d.png",
 "cm": 795823,
-"cmf": "foil",
-"pn": "327"
+"cmf": "foil"
 }
 ],
 "nameEn": "Duchess's Champion"
@@ -2324,16 +2036,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795824,
-"pn": "328"
+"pn": "328",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302328_FR_Egaliser_0cdfedc3cf.png",
+"cm": 795824
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "328",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332328_FR_Egaliser_dc991a8c55.png",
 "cm": 795824,
-"cmf": "foil",
-"pn": "328"
+"cmf": "foil"
 }
 ],
 "nameEn": "Equalize"
@@ -2364,16 +2078,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795825,
-"pn": "329"
+"pn": "329",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302329_FR_Senateur_Compatissant_98fbb28744.png",
+"cm": 795825
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "329",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332329_FR_Senateur_Compatissant_1714ba63ce.png",
 "cm": 795825,
-"cmf": "foil",
-"pn": "329"
+"cmf": "foil"
 }
 ],
 "nameEn": "Compassionate Senator"
@@ -2404,16 +2120,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795827,
-"pn": "330"
+"pn": "330",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302330_FR_Guerrier_Drone_a41fadd26c.png",
+"cm": 795827
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "330",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332330_FR_Guerrier_Drone_0e2bad0d1b.png",
 "cm": 795827,
-"cmf": "foil",
-"pn": "330"
+"cmf": "foil"
 }
 ],
 "nameEn": "Warrior Drone"
@@ -2444,16 +2162,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795828,
-"pn": "331"
+"pn": "331",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302331_FR_Chasseur_de_Padawan_5563eb0b25.png",
+"cm": 795828
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "331",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332331_FR_Chasseur_de_Padawan_5feecf605b.png",
 "cm": 795828,
-"cmf": "foil",
-"pn": "331"
+"cmf": "foil"
 }
 ],
 "nameEn": "Padawan Starfighter"
@@ -2484,16 +2204,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795830,
-"pn": "332"
+"pn": "332",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302332_FR_Attache_de_la_Garde_Royale_6eeb6770d3.png",
+"cm": 795830
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "332",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332332_FR_Attache_de_la_Garde_Royale_63a48f047c.png",
 "cm": 795830,
-"cmf": "foil",
-"pn": "332"
+"cmf": "foil"
 }
 ],
 "nameEn": "Royal Guard Attaché"
@@ -2524,16 +2246,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795831,
-"pn": "333"
+"pn": "333",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302333_FR_Navette_de_la_Federation_du_Commerce_a80cbdbe2a.png",
+"cm": 795831
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "333",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332333_FR_Navette_de_la_Federation_du_Commerce_428f827792.png",
 "cm": 795831,
-"cmf": "foil",
-"pn": "333"
+"cmf": "foil"
 }
 ],
 "nameEn": "Trade Federation Shuttle"
@@ -2564,16 +2288,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795832,
-"pn": "334"
+"pn": "334",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302334_FR_Infanterie_du_212e_44bb0b1a98.png",
+"cm": 795832
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "334",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332334_FR_Infanterie_du_212e_e0f31d1bf3.png",
 "cm": 795832,
-"cmf": "foil",
-"pn": "334"
+"cmf": "foil"
 }
 ],
 "nameEn": "Infantry of the 212th"
@@ -2604,16 +2330,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795833,
-"pn": "335"
+"pn": "335",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302335_FR_Fille_de_Dathomir_f6f377bf8c.png",
+"cm": 795833
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "335",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332335_FR_Fille_de_Dathomir_f3ce6eaae8.png",
 "cm": 795833,
-"cmf": "foil",
-"pn": "335"
+"cmf": "foil"
 }
 ],
 "nameEn": "Daughter of Dathomir"
@@ -2644,16 +2372,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795834,
-"pn": "336"
+"pn": "336",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302336_FR_Escadrille_d_Interception_Vulture_013110e030.png",
+"cm": 795834
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "336",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332336_FR_Escadrille_d_Interception_Vulture_1264a2c54b.png",
 "cm": 795834,
-"cmf": "foil",
-"pn": "336"
+"cmf": "foil"
 }
 ],
 "nameEn": "Vulture Interceptor Wing"
@@ -2684,16 +2414,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795835,
-"pn": "337"
+"pn": "337",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302337_FR_Ki_Adi_Mundi_adf14822f2.png",
+"cm": 795835
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "337",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332337_FR_Ki_Adi_Mundi_2d68ba3b9f.png",
 "cm": 795835,
-"cmf": "foil",
-"pn": "337"
+"cmf": "foil"
 }
 ],
 "nameEn": "Ki-Adi-Mundi, Composed and Confident"
@@ -2724,16 +2456,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795836,
-"pn": "338"
+"pn": "338",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302338_FR_Tank_Ionique_Falchion_b506f7455f.png",
+"cm": 795836
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "338",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332338_FR_Tank_Ionique_Falchion_5137531a6f.png",
 "cm": 795836,
-"cmf": "foil",
-"pn": "338"
+"cmf": "foil"
 }
 ],
 "nameEn": "Falchion Ion Tank"
@@ -2764,16 +2498,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795838,
-"pn": "339"
+"pn": "339",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302339_FR_Transport_Multi_Troupes_ebd377887b.png",
+"cm": 795838
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "339",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332339_FR_Transport_Multi_Troupes_c05f0274bf.png",
 "cm": 795838,
-"cmf": "foil",
-"pn": "339"
+"cmf": "foil"
 }
 ],
 "nameEn": "Multi-Troop Transport"
@@ -2804,16 +2540,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795839,
-"pn": "340"
+"pn": "340",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302340_FR_La_Bete_de_Zillo_4fd254e45e.png",
+"cm": 795839
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "340",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332340_FR_La_Bete_de_Zillo_b8e9132834.png",
 "cm": 795839,
-"cmf": "foil",
-"pn": "340"
+"cmf": "foil"
 }
 ],
 "nameEn": "The Zillo Beast, Awoken From The Depths"
@@ -2844,16 +2582,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795841,
-"pn": "341"
+"pn": "341",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302341_FR_Clairvoyance_faf223445f.png",
+"cm": 795841
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "341",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332341_FR_Clairvoyance_d1bc40d576.png",
 "cm": 795841,
-"cmf": "foil",
-"pn": "341"
+"cmf": "foil"
 }
 ],
 "nameEn": "Foresight"
@@ -2884,16 +2624,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795842,
-"pn": "342"
+"pn": "342",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302342_FR_Bien_Recu_Bien_Recu_728c0f7fe0.png",
+"cm": 795842
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "342",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332342_FR_Bien_Recu_Bien_Recu_44c0865921.png",
 "cm": 795842,
-"cmf": "foil",
-"pn": "342"
+"cmf": "foil"
 }
 ],
 "nameEn": "Roger Roger"
@@ -2924,16 +2666,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795843,
-"pn": "343"
+"pn": "343",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302343_FR_Facheuse_Posture_79021f4a88.png",
+"cm": 795843
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "343",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332343_FR_Facheuse_Posture_2be3ec980d.png",
 "cm": 795843,
-"cmf": "foil",
-"pn": "343"
+"cmf": "foil"
 }
 ],
 "nameEn": "Perilous Position"
@@ -2964,16 +2708,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795845,
-"pn": "344"
+"pn": "344",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302344_FR_Volonte_Inebranlable_9f1319492d.png",
+"cm": 795845
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "344",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332344_FR_Volonte_Inebranlable_d2567ed7cd.png",
 "cm": 795845,
-"cmf": "foil",
-"pn": "344"
+"cmf": "foil"
 }
 ],
 "nameEn": "Unshakeable Will"
@@ -3004,16 +2750,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795846,
-"pn": "345"
+"pn": "345",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302345_FR_Je_te_Domine_4c3a187359.png",
+"cm": 795846
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "345",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332345_FR_Je_te_Domine_5bfbdc42ed.png",
 "cm": 795846,
-"cmf": "foil",
-"pn": "345"
+"cmf": "foil"
 }
 ],
 "nameEn": "I Have the High Ground"
@@ -3044,16 +2792,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795848,
-"pn": "346"
+"pn": "346",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302346_FR_Reassemblage_de_Grievous_f508f873b0.png",
+"cm": 795848
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "346",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332346_FR_Reassemblage_de_Grievous_a9a546d719.png",
 "cm": 795848,
-"cmf": "foil",
-"pn": "346"
+"cmf": "foil"
 }
 ],
 "nameEn": "Grievous Reassembly"
@@ -3084,16 +2834,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795849,
-"pn": "347"
+"pn": "347",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302347_FR_Gardant_la_Voie_980f177edd.png",
+"cm": 795849
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "347",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332347_FR_Gardant_la_Voie_0eef22d7f4.png",
 "cm": 795849,
-"cmf": "foil",
-"pn": "347"
+"cmf": "foil"
 }
 ],
 "nameEn": "Guarding the Way"
@@ -3124,16 +2876,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795851,
-"pn": "348"
+"pn": "348",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302348_FR_Explosion_Disruptive_4d12f0bf1c.png",
+"cm": 795851
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "348",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332348_FR_Explosion_Disruptive_2e7ba3dab2.png",
 "cm": 795851,
-"cmf": "foil",
-"pn": "348"
+"cmf": "foil"
 }
 ],
 "nameEn": "Disruptive Burst"
@@ -3164,16 +2918,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795852,
-"pn": "349"
+"pn": "349",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302349_FR_Mort_par_Droides_bcb714ac73.png",
+"cm": 795852
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "349",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332349_FR_Mort_par_Droides_3f61f128b4.png",
 "cm": 795852,
-"cmf": "foil",
-"pn": "349"
+"cmf": "foil"
 }
 ],
 "nameEn": "Death by Droids"
@@ -3204,16 +2960,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795853,
-"pn": "350"
+"pn": "350",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302350_FR_Triompher_1f6e6f76e5.png",
+"cm": 795853
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "350",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332350_FR_Triompher_b3d0ad9292.png",
 "cm": 795853,
-"cmf": "foil",
-"pn": "350"
+"cmf": "foil"
 }
 ],
 "nameEn": "Vanquish"
@@ -3244,16 +3002,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795855,
-"pn": "351"
+"pn": "351",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302351_FR_L_Invasion_de_Christophsis_9d1a6eced9.png",
+"cm": 795855
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "351",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332351_FR_L_Invasion_de_Christophsis_0d3c1d54f6.png",
 "cm": 795855,
-"cmf": "foil",
-"pn": "351"
+"cmf": "foil"
 }
 ],
 "nameEn": "The Invasion of Christophsis"
@@ -3284,16 +3044,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795857,
-"pn": "352"
+"pn": "352",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302352_FR_Messager_Confedere_3f155c351b.png",
+"cm": 795857
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "352",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332352_FR_Messager_Confedere_e527ce11b4.png",
 "cm": 795857,
-"cmf": "foil",
-"pn": "352"
+"cmf": "foil"
 }
 ],
 "nameEn": "Confederate Courier"
@@ -3324,16 +3086,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795858,
-"pn": "353"
+"pn": "353",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302353_FR_Poggle_le_Bref_65b3243608.png",
+"cm": 795858
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "353",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332353_FR_Poggle_le_Bref_58e63596b7.png",
 "cm": 795858,
-"cmf": "foil",
-"pn": "353"
+"cmf": "foil"
 }
 ],
 "nameEn": "Poggle the Lesser, Archduke of the Stalgasin Hive"
@@ -3364,16 +3128,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795860,
-"pn": "354"
+"pn": "354",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302354_FR_Commando_Droide_8045c4668b.png",
+"cm": 795860
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "354",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332354_FR_Commando_Droide_8a715ef942.png",
 "cm": 795860,
-"cmf": "foil",
-"pn": "354"
+"cmf": "foil"
 }
 ],
 "nameEn": "Droid Commando"
@@ -3404,16 +3170,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795861,
-"pn": "355"
+"pn": "355",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302355_FR_Chef_d_Escadrille_Magna_Garde_ecbe27c97b.png",
+"cm": 795861
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "355",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332355_FR_Chef_d_Escadrille_Magna_Garde_90bf0d36b1.png",
 "cm": 795861,
-"cmf": "foil",
-"pn": "355"
+"cmf": "foil"
 }
 ],
 "nameEn": "MagnaGuard Wing Leader"
@@ -3434,24 +3202,11 @@
 "cm": 787748
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 787748,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302010_FR_Protecteur_du_General_3c6c4a7751.png",
 "cm": 797111
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 797111,
-"cmf": "foil"
 }
 ],
 "nameEn": "General's Guardian"
@@ -3482,16 +3237,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795863,
-"pn": "356"
+"pn": "356",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302356_FR_Kraken_5561fdac8e.png",
+"cm": 795863
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "356",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332356_FR_Kraken_10f60cb959.png",
 "cm": 795863,
-"cmf": "foil",
-"pn": "356"
+"cmf": "foil"
 }
 ],
 "nameEn": "Kraken, Confederate Tactician"
@@ -3522,16 +3279,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795864,
-"pn": "357"
+"pn": "357",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302357_FR_Kalani_bf189a2189.png",
+"cm": 795864
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "357",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332357_FR_Kalani_86f7d375f8.png",
 "cm": 795864,
-"cmf": "foil",
-"pn": "357"
+"cmf": "foil"
 }
 ],
 "nameEn": "Kalani, Analytical General"
@@ -3562,16 +3321,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795865,
-"pn": "358"
+"pn": "358",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302358_FR_Amiral_Trench_e3bf917316.png",
+"cm": 795865
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "358",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332358_FR_Amiral_Trench_4033e9bf6b.png",
 "cm": 795865,
-"cmf": "foil",
-"pn": "358"
+"cmf": "foil"
 }
 ],
 "nameEn": "Admiral Trench, Holding the Line"
@@ -3602,16 +3363,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795866,
-"pn": "359"
+"pn": "359",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302359_FR_Super_Tank_Separatiste_838bcec32a.png",
+"cm": 795866
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "359",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332359_FR_Super_Tank_Separatiste_a48d0aeea9.png",
 "cm": 795866,
-"cmf": "foil",
-"pn": "359"
+"cmf": "foil"
 }
 ],
 "nameEn": "Separatist Super Tank"
@@ -3642,16 +3405,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795868,
-"pn": "360"
+"pn": "360",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302360_FR_Retraitement_d56727e0a9.png",
+"cm": 795868
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "360",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332360_FR_Retraitement_11dbd432e8.png",
 "cm": 795868,
-"cmf": "foil",
-"pn": "360"
+"cmf": "foil"
 }
 ],
 "nameEn": "Reprocess"
@@ -3682,16 +3447,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795869,
-"pn": "361"
+"pn": "361",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302361_FR_Consolidation_du_Pouvoir_eef7c52152.png",
+"cm": 795869
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "361",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332361_FR_Consolidation_du_Pouvoir_2ef476e402.png",
 "cm": 795869,
-"cmf": "foil",
-"pn": "361"
+"cmf": "foil"
 }
 ],
 "nameEn": "Consolidation of Power"
@@ -3722,16 +3489,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795870,
-"pn": "362"
+"pn": "362",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302362_FR_Echo_4aeb3e52ff.png",
+"cm": 795870
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "362",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332362_FR_Echo_370d6e31a5.png",
 "cm": 795870,
-"cmf": "foil",
-"pn": "362"
+"cmf": "foil"
 }
 ],
 "nameEn": "Echo, Valiant ARC Trooper"
@@ -3762,16 +3531,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795871,
-"pn": "363"
+"pn": "363",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302363_FR_Officier_Tactique_de_la_Republique_dbc3172028.png",
+"cm": 795871
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "363",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332363_FR_Officier_Tactique_de_la_Republique_c735e19ca6.png",
 "cm": 795871,
-"cmf": "foil",
-"pn": "363"
+"cmf": "foil"
 }
 ],
 "nameEn": "Republic Tactical Officer"
@@ -3802,16 +3573,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795872,
-"pn": "364"
+"pn": "364",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302364_FR_Amiral_Yularen_aed3234603.png",
+"cm": 795872
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "364",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332364_FR_Amiral_Yularen_6aa415fbb4.png",
 "cm": 795872,
-"cmf": "foil",
-"pn": "364"
+"cmf": "foil"
 }
 ],
 "nameEn": "Admiral Yularen, Advising Caution"
@@ -3842,16 +3615,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795873,
-"pn": "365"
+"pn": "365",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302365_FR_Commando_de_Reconnaissance_Avancee_53992e9f06.png",
+"cm": 795873
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "365",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332365_FR_Commando_de_Reconnaissance_Avancee_b02985152f.png",
 "cm": 795873,
-"cmf": "foil",
-"pn": "365"
+"cmf": "foil"
 }
 ],
 "nameEn": "Advanced Recon Commando"
@@ -3882,16 +3657,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795875,
-"pn": "366"
+"pn": "366",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302366_FR_Shaak_Ti_5efc6c3492.png",
+"cm": 795875
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "366",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332366_FR_Shaak_Ti_36fe5e189e.png",
 "cm": 795875,
-"cmf": "foil",
-"pn": "366"
+"cmf": "foil"
 }
 ],
 "nameEn": "Shaak Ti, Unity Wins Wars"
@@ -3922,16 +3699,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795876,
-"pn": "367"
+"pn": "367",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302367_FR_Fregate_de_Ravitaillement_Pelta_ef874b100b.png",
+"cm": 795876
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "367",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332367_FR_Fregate_de_Ravitaillement_Pelta_e9dff5e07e.png",
 "cm": 795876,
-"cmf": "foil",
-"pn": "367"
+"cmf": "foil"
 }
 ],
 "nameEn": "Pelta Supply Frigate"
@@ -3962,16 +3741,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795878,
-"pn": "368"
+"pn": "368",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302368_FR_Aayla_Secura_b3f8f57de1.png",
+"cm": 795878
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "368",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332368_FR_Aayla_Secura_3eb555dcbe.png",
 "cm": 795878,
-"cmf": "foil",
-"pn": "368"
+"cmf": "foil"
 }
 ],
 "nameEn": "Aayla Secura, Master of the Blade"
@@ -3992,24 +3773,11 @@
 "cm": 787755
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 787755,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302009_FR_Capitaine_Rex_3247b206d6.png",
 "cm": 797109
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 797109,
-"cmf": "foil"
 }
 ],
 "nameEn": "Captain Rex, Lead by Example"
@@ -4040,16 +3808,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795879,
-"pn": "369"
+"pn": "369",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302369_FR_Transport_de_Defense_de_la_Republique_01683d5203.png",
+"cm": 795879
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "369",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332369_FR_Transport_de_Defense_de_la_Republique_336360f6a9.png",
 "cm": 795879,
-"cmf": "foil",
-"pn": "369"
+"cmf": "foil"
 }
 ],
 "nameEn": "Republic Defense Carrier"
@@ -4080,16 +3850,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795881,
-"pn": "370"
+"pn": "370",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302370_FR_Frappe_Synchronisee_cee6d3a421.png",
+"cm": 795881
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "370",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332370_FR_Frappe_Synchronisee_d1d908bb44.png",
 "cm": 795881,
-"cmf": "foil",
-"pn": "370"
+"cmf": "foil"
 }
 ],
 "nameEn": "Synchronized Strike"
@@ -4120,16 +3892,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795882,
-"pn": "371"
+"pn": "371",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302371_FR_Requerir_le_Senat_0713d13a4d.png",
+"cm": 795882
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "371",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332371_FR_Requerir_le_Senat_af68a5976f.png",
 "cm": 795882,
-"cmf": "foil",
-"pn": "371"
+"cmf": "foil"
 }
 ],
 "nameEn": "Petition the Senate"
@@ -4160,16 +3934,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795884,
-"pn": "372"
+"pn": "372",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302372_FR_Mas_Amedda_334ca229ee.png",
+"cm": 795884
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "372",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332372_FR_Mas_Amedda_2c883e9a15.png",
 "cm": 795884,
-"cmf": "foil",
-"pn": "372"
+"cmf": "foil"
 }
 ],
 "nameEn": "Mas Amedda, Vice Chair"
@@ -4200,16 +3976,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795885,
-"pn": "373"
+"pn": "373",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302373_FR_Soldats_Manufactures_360de5193e.png",
+"cm": 795885
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "373",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332373_FR_Soldats_Manufactures_ab841622fc.png",
 "cm": 795885,
-"cmf": "foil",
-"pn": "373"
+"cmf": "foil"
 }
 ],
 "nameEn": "Manufactured Soldiers"
@@ -4240,16 +4018,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795886,
-"pn": "374"
+"pn": "374",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302374_FR_Assaut_a_la_Pyrrhus_2920d61643.png",
+"cm": 795886
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "374",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332374_FR_Assaut_a_la_Pyrrhus_e8888abafd.png",
 "cm": 795886,
-"cmf": "foil",
-"pn": "374"
+"cmf": "foil"
 }
 ],
 "nameEn": "Pyrrhic Assault"
@@ -4280,16 +4060,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795887,
-"pn": "375"
+"pn": "375",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302375_FR_Avant_Garde_Obeissante_b238f9b1e8.png",
+"cm": 795887
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "375",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332375_FR_Avant_Garde_Obeissante_170f3c3d3d.png",
 "cm": 795887,
-"cmf": "foil",
-"pn": "375"
+"cmf": "foil"
 }
 ],
 "nameEn": "Obedient Vanguard"
@@ -4320,16 +4102,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795889,
-"pn": "376"
+"pn": "376",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302376_FR_Senatrice_Indefectible_d52425a667.png",
+"cm": 795889
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "376",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332376_FR_Senatrice_Indefectible_f8f92bceb0.png",
 "cm": 795889,
-"cmf": "foil",
-"pn": "376"
+"cmf": "foil"
 }
 ],
 "nameEn": "Steadfast Senator"
@@ -4360,16 +4144,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795890,
-"pn": "377"
+"pn": "377",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302377_FR_Garde_de_Coruscant_8f756a3401.png",
+"cm": 795890
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "377",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332377_FR_Garde_de_Coruscant_a842168386.png",
 "cm": 795890,
-"cmf": "foil",
-"pn": "377"
+"cmf": "foil"
 }
 ],
 "nameEn": "Coruscant Guard"
@@ -4388,13 +4174,6 @@
 "type": "normal",
 "main": 1,
 "cm": 795288
-},
-{
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795288,
-"cmf": "foil"
 }
 ],
 "nameEn": "Patrolling V-Wing"
@@ -4425,16 +4204,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795892,
-"pn": "378"
+"pn": "378",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302378_FR_Milice_de_Ryloth_65ca5a53f5.png",
+"cm": 795892
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "378",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332378_FR_Milice_de_Ryloth_deae28e1de.png",
 "cm": 795892,
-"cmf": "foil",
-"pn": "378"
+"cmf": "foil"
 }
 ],
 "nameEn": "Ryloth Militia"
@@ -4465,16 +4246,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795894,
-"pn": "379"
+"pn": "379",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302379_FR_Liberateur_de_la_501e_89aae0301b.png",
+"cm": 795894
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "379",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332379_FR_Liberateur_de_la_501e_78adce647b.png",
 "cm": 795894,
-"cmf": "foil",
-"pn": "379"
+"cmf": "foil"
 }
 ],
 "nameEn": "501st Liberator"
@@ -4505,16 +4288,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795895,
-"pn": "380"
+"pn": "380",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302380_FR_Huyang_af03980938.png",
+"cm": 795895
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "380",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332380_FR_Huyang_d37a5947ee.png",
 "cm": 795895,
-"cmf": "foil",
-"pn": "380"
+"cmf": "foil"
 }
 ],
 "nameEn": "Huyang, Enduring Instructor"
@@ -4545,16 +4330,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795897,
-"pn": "381"
+"pn": "381",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302381_FR_ARC_170_de_la_Republique_c731bebf9a.png",
+"cm": 795897
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "381",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332381_FR_ARC_170_de_la_Republique_5a8b313391.png",
 "cm": 795897,
-"cmf": "foil",
-"pn": "381"
+"cmf": "foil"
 }
 ],
 "nameEn": "Republic ARC-170"
@@ -4585,16 +4372,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795898,
-"pn": "382"
+"pn": "382",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302382_FR_Chasseur_Subjuguant_d4aafd2e9a.png",
+"cm": 795898
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "382",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332382_FR_Chasseur_Subjuguant_651cb21cfd.png",
 "cm": 795898,
-"cmf": "foil",
-"pn": "382"
+"cmf": "foil"
 }
 ],
 "nameEn": "Subjugating Starfighter"
@@ -4625,16 +4414,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795900,
-"pn": "383"
+"pn": "383",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302383_FR_Legionnaires_B2_fb645a13de.png",
+"cm": 795900
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "383",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332383_FR_Legionnaires_B2_a1f475009a.png",
 "cm": 795900,
-"cmf": "foil",
-"pn": "383"
+"cmf": "foil"
 }
 ],
 "nameEn": "B2 Legionnaires"
@@ -4665,16 +4456,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795901,
-"pn": "384"
+"pn": "384",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302384_FR_Commandant_Clone_Cody_500d875d45.png",
+"cm": 795901
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "384",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332384_FR_Commandant_Clone_Cody_24ae377cf3.png",
 "cm": 795901,
-"cmf": "foil",
-"pn": "384"
+"cmf": "foil"
 }
 ],
 "nameEn": "Clone Commander Cody, Commanding the 212th"
@@ -4705,16 +4498,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795903,
-"pn": "385"
+"pn": "385",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302385_FR_Osi_Sobeck_2c232a6ba2.png",
+"cm": 795903
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "385",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332385_FR_Osi_Sobeck_230bf0846a.png",
 "cm": 795903,
-"cmf": "foil",
-"pn": "385"
+"cmf": "foil"
 }
 ],
 "nameEn": "Osi Sobeck, Warden of the Citadel"
@@ -4745,16 +4540,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795904,
-"pn": "386"
+"pn": "386",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302386_FR_Clone_da338fc1d3.png",
+"cm": 795904
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "386",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332386_FR_Clone_3264c1a9d3.png",
 "cm": 795904,
-"cmf": "foil",
-"pn": "386"
+"cmf": "foil"
 }
 ]
 },
@@ -4784,16 +4581,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795906,
-"pn": "387"
+"pn": "387",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302387_FR_Droide_Araignee_Baktoid_00535adae3.png",
+"cm": 795906
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "387",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332387_FR_Droide_Araignee_Baktoid_acc3fc0586.png",
 "cm": 795906,
-"cmf": "foil",
-"pn": "387"
+"cmf": "foil"
 }
 ],
 "nameEn": "Baktoid Spider Droid"
@@ -4824,16 +4623,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795907,
-"pn": "388"
+"pn": "388",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302388_FR_Gor_6a7d2a00bf.png",
+"cm": 795907
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "388",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332388_FR_Gor_b264f041a6.png",
 "cm": 795907,
-"cmf": "foil",
-"pn": "388"
+"cmf": "foil"
 }
 ],
 "nameEn": "Gor, Grievous's Pet"
@@ -4864,16 +4665,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795909,
-"pn": "389"
+"pn": "389",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302389_FR_Bravoure_Anonyme_4a6e8f810e.png",
+"cm": 795909
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "389",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332389_FR_Bravoure_Anonyme_76890fdff0.png",
 "cm": 795909,
-"cmf": "foil",
-"pn": "389"
+"cmf": "foil"
 }
 ],
 "nameEn": "Nameless Valor"
@@ -4904,16 +4707,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795910,
-"pn": "390"
+"pn": "390",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302390_FR_Sagacite_Strategique_909eabaacc.png",
+"cm": 795910
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "390",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332390_FR_Sagacite_Strategique_b236582a21.png",
 "cm": 795910,
-"cmf": "foil",
-"pn": "390"
+"cmf": "foil"
 }
 ],
 "nameEn": "Strategic Acumen"
@@ -4944,16 +4749,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795912,
-"pn": "391"
+"pn": "391",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302391_FR_Sabre_de_General_cff73dd7d4.png",
+"cm": 795912
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "391",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332391_FR_Sabre_de_General_35e2ecb360.png",
 "cm": 795912,
-"cmf": "foil",
-"pn": "391"
+"cmf": "foil"
 }
 ],
 "nameEn": "General's Blade"
@@ -4984,16 +4791,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795914,
-"pn": "392"
+"pn": "392",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302392_FR_Soutien_d_Equipe_3b4811c8db.png",
+"cm": 795914
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "392",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332392_FR_Soutien_d_Equipe_2f1585e254.png",
 "cm": 795914,
-"cmf": "foil",
-"pn": "392"
+"cmf": "foil"
 }
 ],
 "nameEn": "Squad Support"
@@ -5012,13 +4821,6 @@
 "type": "normal",
 "main": 1,
 "cm": 795298
-},
-{
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795298,
-"cmf": "foil"
 }
 ],
 "nameEn": "Outflank"
@@ -5037,13 +4839,6 @@
 "type": "normal",
 "main": 1,
 "cm": 795299
-},
-{
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795299,
-"cmf": "foil"
 }
 ],
 "nameEn": "Tactical Advantage"
@@ -5074,16 +4869,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795915,
-"pn": "393"
+"pn": "393",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302393_FR_La_Guerre_des_Clones_1632d5e30e.png",
+"cm": 795915
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "393",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332393_FR_La_Guerre_des_Clones_0a941fbf70.png",
 "cm": 795915,
-"cmf": "foil",
-"pn": "393"
+"cmf": "foil"
 }
 ],
 "nameEn": "The Clone Wars"
@@ -5114,16 +4911,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795917,
-"pn": "394"
+"pn": "394",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302394_FR_Commandement_Motivant_6d7608dcd2.png",
+"cm": 795917
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "394",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332394_FR_Commandement_Motivant_b135218ad1.png",
 "cm": 795917,
-"cmf": "foil",
-"pn": "394"
+"cmf": "foil"
 }
 ],
 "nameEn": "Encouraging Leadership"
@@ -5154,16 +4953,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795918,
-"pn": "395"
+"pn": "395",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302395_FR_Reapprovisionnement_6559e9a0e1.png",
+"cm": 795918
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "395",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332395_FR_Reapprovisionnement_e84fc648ac.png",
 "cm": 795918,
-"cmf": "foil",
-"pn": "395"
+"cmf": "foil"
 }
 ],
 "nameEn": "Resupply"
@@ -5194,16 +4995,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795919,
-"pn": "396"
+"pn": "396",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302396_FR_Faire_Prisonnier_7d5070c1fa.png",
+"cm": 795919
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "396",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332396_FR_Faire_Prisonnier_deab44afe4.png",
 "cm": 795919,
-"cmf": "foil",
-"pn": "396"
+"cmf": "foil"
 }
 ],
 "nameEn": "Take Captive"
@@ -5234,16 +5037,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795921,
-"pn": "397"
+"pn": "397",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302397_FR_En_Defense_de_Kamino_5dc3732558.png",
+"cm": 795921
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "397",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332397_FR_En_Defense_de_Kamino_9e50f773d4.png",
 "cm": 795921,
-"cmf": "foil",
-"pn": "397"
+"cmf": "foil"
 }
 ],
 "nameEn": "In Defense of Kamino"
@@ -5274,16 +5079,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795923,
-"pn": "398"
+"pn": "398",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302398_FR_Bo_Katan_Kryze_96bc8dba96.png",
+"cm": 795923
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "398",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332398_FR_Bo_Katan_Kryze_15b74df91c.png",
 "cm": 795923,
-"cmf": "foil",
-"pn": "398"
+"cmf": "foil"
 }
 ],
 "nameEn": "Bo-Katan Kryze, Death Watch Lieutenant"
@@ -5314,16 +5121,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795924,
-"pn": "399"
+"pn": "399",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302399_FR_Officier_de_la_Serie_OOM_f0722a7252.png",
+"cm": 795924
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "399",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332399_FR_Officier_de_la_Serie_OOM_171cb23bf5.png",
 "cm": 795924,
-"cmf": "foil",
-"pn": "399"
+"cmf": "foil"
 }
 ],
 "nameEn": "OOM-Series Officer"
@@ -5354,16 +5163,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795926,
-"pn": "400"
+"pn": "400",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302400_FR_Tri_Chasseur_Confedere_7fac95d542.png",
+"cm": 795926
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "400",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332400_FR_Tri_Chasseur_Confedere_97d5ac2acb.png",
 "cm": 795926,
-"cmf": "foil",
-"pn": "400"
+"cmf": "foil"
 }
 ],
 "nameEn": "Confederate Tri-Fighter"
@@ -5394,16 +5205,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795927,
-"pn": "401"
+"pn": "401",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302401_FR_Plateforme_d_Attaque_B1_09a73b610d.png",
+"cm": 795927
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "401",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332401_FR_Plateforme_d_Attaque_B1_06dab3577e.png",
 "cm": 795927,
-"cmf": "foil",
-"pn": "401"
+"cmf": "foil"
 }
 ],
 "nameEn": "B1 Attack Platform"
@@ -5434,16 +5247,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795928,
-"pn": "402"
+"pn": "402",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302402_FR_Asajj_Ventress_2380e368a8.png",
+"cm": 795928
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "402",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332402_FR_Asajj_Ventress_3e5153eeb4.png",
 "cm": 795928,
-"cmf": "foil",
-"pn": "402"
+"cmf": "foil"
 }
 ],
 "nameEn": "Asajj Ventress, Count Dooku's Assassin"
@@ -5474,16 +5289,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795930,
-"pn": "403"
+"pn": "403",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302403_FR_Dark_Maul_3f9b5b9871.png",
+"cm": 795930
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "403",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332403_FR_Dark_Maul_1031b93989.png",
 "cm": 795930,
-"cmf": "foil",
-"pn": "403"
+"cmf": "foil"
 }
 ],
 "nameEn": "Darth Maul, Revenge At Last"
@@ -5514,16 +5331,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795931,
-"pn": "404"
+"pn": "404",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302404_FR_Escadron_de_Vultures_3c690781e6.png",
+"cm": 795931
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "404",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332404_FR_Escadron_de_Vultures_350d61e72b.png",
 "cm": 795931,
-"cmf": "foil",
-"pn": "404"
+"cmf": "foil"
 }
 ],
 "nameEn": "Squadron of Vultures"
@@ -5554,16 +5373,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795933,
-"pn": "405"
+"pn": "405",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302405_FR_Savage_Opress_4ade5cf877.png",
+"cm": 795933
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "405",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332405_FR_Savage_Opress_7a0875d0ee.png",
 "cm": 795933,
-"cmf": "foil",
-"pn": "405"
+"cmf": "foil"
 }
 ],
 "nameEn": "Savage Opress, Monster"
@@ -5594,16 +5415,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795935,
-"pn": "406"
+"pn": "406",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302406_FR_Comte_Dooku_6a174fd473.png",
+"cm": 795935
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "406",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332406_FR_Comte_Dooku_88f1131510.png",
 "cm": 795935,
-"cmf": "foil",
-"pn": "406"
+"cmf": "foil"
 }
 ],
 "nameEn": "Count Dooku, Fallen Jedi"
@@ -5634,16 +5457,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795936,
-"pn": "407"
+"pn": "407",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302407_FR_Encercler_la_Proie_de828f6645.png",
+"cm": 795936
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "407",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332407_FR_Encercler_la_Proie_d793403de3.png",
 "cm": 795936,
-"cmf": "foil",
-"pn": "407"
+"cmf": "foil"
 }
 ],
 "nameEn": "Corner the Prey"
@@ -5674,16 +5499,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795938,
-"pn": "408"
+"pn": "408",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302408_FR_Autodestruction_db9e46d9d1.png",
+"cm": 795938
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "408",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332408_FR_Autodestruction_fc78e572a5.png",
 "cm": 795938,
-"cmf": "foil",
-"pn": "408"
+"cmf": "foil"
 }
 ],
 "nameEn": "Self-Destruct"
@@ -5714,16 +5541,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795939,
-"pn": "409"
+"pn": "409",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302409_FR_Soldat_de_la_501e_61dd142d10.png",
+"cm": 795939
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "409",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332409_FR_Soldat_de_la_501e_e24076eb6c.png",
 "cm": 795939,
-"cmf": "foil",
-"pn": "409"
+"cmf": "foil"
 }
 ],
 "nameEn": "Soldier of the 501st"
@@ -5754,16 +5583,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795940,
-"pn": "410"
+"pn": "410",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302410_FR_Intercepteur_d_Anakin_32be80be6c.png",
+"cm": 795940
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "410",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332410_FR_Intercepteur_d_Anakin_48cb873959.png",
 "cm": 795940,
-"cmf": "foil",
-"pn": "410"
+"cmf": "foil"
 }
 ],
 "nameEn": "Anakin's Interceptor, Where the Fun Begins"
@@ -5794,16 +5625,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795941,
-"pn": "411"
+"pn": "411",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302411_FR_Jyn_Erso_91ecf7dd75.png",
+"cm": 795941
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "411",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332411_FR_Jyn_Erso_4186ec37b5.png",
 "cm": 795941,
-"cmf": "foil",
-"pn": "411"
+"cmf": "foil"
 }
 ],
 "nameEn": "Jyn Erso, Stardust"
@@ -5834,16 +5667,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795942,
-"pn": "412"
+"pn": "412",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302412_FR_Freres_de_Cuve_44c5d630a5.png",
+"cm": 795942
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "412",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332412_FR_Freres_de_Cuve_41ff0bddcd.png",
 "cm": 795942,
-"cmf": "foil",
-"pn": "412"
+"cmf": "foil"
 }
 ],
 "nameEn": "Batch Brothers"
@@ -5874,16 +5709,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795943,
-"pn": "413"
+"pn": "413",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302413_FR_Jesse_7e4e3a3667.png",
+"cm": 795943
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "413",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332413_FR_Jesse_d9ee2affef.png",
 "cm": 795943,
-"cmf": "foil",
-"pn": "413"
+"cmf": "foil"
 }
 ],
 "nameEn": "Jesse, Hard-Fighting Patriot"
@@ -5914,16 +5751,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795944,
-"pn": "414"
+"pn": "414",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302414_FR_Steela_Gerrera_ae7c333377.png",
+"cm": 795944
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "414",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332414_FR_Steela_Gerrera_4a1f3b3221.png",
 "cm": 795944,
-"cmf": "foil",
-"pn": "414"
+"cmf": "foil"
 }
 ],
 "nameEn": "Steela Gerrera, Beloved Tactician"
@@ -5944,24 +5783,11 @@
 "cm": 787766
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 787766,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302008_FR_Anakin_Skywalker_ff24586e58.png",
 "cm": 797108
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 797108,
-"cmf": "foil"
 }
 ],
 "nameEn": "Anakin Skywalker, Maverick Mentor"
@@ -5992,16 +5818,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795945,
-"pn": "415"
+"pn": "415",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302415_FR_Corvette_Senatoriale_9ea4ef0e08.png",
+"cm": 795945
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "415",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332415_FR_Corvette_Senatoriale_f6b54ee731.png",
 "cm": 795945,
-"cmf": "foil",
-"pn": "415"
+"cmf": "foil"
 }
 ],
 "nameEn": "Senatorial Corvette"
@@ -6032,16 +5860,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795946,
-"pn": "416"
+"pn": "416",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302416_FR_Canonniere_de_Basse_Altitude_5a7d03c73a.png",
+"cm": 795946
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "416",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332416_FR_Canonniere_de_Basse_Altitude_452d8c5ed3.png",
 "cm": 795946,
-"cmf": "foil",
-"pn": "416"
+"cmf": "foil"
 }
 ],
 "nameEn": "Low Altitude Gunship"
@@ -6072,16 +5902,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795947,
-"pn": "417"
+"pn": "417",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302417_FR_Saw_Gerrera_b4ef63addc.png",
+"cm": 795947
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "417",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332417_FR_Saw_Gerrera_7a20d2186a.png",
 "cm": 795947,
-"cmf": "foil",
-"pn": "417"
+"cmf": "foil"
 }
 ],
 "nameEn": "Saw Gerrera, Resistance is Not Terrorism"
@@ -6112,16 +5944,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795948,
-"pn": "418"
+"pn": "418",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302418_FR_Resolute_63801beeac.png",
+"cm": 795948
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "418",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332418_FR_Resolute_5fc822a0d6.png",
 "cm": 795948,
-"cmf": "foil",
-"pn": "418"
+"cmf": "foil"
 }
 ],
 "nameEn": "Resolute, Under Anakin's Command"
@@ -6152,16 +5986,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795950,
-"pn": "419"
+"pn": "419",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302419_FR_Sabre_Laser_de_Mace_Windu_f407cd5697.png",
+"cm": 795950
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "419",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332419_FR_Sabre_Laser_de_Mace_Windu_b442036ffa.png",
 "cm": 795950,
-"cmf": "foil",
-"pn": "419"
+"cmf": "foil"
 }
 ],
 "nameEn": "Mace Windu's Lightsaber"
@@ -6192,16 +6028,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795951,
-"pn": "420"
+"pn": "420",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302420_FR_Resistance_Audacieuse_bd2d768729.png",
+"cm": 795951
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "420",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332420_FR_Resistance_Audacieuse_abc1d50b12.png",
 "cm": 795951,
-"cmf": "foil",
-"pn": "420"
+"cmf": "foil"
 }
 ],
 "nameEn": "Bold Resistance"
@@ -6232,16 +6070,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795952,
-"pn": "421"
+"pn": "421",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302421_FR_Mister_Bones_3536f02ff7.png",
+"cm": 795952
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "421",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332421_FR_Mister_Bones_4b52f68f42.png",
 "cm": 795952,
-"cmf": "foil",
-"pn": "421"
+"cmf": "foil"
 }
 ],
 "nameEn": "Mister Bones, I Performed Violence"
@@ -6272,16 +6112,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795953,
-"pn": "422"
+"pn": "422",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302422_FR_Deux_Fois_Plus_Fier_f0c51a616a.png",
+"cm": 795953
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "422",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332422_FR_Deux_Fois_Plus_Fier_5671f2190d.png",
 "cm": 795953,
-"cmf": "foil",
-"pn": "422"
+"cmf": "foil"
 }
 ],
 "nameEn": "Twice the Pride"
@@ -6312,16 +6154,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795954,
-"pn": "423"
+"pn": "423",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302423_FR_Aucune_Limite_a_mon_Pouvoir_4fcae4cb96.png",
+"cm": 795954
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "423",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332423_FR_Aucune_Limite_a_mon_Pouvoir_55407cbb8d.png",
 "cm": 795954,
-"cmf": "foil",
-"pn": "423"
+"cmf": "foil"
 }
 ],
 "nameEn": "Unlimited Power"
@@ -6352,16 +6196,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795955,
-"pn": "424"
+"pn": "424",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302424_FR_Senateur_Mecontent_1368febfd2.png",
+"cm": 795955
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "424",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332424_FR_Senateur_Mecontent_79bbaae6c1.png",
 "cm": 795955,
-"cmf": "foil",
-"pn": "424"
+"cmf": "foil"
 }
 ],
 "nameEn": "Disaffected Senator"
@@ -6392,16 +6238,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795956,
-"pn": "425"
+"pn": "425",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302425_FR_Artilleur_Lourd_Clone_f8a888d1e6.png",
+"cm": 795956
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "425",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332425_FR_Artilleur_Lourd_Clone_9dc7bdf626.png",
 "cm": 795956,
-"cmf": "foil",
-"pn": "425"
+"cmf": "foil"
 }
 ],
 "nameEn": "Clone Heavy Gunner"
@@ -6432,16 +6280,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795957,
-"pn": "426"
+"pn": "426",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302426_FR_Loyaliste_de_Dendup_eabd2e1b9b.png",
+"cm": 795957
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "426",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332426_FR_Loyaliste_de_Dendup_6dda18b298.png",
 "cm": 795957,
-"cmf": "foil",
-"pn": "426"
+"cmf": "foil"
 }
 ],
 "nameEn": "Dendup's Loyalist"
@@ -6472,16 +6322,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795958,
-"pn": "427"
+"pn": "427",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302427_FR_Bombardier_Droide_de_l_Avant_Garde_e4d725b904.png",
+"cm": 795958
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "427",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332427_FR_Bombardier_Droide_de_l_Avant_Garde_ad95af9001.png",
 "cm": 795958,
-"cmf": "foil",
-"pn": "427"
+"cmf": "foil"
 }
 ],
 "nameEn": "Vanguard Droid Bomber"
@@ -6512,16 +6364,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795959,
-"pn": "428"
+"pn": "428",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302428_FR_Audacieux_Commando_de_Reconnaissance_01f29fdb58.png",
+"cm": 795959
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "428",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332428_FR_Audacieux_Commando_de_Reconnaissance_739752ed70.png",
 "cm": 795959,
-"cmf": "foil",
-"pn": "428"
+"cmf": "foil"
 }
 ],
 "nameEn": "Bold Recon Commando"
@@ -6552,16 +6406,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795960,
-"pn": "429"
+"pn": "429",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302429_FR_Torrent_Imprudent_6e16188ce6.png",
+"cm": 795960
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "429",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332429_FR_Torrent_Imprudent_3dbf022aab.png",
 "cm": 795960,
-"cmf": "foil",
-"pn": "429"
+"cmf": "foil"
 }
 ],
 "nameEn": "Reckless Torrent"
@@ -6592,16 +6448,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795961,
-"pn": "430"
+"pn": "430",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302430_FR_Droide_Rocket_Impitoyable_b44dadc3db.png",
+"cm": 795961
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "430",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332430_FR_Droide_Rocket_Impitoyable_4541457eee.png",
 "cm": 795961,
-"cmf": "foil",
-"pn": "430"
+"cmf": "foil"
 }
 ],
 "nameEn": "Relentless Rocket Droid"
@@ -6632,16 +6490,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795962,
-"pn": "431"
+"pn": "431",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302431_FR_Hevy_7a80f4f7a2.png",
+"cm": 795962
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "431",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332431_FR_Hevy_fa60fd7a6c.png",
 "cm": 795962,
-"cmf": "foil",
-"pn": "431"
+"cmf": "foil"
 }
 ],
 "nameEn": "Hevy, Staunch Martyr"
@@ -6672,16 +6532,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795963,
-"pn": "432"
+"pn": "432",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302432_FR_Kit_Fisto_b18b189022.png",
+"cm": 795963
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "432",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332432_FR_Kit_Fisto_88c15d10a2.png",
 "cm": 795963,
-"cmf": "foil",
-"pn": "432"
+"cmf": "foil"
 }
 ],
 "nameEn": "Kit Fisto, The Smiling Jedi"
@@ -6712,16 +6574,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795964,
-"pn": "433"
+"pn": "433",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302433_FR_Aurra_Sing_19b30922d1.png",
+"cm": 795964
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "433",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332433_FR_Aurra_Sing_0830a1e804.png",
 "cm": 795964,
-"cmf": "foil",
-"pn": "433"
+"cmf": "foil"
 }
 ],
 "nameEn": "Aurra Sing, Crackshot Sniper"
@@ -6752,16 +6616,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795965,
-"pn": "434"
+"pn": "434",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302434_FR_Tank_Lourd_Persuader_a8676a30e3.png",
+"cm": 795965
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "434",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332434_FR_Tank_Lourd_Persuader_8b6eefbc2f.png",
 "cm": 795965,
-"cmf": "foil",
-"pn": "434"
+"cmf": "foil"
 }
 ],
 "nameEn": "Heavy Persuader Tank"
@@ -6792,16 +6658,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795966,
-"pn": "435"
+"pn": "435",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302435_FR_Anciens_Codes_d_Acces_3198c6ee97.png",
+"cm": 795966
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "435",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332435_FR_Anciens_Codes_d_Acces_65a7abee57.png",
 "cm": 795966,
-"cmf": "foil",
-"pn": "435"
+"cmf": "foil"
 }
 ],
 "nameEn": "Old Access Codes"
@@ -6832,16 +6700,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795967,
-"pn": "436"
+"pn": "436",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302436_FR_Cohorte_de_Clones_7e64d5cd07.png",
+"cm": 795967
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "436",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332436_FR_Cohorte_de_Clones_274b4e4aec.png",
 "cm": 795967,
-"cmf": "foil",
-"pn": "436"
+"cmf": "foil"
 }
 ],
 "nameEn": "Clone Cohort"
@@ -6872,16 +6742,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795968,
-"pn": "437"
+"pn": "437",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302437_FR_Raid_Audacieux_d90664cde8.png",
+"cm": 795968
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "437",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332437_FR_Raid_Audacieux_202c4151f0.png",
 "cm": 795968,
-"cmf": "foil",
-"pn": "437"
+"cmf": "foil"
 }
 ],
 "nameEn": "Daring Raid"
@@ -6912,16 +6784,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795969,
-"pn": "438"
+"pn": "438",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302438_FR_Lancer_de_Grenade_d01ee164fa.png",
+"cm": 795969
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "438",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332438_FR_Lancer_de_Grenade_7b2e267bb7.png",
 "cm": 795969,
-"cmf": "foil",
-"pn": "438"
+"cmf": "foil"
 }
 ],
 "nameEn": "Grenade Strike"
@@ -6952,16 +6826,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795970,
-"pn": "439"
+"pn": "439",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302439_FR_Resistance_Farouche_3f399a81a8.png",
+"cm": 795970
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "439",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332439_FR_Resistance_Farouche_46d0c189a4.png",
 "cm": 795970,
-"cmf": "foil",
-"pn": "439"
+"cmf": "foil"
 }
 ],
 "nameEn": "Grim Resolve"
@@ -6992,16 +6868,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795971,
-"pn": "440"
+"pn": "440",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302440_FR_Sport_Sanglant_de808f608a.png",
+"cm": 795971
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "440",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332440_FR_Sport_Sanglant_7298ea7836.png",
 "cm": 795971,
-"cmf": "foil",
-"pn": "440"
+"cmf": "foil"
 }
 ],
 "nameEn": "Blood Sport"
@@ -7020,13 +6898,6 @@
 "type": "normal",
 "main": 1,
 "cm": 795320
-},
-{
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795320,
-"cmf": "foil"
 }
 ],
 "nameEn": "Open Fire"
@@ -7057,16 +6928,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795972,
-"pn": "441"
+"pn": "441",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302441_FR_Analyse_Strategique_f92221bb1a.png",
+"cm": 795972
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "441",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332441_FR_Analyse_Strategique_5e113e252a.png",
 "cm": 795972,
-"cmf": "foil",
-"pn": "441"
+"cmf": "foil"
 }
 ],
 "nameEn": "Strategic Analysis"
@@ -7097,16 +6970,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795973,
-"pn": "442"
+"pn": "442",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302442_FR_Pris_Entre_Deux_Feux_f2b31d3c04.png",
+"cm": 795973
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "442",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332442_FR_Pris_Entre_Deux_Feux_c2a948bc24.png",
 "cm": 795973,
-"cmf": "foil",
-"pn": "442"
+"cmf": "foil"
 }
 ],
 "nameEn": "Caught in the Crossfire"
@@ -7137,16 +7012,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795974,
-"pn": "443"
+"pn": "443",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302443_FR_Insurrection_de_la_Guerilla_bf4ce89f5d.png",
+"cm": 795974
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "443",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332443_FR_Insurrection_de_la_Guerilla_f1a4cded47.png",
 "cm": 795974,
-"cmf": "foil",
-"pn": "443"
+"cmf": "foil"
 }
 ],
 "nameEn": "Guerilla Insurgency"
@@ -7177,16 +7054,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795975,
-"pn": "444"
+"pn": "444",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302444_FR_Invasion_Planetaire_af525a13fa.png",
+"cm": 795975
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "444",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332444_FR_Invasion_Planetaire_37f2b6cb34.png",
 "cm": 795975,
-"cmf": "foil",
-"pn": "444"
+"cmf": "foil"
 }
 ],
 "nameEn": "Planetary Invasion"
@@ -7217,16 +7096,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795976,
-"pn": "445"
+"pn": "445",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302445_FR_Soulless_One_7f686558b1.png",
+"cm": 795976
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "445",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332445_FR_Soulless_One_bf8aaa2701.png",
 "cm": 795976,
-"cmf": "foil",
-"pn": "445"
+"cmf": "foil"
 }
 ],
 "nameEn": "Soulless One, Customized for Grievous"
@@ -7247,24 +7128,11 @@
 "cm": 787771
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 787771,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302007_FR_Commando_Separatiste_ae9341101d.png",
 "cm": 797107
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 797107,
-"cmf": "foil"
 }
 ],
 "nameEn": "Separatist Commando"
@@ -7295,16 +7163,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795977,
-"pn": "446"
+"pn": "446",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302446_FR_Chasseur_d_Elite_P_38_f5a13191f0.png",
+"cm": 795977
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "446",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332446_FR_Chasseur_d_Elite_P_38_24eef92528.png",
 "cm": 795977,
-"cmf": "foil",
-"pn": "446"
+"cmf": "foil"
 }
 ],
 "nameEn": "Elite P-38 Starfighter"
@@ -7335,16 +7205,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795979,
-"pn": "447"
+"pn": "447",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302447_FR_Demolisseur_Infiltre_92fe4ff31e.png",
+"cm": 795979
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "447",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332447_FR_Demolisseur_Infiltre_6ef9951e57.png",
 "cm": 795979,
-"cmf": "foil",
-"pn": "447"
+"cmf": "foil"
 }
 ],
 "nameEn": "Infiltrating Demolisher"
@@ -7375,16 +7247,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795981,
-"pn": "448"
+"pn": "448",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302448_FR_Rush_Clovis_16da593456.png",
+"cm": 795981
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "448",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332448_FR_Rush_Clovis_c8b2ff9300.png",
 "cm": 795981,
-"cmf": "foil",
-"pn": "448"
+"cmf": "foil"
 }
 ],
 "nameEn": "Rush Clovis, Banking Clan Scion"
@@ -7415,16 +7289,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795982,
-"pn": "449"
+"pn": "449",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302449_FR_Commandant_Droide_Tactique_e59545b69e.png",
+"cm": 795982
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "449",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332449_FR_Commandant_Droide_Tactique_10126ad683.png",
 "cm": 795982,
-"cmf": "foil",
-"pn": "449"
+"cmf": "foil"
 }
 ],
 "nameEn": "Tactical Droid Commander"
@@ -7455,16 +7331,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795983,
-"pn": "450"
+"pn": "450",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302450_FR_Ziro_Le_Hutt_5a98e21b49.png",
+"cm": 795983
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "450",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332450_FR_Ziro_Le_Hutt_8152106309.png",
 "cm": 795983,
-"cmf": "foil",
-"pn": "450"
+"cmf": "foil"
 }
 ],
 "nameEn": "Ziro the Hutt, Colorful Schemer"
@@ -7495,16 +7373,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795984,
-"pn": "451"
+"pn": "451",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302451_FR_San_Hill_d7aa6c8f7f.png",
+"cm": 795984
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "451",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332451_FR_San_Hill_1ea00cffc9.png",
 "cm": 795984,
-"cmf": "foil",
-"pn": "451"
+"cmf": "foil"
 }
 ],
 "nameEn": "San Hill, Chairman of the Banking Clan"
@@ -7535,16 +7415,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795986,
-"pn": "452"
+"pn": "452",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302452_FR_Cad_Bane_b3d5f1503f.png",
+"cm": 795986
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "452",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332452_FR_Cad_Bane_6bd887ac9a.png",
 "cm": 795986,
-"cmf": "foil",
-"pn": "452"
+"cmf": "foil"
 }
 ],
 "nameEn": "Cad Bane, Hostage Taker"
@@ -7575,16 +7457,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795987,
-"pn": "453"
+"pn": "453",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302453_FR_Speculation_en_Temps_de_Guerre_4e9d7e6c98.png",
+"cm": 795987
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "453",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332453_FR_Speculation_en_Temps_de_Guerre_6c890615df.png",
 "cm": 795987,
-"cmf": "foil",
-"pn": "453"
+"cmf": "foil"
 }
 ],
 "nameEn": "Wartime Profiteering"
@@ -7615,16 +7499,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795989,
-"pn": "454"
+"pn": "454",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302454_FR_Existence_Surnaturelle_ed13555aec.png",
+"cm": 795989
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "454",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332454_FR_Existence_Surnaturelle_0846b09dd0.png",
 "cm": 795989,
-"cmf": "foil",
-"pn": "454"
+"cmf": "foil"
 }
 ],
 "nameEn": "Unnatural Life"
@@ -7655,16 +7541,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795990,
-"pn": "455"
+"pn": "455",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302455_FR_Sur_le_Seuil_46d4e0385e.png",
+"cm": 795990
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "455",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332455_FR_Sur_le_Seuil_5afcf78643.png",
 "cm": 795990,
-"cmf": "foil",
-"pn": "455"
+"cmf": "foil"
 }
 ],
 "nameEn": "On the Doorstep"
@@ -7695,16 +7583,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795992,
-"pn": "456"
+"pn": "456",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302456_FR_Escorte_Wolfpack_24c4df8f71.png",
+"cm": 795992
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "456",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332456_FR_Escorte_Wolfpack_72efec5501.png",
 "cm": 795992,
-"cmf": "foil",
-"pn": "456"
+"cmf": "foil"
 }
 ],
 "nameEn": "Wolf Pack Escort"
@@ -7735,16 +7625,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795993,
-"pn": "457"
+"pn": "457",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302457_FR_Padme_Amidala_902a827253.png",
+"cm": 795993
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "457",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332457_FR_Padme_Amidala_b19bb5be4a.png",
 "cm": 795993,
-"cmf": "foil",
-"pn": "457"
+"cmf": "foil"
 }
 ],
 "nameEn": "Padmé Amidala, Pursuing Peace"
@@ -7775,16 +7667,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795994,
-"pn": "458"
+"pn": "458",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302458_FR_R2_D2_7ace959339.png",
+"cm": 795994
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "458",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332458_FR_R2_D2_272bd9aad3.png",
 "cm": 795994,
-"cmf": "foil",
-"pn": "458"
+"cmf": "foil"
 }
 ],
 "nameEn": "R2-D2, Full of Solutions"
@@ -7815,16 +7709,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795996,
-"pn": "459"
+"pn": "459",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302459_FR_Ahsoka_Tano_efa538e136.png",
+"cm": 795996
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "459",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332459_FR_Ahsoka_Tano_542061d37f.png",
 "cm": 795996,
-"cmf": "foil",
-"pn": "459"
+"cmf": "foil"
 }
 ],
 "nameEn": "Ahsoka Tano, Always Ready For Trouble"
@@ -7855,16 +7751,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795998,
-"pn": "460"
+"pn": "460",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302460_FR_Sabine_Wren_9313a2b4bd.png",
+"cm": 795998
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "460",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332460_FR_Sabine_Wren_d0b71a94a7.png",
 "cm": 795998,
-"cmf": "foil",
-"pn": "460"
+"cmf": "foil"
 }
 ],
 "nameEn": "Sabine Wren, You Can Count On Me"
@@ -7895,16 +7793,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 795999,
-"pn": "461"
+"pn": "461",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302461_FR_Plo_Koon_83d0ed180e.png",
+"cm": 795999
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "461",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332461_FR_Plo_Koon_e6d53fa823.png",
 "cm": 795999,
-"cmf": "foil",
-"pn": "461"
+"cmf": "foil"
 }
 ],
 "nameEn": "Plo Koon, Koh-to-yah!"
@@ -7935,16 +7835,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796001,
-"pn": "462"
+"pn": "462",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302462_FR_Nacelle_d_Attaque_de_la_Republique_d4173c8d9c.png",
+"cm": 796001
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "462",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332462_FR_Nacelle_d_Attaque_de_la_Republique_21a1ecc83a.png",
 "cm": 796001,
-"cmf": "foil",
-"pn": "462"
+"cmf": "foil"
 }
 ],
 "nameEn": "Republic Attack Pod"
@@ -7975,16 +7877,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796002,
-"pn": "463"
+"pn": "463",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302463_FR_Enfys_Nest_6f9140a18b.png",
+"cm": 796002
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "463",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332463_FR_Enfys_Nest_76a5b6c460.png",
 "cm": 796002,
-"cmf": "foil",
-"pn": "463"
+"cmf": "foil"
 }
 ],
 "nameEn": "Enfys Nest, Champion of Justice"
@@ -8015,16 +7919,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796004,
-"pn": "464"
+"pn": "464",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302464_FR_Liberer_le_Terrain_4146df6c6b.png",
+"cm": 796004
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "464",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332464_FR_Liberer_le_Terrain_fda78ef10f.png",
 "cm": 796004,
-"cmf": "foil",
-"pn": "464"
+"cmf": "foil"
 }
 ],
 "nameEn": "Clear the Field"
@@ -8055,16 +7961,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796005,
-"pn": "465"
+"pn": "465",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302465_FR_Esprit_Creatif_a5e1cb9b04.png",
+"cm": 796005
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "465",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332465_FR_Esprit_Creatif_1f0029e321.png",
 "cm": 796005,
-"cmf": "foil",
-"pn": "465"
+"cmf": "foil"
 }
 ],
 "nameEn": "Creative Thinking"
@@ -8095,16 +8003,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796007,
-"pn": "466"
+"pn": "466",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302466_FR_Assistance_des_Innocents_992343101d.png",
+"cm": 796007
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "466",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332466_FR_Assistance_des_Innocents_480c43e040.png",
 "cm": 796007,
-"cmf": "foil",
-"pn": "466"
+"cmf": "foil"
 }
 ],
 "nameEn": "Aid from the Innocent"
@@ -8135,16 +8045,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796009,
-"pn": "467"
+"pn": "467",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302467_FR_Jar_Jar_Binks_b7484bf6ff.png",
+"cm": 796009
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "467",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332467_FR_Jar_Jar_Binks_02ace7d0e6.png",
 "cm": 796009,
-"cmf": "foil",
-"pn": "467"
+"cmf": "foil"
 }
 ],
 "nameEn": "Jar Jar Binks, Foolish Gungan"
@@ -8175,16 +8087,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796010,
-"pn": "468"
+"pn": "468",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302468_FR_Chancelier_Palpatine_e8e2344ce2.png",
+"cm": 796010
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "468",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332468_FR_Chancelier_Palpatine_e93b47d413.png",
 "cm": 796010,
-"cmf": "foil",
-"pn": "468"
+"cmf": "foil"
 }
 ],
 "nameEn": "Chancellor Palpatine, Wartime Chancellor"
@@ -8215,16 +8129,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796011,
-"pn": "469"
+"pn": "469",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302469_FR_Malhonnetete_entre_Voleurs_4d1a13f2a5.png",
+"cm": 796011
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "469",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332469_FR_Malhonnetete_entre_Voleurs_69d85b9a3b.png",
 "cm": 796011,
-"cmf": "foil",
-"pn": "469"
+"cmf": "foil"
 }
 ],
 "nameEn": "Impropriety Among Thieves"
@@ -8255,16 +8171,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796013,
-"pn": "470"
+"pn": "470",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302470_FR_Plongeur_de_Combat_Clone_bf1bfcd3f1.png",
+"cm": 796013
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "470",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332470_FR_Plongeur_de_Combat_Clone_1dd424d44a.png",
 "cm": 796013,
-"cmf": "foil",
-"pn": "470"
+"cmf": "foil"
 }
 ],
 "nameEn": "Clone Dive Trooper"
@@ -8295,16 +8213,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796014,
-"pn": "471"
+"pn": "471",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302471_FR_Senateur_Independant_5381c710e2.png",
+"cm": 796014
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "471",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332471_FR_Senateur_Independant_f3820fcde2.png",
 "cm": 796014,
-"cmf": "foil",
-"pn": "471"
+"cmf": "foil"
 }
 ],
 "nameEn": "Independent Senator"
@@ -8335,16 +8255,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796016,
-"pn": "472"
+"pn": "472",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302472_FR_Equipe_de_Securite_B1_33afada104.png",
+"cm": 796016
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "472",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332472_FR_Equipe_de_Securite_B1_ba9231daa4.png",
 "cm": 796016,
-"cmf": "foil",
-"pn": "472"
+"cmf": "foil"
 }
 ],
 "nameEn": "B1 Security Team"
@@ -8375,16 +8297,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796017,
-"pn": "473"
+"pn": "473",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302473_FR_Delegue_Accommodant_14a6655ec5.png",
+"cm": 796017
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "473",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332473_FR_Delegue_Accommodant_495658b6b4.png",
 "cm": 796017,
-"cmf": "foil",
-"pn": "473"
+"cmf": "foil"
 }
 ],
 "nameEn": "Favorable Delegate"
@@ -8415,16 +8339,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796018,
-"pn": "474"
+"pn": "474",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302474_FR_V_Wing_Exceptionnel_c225b8a7e7.png",
+"cm": 796018
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "474",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332474_FR_V_Wing_Exceptionnel_f3cc015713.png",
 "cm": 796018,
-"cmf": "foil",
-"pn": "474"
+"cmf": "foil"
 }
 ],
 "nameEn": "Hotshot V-Wing"
@@ -8455,16 +8381,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796020,
-"pn": "475"
+"pn": "475",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302475_FR_Lux_Bonteri_0160d51403.png",
+"cm": 796020
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "475",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332475_FR_Lux_Bonteri_523e383282.png",
 "cm": 796020,
-"cmf": "foil",
-"pn": "475"
+"cmf": "foil"
 }
 ],
 "nameEn": "Lux Bonteri, Renegade Separatist"
@@ -8495,16 +8423,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796021,
-"pn": "476"
+"pn": "476",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302476_FR_Sly_Moore_e248e8c3da.png",
+"cm": 796021
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "476",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332476_FR_Sly_Moore_1ede470713.png",
 "cm": 796021,
-"cmf": "foil",
-"pn": "476"
+"cmf": "foil"
 }
 ],
 "nameEn": "Sly Moore, Secretive Advisor"
@@ -8535,16 +8465,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796023,
-"pn": "477"
+"pn": "477",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302477_FR_Assassin_Independant_dd6bf42650.png",
+"cm": 796023
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "477",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332477_FR_Assassin_Independant_80f72ba978.png",
 "cm": 796023,
-"cmf": "foil",
-"pn": "477"
+"cmf": "foil"
 }
 ],
 "nameEn": "Freelance Assassin"
@@ -8575,16 +8507,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796024,
-"pn": "478"
+"pn": "478",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302478_FR_Navette_du_Sanctionneur_62b8b3012b.png",
+"cm": 796024
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "478",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332478_FR_Navette_du_Sanctionneur_b788b3c2e4.png",
 "cm": 796024,
-"cmf": "foil",
-"pn": "478"
+"cmf": "foil"
 }
 ],
 "nameEn": "Sanctioner's Shuttle"
@@ -8615,16 +8549,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796026,
-"pn": "479"
+"pn": "479",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302479_FR_Tireur_d_Elite_Embusque_4903fe02cd.png",
+"cm": 796026
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "479",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332479_FR_Tireur_d_Elite_Embusque_33a6bbe4a5.png",
 "cm": 796026,
-"cmf": "foil",
-"pn": "479"
+"cmf": "foil"
 }
 ],
 "nameEn": "Hidden Sharpshooter"
@@ -8655,16 +8591,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796027,
-"pn": "480"
+"pn": "480",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302480_FR_Patrouilleur_de_Geonosis_7d4b2f4d5d.png",
+"cm": 796027
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "480",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332480_FR_Patrouilleur_de_Geonosis_b5527e5bc6.png",
 "cm": 796027,
-"cmf": "foil",
-"pn": "480"
+"cmf": "foil"
 }
 ],
 "nameEn": "Geonosis Patrol Fighter"
@@ -8695,16 +8633,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796028,
-"pn": "481"
+"pn": "481",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302481_FR_Fives_36639d9f3b.png",
+"cm": 796028
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "481",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332481_FR_Fives_12643c95fd.png",
 "cm": 796028,
-"cmf": "foil",
-"pn": "481"
+"cmf": "foil"
 }
 ],
 "nameEn": "Fives, In Search of Truth"
@@ -8735,16 +8675,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796030,
-"pn": "482"
+"pn": "482",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302482_FR_Tri_Droide_de_Suppression_86de6e1a40.png",
+"cm": 796030
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "482",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332482_FR_Tri_Droide_de_Suppression_555a70c12b.png",
 "cm": 796030,
-"cmf": "foil",
-"pn": "482"
+"cmf": "foil"
 }
 ],
 "nameEn": "Tri-Droid Suppressor"
@@ -8775,16 +8717,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796031,
-"pn": "483"
+"pn": "483",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302483_FR_Cohorte_de_Droides_0881e72d8d.png",
+"cm": 796031
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "483",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332483_FR_Cohorte_de_Droides_336124ef49.png",
 "cm": 796031,
-"cmf": "foil",
-"pn": "483"
+"cmf": "foil"
 }
 ],
 "nameEn": "Droid Cohort"
@@ -8815,16 +8759,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796032,
-"pn": "484"
+"pn": "484",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302484_FR_Controle_de_la_Situation_5d1a644ab1.png",
+"cm": 796032
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "484",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332484_FR_Controle_de_la_Situation_3fdea85130.png",
 "cm": 796032,
-"cmf": "foil",
-"pn": "484"
+"cmf": "foil"
 }
 ],
 "nameEn": "On Top of Things"
@@ -8855,16 +8801,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796034,
-"pn": "485"
+"pn": "485",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302485_FR_Intentions_Cachees_950e9170a7.png",
+"cm": 796034
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "485",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332485_FR_Intentions_Cachees_c87ea07121.png",
 "cm": 796034,
-"cmf": "foil",
-"pn": "485"
+"cmf": "foil"
 }
 ],
 "nameEn": "Shadowed Intentions"
@@ -8895,16 +8843,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796035,
-"pn": "486"
+"pn": "486",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302486_FR_Pourchasser_122c56adba.png",
+"cm": 796035
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "486",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332486_FR_Pourchasser_77aafc585d.png",
 "cm": 796035,
-"cmf": "foil",
-"pn": "486"
+"cmf": "foil"
 }
 ],
 "nameEn": "In Pursuit"
@@ -8935,16 +8885,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796037,
-"pn": "487"
+"pn": "487",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302487_FR_Pression_Politique_e351a30155.png",
+"cm": 796037
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "487",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332487_FR_Pression_Politique_29f033b9e9.png",
 "cm": 796037,
-"cmf": "foil",
-"pn": "487"
+"cmf": "foil"
 }
 ],
 "nameEn": "Political Pressure"
@@ -8975,16 +8927,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796038,
-"pn": "488"
+"pn": "488",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302488_FR_Demasquer_la_Conspiration_6f43a43401.png",
+"cm": 796038
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "488",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332488_FR_Demasquer_la_Conspiration_f3847d6c02.png",
 "cm": 796038,
-"cmf": "foil",
-"pn": "488"
+"cmf": "foil"
 }
 ],
 "nameEn": "Unmasking the Conspiracy"
@@ -9015,16 +8969,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796040,
-"pn": "489"
+"pn": "489",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302489_FR_Intrusion_f394bdbc04.png",
+"cm": 796040
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "489",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332489_FR_Intrusion_86c27acf71.png",
 "cm": 796040,
-"cmf": "foil",
-"pn": "489"
+"cmf": "foil"
 }
 ],
 "nameEn": "Breaking In"
@@ -9055,16 +9011,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796041,
-"pn": "490"
+"pn": "490",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302490_FR_Voila_qu_Ils_Sont_Deux_ec9c209422.png",
+"cm": 796041
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "490",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332490_FR_Voila_qu_Ils_Sont_Deux_d4194860f3.png",
 "cm": 796041,
-"cmf": "foil",
-"pn": "490"
+"cmf": "foil"
 }
 ],
 "nameEn": "Now There Are Two of Them"
@@ -9083,13 +9041,6 @@
 "type": "normal",
 "main": 1,
 "cm": 795347
-},
-{
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 795347,
-"cmf": "foil"
 }
 ],
 "nameEn": "Waylay"
@@ -9120,16 +9071,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796043,
-"pn": "491"
+"pn": "491",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302491_FR_Prisonnier_de_Guerre_f7beea3efa.png",
+"cm": 796043
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "491",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332491_FR_Prisonnier_de_Guerre_93bc73329e.png",
 "cm": 796043,
-"cmf": "foil",
-"pn": "491"
+"cmf": "foil"
 }
 ],
 "nameEn": "Prisoner of War"
@@ -9160,16 +9113,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796045,
-"pn": "492"
+"pn": "492",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302492_FR_Chasseur_Droide_db90a0e33e.png",
+"cm": 796045
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "492",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332492_FR_Chasseur_Droide_f4b82414ef.png",
 "cm": 796045,
-"cmf": "foil",
-"pn": "492"
+"cmf": "foil"
 }
 ],
 "nameEn": "Droid Starfighter"
@@ -9190,24 +9145,11 @@
 "cm": 787779
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 787779,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302005_FR_Escorte_de_Droides_de_Combat_6127849b05.png",
 "cm": 796278
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 796278,
-"cmf": "foil"
 }
 ],
 "nameEn": "Battle Droid Escort"
@@ -9238,16 +9180,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796047,
-"pn": "493"
+"pn": "493",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302493_FR_Super_Droide_de_Combat_272c95daac.png",
+"cm": 796047
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "493",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332493_FR_Super_Droide_de_Combat_99be7cdc1b.png",
 "cm": 796047,
-"cmf": "foil",
-"pn": "493"
+"cmf": "foil"
 }
 ],
 "nameEn": "Super Battle Droid"
@@ -9278,16 +9222,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796048,
-"pn": "494"
+"pn": "494",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302494_FR_Droide_Araignee_Nain_d98eeba8b8.png",
+"cm": 796048
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "494",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332494_FR_Droide_Araignee_Nain_aa02f74b2f.png",
 "cm": 796048,
-"cmf": "foil",
-"pn": "494"
+"cmf": "foil"
 }
 ],
 "nameEn": "Dwarf Spider Droid"
@@ -9318,16 +9264,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796049,
-"pn": "495"
+"pn": "495",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302495_FR_CAB_en_Patrouille_e51b721a42.png",
+"cm": 796049
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "495",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332495_FR_CAB_en_Patrouille_3c2558db2e.png",
 "cm": 796049,
-"cmf": "foil",
-"pn": "495"
+"cmf": "foil"
 }
 ],
 "nameEn": "Patrolling AAT"
@@ -9358,16 +9306,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796051,
-"pn": "496"
+"pn": "496",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302496_FR_Tank_Hailfire_79a861ea18.png",
+"cm": 796051
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "496",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332496_FR_Tank_Hailfire_9b33af8eaa.png",
 "cm": 796051,
-"cmf": "foil",
-"pn": "496"
+"cmf": "foil"
 }
 ],
 "nameEn": "Hailfire Tank"
@@ -9398,16 +9348,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796052,
-"pn": "497"
+"pn": "497",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302497_FR_La_Main_Invisible_582a558e39.png",
+"cm": 796052
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "497",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332497_FR_La_Main_Invisible_62b6e5e27a.png",
 "cm": 796052,
-"cmf": "foil",
-"pn": "497"
+"cmf": "foil"
 }
 ],
 "nameEn": "The Invisible Hand, Imposing Flagship"
@@ -9438,16 +9390,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796053,
-"pn": "498"
+"pn": "498",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302498_FR_Legion_de_Droides_de_Combat_3dd0c7a9f1.png",
+"cm": 796053
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "498",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332498_FR_Legion_de_Droides_de_Combat_013bf8a689.png",
 "cm": 796053,
-"cmf": "foil",
-"pn": "498"
+"cmf": "foil"
 }
 ],
 "nameEn": "Battle Droid Legion"
@@ -9468,24 +9422,11 @@
 "cm": 793205
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 793205,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302006_FR_Moto_Roue_de_Grievous_fb6ddbdd1f.png",
 "cm": 797106
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 797106,
-"cmf": "foil"
 }
 ],
 "nameEn": "Grievous's Wheel Bike"
@@ -9516,16 +9457,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796055,
-"pn": "499"
+"pn": "499",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302499_FR_Deploiement_de_Droides_63f584b932.png",
+"cm": 796055
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "499",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332499_FR_Deploiement_de_Droides_7edfb403d5.png",
 "cm": 796055,
-"cmf": "foil",
-"pn": "499"
+"cmf": "foil"
 }
 ],
 "nameEn": "Droid Deployment"
@@ -9556,16 +9499,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796056,
-"pn": "500"
+"pn": "500",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302500_FR_Lutte_Sans_Merci_9098d4d6f6.png",
+"cm": 796056
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "500",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332500_FR_Lutte_Sans_Merci_985811d4f5.png",
 "cm": 796056,
-"cmf": "foil",
-"pn": "500"
+"cmf": "foil"
 }
 ],
 "nameEn": "Merciless Contest"
@@ -9596,16 +9541,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796057,
-"pn": "501"
+"pn": "501",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302501_FR_Executez_l_Ordre_66_4d29637f45.png",
+"cm": 796057
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "501",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332501_FR_Executez_l_Ordre_66_c822c4f63a.png",
 "cm": 796057,
-"cmf": "foil",
-"pn": "501"
+"cmf": "foil"
 }
 ],
 "nameEn": "Execute Order 66"
@@ -9626,24 +9573,11 @@
 "cm": 787781
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 787781,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302004_FR_Fantassin_de_la_332e_1416fb085e.png",
 "cm": 796276
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 796276,
-"cmf": "foil"
 }
 ],
 "nameEn": "332nd Stalwart"
@@ -9674,16 +9608,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796059,
-"pn": "502"
+"pn": "502",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302502_FR_Soldat_Clone_de_Phase_I_c19a881539.png",
+"cm": 796059
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "502",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332502_FR_Soldat_Clone_de_Phase_I_c9184605ed.png",
 "cm": 796059,
-"cmf": "foil",
-"pn": "502"
+"cmf": "foil"
 }
 ],
 "nameEn": "Phase I Clone Trooper"
@@ -9714,16 +9650,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796060,
-"pn": "503"
+"pn": "503",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302503_FR_Soldat_Clone_de_Phase_II_61763570ef.png",
+"cm": 796060
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "503",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332503_FR_Soldat_Clone_de_Phase_II_381af6ef2f.png",
 "cm": 796060,
-"cmf": "foil",
-"pn": "503"
+"cmf": "foil"
 }
 ],
 "nameEn": "Phase II Clone Trooper"
@@ -9754,16 +9692,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796061,
-"pn": "504"
+"pn": "504",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302504_FR_Commando_de_la_Republique_41781463dc.png",
+"cm": 796061
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "504",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332504_FR_Commando_de_la_Republique_ab2ef86373.png",
 "cm": 796061,
-"cmf": "foil",
-"pn": "504"
+"cmf": "foil"
 }
 ],
 "nameEn": "Republic Commando"
@@ -9794,16 +9734,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796062,
-"pn": "505"
+"pn": "505",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302505_FR_Intercepteur_Leger_Eta_2_647546d80d.png",
+"cm": 796062
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "505",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332505_FR_Intercepteur_Leger_Eta_2_f325c7b627.png",
 "cm": 796062,
-"cmf": "foil",
-"pn": "505"
+"cmf": "foil"
 }
 ],
 "nameEn": "Eta-2 Light Interceptor"
@@ -9834,16 +9776,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796063,
-"pn": "506"
+"pn": "506",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302506_FR_Char_Blinde_Saber_f80aed8e0f.png",
+"cm": 796063
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "506",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332506_FR_Char_Blinde_Saber_317c5b02a7.png",
 "cm": 796063,
-"cmf": "foil",
-"pn": "506"
+"cmf": "foil"
 }
 ],
 "nameEn": "Armored Saber Tank"
@@ -9874,16 +9818,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796064,
-"pn": "507"
+"pn": "507",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302507_FR_Tranquility_6187668b44.png",
+"cm": 796064
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "507",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332507_FR_Tranquility_e005b582bd.png",
 "cm": 796064,
-"cmf": "foil",
-"pn": "507"
+"cmf": "foil"
 }
 ],
 "nameEn": "Tranquility, Inspiring Flagship"
@@ -9914,16 +9860,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796066,
-"pn": "508"
+"pn": "508",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302508_FR_Avant_Garde_RT_TT_c5f664eecd.png",
+"cm": 796066
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "508",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332508_FR_Avant_Garde_RT_TT_a85cfb89eb.png",
 "cm": 796066,
-"cmf": "foil",
-"pn": "508"
+"cmf": "foil"
 }
 ],
 "nameEn": "AT-TE Vanguard"
@@ -9944,24 +9892,11 @@
 "cm": 793209
 },
 {
-"k": "foil",
-"label": "Foil",
-"type": "foil",
-"cm": 793209,
-"cmf": "foil"
-},
-{
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302003_FR_Sabre_Laser_Padawan_d_Ahsoka_161be606bd.png",
 "cm": 796275
-},
-{
-"k": "hyperspace-foil",
-"label": "Hyperspace Foil",
-"type": "hyperspace",
-"cm": 796275,
-"cmf": "foil"
 }
 ],
 "nameEn": "Ahsoka's Padawan Lightsaber"
@@ -9992,16 +9927,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796067,
-"pn": "509"
+"pn": "509",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302509_FR_Heros_des_Deux_Camps_ec52c102ad.png",
+"cm": 796067
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "509",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332509_FR_Heros_des_Deux_Camps_8eb6042ef1.png",
 "cm": 796067,
-"cmf": "foil",
-"pn": "509"
+"cmf": "foil"
 }
 ],
 "nameEn": "Heroes on Both Sides"
@@ -10032,16 +9969,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796069,
-"pn": "510"
+"pn": "510",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302510_FR_Manoeuvre_Epee_et_Bouclier_68374a432d.png",
+"cm": 796069
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "510",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332510_FR_Manoeuvre_Epee_et_Bouclier_5c1987cfef.png",
 "cm": 796069,
-"cmf": "foil",
-"pn": "510"
+"cmf": "foil"
 }
 ],
 "nameEn": "Sword and Shield Maneuver"
@@ -10072,16 +10011,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796070,
-"pn": "511"
+"pn": "511",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302511_FR_Irruption_801b888fda.png",
+"cm": 796070
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "511",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332511_FR_Irruption_daab3e6e56.png",
 "cm": 796070,
-"cmf": "foil",
-"pn": "511"
+"cmf": "foil"
 }
 ],
 "nameEn": "Drop In"
@@ -10112,16 +10053,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796072,
-"pn": "512"
+"pn": "512",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302512_FR_Parlementaire_Lese_214ff965c0.png",
+"cm": 796072
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "512",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332512_FR_Parlementaire_Lese_6ece81e814.png",
 "cm": 796072,
-"cmf": "foil",
-"pn": "512"
+"cmf": "foil"
 }
 ],
 "nameEn": "Aggrieved Parliamentarian"
@@ -10152,16 +10095,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796073,
-"pn": "513"
+"pn": "513",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302513_FR_Escadron_de_Chasseurs_de_Tetes_3a17273a04.png",
+"cm": 796073
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "513",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332513_FR_Escadron_de_Chasseurs_de_Tetes_a96d289fb8.png",
 "cm": 796073,
-"cmf": "foil",
-"pn": "513"
+"cmf": "foil"
 }
 ],
 "nameEn": "Headhunter Squadron"
@@ -10192,16 +10137,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796074,
-"pn": "514"
+"pn": "514",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302514_FR_Soldat_Volontaire_f0aee6ae06.png",
+"cm": 796074
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "514",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332514_FR_Soldat_Volontaire_ed18d25cfe.png",
 "cm": 796074,
-"cmf": "foil",
-"pn": "514"
+"cmf": "foil"
 }
 ],
 "nameEn": "Volunteer Soldier"
@@ -10232,16 +10179,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796076,
-"pn": "515"
+"pn": "515",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302515_FR_Envahisseurs_Neuraux_6bb55e8d65.png",
+"cm": 796076
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "515",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332515_FR_Envahisseurs_Neuraux_c662ec621b.png",
 "cm": 796076,
-"cmf": "foil",
-"pn": "515"
+"cmf": "foil"
 }
 ],
 "nameEn": "Brain Invaders"
@@ -10272,16 +10221,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796077,
-"pn": "516"
+"pn": "516",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302516_FR_Blaster_de_Poche_6f4d408bb9.png",
+"cm": 796077
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "516",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332516_FR_Blaster_de_Poche_398fdb62b3.png",
 "cm": 796077,
-"cmf": "foil",
-"pn": "516"
+"cmf": "foil"
 }
 ],
 "nameEn": "Hold-Out Blaster"
@@ -10312,16 +10263,18 @@
 "k": "hyperspace",
 "label": "Hyperspace",
 "type": "hyperspace",
-"cm": 796079,
-"pn": "517"
+"pn": "517",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0302517_FR_Production_Privee_3b54b847f1.png",
+"cm": 796079
 },
 {
 "k": "hyperspace-foil",
 "label": "Hyperspace Foil",
 "type": "hyperspace",
+"pn": "517",
+"img": "https://cdn.starwarsunlimited.com/%2Fcard_0332517_FR_Production_Privee_81d4c75368.png",
 "cm": 796079,
-"cmf": "foil",
-"pn": "517"
+"cmf": "foil"
 }
 ],
 "nameEn": "Private Manufacturing"
