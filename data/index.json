@@ -1,12 +1,13 @@
 {
-"generated": "2026-12-12T12:09:43Z",
+"generated": "2026-12-12T22:08:32Z",
 "date": "2026-12-12",
 "priceGuides": {
 "pokemon": "2026-12-12T02:44:37+0100",
 "magic": "2026-12-12T02:44:28+0100",
 "wow": "2026-12-12T02:44:57+0100",
 "swu": "2026-12-12T02:44:52+0100",
-"op": "2026-12-12T02:44:42+0100"
+"op": "2026-12-12T02:44:42+0100",
+"riftbound": "2026-12-12T02:44:48+0100"
 },
 "sets": [
 {
@@ -3800,6 +3801,118 @@
 "2026-12"
 ],
 "nameEn": "Delta Reign"
+},
+{
+"licence": "riftbound",
+"id": "ogn",
+"name": "Origines",
+"serie": "Riftbound",
+"releaseDate": "2026-05-29",
+"official": 298,
+"total": 298,
+"cards": 298,
+"logo": "",
+"symbol": "",
+"priced": 295,
+"v": "2b6ae1d92f",
+"pv": "d3918680a8",
+"months": [
+"2026-12"
+],
+"nameEn": "Origins"
+},
+{
+"licence": "riftbound",
+"id": "ogs",
+"name": "Premiers pas",
+"serie": "Riftbound",
+"releaseDate": "2026-05-29",
+"official": 24,
+"total": 24,
+"cards": 24,
+"logo": "",
+"symbol": "",
+"priced": 24,
+"v": "f1cae1a8d4",
+"pv": "8c9a57bb23",
+"months": [
+"2026-12"
+],
+"nameEn": "Proving Grounds"
+},
+{
+"licence": "riftbound",
+"id": "sfd",
+"name": "Armes spirituelles",
+"serie": "Riftbound",
+"releaseDate": "2026-07-31",
+"official": 234,
+"total": 234,
+"cards": 234,
+"logo": "",
+"symbol": "",
+"priced": 234,
+"v": "e4e1fd96a0",
+"pv": "47f17745aa",
+"months": [
+"2026-12"
+],
+"nameEn": "Spiritforged"
+},
+{
+"licence": "riftbound",
+"id": "unl",
+"name": "Déchaînement",
+"serie": "Riftbound",
+"releaseDate": "2026-07-31",
+"official": 225,
+"total": 225,
+"cards": 225,
+"logo": "",
+"symbol": "",
+"priced": 225,
+"v": "450e34c4b9",
+"pv": "27b7c15db9",
+"months": [
+"2026-12"
+],
+"nameEn": "Unleashed"
+},
+{
+"licence": "riftbound",
+"id": "rad",
+"name": "Radiance",
+"serie": "Riftbound",
+"releaseDate": "2026-10-23",
+"official": 172,
+"total": 172,
+"cards": 172,
+"logo": "",
+"symbol": "",
+"priced": 172,
+"v": "2dc30b25af",
+"pv": "13ce777ccd",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "riftbound",
+"id": "ven",
+"name": "Vendetta",
+"serie": "Riftbound",
+"releaseDate": "2026-10-23",
+"official": 182,
+"total": 182,
+"cards": 182,
+"logo": "",
+"symbol": "",
+"priced": 176,
+"v": "9054efdb08",
+"pv": "37bfc7d15d",
+"months": [
+"2026-12"
+]
 },
 {
 "licence": "swu",
