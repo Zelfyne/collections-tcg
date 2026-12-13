@@ -183,16 +183,16 @@ export async function viewSet(licence, id) {
   const tracked = isTracked(licence, id);
   const mode = modeOf(licence, id);
   const node = html(`<section>
-    <div class="cap" style="font-size:14px;margin-top:12px"><span>${st.own} / ${st.total} ${mode === 'master' ? 'versions' : 'cartes'} · ${Math.floor(st.pc)} %</span><b class="num">${st.value ? esc(eur(st.value)) : ''}</b></div>
-    <div class="bar"><i style="width:${st.pc}%"></i></div>
-    ${auth.user ? `<div class="tools" style="padding-bottom:0">
-      <label class="sw"><input type="checkbox" id="trk" ${tracked ? 'checked' : ''}> Suivie</label>
-      <label class="sw"><input type="checkbox" id="mode" ${mode === 'master' ? 'checked' : ''}> Master set</label></div>` : ''}
+    <div class="cap" id="sum" style="font-size:14px;margin-top:12px"><span></span><b class="num"></b></div>
+    <div class="bar"><i id="sumbar"></i></div>
+    ${auth.user || hasSpec ? `<div class="tools sws" style="padding-bottom:0">
+      ${auth.user ? `<label class="sw"><input type="checkbox" id="trk" ${tracked ? 'checked' : ''}> Suivie</label>
+      <label class="sw"><input type="checkbox" id="mode" ${mode === 'master' ? 'checked' : ''}> Master set</label>` : ''}
+      ${hasSpec ? `<label class="sw"><input type="checkbox" id="spec" ${specOn() ? 'checked' : ''}> Spéciales</label>` : ''}</div>` : ''}
     <div class="tools"><div class="seg">${[['all', 'Toutes'], ['own', 'Possédées'], ['miss', 'Manquantes'], ['dbl', 'Doubles']]
       .map(([f, l]) => `<button data-filt="${f}" aria-pressed="${V.filt === f}">${l}</button>`).join('')}</div>
       <input class="inp grow" id="q" type="search" placeholder="Nom ou numéro" value="${esc(V.q)}" aria-label="Rechercher une carte">
-      <select class="inp" id="sort" aria-label="Trier"><option value="num">N°</option><option value="prix" ${V.sort === 'prix' ? 'selected' : ''}>Prix</option></select>
-      ${hasSpec ? `<div class="spcrow"><button class="chip spc" id="spec" aria-pressed="${specOn()}">★ Spéciales</button><span class="note" id="specsum"></span></div>` : ''}</div>
+      <select class="inp" id="sort" aria-label="Trier"><option value="num">N°</option><option value="prix" ${V.sort === 'prix' ? 'selected' : ''}>Prix</option></select></div>
     <div class="grid" id="grid"></div>
     ${auth.user ? `<div class="qbar" role="group" aria-label="Effet d'un appui sur une carte">
       ${verLabels.length ? `<select class="inp qver" id="qver" aria-label="Version saisie"><option value="">Version principale</option>
@@ -206,6 +206,13 @@ export async function viewSet(licence, id) {
   </section>`);
 
   const grid = node.querySelector('#grid');
+  // bandeau du haut : avancement de l'extension, ou des seules spéciales quand la case est cochée
+  const sum = (own, total, what, value) => {
+    const pc = total ? (own / total) * 100 : 0;
+    node.querySelector('#sum span').textContent = `${own} / ${total} ${what} · ${Math.floor(pc)} %`;
+    node.querySelector('#sum b').textContent = value ? eur(value) : '';
+    node.querySelector('#sumbar').style.width = `${pc}%`;
+  };
   const drawGrid = () => {
     const q = fold(V.q.trim());
     const on = specOn();
@@ -223,8 +230,8 @@ export async function viewSet(licence, id) {
     if (on) {
       const own = tiles.filter((t) => t.n > 0);
       const val = own.reduce((a, t) => a + (t.tv ? t.n * t.p : ownedRows(sd, t.c.id).reduce((x, r) => x + r.quantite * priceOf(sd, t.c, r.variante), 0)), 0);
-      node.querySelector('#specsum').textContent = `${own.length} / ${tiles.length} possédées${val ? ` · ${eur(val)}` : ''}`;
-    } else if (hasSpec) node.querySelector('#specsum').textContent = '';
+      sum(own.length, tiles.length, 'spéciales', val);
+    } else sum(st.own, st.total, mode === 'master' ? 'versions' : 'cartes', st.value);
     let list = tiles.filter(({ c, tv, n }) => {
       if (V.filt === 'own' && !n) return false;
       // master set : « Manquantes » = au moins une version manquante
@@ -266,9 +273,9 @@ export async function viewSet(licence, id) {
   });
   node.querySelector('#q').addEventListener('input', (e) => { V.q = e.target.value; drawGrid(); });
   node.querySelector('#sort').addEventListener('change', (e) => { V.sort = e.target.value; drawGrid(); });
-  node.querySelector('#spec')?.addEventListener('click', (e) => {
-    V.spec = !V.spec;
-    e.currentTarget.setAttribute('aria-pressed', V.spec);
+  node.querySelector('#spec')?.addEventListener('change', (e) => {
+    V.spec = e.target.checked;
+    e.target.blur();
     drawGrid();
   });
   node.classList.toggle('qadd', V.quick === 'add');
