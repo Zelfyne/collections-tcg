@@ -9,7 +9,8 @@ import { esc, eur, eurOr, pct, html, thumb, openSheet, sparkline, toast } from '
 let lang = null;
 const kvHtml = (kv) => kv.map(([l, v]) => `<div><b>${esc(eur(v))}</b><span>${esc(l)}</span></div>`).join('');
 
-export async function openCard(licence, ext, cardId) {
+/** show : version à afficher d'emblée (illustration et prix), quand la fiche s'ouvre depuis la tuile d'une version. */
+export async function openCard(licence, ext, cardId, show = null) {
   const sd = await getSetData(licence, ext);
   const card = sd.byId.get(cardId);
   if (!card) return toast('Carte introuvable');
@@ -39,7 +40,7 @@ export async function openCard(licence, ext, cardId) {
   const vimg = card.variants.some((v) => v.img);
   const imgOf = (k) => card.variants.find((v) => v.k === k)?.img || card.img;
   const own = vimg ? owned.filter((r) => card.variants.some((v) => v.k === r.variante)).sort((a, b) => priceOf(sd, card, b.variante) - priceOf(sd, card, a.variante)) : [];
-  let shown = own[0]?.variante || main.k;
+  let shown = (show && card.variants.some((v) => v.k === show) ? show : null) || own[0]?.variante || main.k;
   const manual = db.prixManuels.get(`${licence}/${ext}/${card.id}/${main.k}`) ?? db.prixManuels.get(`${licence}/${ext}/${card.id}/`);
 
   const node = html(`<div>

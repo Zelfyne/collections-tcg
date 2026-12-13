@@ -26,8 +26,7 @@ export async function viewStats() {
     rar.get(r).n++;
     if (u.q) rar.get(r).o++;
   }
-  const dbl = data.flatMap((x) => x.st.units.filter((u) => u.q > 1).map((u) => ({ x, u, v: (u.q - 1) * u.price })))
-    .sort((a, b) => b.v - a.v).slice(0, 5);
+  const dbl = data.flatMap((x) => x.st.surplus.map((d) => ({ x, d, v: d.n * d.price }))).sort((a, b) => b.v - a.v).slice(0, 5);
   const nDbl = data.reduce((a, x) => a + x.st.dbl, 0), vDbl = data.reduce((a, x) => a + x.st.dblv, 0);
   const own = data.reduce((a, x) => a + x.st.own, 0), tot = data.reduce((a, x) => a + x.st.total, 0);
   const nCards = data.reduce((a, x) => a + x.st.units.reduce((b, u) => b + u.q, 0), 0);
@@ -45,8 +44,9 @@ export async function viewStats() {
     <h2>Avancement par rareté</h2>
     ${data.length > 1 ? `<div class="chips">${data.map((x) => `<button class="chip" data-statset="${esc(x.s.key)}" aria-pressed="${x === pick}">${esc(x.s.name)}</button>`).join('')}</div>` : ''}
     ${[...rar].sort((a, b) => b[1].n - a[1].n).slice(0, 12).map(([r, v]) => `<div class="hb"><span>${esc(r)}</span><span class="bar" style="display:block"><i style="width:${(v.o / v.n) * 100}%"></i></span><span class="num">${v.o} / ${v.n}</span></div>`).join('')}
-    <h2>Doubles</h2><p style="margin:0">${plural(nDbl, 'double')}${vDbl > 0 ? `, dont <b class="nw">${esc(eur(vDbl))}</b> en cartes cotées` : ''}.</p>
-    ${dbl.map(({ x, u, v }) => cardRow(x.sd, u.card, `${esc(x.s.name)} · ${u.q - 1} en trop${x.st.mode === 'master' ? ` · ${esc(u.v.label)}` : ''}`, `<b class="num">${v ? esc(eur(v)) : '—'}</b>`)).join('')}
+    <h2>Doubles</h2><p style="margin:0">${plural(nDbl, 'exemplaire')} en trop${vDbl > 0 ? `, soit <b class="nw">${esc(eur(vDbl))}</b>` : ''}.</p>
+    ${dbl.map(({ x, d, v }) => cardRow(x.sd, d.v?.img ? { ...d.card, img: d.v.img } : d.card, `${esc(x.s.name)} · ${d.n} en trop${d.v && !(d.v.main && d.v.k === 'normal') ? ` · ${esc(d.v.label)}` : ''}`, `<b class="num">${v ? esc(eur(v)) : '—'}</b>`)).join('')}
+    ${nDbl ? '<a class="btn ghost block" href="#/doubles" style="margin-top:12px">Voir tous mes doubles</a>' : ''}
   </section>`);
   bindCards(node);
   node.addEventListener('click', (e) => {

@@ -5,7 +5,7 @@ import { loadIndex, LICENCES } from '../catalogue.js';
 import { auth } from '../store.js';
 import {
   getSetData, setStats, cardQty, ownedRows, priceOf, mainVariant, addQty, getQty, setQty, isTracked, modeOf, setSuivie, masterVariants,
-  LANGS, LANG_LABEL, setKey, mySets,
+  LANGS, LANG_LABEL, setKey, mySets, specials,
 } from '../state.js';
 import { esc, eur, html, thumb, toast, openSheet, plural, dateFr } from '../ui.js';
 import { withData, bindCards, setHref, cardRow } from './common.js';
@@ -175,6 +175,11 @@ export async function viewSet(licence, id) {
   const variantFor = (c) => (V.ver ? c.variants.find((v) => v.label === V.ver) : mainVariant(c));
   const verQty = (c, vk) => ownedRows(sd, c.id).filter((r) => r.variante === vk).reduce((a, r) => a + r.quantite, 0);
   const st = setStats(sd);
+  // « Spéciales » : cartes hors série / illustrations alternatives, ou versions Hyperspace, Parallèle, Art alternatif…
+  const spec = specials(sd);
+  const hasSpec = spec.length > 0 && !(spec.length === sd.cards.length && spec.every((t) => !t.v));
+  const specOn = () => V.spec && hasSpec;
+  const dblIds = new Set(st.surplus.map((d) => d.card.id));
   const tracked = isTracked(licence, id);
   const mode = modeOf(licence, id);
   const node = html(`<section>
@@ -186,7 +191,8 @@ export async function viewSet(licence, id) {
     <div class="tools"><div class="seg">${[['all', 'Toutes'], ['own', 'Possédées'], ['miss', 'Manquantes'], ['dbl', 'Doubles']]
       .map(([f, l]) => `<button data-filt="${f}" aria-pressed="${V.filt === f}">${l}</button>`).join('')}</div>
       <input class="inp grow" id="q" type="search" placeholder="Nom ou numéro" value="${esc(V.q)}" aria-label="Rechercher une carte">
-      <select class="inp" id="sort" aria-label="Trier"><option value="num">N°</option><option value="prix" ${V.sort === 'prix' ? 'selected' : ''}>Prix</option></select></div>
+      <select class="inp" id="sort" aria-label="Trier"><option value="num">N°</option><option value="prix" ${V.sort === 'prix' ? 'selected' : ''}>Prix</option></select>
+      ${hasSpec ? `<div class="spcrow"><button class="chip spc" id="spec" aria-pressed="${specOn()}">★ Spéciales</button><span class="note" id="specsum"></span></div>` : ''}</div>
     <div class="grid" id="grid"></div>
     ${auth.user ? `<div class="qbar" role="group" aria-label="Effet d'un appui sur une carte">
       ${verLabels.length ? `<select class="inp qver" id="qver" aria-label="Version saisie"><option value="">Version principale</option>
@@ -202,37 +208,48 @@ export async function viewSet(licence, id) {
   const grid = node.querySelector('#grid');
   const drawGrid = () => {
     const q = fold(V.q.trim());
-    let list = sd.cards.filter((c) => {
-      const n = cardQty(sd, c.id);
+    const on = specOn();
+    // une tuile par carte ; « Spéciales » : une tuile par carte spéciale et par version spéciale (t.v)
+    const tiles = (on ? spec : sd.cards.map((card) => ({ card, v: null }))).map((t) => {
+      const c = t.card;
+      // avec une version choisie dans la barre, la grille montre cette version : possédée, manquante ou inexistante
+      const v = t.v || variantFor(c);
+      const byVer = !!t.v || !!V.ver;
+      const n = byVer ? (v ? verQty(c, v.k) : 0) : cardQty(sd, c.id);
+      // sans version choisie : prix de ma version la plus chère si je possède la carte, sinon de la version principale
+      const p = byVer ? priceOf(sd, c, (v || mainVariant(c)).k) : ownedPrice(sd, c);
+      return { c, v, tv: t.v, n, p };
+    });
+    if (on) {
+      const own = tiles.filter((t) => t.n > 0);
+      const val = own.reduce((a, t) => a + (t.tv ? t.n * t.p : ownedRows(sd, t.c.id).reduce((x, r) => x + r.quantite * priceOf(sd, t.c, r.variante), 0)), 0);
+      node.querySelector('#specsum').textContent = `${own.length} / ${tiles.length} possédées${val ? ` · ${eur(val)}` : ''}`;
+    } else if (hasSpec) node.querySelector('#specsum').textContent = '';
+    let list = tiles.filter(({ c, tv, n }) => {
       if (V.filt === 'own' && !n) return false;
       // master set : « Manquantes » = au moins une version manquante
-      if (V.filt === 'miss' && (mode === 'master' ? masterVariants(sd, c).every((x) => verQty(c, x.k) > 0) : n)) return false;
-      if (V.filt === 'dbl' && n < 2) return false;
+      if (V.filt === 'miss' && (!tv && mode === 'master' ? masterVariants(sd, c).every((x) => verQty(c, x.k) > 0) : n)) return false;
+      if (V.filt === 'dbl' && (tv ? n < 2 : !dblIds.has(c.id))) return false;
       // numéros imprimés des versions (Hyperspace 353, Showcase 268…) compris
-      const pns = c.variants.map((v) => v.pn).filter(Boolean);
-      return !q || hasAll(fold(`${c.name} ${c.num} ${c.fam || ''} ${c.nameEn || ''}`), q) || c.num.replace(/^0+/, '') === q || pns.includes(q);
+      const pns = (tv ? [tv] : c.variants).map((x) => x.pn).filter(Boolean);
+      return !q || hasAll(fold(`${c.name} ${c.num} ${c.fam || ''} ${c.nameEn || ''} ${tv ? tv.label : ''}`), q) || c.num.replace(/^0+/, '') === q || pns.includes(q);
     });
-    // sans version choisie : prix de ma version la plus chère si je possède la carte, sinon de la version principale
-    const gridPrice = (c) => (V.ver ? priceOf(sd, c, (variantFor(c) || mainVariant(c)).k) : ownedPrice(sd, c));
-    if (V.sort === 'prix') list = list.slice().sort((a, b) => gridPrice(b) - gridPrice(a));
-    grid.innerHTML = list.map((c) => {
-      // avec une version choisie dans la barre, la grille montre cette version : possédée, manquante ou inexistante
-      const v = variantFor(c);
-      const n = V.ver ? (v ? verQty(c, v.k) : 0) : cardQty(sd, c.id);
-      const p = gridPrice(c);
+    if (V.sort === 'prix') list = list.slice().sort((a, b) => b.p - a.p);
+    grid.innerHTML = list.map(({ c, v, tv, n, p }) => {
       // master set : versions possédées / versions à avoir (pastille « 1/3 », verte quand tout y est)
       let mv = '';
-      if (mode === 'master' && !V.ver) {
+      if (mode === 'master' && !V.ver && !tv) {
         const vs = masterVariants(sd, c);
         if (vs.length > 1) {
           const got = vs.filter((x) => verQty(c, x.k) > 0).length;
           mv = `<span class="mv ${got === vs.length ? 'ok' : ''}">${got}/${vs.length}</span>`;
         }
       }
-      return `<button class="pk ${n ? '' : 'no'} ${v ? '' : 'nv'}" data-card="${esc(`${licence}/${id}/${c.id}`)}" aria-label="${esc(`${c.name} n° ${c.num}`)}">${thumb(look(sd, c, V.ver ? v?.k : null))}
-        <span class="nb">${esc(c.num)}</span>${n > 1 ? `<span class="qty">×${n}</span>` : ''}${mv}
-        <span class="cap"><span>${esc(c.num)}</span><b class="num">${p ? esc(eur(p)) : ''}</b></span></button>`;
-    }).join('') || '<p class="empty">Aucune carte</p>';
+      const num = tv?.pn || c.num;
+      return `<button class="pk ${n ? '' : 'no'} ${v ? '' : 'nv'}" data-card="${esc(`${licence}/${id}/${c.id}`)}"${tv ? ` data-ver="${esc(tv.k)}"` : ''} aria-label="${esc(`${c.name} n° ${num}${tv ? ` ${tv.label}` : ''}`)}">${thumb(look(sd, c, tv ? tv.k : V.ver ? v?.k : null))}
+        <span class="nb">${esc(num)}</span>${n > 1 ? `<span class="qty">×${n}</span>` : ''}${mv}
+        <span class="cap"><span>${esc(num)}</span><b class="num">${p ? esc(eur(p)) : ''}</b></span>${tv ? `<small class="vt">${esc(tv.label)}</small>` : ''}</button>`;
+    }).join('') || `<p class="empty">${on ? 'Aucune carte spéciale' : 'Aucune carte'}</p>`;
   };
   drawGrid();
 
@@ -249,6 +266,11 @@ export async function viewSet(licence, id) {
   });
   node.querySelector('#q').addEventListener('input', (e) => { V.q = e.target.value; drawGrid(); });
   node.querySelector('#sort').addEventListener('change', (e) => { V.sort = e.target.value; drawGrid(); });
+  node.querySelector('#spec')?.addEventListener('click', (e) => {
+    V.spec = !V.spec;
+    e.currentTarget.setAttribute('aria-pressed', V.spec);
+    drawGrid();
+  });
   node.classList.toggle('qadd', V.quick === 'add');
   node.classList.toggle('qsub', V.quick === 'sub');
   node.querySelector('#bulk')?.addEventListener('click', () => openBulk(sd, V.ver));
@@ -277,11 +299,14 @@ export async function viewSet(licence, id) {
       if (V.quick === 'fiche' || !t.classList.contains('pk') || !auth.user) return false;
       const cid = t.dataset.card.split('/').slice(2).join('/');
       const card = sd.byId.get(cid);
-      const chosen = variantFor(card);
+      // tuile d'une version (« Spéciales ») : cette version ; sinon la version choisie dans la barre
+      const fixed = t.dataset.ver ? card.variants.find((x) => x.k === t.dataset.ver) : null;
+      const chosen = fixed || variantFor(card);
+      const byVer = !!fixed || !!V.ver;
       if (!chosen) { toast(`Pas de version « ${V.ver} » pour ${card.name} n° ${card.num}`); return true; }
       let vk = chosen.k, lang = prefLang(licence);
       const flash = () => { t.classList.remove('flash'); void t.offsetWidth; t.classList.add('flash'); };
-      const tag = V.ver ? ` (${V.ver})` : '';
+      const tag = byVer ? ` (${chosen.label})` : '';
       if (V.quick === 'add') {
         addQty(licence, id, cid, vk, lang, 1);
         flash();
@@ -290,7 +315,7 @@ export async function viewSet(licence, id) {
       }
       if (!(getQty(licence, id, cid, vk, lang) > 0)) {
         // version choisie : seulement cette version (autre langue) ; sinon n'importe quel exemplaire de la carte
-        const rows = ownedRows(sd, cid).filter((r) => r.quantite > 0 && (!V.ver || r.variante === vk))
+        const rows = ownedRows(sd, cid).filter((r) => r.quantite > 0 && (!byVer || r.variante === vk))
           .sort((a, b) => (b.variante === vk) - (a.variante === vk) || (b.langue === lang) - (a.langue === lang));
         if (!rows.length) { toast(`Aucun exemplaire de ${card.name} n° ${card.num}${tag}`); return true; }
         ({ variante: vk, langue: lang } = rows[0]);

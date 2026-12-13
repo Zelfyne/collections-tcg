@@ -46,6 +46,8 @@ export async function viewAccueil() {
   const comp = tracked.reduce((a, x) => ({ own: a.own + x.st.own, total: a.total + x.st.total }), { own: 0, total: 0 });
   const compPc = comp.total ? (comp.own / comp.total) * 100 : 0;
 
+  const nDbl = data.reduce((a, x) => a + x.st.dbl, 0), vDbl = data.reduce((a, x) => a + x.st.dblv, 0);
+
   // carrousels : les cartes les plus chères, par licence
   const lics = Object.keys(LICENCES).filter((l) => owned.some((o) => o.sd.licence === l && o.p > 0));
   const carousel = (l) => {
@@ -69,6 +71,8 @@ export async function viewAccueil() {
       <a class="kpi wide" href="#/completer">${ring(compPc, 46)}<span class="kt"><span class="k">Complétion des extensions suivies</span>
         ${tracked.length ? `<b class="num">${Math.floor(compPc)} %</b><small>${int(comp.own)} / ${int(comp.total)} · ${plural(tracked.length, 'extension suivie', 'extensions suivies')}</small>`
           : '<b>—</b><small>Aucune extension suivie : cochez « Suivie » dans une extension.</small>'}</span><span class="go">›</span></a>
+      ${nDbl ? `<a class="kpi wide" href="#/doubles"><span class="kt"><span class="k">Doubles</span>
+        <b class="num">${vDbl ? esc(eur(vDbl)) : plural(nDbl, 'exemplaire')}</b><small>${plural(nDbl, 'exemplaire')} en trop à vendre ou échanger</small></span><span class="go">›</span></a>` : ''}
     </div>
 
     ${lics.map(carousel).join('')}

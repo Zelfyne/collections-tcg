@@ -8,6 +8,7 @@ import { viewAccueil } from './views/accueil.js';
 import { viewCollections, viewSet, viewCatalogue } from './views/collections.js';
 import { viewCompleter } from './views/completer.js';
 import { viewStats } from './views/stats.js';
+import { viewDoubles } from './views/doubles.js';
 import { viewImport } from './views/import.js';
 
 // ---------------------------------------------------------------- filtre global
@@ -52,7 +53,7 @@ $('#fext').addEventListener('change', (e) => {
 });
 
 // ---------------------------------------------------------------- routeur
-const TITLES = { accueil: 'Mes collections', collections: 'Collections', completer: 'Compléter', stats: 'Statistiques', compte: 'Compte', catalogue: 'Catalogue', import: 'Importer' };
+const TITLES = { accueil: 'Mes collections', collections: 'Collections', completer: 'Compléter', stats: 'Statistiques', compte: 'Compte', catalogue: 'Catalogue', import: 'Importer', doubles: 'Doubles' };
 
 function parseHash() {
   const [name, ...args] = (location.hash.replace(/^#\/?/, '') || 'accueil').split('/').map(decodeURIComponent);
@@ -64,9 +65,9 @@ const scrollMemo = new Map();
 export async function render(toTop = false) {
   const { name, args } = parseHash();
   const inSet = name === 'collections' && args.length >= 2;
-  const tab = name === 'catalogue' ? 'collections' : name === 'import' ? 'compte' : name;
+  const tab = name === 'catalogue' ? 'collections' : name === 'import' ? 'compte' : name === 'doubles' ? 'stats' : name;
   document.querySelectorAll('.tab').forEach((a) => a.setAttribute('aria-current', a.dataset.tab === tab ? 'page' : 'false'));
-  $('#back').hidden = !(inSet || name === 'catalogue' || name === 'compte' || name === 'import');
+  $('#back').hidden = !(inSet || ['catalogue', 'compte', 'import', 'doubles'].includes(name));
   const my = ++seq;
   const y = window.scrollY;
   try {
@@ -80,7 +81,7 @@ export async function render(toTop = false) {
       node = r.node;
     } else {
       node = await ({ accueil: viewAccueil, collections: viewCollections, completer: viewCompleter, stats: viewStats,
-        compte: viewCompte, catalogue: viewCatalogue, import: viewImport })[name](...args);
+        compte: viewCompte, catalogue: viewCatalogue, import: viewImport, doubles: viewDoubles })[name](...args);
     }
     if (my !== seq) return;
     $('#title').textContent = title;

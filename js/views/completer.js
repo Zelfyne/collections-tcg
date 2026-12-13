@@ -5,6 +5,7 @@ import { priceDetail, addQty, setQty, getQty } from '../state.js';
 import { esc, eur, html, ring, thumb, toast, plural } from '../ui.js';
 import { withData, bindCards } from './common.js';
 import { prefLang } from './collections.js';
+import { loadXlsx, saveFile, today, XLSX_TYPE } from '../files.js';
 
 // ---------------------------------------------------------------- état (gardé sur l'appareil)
 const B = { budget: 50, mode: 'nb', buy: new Map(), prop: null, buySet: null, showAll: false };
@@ -213,19 +214,6 @@ export async function viewCompleter() {
 }
 
 // ---------------------------------------------------------------- export Excel
-function loadXlsx() {
-  if (window.XLSX) return Promise.resolve(window.XLSX);
-  loadXlsx.p ??= new Promise((ok, ko) => {
-    const sc = document.createElement('script');
-    sc.src = new URL('../vendor/xlsx-js-style-1.2.0.js', import.meta.url).href;
-    sc.onload = () => ok(window.XLSX);
-    sc.onerror = () => { loadXlsx.p = null; ko(new Error('bibliothèque Excel indisponible hors ligne')); };
-    document.head.appendChild(sc);
-  });
-  return loadXlsx.p;
-}
-const today = () => new Date().toLocaleDateString('sv-SE');
-
 async function buildXlsx(rows) {
   const X = await loadXlsx();
   const idx = await loadIndex();
@@ -271,22 +259,8 @@ async function buildXlsx(rows) {
 async function exportXlsx(rows) {
   const name = `Liste d'achat cartes - ${today()}.xlsx`;
   try {
-    const data = await buildXlsx(rows);
-    const type = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
-    const file = new File([data], name, { type });
-    if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) {
-      await navigator.share({ files: [file], title: name });
-      return;
-    }
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([data], { type }));
-    a.download = name;
-    document.body.append(a);
-    a.click();
-    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 2000);
-    toast('Fichier Excel téléchargé');
+    if (await saveFile(await buildXlsx(rows), name, XLSX_TYPE) === 'telecharge') toast('Fichier Excel téléchargé');
   } catch (e) {
     if (e?.name !== 'AbortError') toast(`Export impossible : ${e?.message || e}`);
   }
 }
-

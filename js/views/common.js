@@ -25,7 +25,7 @@ export function bindCards(node, opts = {}) {
     if (!t || !node.contains(t)) return;
     if (opts.intercept?.(t, e)) return;
     const [lic, ext, ...rest] = t.dataset.card.split('/');
-    openCard(lic, ext, rest.join('/'));
+    openCard(lic, ext, rest.join('/'), t.dataset.ver || null);
   });
   return node;
 }

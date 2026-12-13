@@ -272,7 +272,7 @@ export function getSetData(licence, id) {
       const idx = await loadIndex();
       if (idx.byKey.has(k)) {
         const [set, prices] = await Promise.all([loadSet(licence, id), loadPrices(licence, id)]);
-        return { licence, id, name: set.name, serie: set.serie, releaseDate: set.releaseDate, cards: set.cards, byId: set.byId,
+        return { licence, id, name: set.name, serie: set.serie, releaseDate: set.releaseDate, official: set.official, cards: set.cards, byId: set.byId,
           prices, perso: false, origin: (cid) => ({ licence, set: id, id: cid }) };
       }
       const s = db.series.get(id);
@@ -404,14 +404,82 @@ export function setStats(sd) {
   const miss = us.filter((u) => !u.q);
   const priced = miss.filter((u) => u.price > 0).map((u) => u.price).sort((a, b) => a - b);
   const need = Math.ceil(us.length * 0.1);
-  let dbl = 0, dblv = 0;
-  for (const u of us) if (u.q > 1) { dbl += u.q - 1; dblv += (u.q - 1) * u.price; }
+  const extra = surplus(sd, mode);
+  const dbl = extra.reduce((a, x) => a + x.n, 0), dblv = extra.reduce((a, x) => a + x.n * x.price, 0);
   return {
     mode, total: us.length, own, pc: us.length ? (own / us.length) * 100 : 0,
     value: setValue(sd), miss, cost: priced.reduce((a, b) => a + b, 0), unpriced: miss.length - priced.length,
     ten: priced.length >= need && need ? priced.slice(0, need).reduce((a, b) => a + b, 0) : null,
-    dbl, dblv, units: us,
+    dbl, dblv, surplus: extra, units: us,
   };
+}
+
+// ---------------------------------------------------------------- doubles
+/**
+ * Exemplaires en trop : [{card, v, vk, langue, n, price}].
+ * Master set : on garde un exemplaire de chaque version. Sinon une carte suffit : on garde l'exemplaire le plus cher,
+ * les autres (autres versions et langues comprises) sont en trop.
+ */
+export function surplus(sd, mode = modeOf(sd.licence, sd.id)) {
+  const out = [];
+  const langs = LANGS[sd.licence] || ['fr'];
+  const rank = (l) => { const i = langs.indexOf(l); return i < 0 ? 99 : i; };
+  for (const [cid, all] of db.bySet.get(setKey(sd.licence, sd.id)) || []) {
+    const card = sd.byId.get(cid);
+    if (!card) continue;
+    const rows = all.filter((r) => r.quantite > 0).map((r) => ({ r, p: priceOf(sd, card, r.variante) }));
+    let groups = [rows];
+    if (mode === 'master') {
+      const byV = new Map();
+      for (const x of rows) byV.set(x.r.variante, [...(byV.get(x.r.variante) || []), x]);
+      groups = [...byV.values()];
+    }
+    for (const g of groups) {
+      if (g.reduce((a, x) => a + x.r.quantite, 0) < 2) continue;
+      g.sort((a, b) => b.p - a.p || rank(a.r.langue) - rank(b.r.langue));
+      g.forEach((x, i) => {
+        const n = x.r.quantite - (i ? 0 : 1);
+        if (n > 0) out.push({ card, v: card.variants.find((v) => v.k === x.r.variante) || null, vk: x.r.variante, langue: x.r.langue, n, price: x.p });
+      });
+    }
+  }
+  return out;
+}
+
+// ---------------------------------------------------------------- cartes et versions spéciales
+// Pokémon : hors série (numéro au-delà du total officiel, galeries TG / GG / SV…) ou rareté d'illustration ;
+// Magic : traitements Booster Fun, parchemin, numérotées, affiches, promos ; Topps : hors cartes de base ;
+// Star Wars Unlimited, One Piece, Riftbound : les versions autres que Normale et Foil (Hyperspace, Parallèle, Art alternatif…).
+const PKM_PLAIN = new Set(['', 'Commune', 'Peu Commune', 'Rare', 'Holo Rare', 'Rare Holo', 'Double rare', 'Promo', 'Sans Rareté',
+  'Holo Rare V', 'Holo Rare VMAX', 'Holo Rare VSTAR', 'Rare Holo LV.X', 'HIGH-TECH rare']);
+const MTG_PLAIN = new Set(['starterdeck', 'thick']);
+const BY_VERSION = new Set(['swu', 'op', 'riftbound']);
+
+export function isSpecialCard(sd, c) {
+  if (sd.licence === 'pokemon') {
+    if (!PKM_PLAIN.has(c.rarity || '')) return true;
+    if (/^\d+$/.test(c.num)) return sd.official > 0 && +c.num > sd.official;
+    // numéro à lettres (TG01, GG12, SH3, 43a) dans une extension numérotée en chiffres
+    sd._numeric ??= sd.cards.filter((x) => /^\d+$/.test(x.num)).length >= 0.6 * sd.cards.length;
+    return sd._numeric;
+  }
+  if (sd.licence === 'magic') return (c.promo || []).some((t) => !MTG_PLAIN.has(t));
+  if (sd.licence === 'topps') return !!c.rarity && c.rarity !== 'Numérotée';
+  return false;
+}
+export function specialVersions(sd, c) {
+  if (BY_VERSION.has(sd.licence)) return c.variants.filter((v) => v.k !== 'normal' && v.k !== 'foil');
+  if (sd.licence === 'topps') return c.variants.filter((v) => !v.main);
+  return [];
+}
+/** Tuiles « spéciales » d'une extension : {card, v} ; v = null quand c'est la carte entière qui est spéciale. */
+export function specials(sd) {
+  const out = [];
+  for (const card of sd.cards) {
+    if (isSpecialCard(sd, card)) out.push({ card, v: null });
+    for (const v of specialVersions(sd, card)) out.push({ card, v });
+  }
+  return out;
 }
 
 // ---------------------------------------------------------------- historique

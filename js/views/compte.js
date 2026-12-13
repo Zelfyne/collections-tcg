@@ -1,6 +1,8 @@
 // Écran Compte : connexion par e-mail (lien ou code), déconnexion.
 import { auth, errFr, sb } from '../store.js';
 import { esc, html, toast } from '../ui.js';
+import { buildBackup } from '../backup.js';
+import { saveFile, today } from '../files.js';
 
 export async function viewCompte() {
   const node = auth.user ? await accountPanel() : loginPanel();
@@ -9,6 +11,11 @@ export async function viewCompte() {
 }
 
 // ---------------------------------------------------------------- mise à jour de l'appli
+function lastSave() {
+  const d = localStorage.getItem('ctcg-sauvegarde');
+  return d ? new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+}
+
 function swVersion() {
   const ctl = navigator.serviceWorker?.controller;
   if (!ctl) return Promise.resolve(null);
@@ -146,10 +153,31 @@ async function accountPanel() {
     </div>
     <div class="card">
       <h2>Import</h2>
-      <p class="small">Importer ma collection ou mes extensions suivies depuis un fichier CSV.</p>
-      <a class="btn y block" href="#/import">Importer un CSV</a>
+      <p class="small">Importer ma collection ou mes extensions suivies depuis un fichier CSV, ou restaurer une sauvegarde.</p>
+      <a class="btn y block" href="#/import">Importer un fichier</a>
+    </div>
+    <div class="card">
+      <h2>Sauvegarde</h2>
+      <p class="small">Télécharger toute ma collection dans un fichier : cartes, extensions suivies, séries personnelles et prix saisis à la main.
+      Le fichier se restaure depuis « Importer ».</p>
+      <button class="btn y block" id="b-save">Télécharger ma sauvegarde</button>
+      <p class="note" id="save-msg">${lastSave() ? `Dernière sauvegarde : ${esc(lastSave())}.` : 'Aucune sauvegarde faite depuis cet appareil.'}</p>
     </div>
   </section>`);
+  node.querySelector('#b-save').addEventListener('click', async (e) => {
+    const b = e.currentTarget, msg = node.querySelector('#save-msg');
+    b.disabled = true;
+    msg.textContent = 'Lecture de la collection…';
+    try {
+      const data = await buildBackup();
+      const how = await saveFile(JSON.stringify(data), `collections-tcg-sauvegarde-${today()}.json`, 'application/json');
+      localStorage.setItem('ctcg-sauvegarde', data.date);
+      msg.textContent = `${how === 'partage' ? 'Sauvegarde transmise' : 'Sauvegarde téléchargée'} : ${data.possessions.length} lignes, ${data.possessions.reduce((a, r) => a + r.quantite, 0)} cartes.`;
+    } catch (err) {
+      msg.textContent = err?.name === 'AbortError' ? 'Sauvegarde annulée.' : `Sauvegarde impossible : ${errFr(err)}`;
+    }
+    b.disabled = false;
+  });
   node.querySelector('#b-out').addEventListener('click', async () => {
     await auth.signOut();
     toast('Déconnecté');

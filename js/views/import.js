@@ -4,20 +4,22 @@ import { LICENCES } from '../catalogue.js';
 import { LANG_LABEL } from '../state.js';
 import { esc, eur, int, plural, html, toast } from '../ui.js';
 import { parseCSV, detectKind, analyseCollection, analyseSuivies, writeCollection, writeSuivies } from '../import.js';
+import { isBackup, analyseBackup, restoreBackup } from '../backup.js';
 
 export async function viewImport() {
   const node = html(`<section>
     <div class="card">
-      <h2>Importer un fichier CSV</h2>
-      <p class="note">Deux fichiers sont reconnus (UTF-8, séparateur « ; ») :</p>
+      <h2>Importer un fichier</h2>
+      <p class="note">Fichiers reconnus (CSV en UTF-8, séparateur « ; ») :</p>
       <ul class="note imp-help">
         <li><b>ma collection</b> : licence;extension;serie_perso;card_id;numero;nom;rarete;version;langue;quantite;note</li>
         <li><b>mes extensions suivies</b> : licence;extension;nom;source;suivie;note</li>
+        <li><b>ma sauvegarde</b> : le fichier .json téléchargé depuis l'écran Compte</li>
       </ul>
       <p class="note">Rien n'est enregistré avant votre validation. Réimporter le même fichier ne crée pas de doublons :
       les quantités du fichier remplacent celles de l'appli.</p>
       <label class="btn y block" style="margin-top:12px">Choisir un fichier…
-        <input id="imp-file" type="file" accept=".csv,.txt,text/csv,text/plain" hidden></label>
+        <input id="imp-file" type="file" accept=".csv,.txt,.json,text/csv,text/plain,application/json" hidden></label>
     </div>
     <div id="imp-out"></div>
   </section>`);
@@ -35,6 +37,10 @@ export async function viewImport() {
     out.innerHTML = `<div class="card"><p>Lecture de <b>${esc(f.name)}</b>…</p><p class="note" id="imp-prog"></p></div>`;
     try {
       const text = await readText(f);
+      if (isBackup(text) || /\.json$/i.test(f.name)) {
+        out.replaceChildren(previewBackup(f.name, analyseBackup(text)));
+        return;
+      }
       const csv = parseCSV(text);
       const kind = detectKind(csv.head);
       if (!kind) {
@@ -210,6 +216,52 @@ function previewSuivies(name, a, head) {
     } catch (e) {
       console.error(e);
       msg.textContent = `Échec : ${errFr(e)}`;
+      go.disabled = false;
+    }
+  });
+  return node;
+}
+
+function previewBackup(name, a) {
+  const d = a.data;
+  const bad = Object.values(a.bad).reduce((x, n) => x + n, 0);
+  const node = html(`<div>
+    <div class="card">
+      <div class="card-head"><h2>Sauvegarde</h2><span class="pill">${esc(name)}</span></div>
+      ${a.date ? `<p class="note">Faite le ${esc(new Date(a.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }))}.</p>` : ''}
+      <div class="kv">
+        <div><b>${int(a.cards)}</b><span>cartes</span></div>
+        <div><b>${int(d.possessions.length)}</b><span>lignes</span></div>
+        <div><b>${int(d.extensions_suivies.length)}</b><span>extensions</span></div>
+        <div><b>${int(d.series_perso.length)}</b><span>séries perso</span></div>
+        <div><b>${int(d.prix_manuels.length)}</b><span>prix saisis</span></div>
+      </div>
+      ${bad ? `<p class="note">${plural(bad, 'ligne')} illisible${bad > 1 ? 's' : ''} dans le fichier : ${bad > 1 ? 'elles seront ignorées' : 'elle sera ignorée'}.</p>` : ''}
+    </div>
+    <div class="card">
+      <label class="imp-opt"><input type="checkbox" id="imp-exact">
+        Retirer de l'appli ce qui n'est pas dans la sauvegarde (retour exact à cette date)</label>
+      <p class="note">Sans cette case, les quantités de la sauvegarde remplacent celles de l'appli et les cartes ajoutées depuis sont conservées.</p>
+      <button class="btn y block" id="imp-go" type="button" ${d.possessions.length || d.extensions_suivies.length ? '' : 'disabled'}>Restaurer la sauvegarde</button>
+      <p class="note" id="imp-msg"></p>
+    </div>
+  </div>`);
+  const go = node.querySelector('#imp-go');
+  go.addEventListener('click', async () => {
+    const exact = node.querySelector('#imp-exact').checked;
+    if (exact && !confirm('Les cartes et les prix saisis absents de la sauvegarde seront retirés de l\'appli. Continuer ?')) return;
+    const msg = node.querySelector('#imp-msg');
+    go.disabled = true;
+    msg.textContent = 'Envoi…';
+    try {
+      const n = await restoreBackup(a, { exact }, (step) => { msg.textContent = `Envoi : ${step}…`; });
+      node.replaceChildren(html(`<div class="card"><h2>Restauration terminée</h2>
+        <p>${plural(n, 'ligne')} ${n > 1 ? 'enregistrées' : 'enregistrée'}.</p>
+        <a class="btn y block" href="#/accueil">Voir ma collection</a></div>`));
+      toast('Sauvegarde restaurée');
+    } catch (e) {
+      console.error(e);
+      msg.textContent = `Échec : ${errFr(e)}. Rien n'est perdu : vous pouvez relancer la restauration.`;
       go.disabled = false;
     }
   });
