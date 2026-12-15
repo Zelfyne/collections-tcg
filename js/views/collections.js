@@ -1,7 +1,7 @@
 // Collections : tuiles par extension, classeur d'une extension (saisie rapide, ajout par numéros),
 // et catalogue complet pour ouvrir une extension pas encore dans ma collection.
-import { scope } from '../app.js';
-import { loadIndex, LICENCES } from '../catalogue.js';
+import { scope, filter } from '../app.js';
+import { loadIndex, LICENCES, searchCards } from '../catalogue.js';
 import { auth } from '../store.js';
 import {
   getSetData, setStats, cardQty, ownedRows, priceOf, mainVariant, addQty, getQty, setQty, isTracked, modeOf, setSuivie, masterVariants,
@@ -41,6 +41,28 @@ function look(sd, c, k) {
   }
   const img = c.variants.find((v) => v.k === k)?.img;
   return img ? { ...c, img } : c;
+}
+
+/** Cartes de tout le catalogue qui correspondent à la recherche (mes cartes déjà listées au-dessus : skipOwned). */
+let hitSeq = 0;
+async function drawCatalogueHits(box, query, { licence = 'all', skipOwned = false } = {}) {
+  const my = ++hitSeq;
+  if (fold(query.trim()).length < 3) { box.innerHTML = ''; return; }
+  await new Promise((ok) => setTimeout(ok, 250)); // laisser finir la frappe
+  if (my !== hitSeq) return;
+  try {
+    const { hits, total } = await searchCards(query, { licence, limit: 30 });
+    const rows = (await Promise.all(hits.map(async (h) => {
+      const sd = await getSetData(h.licence, h.set).catch(() => null);
+      const c = sd?.byId.get(h.id);
+      if (!c || (skipOwned && cardQty(sd, c.id) > 0)) return '';
+      const p = ownedPrice(sd, c), qty = cardQty(sd, c.id);
+      return cardRow(sd, c, `${esc(sd.name)} · n° ${esc(c.num)}${qty ? ` · ×${qty}` : ''}`, `<b class="num">${p ? esc(eur(p)) : ''}</b>`);
+    }))).filter(Boolean);
+    if (my !== hitSeq) return;
+    box.innerHTML = rows.length ? `<p class="lbl" style="margin-top:14px">${skipOwned ? 'Dans le catalogue' : 'Cartes'} · ${total > hits.length ? `${hits.length} sur ${total}` : rows.length}</p>${rows.join('')}
+      ${total > hits.length ? '<p class="note">Précisez la recherche (nom et numéro, par exemple « roucarnage 221 ») pour voir les autres.</p>' : ''}` : '';
+  } catch (e) { console.warn('recherche catalogue', e); if (my === hitSeq) box.innerHTML = ''; }
 }
 
 function tileHtml({ s, sd, st }) {
@@ -89,7 +111,7 @@ export async function viewCollections() {
     }
   }
   node.innerHTML = `<div class="tools"><input class="inp grow" id="cs" type="search" placeholder="Extension, carte, numéro…" value="${esc(colQ)}" aria-label="Rechercher dans ma collection"></div>
-    <div id="cres"></div><div id="cblocs">${body}</div>
+    <div id="cres"></div><div id="ccat"></div><div id="cblocs">${body}</div>
     <p class="note" style="text-align:center"><a href="#/catalogue">Parcourir tout le catalogue</a> pour ajouter une autre extension.</p>`;
 
   node.querySelectorAll('details.bloc').forEach((d) => d.addEventListener('toggle', () => {
@@ -114,6 +136,7 @@ export async function viewCollections() {
       while (n && n.matches('details')) { any ||= !n.hidden; n = n.nextElementSibling; }
       h.hidden = !any;
     });
+    drawCatalogueHits(node.querySelector('#ccat'), colQ, { licence: filter.lic, skipOwned: true });
     if (q.length < 2) { res.innerHTML = ''; return; }
     const hits = [];
     for (const { sd } of data) {
@@ -130,6 +153,7 @@ export async function viewCollections() {
   };
   node.querySelector('#cs').addEventListener('input', (e) => { colQ = e.target.value; draw(); });
   bindCards(res);
+  bindCards(node.querySelector('#ccat'));
   draw();
   return node;
 }
@@ -140,8 +164,8 @@ export async function viewCatalogue() {
   const idx = await loadIndex();
   const mine = new Set((await mySets()).map((s) => s.key));
   const node = html(`<section>
-    <div class="tools"><input class="inp grow" id="cq" type="search" placeholder="Nom de l'extension, série, code…" value="${esc(catQ)}" aria-label="Rechercher une extension"></div>
-    <div id="cl"></div>
+    <div class="tools"><input class="inp grow" id="cq" type="search" placeholder="Extension, carte, numéro…" value="${esc(catQ)}" aria-label="Rechercher une extension ou une carte"></div>
+    <div id="ccards"></div><div id="cl"></div>
     <p class="note">Catalogue du ${esc(dateFr(idx.date))} · ${idx.sets.length} extensions · prix Cardmarket.</p></section>`);
   const draw = () => {
     const q = fold(catQ.trim());
@@ -154,8 +178,10 @@ export async function viewCatalogue() {
       out += `<a class="row" href="${setHref(s)}"><span class="t"><b>${esc(s.name)}${mine.has(`${s.licence}/${s.id}`) ? '<span class="badge y">dans ma collection</span>' : ''}</b>
         <small>${esc(s.id)}${s.nameEn ? ` · ${esc(s.nameEn)}` : ''} · ${plural(s.cards, 'carte')}${s.releaseDate ? ` · ${esc(s.releaseDate.slice(0, 4))}` : ''}</small></span></a>`;
     }
-    node.querySelector('#cl').innerHTML = out || '<p class="empty">Aucune extension</p>';
+    node.querySelector('#cl').innerHTML = out || (q.length < 3 ? '<p class="empty">Aucune extension</p>' : '');
+    drawCatalogueHits(node.querySelector('#ccards'), catQ);
   };
+  bindCards(node.querySelector('#ccards'));
   node.querySelector('#cq').addEventListener('input', (e) => { catQ = e.target.value; draw(); });
   draw();
   return node;

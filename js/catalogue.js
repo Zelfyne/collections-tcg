@@ -125,3 +125,57 @@ export function imageUrl(card, quality = 'low') {
 export function setsFor(idx, licence) {
   return idx.sets.filter((s) => !licence || s.licence === licence);
 }
+
+// ---------------------------------------------------------------- recherche dans tout le catalogue
+const searchCache = new Map(); // licence -> Promise<[{licence, set, id, num, name, hay, numKey}]>
+const foldQ = (t) => String(t || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const numKey = (n) => foldQ(n).replace(/[^a-z0-9]/g, '').replace(/^0+(?=\d)/, '');
+
+function loadSearch(licence, v) {
+  if (!searchCache.has(licence)) {
+    const p = getJSON(new URL(`search/${licence}.json?v=${v}`, BASE)).then((sets) => {
+      const out = [];
+      for (const [set, rows] of Object.entries(sets)) {
+        for (const [num, name, id, en] of rows) {
+          out.push({ licence, set, id: id || `${set}-${num}`, num, name, hay: foldQ(`${name} ${en || ''}`), numKey: numKey(num) });
+        }
+      }
+      return out;
+    });
+    p.catch(() => searchCache.delete(licence));
+    searchCache.set(licence, p);
+  }
+  return searchCache.get(licence);
+}
+
+/**
+ * Cartes du catalogue qui correspondent à la recherche, extensions récentes d'abord : {hits, total}.
+ * Chaque mot doit se trouver dans le nom (français ou anglais) ou être le numéro de la carte ;
+ * « 221/091 » : numéro 221 dans une extension de 91 cartes ; « SWSH225 » : numéro de promo.
+ * Une recherche faite seulement de chiffres est ignorée (trop de cartes portent le même numéro).
+ */
+export async function searchCards(query, { licence = 'all', limit = 20 } = {}) {
+  const idx = await loadIndex();
+  const words = foldQ(query).split(/\s+/).filter(Boolean);
+  const none = { hits: [], total: 0 };
+  if (!idx.search || !words.length || foldQ(query).trim().length < 3) return none;
+  const toks = words.map((w) => {
+    const m = w.match(/^([a-z]*\d+[a-z]*)\/0*(\d+)$/);
+    if (m) return { num: numKey(m[1]), of: +m[2] };
+    return /^\d+$/.test(w) ? { num: numKey(w) } : { text: w, num: numKey(w) };
+  });
+  if (toks.every((t) => !t.text && !t.of)) return none;
+  const lics = Object.keys(idx.search).filter((l) => licence === 'all' || l === licence);
+  const lists = await Promise.all(lics.map((l) => loadSearch(l, idx.search[l]).catch(() => [])));
+  const all = [];
+  for (const list of lists) {
+    for (const c of list) {
+      const ok = toks.every((t) => (t.text && c.hay.includes(t.text)) || (t.num && c.numKey === t.num
+        && (!t.of || idx.byKey.get(`${c.licence}/${c.set}`)?.official === t.of)));
+      if (ok) all.push(c);
+    }
+  }
+  const date = (c) => idx.byKey.get(`${c.licence}/${c.set}`)?.releaseDate || '';
+  all.sort((a, b) => date(b).localeCompare(date(a)) || a.set.localeCompare(b.set) || a.numKey.localeCompare(b.numKey, 'fr', { numeric: true }));
+  return { hits: all.slice(0, limit), total: all.length };
+}

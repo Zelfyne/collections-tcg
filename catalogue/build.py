@@ -10,6 +10,7 @@ Sources
 
 Fichiers produits (aucune donnée de collection personnelle) :
 - data/index.json                              liste des extensions + empreintes
+- data/search/<licence>.json                   index de recherche des cartes (numéro, nom)
 - data/catalogue/<licence>/<extension>.json    cartes et variantes (change rarement)
 - data/prices/<licence>/<extension>.json       prix du jour
 - data/history/<licence>/<extension>/<AAAA-MM>.jsonl
@@ -734,6 +735,29 @@ def finish_set(meta: dict, guide: dict, price_fn) -> dict:
     }
 
 
+def build_search(sets: list) -> dict:
+    """Index de recherche des cartes de tout le catalogue : data/search/<licence>.json
+    = {id d'extension: [[numéro, nom, id si différent de « extension-numéro », nom anglais], …]}.
+    Renvoie l'empreinte de chaque fichier, rangée dans l'index."""
+    by_lic: dict[str, dict] = {}
+    for s in sets:
+        path = DATA / "catalogue" / s["licence"] / f"{s['id']}.json"
+        if not path.exists():
+            continue
+        rows = []
+        for c in json.loads(path.read_text(encoding="utf-8")).get("cards", []):
+            cid = "" if c["id"] == f"{s['id']}-{c['num']}" else c["id"]
+            en = c.get("nameEn") or ""
+            rows.append([c["num"], c["name"]] + ([cid, en] if en else [cid] if cid else []))
+        by_lic.setdefault(s["licence"], {})[s["id"]] = rows
+    out = {}
+    for lic, d in sorted(by_lic.items()):
+        text = dump(d)
+        write_if_changed(DATA / "search" / f"{lic}.json", text)
+        out[lic] = short_hash(text)
+    return out
+
+
 def append_history(lic: str, sid: str, prices: dict):
     """Une valeur (prix de référence, en centimes) par carte × variante et par jour."""
     path = DATA / "history" / lic / sid / f"{TODAY:%Y-%m}.jsonl"
@@ -949,6 +973,7 @@ def main():
         "generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "date": TODAY.isoformat(),
         "priceGuides": {**index.get("priceGuides", {}), **guides},
+        "search": build_search(sets),
         "sets": sets,
     }
     (DATA / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=0), encoding="utf-8")
