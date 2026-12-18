@@ -131,6 +131,9 @@ const searchCache = new Map(); // licence -> Promise<[{licence, set, id, num, na
 const foldQ = (t) => String(t || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const numKey = (n) => foldQ(n).replace(/[^a-z0-9]/g, '').replace(/^0+(?=\d)/, '');
 
+/** Codes d'une extension, en minuscules : officiel (OBF) et français (FLO). */
+export const setCodes = (s) => [s?.abbr, s?.abbrFr].filter(Boolean).map(foldQ);
+
 function loadSearch(licence, v) {
   if (!searchCache.has(licence)) {
     const p = getJSON(new URL(`search/${licence}.json?v=${v}`, BASE)).then((sets) => {
@@ -152,6 +155,7 @@ function loadSearch(licence, v) {
  * Cartes du catalogue qui correspondent à la recherche, extensions récentes d'abord : {hits, total}.
  * Chaque mot doit se trouver dans le nom (français ou anglais) ou être le numéro de la carte ;
  * « 221/091 » : numéro 221 dans une extension de 91 cartes ; « SWSH225 » : numéro de promo.
+ * Le code d'une extension vaut pour toutes ses cartes : « obf 125 ».
  * Une recherche faite seulement de chiffres est ignorée (trop de cartes portent le même numéro).
  */
 export async function searchCards(query, { licence = 'all', limit = 20 } = {}) {
@@ -170,12 +174,14 @@ export async function searchCards(query, { licence = 'all', limit = 20 } = {}) {
   const all = [];
   for (const list of lists) {
     for (const c of list) {
-      const ok = toks.every((t) => (t.text && c.hay.includes(t.text)) || (t.num && c.numKey === t.num
+      const codes = setCodes(idx.byKey.get(`${c.licence}/${c.set}`));
+      const ok = toks.every((t) => (t.text && (c.hay.includes(t.text) || codes.includes(t.text))) || (t.num && c.numKey === t.num
         && (!t.of || idx.byKey.get(`${c.licence}/${c.set}`)?.official === t.of)));
-      if (ok) all.push(c);
+      if (ok) all.push(codes.length && toks.some((t) => t.text && codes.includes(t.text)) ? { ...c, byCode: 1 } : c);
     }
   }
   const date = (c) => idx.byKey.get(`${c.licence}/${c.set}`)?.releaseDate || '';
-  all.sort((a, b) => date(b).localeCompare(date(a)) || a.set.localeCompare(b.set) || a.numKey.localeCompare(b.numKey, 'fr', { numeric: true }));
+  // les cartes de l'extension dont on a tapé le code d'abord (« flo 125 » : Flammes Obsidiennes avant Moumouflon)
+  all.sort((a, b) => (b.byCode || 0) - (a.byCode || 0) || date(b).localeCompare(date(a)) || a.set.localeCompare(b.set) || a.numKey.localeCompare(b.numKey, 'fr', { numeric: true }));
   return { hits: all.slice(0, limit), total: all.length };
 }

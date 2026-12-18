@@ -249,6 +249,8 @@ export async function mySets() {
       key: k, licence, id,
       name: info?.name || perso?.nom || db.suivies.get(k)?.nom || id,
       nameEn: info?.nameEn || '',
+      abbr: info?.abbr || '',
+      abbrFr: info?.abbrFr || '',
       serie: info?.serie || (perso ? 'Séries personnelles' : ''),
       releaseDate: info?.releaseDate || '',
       perso: !!perso && !info,
@@ -272,7 +274,7 @@ export function getSetData(licence, id) {
       const idx = await loadIndex();
       if (idx.byKey.has(k)) {
         const [set, prices] = await Promise.all([loadSet(licence, id), loadPrices(licence, id)]);
-        return { licence, id, name: set.name, serie: set.serie, releaseDate: set.releaseDate, official: set.official, cards: set.cards, byId: set.byId,
+        return { licence, id, name: set.name, serie: set.serie, releaseDate: set.releaseDate, official: set.official, abbr: idx.byKey.get(k).abbr || '', cards: set.cards, byId: set.byId,
           prices, perso: false, origin: (cid) => ({ licence, set: id, id: cid }) };
       }
       const s = db.series.get(id);

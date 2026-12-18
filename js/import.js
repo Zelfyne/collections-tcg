@@ -156,15 +156,20 @@ export async function analyseCollection(rows, onProgress = () => {}) {
       for (const ext of candidates) {
         // One Piece : « OP-13 », « OP13 » ou « OP14-EB04 » pour op13 / op14
         const opId = licence === 'op' ? ext.toLowerCase().replace(/-/g, '').replace(/eb04$/, '') : null;
-        const info = idx.sets.find((s) => s.licence === licence && (s.id === ext || s.id.toLowerCase() === ext.toLowerCase() || s.id === opId || (s.aliases || []).includes(ext)));
-        if (!info) continue;
-        sd = await getSetData(licence, info.id).catch(() => null);
-        if (!sd) continue;
-        card = sd.byId.get(cid) || null;
-        if (!card && r.numero) {
-          const w = r.numero.toLowerCase();
-          card = sd.cards.find((c) => c.num.toLowerCase() === w)
-            || (/^\d+$/.test(w) ? sd.cards.find((c) => /^\d+$/.test(c.num) && +c.num === +w) : null) || null;
+        // identifiant, alias, ou code imprimé sur les cartes (OBF, FLO) ; un même code peut désigner deux extensions (30C)
+        const lx = ext.toLowerCase();
+        const infos = idx.sets.filter((s) => s.licence === licence && (s.id === ext || s.id.toLowerCase() === lx || s.id === opId || (s.aliases || []).includes(ext)
+          || (s.abbr || '').toLowerCase() === lx || (s.abbrFr || '').toLowerCase() === lx));
+        for (const info of infos) {
+          sd = await getSetData(licence, info.id).catch(() => null);
+          if (!sd) continue;
+          card = sd.byId.get(cid) || null;
+          if (!card && r.numero) {
+            const w = r.numero.toLowerCase();
+            card = sd.cards.find((c) => c.num.toLowerCase() === w)
+              || (/^\d+$/.test(w) ? sd.cards.find((c) => /^\d+$/.test(c.num) && +c.num === +w) : null) || null;
+          }
+          if (card) break;
         }
         if (card) break;
       }

@@ -1,7 +1,7 @@
 // Collections : tuiles par extension, classeur d'une extension (saisie rapide, ajout par numéros),
 // et catalogue complet pour ouvrir une extension pas encore dans ma collection.
 import { scope, filter } from '../app.js';
-import { loadIndex, LICENCES, searchCards } from '../catalogue.js';
+import { loadIndex, LICENCES, searchCards, setCodes } from '../catalogue.js';
 import { auth } from '../store.js';
 import {
   getSetData, setStats, cardQty, ownedRows, priceOf, mainVariant, addQty, getQty, setQty, isTracked, modeOf, setSuivie, masterVariants,
@@ -68,7 +68,7 @@ async function drawCatalogueHits(box, query, { licence = 'all', skipOwned = fals
 function tileHtml({ s, sd, st }) {
   const best = sd.cards.filter((c) => cardQty(sd, c.id) > 0)
     .map((c) => ({ c, p: ownedPrice(sd, c) })).sort((a, b) => b.p - a.p).slice(0, 3);
-  return `<a class="tile" href="${setHref(s)}" data-q="${esc(fold(`${s.name} ${s.nameEn || ''} ${sd.serie || s.serie} ${s.id}`))}"><b style="font-size:18px">${esc(s.name)}</b>${s.tracked ? (st.mode === 'master' ? '<span class="badge y">master set</span>' : '') : '<span class="badge">non suivie</span>'}
+  return `<a class="tile" href="${setHref(s)}" data-q="${esc(fold(`${s.name} ${s.nameEn || ''} ${sd.serie || s.serie} ${s.id} ${s.abbr} ${s.abbrFr}`))}"><b style="font-size:18px">${esc(s.name)}${s.abbr ? `<span class="code">${esc(s.abbr)}</span>` : ''}</b>${s.tracked ? (st.mode === 'master' ? '<span class="badge y">master set</span>' : '') : '<span class="badge">non suivie</span>'}
     <span class="cap" style="font-size:14px"><span>${st.own} / ${st.total} ${st.mode === 'master' ? 'versions' : 'cartes'} · ${Math.floor(st.pc)} %</span><b class="num">${st.value ? esc(eur(st.value)) : ''}</b></span>
     <span class="bar" style="display:block"><i style="width:${st.pc}%"></i></span>
     ${best.length ? `<span class="fan">${best.map((o) => `<span>${thumb(look(sd, o.c))}</span>`).join('')}</span>` : ''}</a>`;
@@ -138,11 +138,16 @@ export async function viewCollections() {
     });
     drawCatalogueHits(node.querySelector('#ccat'), colQ, { licence: filter.lic, skipOwned: true });
     if (q.length < 2) { res.innerHTML = ''; return; }
+    // chaque mot : dans le nom, ou le numéro de la carte, ou le code de son extension (« obf 125 »)
+    const words = q.split(/\s+/).filter(Boolean);
     const hits = [];
-    for (const { sd } of data) {
+    for (const { s, sd } of data) {
+      const codes = setCodes(s);
       for (const c of sd.cards) {
         const qty = cardQty(sd, c.id);
-        if (qty > 0 && (hasAll(fold(c.name), q) || fold(c.num) === q.replace(/^0+/, '') || fold(c.num) === q)) hits.push({ sd, c, qty });
+        if (!qty) continue;
+        const name = fold(c.name), num = fold(c.num);
+        if (words.every((w) => name.includes(w) || num === w || num.replace(/^0+/, '') === w.replace(/^0+/, '') || codes.includes(w))) hits.push({ sd, c, qty });
       }
     }
     hits.sort((a, b) => ownedPrice(b.sd, b.c) - ownedPrice(a.sd, a.c));
@@ -169,14 +174,14 @@ export async function viewCatalogue() {
     <p class="note">Catalogue du ${esc(dateFr(idx.date))} · ${idx.sets.length} extensions · prix Cardmarket.</p></section>`);
   const draw = () => {
     const q = fold(catQ.trim());
-    const list = idx.sets.filter((s) => !q || hasAll(fold(`${s.name} ${s.nameEn || ''} ${s.serie} ${s.id}`), q))
+    const list = idx.sets.filter((s) => !q || hasAll(fold(`${s.name} ${s.nameEn || ''} ${s.serie} ${s.id} ${s.abbr || ''} ${s.abbrFr || ''}`), q))
       .sort((a, b) => a.licence.localeCompare(b.licence) || (b.releaseDate || '').localeCompare(a.releaseDate || ''));
     let lic = null, serie = null, out = '';
     for (const s of list) {
       if (s.licence !== lic) { out += `<h2>${esc(LICENCES[s.licence] || s.licence)}</h2>`; lic = s.licence; serie = null; }
       if (s.serie !== serie) { out += `<p class="lbl" style="margin-top:12px">${esc(s.serie || 'Autres')}</p>`; serie = s.serie; }
       out += `<a class="row" href="${setHref(s)}"><span class="t"><b>${esc(s.name)}${mine.has(`${s.licence}/${s.id}`) ? '<span class="badge y">dans ma collection</span>' : ''}</b>
-        <small>${esc(s.id)}${s.nameEn ? ` · ${esc(s.nameEn)}` : ''} · ${plural(s.cards, 'carte')}${s.releaseDate ? ` · ${esc(s.releaseDate.slice(0, 4))}` : ''}</small></span></a>`;
+        <small>${s.abbr ? `${esc(s.abbr)} · ` : ''}${esc(s.id)}${s.nameEn ? ` · ${esc(s.nameEn)}` : ''} · ${plural(s.cards, 'carte')}${s.releaseDate ? ` · ${esc(s.releaseDate.slice(0, 4))}` : ''}</small></span></a>`;
     }
     node.querySelector('#cl').innerHTML = out || (q.length < 3 ? '<p class="empty">Aucune extension</p>' : '');
     drawCatalogueHits(node.querySelector('#ccards'), catQ);
@@ -227,7 +232,7 @@ export async function viewSet(licence, id) {
         .map(([m, l]) => `<button data-quick="${m}" aria-pressed="${V.quick === m}">${l}</button>`).join('')}</div>
       <button class="btn y" id="bulk" aria-label="Ajouter par numéros">+ N°</button></div>` : ''}
     <p class="note">${sd.licence === 'topps' ? 'Pas de visuel officiel ni de cote automatique pour Topps : prix à saisir dans la fiche de la carte.'
-      : sd.perso ? 'Série personnelle : images et prix de la carte d\'origine.' : `Prix Cardmarket (tendance)${({ wow: ' · scans anglais de wowcards.info', op: ' · scans anglais de Limitless TCG', riftbound: ' · noms et images en anglais (galerie officielle)' })[sd.licence] || ''} · ${esc(sd.serie || '')}${sd.releaseDate ? ` · sortie le ${esc(dateFr(sd.releaseDate))}` : ''}.`}
+      : sd.perso ? 'Série personnelle : images et prix de la carte d\'origine.' : `Prix Cardmarket (tendance)${({ wow: ' · scans anglais de wowcards.info', op: ' · scans anglais de Limitless TCG', riftbound: ' · noms et images en anglais (galerie officielle)' })[sd.licence] || ''} · ${esc(sd.serie || '')}${sd.abbr ? ` · code ${esc(sd.abbr)}` : ''}${sd.releaseDate ? ` · sortie le ${esc(dateFr(sd.releaseDate))}` : ''}.`}
       ${tracked ? '' : ' Extension non suivie : hors calcul de complétion dans Compléter.'}</p>
   </section>`);
 

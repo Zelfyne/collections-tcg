@@ -533,6 +533,12 @@ def build_pokemon(guide: dict, *, full: bool, only_sets: set[str] | None, worker
         entry = finish_set(meta, guide, poke_price)
         if en_names.get(sid) and en_names[sid] != entry["name"]:
             entry["nameEn"] = en_names[sid]
+        # code officiel de l'extension, imprimé sur les cartes (OBF, MEW, PFL…) et code français quand il diffère (FLO)
+        ab = b.get("abbreviation") or {}
+        if ab.get("official"):
+            entry["abbr"] = ab["official"]
+        if ab.get("localized") and ab["localized"] != ab.get("official"):
+            entry["abbrFr"] = ab["localized"]
         entries.append(entry)
     entries += build_pokemon_extra(guide, seen_cm, only_sets, workers)
     return entries
