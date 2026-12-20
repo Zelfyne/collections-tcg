@@ -172,7 +172,7 @@ async function accountPanel() {
       const data = await buildBackup();
       const how = await saveFile(JSON.stringify(data), `collections-tcg-sauvegarde-${today()}.json`, 'application/json');
       localStorage.setItem('ctcg-sauvegarde', data.date);
-      msg.textContent = `${how === 'partage' ? 'Sauvegarde transmise' : 'Sauvegarde téléchargée'} : ${data.possessions.length} lignes, ${data.possessions.reduce((a, r) => a + r.quantite, 0)} cartes.`;
+      msg.textContent = `${how === 'partage' ? 'Sauvegarde transmise' : 'Sauvegarde enregistrée dans les téléchargements du téléphone'} : ${data.possessions.length} lignes, ${data.possessions.reduce((a, r) => a + r.quantite, 0)} cartes.`;
     } catch (err) {
       msg.textContent = err?.name === 'AbortError' ? 'Sauvegarde annulée.' : `Sauvegarde impossible : ${errFr(err)}`;
     }

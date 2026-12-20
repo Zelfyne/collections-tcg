@@ -18,8 +18,14 @@ export const XLSX_TYPE = 'application/vnd.openxmlformats-officedocument.spreadsh
 export async function saveFile(data, name, type) {
   const file = new File([data], name, { type });
   if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) {
-    await navigator.share({ files: [file], title: name });
-    return 'partage';
+    try {
+      await navigator.share({ files: [file], title: name });
+      return 'partage';
+    } catch (e) {
+      // partage annulé par l'utilisateur : on s'arrête là ; partage refusé par le téléphone (type de fichier,
+      // ou fichier trop long à préparer : « Permission denied ») : on télécharge le fichier à la place
+      if (e?.name === 'AbortError') throw e;
+    }
   }
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([data], { type }));
