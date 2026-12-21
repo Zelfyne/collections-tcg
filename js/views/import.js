@@ -4,7 +4,7 @@ import { LICENCES } from '../catalogue.js';
 import { LANG_LABEL } from '../state.js';
 import { esc, eur, int, plural, html, toast } from '../ui.js';
 import { parseCSV, detectKind, analyseCollection, analyseSuivies, writeCollection, writeSuivies } from '../import.js';
-import { isBackup, analyseBackup, restoreBackup } from '../backup.js';
+import { isBackup, analyseBackup, restoreBackup, countByLicence } from '../backup.js';
 
 export async function viewImport() {
   const node = html(`<section>
@@ -236,6 +236,7 @@ function previewBackup(name, a) {
         <div><b>${int(d.series_perso.length)}</b><span>séries perso</span></div>
         <div><b>${int(d.prix_manuels.length)}</b><span>prix saisis</span></div>
       </div>
+      <p class="note">Cartes par licence : ${countByLicence(d.possessions).map(([l, n]) => `${esc(LICENCES[l] || l)} ${int(n)}`).join(' · ')}</p>
       ${bad ? `<p class="note">${plural(bad, 'ligne')} illisible${bad > 1 ? 's' : ''} dans le fichier : ${bad > 1 ? 'elles seront ignorées' : 'elle sera ignorée'}.</p>` : ''}
     </div>
     <div class="card">

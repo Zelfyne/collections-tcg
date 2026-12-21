@@ -23,6 +23,13 @@ async function selectAll(table, columns) {
   return out;
 }
 
+/** Nombre de cartes par licence : [[licence, cartes], …], la plus fournie d'abord. */
+export function countByLicence(possessions) {
+  const n = new Map();
+  for (const r of possessions) n.set(r.licence, (n.get(r.licence) || 0) + r.quantite);
+  return [...n].sort((a, b) => b[1] - a[1]);
+}
+
 /** Lit toute ma collection dans la base (après envoi des saisies en attente). */
 export async function buildBackup() {
   if (!auth.user) throw new Error('non connecté');

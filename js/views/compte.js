@@ -1,7 +1,8 @@
 // Écran Compte : connexion par e-mail (lien ou code), déconnexion.
 import { auth, errFr, sb } from '../store.js';
-import { esc, html, toast } from '../ui.js';
-import { buildBackup } from '../backup.js';
+import { esc, html, int, toast } from '../ui.js';
+import { LICENCES } from '../catalogue.js';
+import { buildBackup, countByLicence } from '../backup.js';
 import { saveFile, today } from '../files.js';
 
 export async function viewCompte() {
@@ -172,7 +173,7 @@ async function accountPanel() {
       const data = await buildBackup();
       const how = await saveFile(JSON.stringify(data), `collections-tcg-sauvegarde-${today()}.json`, 'application/json');
       localStorage.setItem('ctcg-sauvegarde', data.date);
-      msg.textContent = `${how === 'partage' ? 'Sauvegarde transmise' : 'Sauvegarde enregistrée dans les téléchargements du téléphone'} : ${data.possessions.length} lignes, ${data.possessions.reduce((a, r) => a + r.quantite, 0)} cartes.`;
+      msg.textContent = `${how === 'partage' ? 'Sauvegarde transmise' : 'Sauvegarde enregistrée dans les téléchargements du téléphone'} : ${int(data.possessions.length)} lignes, ${int(data.possessions.reduce((a, r) => a + r.quantite, 0))} cartes (${countByLicence(data.possessions).map(([l, n]) => `${LICENCES[l] || l} ${int(n)}`).join(', ')}).`;
     } catch (err) {
       msg.textContent = err?.name === 'AbortError' ? 'Sauvegarde annulée.' : `Sauvegarde impossible : ${errFr(err)}`;
     }
