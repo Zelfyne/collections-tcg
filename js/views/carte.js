@@ -1,7 +1,7 @@
 // Fiche carte : image, prix (tendance, moyennes, plus bas), mini-courbe, exemplaires variantes × langues.
 import { auth } from '../store.js';
 import {
-  getSetData, priceOf, priceDetail, mainVariant, getQty, addQty, cardHistory, ownedRows, setPrixManuel, db,
+  getSetData, priceOf, priceDetail, mainVariant, getQty, addQty, cardHistory, ownedRows, setPrixManuel, db, decksWith,
   LANGS, LANG_LABEL,
 } from '../state.js';
 import { esc, eur, eurOr, pct, html, thumb, openSheet, sparkline, toast } from '../ui.js';
@@ -43,6 +43,8 @@ export async function openCard(licence, ext, cardId, show = null) {
   let shown = (show && card.variants.some((v) => v.k === show) ? show : null) || own[0]?.variante || main.k;
   const manual = db.prixManuels.get(`${licence}/${ext}/${card.id}/${main.k}`) ?? db.prixManuels.get(`${licence}/${ext}/${card.id}/`);
 
+  const inDecks = decksWith(licence, ext, card.id);
+
   const node = html(`<div>
     <div class="fc"><div id="fcim">${thumb({ ...card, img: imgOf(shown) }, 'high')}</div><div>
       <h3>${esc(card.name)}</h3>
@@ -62,6 +64,7 @@ export async function openCard(licence, ext, cardId, show = null) {
     ${allLangs.length > 1 ? `<div class="chips" style="padding-top:0">${allLangs.map((l) => `<button class="chip" data-lang="${l}" aria-pressed="${l === lang}">${LANG_LABEL[l] || l.toUpperCase()}</button>`).join('')}</div>` : ''}
     <div id="steps"></div>
     <p class="note" id="tot"></p>
+    ${inDecks.length ? `<p class="note">Dans mes decks : ${inDecks.map(({ deck, q }) => `<a href="#/decks/${encodeURIComponent(deck.code)}">${esc(deck.nom)}</a> ×${q}`).join(', ')}</p>` : ''}
     ${auth.user ? '' : '<p class="note">Connectez-vous pour enregistrer vos exemplaires.</p>'}
     <button class="btn ghost block" data-close style="margin-top:14px">Fermer</button></div>`);
 

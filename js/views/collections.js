@@ -5,7 +5,7 @@ import { loadIndex, LICENCES, searchCards, setCodes } from '../catalogue.js';
 import { auth } from '../store.js';
 import {
   getSetData, setStats, cardQty, ownedRows, priceOf, mainVariant, addQty, getQty, setQty, isTracked, modeOf, setSuivie, masterVariants,
-  LANGS, LANG_LABEL, setKey, mySets, specials,
+  LANGS, LANG_LABEL, setKey, mySets, specials, db,
 } from '../state.js';
 import { esc, eur, html, thumb, toast, openSheet, plural, dateFr } from '../ui.js';
 import { withData, bindCards, setHref, cardRow } from './common.js';
@@ -112,6 +112,7 @@ export async function viewCollections() {
     }
   }
   node.innerHTML = `<div class="tools"><input class="inp grow" id="cs" type="search" placeholder="Extension, carte, numéro…" value="${esc(colQ)}" aria-label="Rechercher dans ma collection"><button class="btn ghost" id="cx" type="button">Exporter</button></div>
+    ${auth.user ? `<a class="btn ghost block" href="#/decks">Mes decks${db.decks.size ? ` (${db.decks.size})` : ''}</a>` : ''}
     <div id="cres"></div><div id="ccat"></div><div id="cblocs">${body}</div>
     <p class="note" style="text-align:center"><a href="#/catalogue">Parcourir tout le catalogue</a> pour ajouter une autre extension.</p>`;
 

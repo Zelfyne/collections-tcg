@@ -156,6 +156,9 @@ label.field-label { display: block; font-size: 13px; color: var(--mute); margin:
 .step button { width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); font-size: 22px; cursor: pointer; flex: none; }
 .step output { width: 2em; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
 .step.has output { color: var(--ink); } .step:not(.has) output { color: var(--mute); }
+.step.deck [data-card] { cursor: pointer; }
+.step.deck .tag { font-style: normal; margin: 0; }
+.step.deck .im { display: block; }
 @media (prefers-reduced-motion: reduce) { .sheet { transition: none; } }
 
 /* ---- toast ---- */

@@ -80,6 +80,18 @@ create table if not exists public.prix_manuels (
   unique (user_id, licence, extension, carte, variante)
 );
 
+-- Decks : listes de cartes à jouer (indépendantes des quantités possédées)
+create table if not exists public.decks (
+  id          bigint generated always as identity primary key,
+  user_id     uuid not null default auth.uid() references auth.users (id) on delete cascade,
+  code        text not null,                 -- ex. vex
+  nom         text not null,
+  licence     text not null check (licence ~ '^[a-z]{2,12}$'),
+  cartes      jsonb not null default '[]' check (jsonb_typeof(cartes) = 'array'), -- [{ext, carte, q, nom, ch}]
+  updated_at  timestamptz not null default now(),
+  unique (user_id, code)
+);
+
 -- ---------------------------------------------------------------- mouvements
 -- Journal alimenté automatiquement (déclencheur) à chaque changement de quantité :
 -- sert aux « derniers mouvements » et à la courbe de valeur.
@@ -136,7 +148,7 @@ create trigger possessions_mouvement
 do $$
 declare t text;
 begin
-  foreach t in array array['possessions', 'extensions_suivies', 'series_perso', 'series_perso_cartes', 'prix_manuels'] loop
+  foreach t in array array['possessions', 'extensions_suivies', 'series_perso', 'series_perso_cartes', 'prix_manuels', 'decks'] loop
     execute format('drop trigger if exists %I on public.%I', t || '_updated_at', t);
     execute format('create trigger %I before update on public.%I for each row execute function public.touch_updated_at()',
                    t || '_updated_at', t);
@@ -180,7 +192,7 @@ do $$
 declare t text;
 begin
   foreach t in array array['possessions', 'extensions_suivies', 'series_perso', 'series_perso_cartes',
-                           'prix_manuels', 'mouvements'] loop
+                           'prix_manuels', 'mouvements', 'decks'] loop
     execute format('alter table public.%I enable row level security', t);
     execute format('alter table public.%I force row level security', t);
     execute format('revoke all on public.%I from anon', t);
@@ -196,9 +208,9 @@ grant execute on function public.ecrire_possessions(jsonb, text, text) to authen
 revoke all on function public.log_mouvement() from public, anon;
 revoke all on function public.touch_updated_at() from public, anon;
 
--- Vérification : doit afficher 6 lignes avec rls_active = true
+-- Vérification : doit afficher 7 lignes avec rls_active = true
 select c.relname as table_name, c.relrowsecurity as rls_active
 from pg_class c join pg_namespace n on n.oid = c.relnamespace
 where n.nspname = 'public'
-  and c.relname in ('possessions', 'extensions_suivies', 'series_perso', 'series_perso_cartes', 'prix_manuels', 'mouvements')
+  and c.relname in ('possessions', 'extensions_suivies', 'series_perso', 'series_perso_cartes', 'prix_manuels', 'mouvements', 'decks')
 order by 1;

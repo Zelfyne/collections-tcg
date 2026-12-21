@@ -1,7 +1,7 @@
 // Sauvegarde complète de ma collection dans un fichier (JSON), et restauration depuis ce fichier.
-// Le fichier reste sur l'appareil : possessions, extensions suivies, séries personnelles, prix saisis à la main.
+// Le fichier reste sur l'appareil : possessions, extensions suivies, séries personnelles, prix saisis à la main, decks.
 import { sb, auth } from './store.js';
-import { flush, loadAll, invalidateSetData } from './state.js';
+import { flush, loadAll, invalidateSetData, noTable } from './state.js';
 
 const APP = 'collections-tcg';
 const TABLES = {
@@ -10,6 +10,7 @@ const TABLES = {
   series_perso: 'code,nom,licence',
   series_perso_cartes: 'serie,carte,numero,nom,rarete,origine_extension,origine_carte,origine_variante',
   prix_manuels: 'licence,extension,carte,variante,prix',
+  decks: 'code,nom,licence,cartes',
 };
 
 async function selectAll(table, columns) {
@@ -36,7 +37,10 @@ export async function buildBackup() {
   if (!navigator.onLine) throw new Error('connexion nécessaire pour lire toute la collection');
   await flush();
   const out = { app: APP, version: 1, date: new Date().toISOString() };
-  for (const [t, cols] of Object.entries(TABLES)) out[t] = await selectAll(t, cols);
+  for (const [t, cols] of Object.entries(TABLES)) {
+    // la table des decks peut ne pas exister encore dans la base
+    out[t] = await selectAll(t, cols).catch((e) => { if (t === 'decks' && noTable(e)) return []; throw e; });
+  }
   return out;
 }
 
@@ -54,6 +58,8 @@ const CHECK = {
     && opt(r.origine_extension) && opt(r.origine_carte) && opt(r.origine_variante),
   prix_manuels: (r) => LIC.test(r.licence) && str(r.extension) && r.extension && str(r.carte) && r.carte && str(r.variante ?? '')
     && Number.isFinite(Number(r.prix)) && Number(r.prix) >= 0 && Number(r.prix) < 1e8,
+  decks: (r) => LIC.test(r.licence) && str(r.code, 60) && r.code && str(r.nom) && r.nom && Array.isArray(r.cartes) && r.cartes.length <= 1000
+    && r.cartes.every((c) => c && str(c.ext) && c.ext && str(c.carte) && c.carte && Number.isInteger(c.q) && c.q > 0 && c.q < 1000 && opt(c.nom)),
 };
 const pick = (r, cols) => Object.fromEntries(cols.split(',').map((c) => [c, r[c] ?? null]));
 
@@ -109,6 +115,7 @@ export async function restoreBackup(a, { exact = false } = {}, onProgress = () =
   onProgress('extensions suivies et prix');
   await up('extensions_suivies', d.extensions_suivies, 'user_id,licence,extension');
   await up('prix_manuels', d.prix_manuels, 'user_id,licence,extension,carte,variante');
+  if (d.decks.length) await up('decks', d.decks, 'user_id,code');
   if (exact) {
     const pk = (r) => `${r.licence}|${r.extension}|${r.carte}|${r.variante}`;
     const keep = new Set(d.prix_manuels.map(pk));

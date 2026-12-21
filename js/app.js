@@ -9,6 +9,7 @@ import { viewCollections, viewSet, viewCatalogue } from './views/collections.js'
 import { viewCompleter } from './views/completer.js';
 import { viewStats } from './views/stats.js';
 import { viewDoubles } from './views/doubles.js';
+import { viewDecks } from './views/decks.js';
 import { viewImport } from './views/import.js';
 
 // ---------------------------------------------------------------- filtre global
@@ -53,7 +54,7 @@ $('#fext').addEventListener('change', (e) => {
 });
 
 // ---------------------------------------------------------------- routeur
-const TITLES = { accueil: 'Mes collections', collections: 'Collections', completer: 'Compléter', stats: 'Statistiques', compte: 'Compte', catalogue: 'Catalogue', import: 'Importer', doubles: 'Doubles' };
+const TITLES = { accueil: 'Mes collections', collections: 'Collections', completer: 'Compléter', stats: 'Statistiques', compte: 'Compte', catalogue: 'Catalogue', import: 'Importer', doubles: 'Doubles', decks: 'Decks' };
 
 function parseHash() {
   const [name, ...args] = (location.hash.replace(/^#\/?/, '') || 'accueil').split('/').map(decodeURIComponent);
@@ -65,13 +66,13 @@ const scrollMemo = new Map();
 export async function render(toTop = false) {
   const { name, args } = parseHash();
   const inSet = name === 'collections' && args.length >= 2;
-  const tab = name === 'catalogue' ? 'collections' : name === 'import' ? 'compte' : name === 'doubles' ? 'stats' : name;
+  const tab = name === 'catalogue' || name === 'decks' ? 'collections' : name === 'import' ? 'compte' : name === 'doubles' ? 'stats' : name;
   document.querySelectorAll('.tab').forEach((a) => a.setAttribute('aria-current', a.dataset.tab === tab ? 'page' : 'false'));
-  $('#back').hidden = !(inSet || ['catalogue', 'compte', 'import', 'doubles'].includes(name));
+  $('#back').hidden = !(inSet || ['catalogue', 'compte', 'import', 'doubles', 'decks'].includes(name));
   const my = ++seq;
   const y = window.scrollY;
   try {
-    await drawFilter(inSet || ['compte', 'catalogue', 'import'].includes(name));
+    await drawFilter(inSet || ['compte', 'catalogue', 'import', 'decks'].includes(name));
     let title = TITLES[name];
     let node;
     if (!auth.user && !['compte', 'catalogue', 'collections', 'import'].includes(name)) node = await welcome();
@@ -81,7 +82,7 @@ export async function render(toTop = false) {
       node = r.node;
     } else {
       node = await ({ accueil: viewAccueil, collections: viewCollections, completer: viewCompleter, stats: viewStats,
-        compte: viewCompte, catalogue: viewCatalogue, import: viewImport, doubles: viewDoubles })[name](...args);
+        compte: viewCompte, catalogue: viewCatalogue, import: viewImport, doubles: viewDoubles, decks: viewDecks })[name](...args);
     }
     if (my !== seq) return;
     $('#title').textContent = title;

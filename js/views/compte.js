@@ -159,7 +159,7 @@ async function accountPanel() {
     </div>
     <div class="card">
       <h2>Sauvegarde</h2>
-      <p class="small">Télécharger toute ma collection dans un fichier : cartes, extensions suivies, séries personnelles et prix saisis à la main.
+      <p class="small">Télécharger toute ma collection dans un fichier : cartes, extensions suivies, séries personnelles, prix saisis à la main et decks.
       Le fichier se restaure depuis « Importer ».</p>
       <button class="btn y block" id="b-save">Télécharger ma sauvegarde</button>
       <p class="note" id="save-msg">${lastSave() ? `Dernière sauvegarde : ${esc(lastSave())}.` : 'Aucune sauvegarde faite depuis cet appareil.'}</p>

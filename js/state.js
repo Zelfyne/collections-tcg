@@ -17,6 +17,8 @@ export const db = {
   suivies: new Map(),       // "lic/ext" -> {licence, extension, nom, suivie, mode, source, note}
   series: new Map(),        // code -> {code, nom, licence, cartes:[…]}
   prixManuels: new Map(),   // "lic/ext/carte/variante" -> prix
+  decks: new Map(),         // code -> {code, nom, licence, cartes:[{ext, carte, q, nom?, ch?}], _dirty?} (ch : championne choisie)
+  decksOk: true,            // false tant que la table « decks » n'existe pas dans la base
   mouvements: [],           // [{at, licence, extension, carte, variante, langue, delta, source}] récents d'abord
   loadedAt: null,
   error: null,
@@ -51,7 +53,7 @@ function saveCache() {
   try {
     localStorage.setItem(k, JSON.stringify({
       rows: [...db.rows.values()], suivies: [...db.suivies.values()], series: [...db.series.values()],
-      prix: [...db.prixManuels], mouvements: db.mouvements.slice(0, 3000), loadedAt: db.loadedAt,
+      decks: [...db.decks.values()], prix: [...db.prixManuels], mouvements: db.mouvements.slice(0, 3000), loadedAt: db.loadedAt,
     }));
   } catch (e) { console.warn('cache local plein', e); }
 }
@@ -66,6 +68,7 @@ function loadCache() {
     db.suivies = new Map(c.suivies.map((s) => [setKey(s.licence, s.extension), s]));
     db.series = new Map(c.series.map((s) => [s.code, s]));
     db.prixManuels = new Map(c.prix);
+    db.decks = new Map((c.decks || []).map((d) => [d.code, d]));
     db.mouvements = c.mouvements || [];
     db.loadedAt = c.loadedAt;
     applyPending();
@@ -76,7 +79,7 @@ function loadCache() {
 
 export function clearLocal() {
   db.rows = new Map(); db.bySet = new Map(); db.suivies = new Map(); db.series = new Map();
-  db.prixManuels = new Map(); db.mouvements = []; db.loadedAt = null;
+  db.prixManuels = new Map(); db.decks = new Map(); db.mouvements = []; db.loadedAt = null;
   emit();
 }
 
@@ -99,7 +102,8 @@ export async function loadAll() {
   if (!navigator.onLine) return;
   try {
     await flush();
-    const [rows, suivies, series, cartes, prix, mvts] = await Promise.all([
+    await flushDecks().catch((e) => console.warn('decks', e));
+    const [rows, suivies, series, cartes, prix, mvts, decks] = await Promise.all([
       selectAll('possessions', 'licence,extension,carte,variante,langue,quantite,note'),
       selectAll('extensions_suivies', 'licence,extension,nom,source,suivie,mode,note'),
       selectAll('series_perso', 'code,nom,licence'),
@@ -107,6 +111,7 @@ export async function loadAll() {
       selectAll('prix_manuels', 'licence,extension,carte,variante,prix'),
       sb.from('mouvements').select('at,licence,extension,carte,variante,langue,delta,source')
         .order('at', { ascending: false }).limit(3000).then(({ data, error }) => { if (error) throw error; return data; }),
+      selectAll('decks', 'code,nom,licence,cartes').catch((e) => { if (noTable(e)) return null; throw e; }),
     ]);
     db.rows = new Map(rows.map((r) => [keyRow(r), r]));
     db.suivies = new Map(suivies.map((s) => [setKey(s.licence, s.extension), s]));
@@ -114,6 +119,9 @@ export async function loadAll() {
     for (const c of cartes) db.series.get(c.serie)?.cartes.push(c);
     db.prixManuels = new Map(prix.map((p) => [`${p.licence}/${p.extension}/${p.carte}/${p.variante}`, Number(p.prix)]));
     db.mouvements = mvts;
+    db.decksOk = !!decks;
+    const local = [...db.decks.values()].filter((d) => d._dirty); // modifiés ici, pas encore envoyés
+    db.decks = new Map([...(decks || []), ...local].map((d) => [d.code, d]));
     db.loadedAt = new Date().toISOString();
     db.error = null;
     applyPending();
@@ -177,7 +185,7 @@ export async function flush() {
   saveCache();
   emit();
 }
-window.addEventListener('online', () => flush().catch(() => {}));
+window.addEventListener('online', () => { flush().catch(() => {}); flushDecks().catch(() => {}); });
 
 /** Fixe la quantité (absolue) d'une carte × variante × langue. */
 export function setQty(licence, extension, carte, variante, langue, quantite, source = 'saisie') {
@@ -228,6 +236,43 @@ export async function setPrixManuel(licence, extension, carte, variante, prix) {
   }
   saveCache();
   emit();
+}
+
+// ---------------------------------------------------------------- decks
+/** Table absente de la base (script SQL pas encore exécuté). */
+export const noTable = (e) => e?.code === 'PGRST205' || e?.code === '42P01' || /schema cache|does not exist/i.test(e?.message || '');
+
+let deckTimer = null;
+/** Enregistre un deck : tout de suite ici, puis dans la base (à la reconnexion si je suis hors ligne). */
+export function saveDeck(deck) {
+  db.decks.set(deck.code, { ...deck, _dirty: true });
+  saveCache();
+  emit();
+  clearTimeout(deckTimer);
+  deckTimer = setTimeout(() => flushDecks().catch((e) => { db.error = e; emit(); }), 600);
+}
+async function flushDecks() {
+  if (!auth.user || !navigator.onLine) return;
+  for (const d of [...db.decks.values()].filter((x) => x._dirty)) {
+    const { error } = await sb.from('decks').upsert({ user_id: auth.user.id, code: d.code, nom: d.nom, licence: d.licence, cartes: d.cartes },
+      { onConflict: 'user_id,code' });
+    if (error) throw error;
+    // modifié pendant l'envoi : reste à renvoyer
+    if (db.decks.get(d.code) === d) { const { _dirty, ...clean } = d; db.decks.set(d.code, clean); }
+  }
+  saveCache();
+}
+export async function deleteDeck(code) {
+  const { error } = await sb.from('decks').delete().match({ code });
+  if (error) throw error;
+  db.decks.delete(code);
+  saveCache();
+  emit();
+}
+/** Decks qui contiennent une carte : [{deck, q}] */
+export function decksWith(licence, ext, carte) {
+  return [...db.decks.values()].filter((d) => d.licence === licence)
+    .map((deck) => ({ deck, q: deck.cartes.filter((c) => c.ext === ext && c.carte === carte).reduce((a, c) => a + c.q, 0) })).filter((x) => x.q > 0);
 }
 
 // ---------------------------------------------------------------- extensions « à moi »

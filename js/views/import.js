@@ -235,6 +235,7 @@ function previewBackup(name, a) {
         <div><b>${int(d.extensions_suivies.length)}</b><span>extensions</span></div>
         <div><b>${int(d.series_perso.length)}</b><span>séries perso</span></div>
         <div><b>${int(d.prix_manuels.length)}</b><span>prix saisis</span></div>
+        ${d.decks.length ? `<div><b>${int(d.decks.length)}</b><span>deck${d.decks.length > 1 ? "s" : ""}</span></div>` : ''}
       </div>
       <p class="note">Cartes par licence : ${countByLicence(d.possessions).map(([l, n]) => `${esc(LICENCES[l] || l)} ${int(n)}`).join(' · ')}</p>
       ${bad ? `<p class="note">${plural(bad, 'ligne')} illisible${bad > 1 ? 's' : ''} dans le fichier : ${bad > 1 ? 'elles seront ignorées' : 'elle sera ignorée'}.</p>` : ''}
