@@ -1,7 +1,7 @@
 // Doubles : exemplaires en trop de ma collection (dans le filtre), valeur, export Excel pour vendre ou échanger.
 import { scope, scopeName, render } from '../app.js';
 import { loadIndex, LICENCES } from '../catalogue.js';
-import { LANGS, LANG_LABEL, numCmp } from '../state.js';
+import { db, LANGS, LANG_LABEL, numCmp } from '../state.js';
 import { esc, eur, html, plural, int, toast } from '../ui.js';
 import { withData, cardRow, bindCards } from './common.js';
 import { loadXlsx, saveFile, today, XLSX_TYPE } from '../files.js';
@@ -13,9 +13,10 @@ export async function viewDoubles() {
   const data = await withData(sets);
   const list = data.flatMap((x) => x.st.surplus.map((d) => ({ ...d, x, total: d.n * d.price })));
   const n = list.reduce((a, d) => a + d.n, 0);
+  const deckNote = [...db.decks.values()].some((d) => d.cartes.length) ? ' Les exemplaires utilisés dans mes decks sont gardés.' : '';
   if (!n) {
     return html(`<section><p class="empty">Aucun double dans ${esc(await scopeName())}.</p>
-      <p class="note">Un double est un exemplaire en plus du premier. Dans une extension en master set, chaque version est comptée à part.</p></section>`);
+      <p class="note">Un double est un exemplaire en plus du premier. Dans une extension en master set, chaque version est comptée à part.${deckNote}</p></section>`);
   }
   const value = list.reduce((a, d) => a + d.total, 0);
   const order = new Map(data.map((x, i) => [x, i]));
@@ -40,7 +41,7 @@ export async function viewDoubles() {
     <div id="dl">${list.slice(0, D.max).map(row).join('')}</div>
     ${list.length > D.max ? `<button class="btn ghost block" id="dmore" style="margin-top:12px">Afficher la suite (${int(list.length - D.max)})</button>` : ''}
     <p class="note">${anyBase ? 'Une carte suffit : je garde l\'exemplaire le plus cher, les autres (autres versions et langues comprises) sont en trop.' : ''}
-      ${anyMaster ? ' Extensions en master set : un exemplaire de chaque version est gardé.' : ''} Prix Cardmarket (tendance).</p>
+      ${anyMaster ? ' Extensions en master set : un exemplaire de chaque version est gardé.' : ''}${deckNote} Prix Cardmarket (tendance).</p>
   </section>`);
   bindCards(node);
   node.addEventListener('click', (e) => {

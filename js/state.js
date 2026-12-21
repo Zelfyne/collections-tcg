@@ -275,6 +275,16 @@ export function decksWith(licence, ext, carte) {
     .map((deck) => ({ deck, q: deck.cartes.filter((c) => c.ext === ext && c.carte === carte).reduce((a, c) => a + c.q, 0) })).filter((x) => x.q > 0);
 }
 
+/** Exemplaires réservés par mes decks dans une extension : Map(carte -> nombre, tous decks additionnés). */
+function reservedIn(licence, ext) {
+  const m = new Map();
+  for (const d of db.decks.values()) {
+    if (d.licence !== licence) continue;
+    for (const c of d.cartes) if (c.ext === ext) m.set(c.carte, (m.get(c.carte) || 0) + c.q);
+  }
+  return m;
+}
+
 // ---------------------------------------------------------------- extensions « à moi »
 export function isTracked(licence, id) { return !!db.suivies.get(setKey(licence, id))?.suivie; }
 export function modeOf(licence, id) { return db.suivies.get(setKey(licence, id))?.mode || DEFAULT_MODE[licence] || 'base'; }
@@ -466,11 +476,13 @@ export function setStats(sd) {
  * Exemplaires en trop : [{card, v, vk, langue, n, price}].
  * Master set : on garde un exemplaire de chaque version. Sinon une carte suffit : on garde l'exemplaire le plus cher,
  * les autres (autres versions et langues comprises) sont en trop.
+ * Les exemplaires utilisés dans mes decks sont gardés aussi (les plus chers d'abord).
  */
 export function surplus(sd, mode = modeOf(sd.licence, sd.id)) {
   const out = [];
   const langs = LANGS[sd.licence] || ['fr'];
   const rank = (l) => { const i = langs.indexOf(l); return i < 0 ? 99 : i; };
+  const reserved = reservedIn(sd.licence, sd.id);
   for (const [cid, all] of db.bySet.get(setKey(sd.licence, sd.id)) || []) {
     const card = sd.byId.get(cid);
     if (!card) continue;
@@ -481,14 +493,27 @@ export function surplus(sd, mode = modeOf(sd.licence, sd.id)) {
       for (const x of rows) byV.set(x.r.variante, [...(byV.get(x.r.variante) || []), x]);
       groups = [...byV.values()];
     }
+    const extra = [];
     for (const g of groups) {
       if (g.reduce((a, x) => a + x.r.quantite, 0) < 2) continue;
       g.sort((a, b) => b.p - a.p || rank(a.r.langue) - rank(b.r.langue));
       g.forEach((x, i) => {
         const n = x.r.quantite - (i ? 0 : 1);
-        if (n > 0) out.push({ card, v: card.variants.find((v) => v.k === x.r.variante) || null, vk: x.r.variante, langue: x.r.langue, n, price: x.p });
+        if (n > 0) extra.push({ card, v: card.variants.find((v) => v.k === x.r.variante) || null, vk: x.r.variante, langue: x.r.langue, n, price: x.p });
       });
     }
+    // réservés par mes decks : à retirer du surplus, au-delà de ce qui est déjà gardé
+    const total = rows.reduce((a, x) => a + x.r.quantite, 0);
+    let need = Math.min(reserved.get(cid) || 0, total) - (total - extra.reduce((a, x) => a + x.n, 0));
+    if (need > 0) {
+      for (const x of extra.sort((a, b) => b.price - a.price || rank(a.langue) - rank(b.langue))) {
+        const k = Math.min(need, x.n);
+        x.n -= k;
+        need -= k;
+        if (!need) break;
+      }
+    }
+    out.push(...extra.filter((x) => x.n > 0));
   }
   return out;
 }

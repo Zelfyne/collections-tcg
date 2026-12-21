@@ -64,7 +64,7 @@ export async function openCard(licence, ext, cardId, show = null) {
     ${allLangs.length > 1 ? `<div class="chips" style="padding-top:0">${allLangs.map((l) => `<button class="chip" data-lang="${l}" aria-pressed="${l === lang}">${LANG_LABEL[l] || l.toUpperCase()}</button>`).join('')}</div>` : ''}
     <div id="steps"></div>
     <p class="note" id="tot"></p>
-    ${inDecks.length ? `<p class="note">Dans mes decks : ${inDecks.map(({ deck, q }) => `<a href="#/decks/${encodeURIComponent(deck.code)}">${esc(deck.nom)}</a> ×${q}`).join(', ')}</p>` : ''}
+    ${inDecks.length ? `<p class="note">Dans mes decks : ${inDecks.map(({ deck, q }) => `<a href="#/decks/${encodeURIComponent(deck.code)}">${esc(deck.nom)}</a> ×${q}`).join(', ')}<span id="free"></span></p>` : ''}
     ${auth.user ? '' : '<p class="note">Connectez-vous pour enregistrer vos exemplaires.</p>'}
     <button class="btn ghost block" data-close style="margin-top:14px">Fermer</button></div>`);
 
@@ -99,6 +99,11 @@ export async function openCard(licence, ext, cardId, show = null) {
     node.querySelector('#tot').textContent = n
       ? `${n} exemplaire${n > 1 ? 's' : ''} en tout : ${rows.map((r) => `${card.variants.find((v) => v.k === r.variante)?.label || r.variante} ${(LANG_LABEL[r.langue] || r.langue).toUpperCase()} ×${r.quantite}`).join(', ')} · valeur ${eur(val)}`
       : 'Pas encore dans ma collection.';
+    const free = node.querySelector('#free');
+    if (free) {
+      const left = n - inDecks.reduce((a, d) => a + d.q, 0);
+      free.textContent = left > 0 ? ` · ${left} libre${left > 1 ? 's' : ''}` : left < 0 ? ` · il en manque ${-left}` : ' · aucun libre';
+    }
   };
   drawSteps();
 
