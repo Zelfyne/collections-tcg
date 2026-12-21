@@ -9,6 +9,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/15ed971e4029a92b362a81ccadf309fb81e40b81-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "5",
+"might": "5",
+"tags": [
+"Dragon",
+"Noxus"
+],
+"txt": "[Accelerate] (You may pay [Energy 1][Fury] as an additional cost to have me enter ready.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -34,6 +46,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d481971f7560e7235e7d6934767da18daa019eff-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "6",
+"might": "5",
+"tags": [
+"Pirate",
+"Bilgewater"
+],
+"txt": "As you play me, you may discard a card as an additional cost. If you do, reduce my cost by [Energy 2]."
+},
 "variants": [
 {
 "k": "normal",
@@ -59,6 +83,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/19dcf211457d9c9c6e9ea0cd32af76c2c92a3160-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Zaun"
+],
+"txt": "[Assault 2] (+2 [Might] while I'm an attacker.) When you play me, discard 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -84,6 +119,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/95d476a1e88ff547fb846149619177bc7e3cea9f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Give a unit [Assault 3] this turn. (+3 [Might] while it's an attacker.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -109,6 +151,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a27374ac3a81f3dfefb43c3c3237c23b4883cb5a-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "4",
+"txt": "[Action] (Play on your turn or in showdowns.) Deal 3 to a unit at a battlefield. If this kills it, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -134,6 +183,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1f6f5ebd18e5daac30d62626fddd785c4b457c2b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "3",
+"might": "3",
+"tags": [
+"Zaun"
+],
+"txt": "When you discard me, you may pay [Fury] to play me."
+},
 "variants": [
 {
 "k": "normal",
@@ -159,6 +219,11 @@
 "cat": "Rune",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -194,6 +259,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2906c932c482af17fbb2979a8c42a6992f95d6a6-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "2",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Discard 1. Deal its Energy cost as damage to a unit at a battlefield. (Ignore its Power cost.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -219,6 +292,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1e7d12693822c38377ddc8f15db23e2f9b6d560a-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "1",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Deal 3 to a unit at a battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -244,6 +325,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/aedece01c7792c689050460db1670e6b9b15b61f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Trifarian",
+"Noxus"
+],
+"txt": "[Accelerate] (You may pay [Energy 1][Fury] as an additional cost to have me enter ready.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -269,6 +362,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f6565b15f65f538804e6a56623c8aa2eedeffc22-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "8",
+"pow": "1",
+"might": "8",
+"tags": [
+"Freljord"
+],
+"txt": "Other friendly units enter ready."
+},
 "variants": [
 {
 "k": "normal",
@@ -294,6 +399,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "4",
+"might": "4",
+"tags": [
+"Trifarian",
+"Noxus"
+],
+"txt": "[Legion] — I cost [Energy 2] less. (Get the effect if you've played another card this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -319,6 +436,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Poro"
+],
+"txt": "[Deflect] (Opponents must pay [Rainbow] to choose me with a spell or ability.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -344,6 +472,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/01faae468720dd5bf5e3fe12ba56c01af70263be-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "8",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) This spell's Energy cost is reduced by the highest Might among units you control. Deal 5 to a unit at a battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -369,6 +505,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4c65e2cae6748590f589ad8b26bc5a20c0d770c2-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "4",
+"pow": "1",
+"might": "5",
+"tags": [
+"Trifarian",
+"Noxus"
+],
+"txt": "Other friendly units here have [Assault]. (+1 [Might] while they're attackers.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -394,6 +543,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3c02ea9e438d407c739276b788e015ac93843651-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "3",
+"might": "3",
+"tags": [
+"Mech",
+"Bandle City"
+],
+"txt": "[Legion] — When you play me, give a unit +2 [Might] this turn. (Get the effect if you've played another card this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -419,6 +580,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9b5cfe757b6067994e17e284eba46433880a1461-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "3",
+"txt": "This enters exhausted. [Exhaust]: Deal 2 to a unit at a battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -444,6 +612,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b78f0c822cb984db24ac3f1956cc8c10f8f88b22-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "3",
+"might": "3",
+"tags": [
+"Trifarian",
+"Noxus"
+],
+"txt": "Your opponents' [Hidden] cards can't be revealed here."
+},
 "variants": [
 {
 "k": "normal",
@@ -469,6 +649,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/037647d0decc94ff4a5d53b11cf36afe9d849533-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "4",
+"might": "4",
+"tags": [
+"Spirit",
+"Shadow Isles"
+],
+"txt": "If you've discarded a card this turn, I have [Assault] and [Ganking]. (+1 [Might] while I'm an attacker. I can move from battlefield to battlefield.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -494,6 +686,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/10f096d2b469fd73329386e5efe88c9bec667d7c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "5",
+"pow": "1",
+"might": "5",
+"tags": [
+"Mech",
+"Bandle City"
+],
+"txt": "[Legion] — When you play me, discard 2, then draw 2. (Get the effect if you've played another card this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -519,6 +724,14 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/146d7514f15e6674f471f3aa9c3fadf22c0b634b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "2",
+"pow": "1",
+"txt": "[Exhaust]: [Legion] — The next unit you play this turn enters ready. (Get the effect if you've played another card this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -544,6 +757,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/88661e852b864491e6d7f5f087caf4263f61c361-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "5",
+"pow": "2",
+"txt": "[Action] (Play on your turn or in showdowns.) Kill all gear."
+},
 "variants": [
 {
 "k": "normal",
@@ -569,6 +790,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1a80bedd893d9024fc90f108da36b4fd1d496ad6-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "2",
+"txt": "Discard 1, [Exhaust]: Choose a friendly unit. The next time it dies this turn, you may pay [Fury] to recall it exhausted instead. (Send it to base. This isn't a move.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -594,6 +822,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "3",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Deal 4 to a unit at a battlefield. Draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -619,6 +855,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d74ba4998df9348408f1400090a0b0737c675fbd-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "4",
+"pow": "2",
+"txt": "[Action] (Play on your turn or in showdowns.) Each opponent reveals the top card of their Main Deck. Choose one and banish it, then play it, ignoring its cost. Then recycle the rest."
+},
 "variants": [
 {
 "k": "normal",
@@ -639,6 +883,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44e805aa0f2928acf1156eef692403df319b333a-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "6",
+"might": "5",
+"tags": [
+"Freljord"
+],
+"txt": "When you play me, opponents can't play cards this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -659,6 +914,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "5",
+"pow": "1",
+"might": "5",
+"tags": [
+"Trifarian",
+"Darius",
+"Noxus"
+],
+"txt": "When you play your second card in a turn, give me +2 [Might] this turn and ready me."
+},
 "variants": [
 {
 "k": "normal",
@@ -689,6 +958,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7600d6cea66e8146ea2202f72cb9035cb44608a3-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "5",
+"pow": "1",
+"might": "3",
+"tags": [
+"Draven",
+"Noxus"
+],
+"txt": "My Might is increased by your points."
+},
 "variants": [
 {
 "k": "normal",
@@ -709,6 +991,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "2",
+"pow": "2",
+"txt": "Do this 2 times: Deal 3 to a unit. (You can choose different units)."
+},
 "variants": [
 {
 "k": "normal",
@@ -729,6 +1019,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d6cac988aa7798945e550eba6841d3993868c4a4-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "3",
+"pow": "1",
+"might": "4",
+"tags": [
+"Jinx",
+"Zaun"
+],
+"txt": "[Accelerate] (You may pay [Energy 1][Fury] as an additional cost to have me enter ready.) [Assault 2] (+2 [Might] while I'm an attacker.) When you play me, discard 2."
+},
 "variants": [
 {
 "k": "normal",
@@ -759,6 +1062,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9566fc064c098bd7f3540f3074dc6353c7ca5663-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "6",
+"pow": "1",
+"might": "4",
+"tags": [
+"Dragon",
+"Mount Targon"
+],
+"txt": "When you play me, the next spell you play this turn costs [Energy 5] less."
+},
 "variants": [
 {
 "k": "normal",
@@ -779,6 +1095,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/81f968126026635e5b9a2fa1048fc979fcd13a1d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "3",
+"txt": "[Exhaust]: The next spell you play this turn deals 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -799,6 +1122,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ab71d92c94bf609e2fa6efc8fec06fe1e8b10108-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "2",
+"pow": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Choose an enemy unit. Deal 6 to it unless its controller has you draw 2."
+},
 "variants": [
 {
 "k": "normal",
@@ -819,6 +1150,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/124c93495c927be1baea03fdacf6c7b283cf8b6c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "7",
+"pow": "2",
+"might": "8",
+"tags": [
+"Tryndamere",
+"Freljord"
+],
+"txt": "When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you score 1 point."
+},
 "variants": [
 {
 "k": "normal",
@@ -839,6 +1183,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b38a22e6f4bfaa8589f32754a7466fe5214e81b5-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "4",
+"pow": "1",
+"might": "2",
+"tags": [
+"Vayne",
+"Demacia"
+],
+"txt": "[Assault 3] (+3 [Might] while I'm an attacker.) If an opponent controls a battlefield, I enter ready. When I conquer, you may pay [Energy 1] to return me to my owner's hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -859,6 +1216,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "2",
+"pow": "1",
+"might": "3",
+"tags": [
+"Vi",
+"Piltover"
+],
+"txt": "[Ganking] (I can move from battlefield to battlefield.) Recycle 1 from your trash: Give me +1 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -879,6 +1249,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b623ae985bf5f362b6d8d4a17e9b8146aeae3c3-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "3",
+"pow": "1",
+"might": "3",
+"tags": [
+"Spirit"
+],
+"txt": "[Assault 2] (+2 [Might] while I'm an attacker.) When you kill a unit with a spell, you may pay [Energy 1][Fury] to play me from your trash."
+},
 "variants": [
 {
 "k": "normal",
@@ -899,6 +1281,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/733c32b1fccc7e2983cbb3586358152f90a6df04-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "9",
+"pow": "2",
+"might": "9",
+"tags": [
+"Dragon",
+"Demacia"
+],
+"txt": "When you play me, draw 1 for each of your [Mighty] units. (A unit is Mighty while it has 5+ [Might].)"
+},
 "variants": [
 {
 "k": "normal",
@@ -919,6 +1314,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "4",
+"might": "4",
+"tags": [
+"Kai'Sa",
+"The Void"
+],
+"txt": "[Accelerate] (You may pay [Energy 1][Fury] as an additional cost to have me enter ready.) When I conquer, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -949,6 +1356,14 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fbdd14adb40b0ca46b89f476a356fa21413d812e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "0",
+"pow": "1",
+"txt": "[Exhaust]: [Reaction] — [Add] [Fury]. (Abilities that add resources can't be reacted to.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -969,6 +1384,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c9165d49b8caae9a856433cd5151e8b368eb80b5-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "10",
+"pow": "2",
+"might": "9",
+"tags": [
+"Volibear",
+"Freljord"
+],
+"txt": "[Deflect 2] (Opponents must pay [Rainbow][Rainbow] to choose me with a spell or ability.) When I attack, deal 5 damage split among any number of enemy units here."
+},
 "variants": [
 {
 "k": "normal",
@@ -999,6 +1427,11 @@
 "cat": "Rune",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -1034,6 +1467,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "1",
+"pow": "1",
+"txt": "Move an enemy unit."
+},
 "variants": [
 {
 "k": "normal",
@@ -1059,6 +1500,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/417e606418349bb25d4b07d460fa043ad85f2778-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Shurima"
+],
+"txt": "As you play me, you may pay [Calm] as an additional cost. If you do, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -1084,6 +1536,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "1",
+"pow": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Counter a spell that costs no more than [Energy 4] and no more than [Rainbow]."
+},
 "variants": [
 {
 "k": "normal",
@@ -1109,6 +1569,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Give a friendly unit +1 [Might] this turn, then an additional +1 [Might] this turn if it is the only unit you control there."
+},
 "variants": [
 {
 "k": "normal",
@@ -1134,6 +1601,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cd9d798b496fdce133c5b0106d636a230b6e7ebe-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "3",
+"txt": "[Action] (Play on your turn or in showdowns.) If an opponent's score is within 3 points of the Victory Score, this costs [Energy 2] less. Draw 1 and channel 1 rune exhausted."
+},
 "variants": [
 {
 "k": "normal",
@@ -1159,6 +1633,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7103336ab0d7f7bebdaa4155e4258d8d9beb06de-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "2",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) As an additional cost to play this, you may exhaust a friendly unit. If you do, draw 2. Otherwise, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -1184,6 +1665,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3171ef8c7968b0dfe088725b9721b19d175bdb1e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "5",
+"might": "5",
+"tags": [
+"Spirit",
+"Shadow Isles"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -1209,6 +1701,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/21867baeaced3c22cda5f40f6b6c9a8dad4b7042-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "2",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Stun a unit. (It doesn't deal combat damage this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1234,6 +1734,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9387ea6480c9fd6991760b07a178c07a5fcf1c57-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "3",
+"might": "2",
+"tags": [
+"Mount Targon"
+],
+"txt": "When you play me, stun a unit. (It doesn't deal combat damage this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1259,6 +1770,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Poro"
+],
+"txt": "[Shield] (+1 [Might] while I'm a defender.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1284,6 +1806,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4d10570e70a998de520d4baba254c3b726caa4f0-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "3",
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) [Action] (Play on your turn or in showdowns.) Buff a friendly unit. Buffs give an additional +1 [Might] to friendly units this turn. (To buff a unit, give it a +1 [Might] buff if it doesn't already have one.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1309,6 +1838,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/28bce7a662b9008f65565300f828d98790a641e1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "3",
+"might": "3",
+"tags": [
+"Shurima"
+],
+"txt": "[Shield] (+1 [Might] while I'm a defender.) [Tank] (I must be assigned combat damage first.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1334,6 +1874,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5b38a7758705bd739caf07b5c0c49482a4a23015-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "3",
+"might": "2",
+"tags": [
+"Ionia"
+],
+"txt": "While I'm attacking or defending alone, I have +2 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -1359,6 +1910,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a3ddb00a2a872eaceb96469739531414aa27455d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "4",
+"might": "3",
+"tags": [
+"Mech",
+"Piltover"
+],
+"txt": "When I conquer, you may kill a gear. If you do, buff me. (If I don't have a buff, I get a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1384,6 +1947,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/36f7352e715fe073631ed85be41408c9a38ab865-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "2",
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) [Action] (Play on your turn or in showdowns.) Give a unit [Shield 3] and [Tank] this turn. (+3 [Might] while it's a defender. It must be assigned combat damage first.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1409,6 +1979,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "2",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Give a unit +2 [Might] this turn. Draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -1434,6 +2011,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bbe4fec278b8960681f97da658dc2f06ee46c4bd-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "7",
+"pow": "1",
+"might": "7",
+"tags": [
+"Bird",
+"Mount Targon"
+],
+"txt": "When you stun an enemy unit, ready me and give me +1 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -1459,6 +2049,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/03824709acbb4151d13b083a842c4702a3e61221-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "2",
+"txt": "When a friendly unit attacks or defends alone, give it +1 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -1484,6 +2081,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/166b718a8517fcceac7e7d4f6acbc4fa0bbc2c55-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "3",
+"pow": "1",
+"might": "3",
+"tags": [
+"Freljord"
+],
+"txt": "When you play me, if you control a Poro, buff me and draw 1. (If I don't have a buff, I get a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1509,6 +2118,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5bb4ce960c7636dac103c560a2e2f4e32f9d5390-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "5",
+"txt": "Look at the top 5 cards of your Main Deck. You may banish a unit from among them, then play it, reducing its cost by [Energy 5]. Recycle the remaining cards."
+},
 "variants": [
 {
 "k": "normal",
@@ -1534,6 +2150,14 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/26d5e54580d1f17ed6c35a66ac6a90ce56c99ec8-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "2",
+"pow": "1",
+"txt": "When you play this, buff a friendly unit. (If it doesn't have a buff, it gets a +1 [Might] buff.) Friendly buffed units have [Deflect] if they didn't already. (Opponents must pay [Rainbow] to choose those units with a spell or ability.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1559,6 +2183,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/72c4dbe48d06916c847dab40340e5f05228fadfe-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "3",
+"pow": "2",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Counter a spell."
+},
 "variants": [
 {
 "k": "normal",
@@ -1584,6 +2216,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b98797789ad7e3a6cf52126b82a42ec6f269bb7-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "4",
+"might": "4",
+"tags": [
+"Ionia"
+],
+"txt": "While I'm buffed, I have an additional +1 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -1609,6 +2252,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fabbcc2f83f397cf07299236a702db05a151053b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "5",
+"pow": "1",
+"might": "4",
+"tags": [
+"Ahri",
+"Ionia"
+],
+"txt": "When I hold, you score 1 point."
+},
 "variants": [
 {
 "k": "normal",
@@ -1639,6 +2295,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "5",
+"pow": "1",
+"might": "5",
+"tags": [
+"Mech",
+"Blitzcrank",
+"Zaun"
+],
+"txt": "[Tank] (I must be assigned combat damage first.) When you play me to a battlefield, you may move an enemy unit to here. When I hold, return me to my owner's hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -1659,6 +2329,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/51e6bacf25d19e7c391367ff107efb9e0b9f1ff5-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "3",
+"pow": "1",
+"might": "3",
+"tags": [
+"Caitlyn",
+"Piltover"
+],
+"txt": "I must be assigned combat damage last. [Exhaust]: Deal damage equal to my Might to a unit at a battlefield. Use this ability only while I'm at a battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -1679,6 +2362,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9062d372d299c5c6a0c679f0ff07ba71590ca5f1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "3",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Double a friendly unit's Might this turn. Give it [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1699,6 +2390,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ae844b929f817cdf76fe40c7bf5d5fc02062bdac-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "6",
+"pow": "1",
+"might": "5",
+"tags": [
+"Demacia"
+],
+"txt": "While I'm at a battlefield, opponents can only play units to their base. While I'm at a battlefield, spells and abilities can't ready enemy units and gear."
+},
 "variants": [
 {
 "k": "normal",
@@ -1719,6 +2422,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fddcef3c55663c5d6856f6d039d19cacfd64abb5-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "3",
+"txt": "Each other player chooses Cards or Runes. For each player that chooses Cards, you and that player each draw 1. For each player that chooses Runes, you and that player each channel 1 rune exhausted."
+},
 "variants": [
 {
 "k": "normal",
@@ -1739,6 +2449,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/139a6d1c62a717bab4cdd75926e7f4aba6efb15d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "3",
+"txt": "When you kill a stunned enemy unit, you may exhaust this to draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -1759,6 +2476,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8582f6430821fb912fcb3619c5ce9405f254cb2f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "4",
+"pow": "1",
+"might": "4",
+"tags": [
+"Sona",
+"Demacia"
+],
+"txt": "While I'm at a battlefield, ready 4 friendly runes at the end of your turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -1779,6 +2509,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7d08e3f64401cb87b8a0564a1cbe6fc94aee03a7-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "4",
+"pow": "1",
+"might": "4",
+"tags": [
+"Taric",
+"Mount Targon"
+],
+"txt": "[Shield] (+1 [Might] while I'm a defender.) [Tank] (I must be assigned combat damage first.) Other friendly units here have [Shield]."
+},
 "variants": [
 {
 "k": "normal",
@@ -1799,6 +2542,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/65f69ca9a1087deb12e91fb6fdee7b6efd0c088f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "7",
+"might": "6",
+"tags": [
+"Fae",
+"Bandle City"
+],
+"txt": "[Accelerate] (You may pay [Energy 1][Calm] as an additional cost to have me enter ready.) [Deathknell] — Channel 2 runes exhausted and draw 1. (When I die, get the effect.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1819,6 +2574,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1643a6c93626884c93363557e1a483642bda6c45-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "6",
+"pow": "2",
+"might": "6",
+"tags": [
+"Yasuo",
+"Ionia"
+],
+"txt": "When I attack, deal damage equal to my Might to an enemy unit here."
+},
 "variants": [
 {
 "k": "normal",
@@ -1849,6 +2617,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "2",
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) The next time a friendly unit would die, kill this instead. Recall that unit exhausted. (Send it to base. This isn't a move.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1869,6 +2644,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c6cc55639ad87cf9c8a74d6b3e5292d0b192c9b8-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "5",
+"pow": "1",
+"might": "5",
+"tags": [
+"Lee Sin",
+"Ionia"
+],
+"txt": "[Shield] (+1 [Might] while I'm a defender.) [Exhaust]: Buff me. (I get a +1 [Might] buff.) I can have any number of buffs."
+},
 "variants": [
 {
 "k": "normal",
@@ -1899,6 +2687,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3bd1e924bec41b0f733fc8b93dc8918ce5a53ba4-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "6",
+"pow": "1",
+"might": "6",
+"tags": [
+"Leona",
+"Mount Targon"
+],
+"txt": "If an opponent's score is within 3 points of the Victory Score, I enter ready. Stunned enemy units here have -8 [Might], to a minimum of 1 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -1929,6 +2730,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/298fe91f9d76086b7d77880e11016ed46389b61b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "4",
+"pow": "3",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Gain control of a spell. You may make new choices for it."
+},
 "variants": [
 {
 "k": "normal",
@@ -1949,6 +2758,14 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/288c300c4e4cb10ecfe6c3cbb543d0636b306852-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "0",
+"pow": "1",
+"txt": "[Exhaust]: [Reaction] — [Add] [Calm]. (Abilities that add resources can't be reacted to.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -1969,6 +2786,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a5cdd793736f915fa1b4ea388af66de7b2bc00cb-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "8",
+"pow": "2",
+"might": "8",
+"tags": [
+"Dragon",
+"Mount Targon"
+],
+"txt": "When you play me, give a unit +8 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -1989,6 +2819,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/198d950d3933972273ec714e9264cbd563ea6920-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "4",
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) [Reaction] (Play any time, even before spells and abilities resolve.) Draw 2."
+},
 "variants": [
 {
 "k": "normal",
@@ -2014,6 +2851,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cf6d5447ff3634d8c2c0216cb2e5802fb5ca0b2e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "3",
+"might": "3",
+"tags": [
+"Piltover"
+],
+"txt": "While I'm at a battlefield, the Energy costs for spells you play is reduced by [Energy 1], to a minimum of [Energy 1]."
+},
 "variants": [
 {
 "k": "normal",
@@ -2039,6 +2887,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eaaf300a07d5b2927fe9a601d70f2a01b512cc7e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "5",
+"txt": "[Action] (Play on your turn or in showdowns.) Deal 6 to a unit at a battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -2064,6 +2919,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/775bea14038165fd9feb15c796ed84aa00a032e1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "5",
+"might": "5",
+"tags": [
+"Mount Targon"
+],
+"txt": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.) [Shield] (+1 [Might] while I'm a defender.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -2089,6 +2955,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/62e22370dac35c18de21efbfce9c86ca821e9105-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "3",
+"might": "2",
+"tags": [
+"Yordle",
+"Bandle City"
+],
+"txt": "[Tank] (I must be assigned combat damage first.) When you play me, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -2114,6 +2992,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f71db7b62798a2a10a1ab0d293c26ac9dd163c6a-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "7",
+"might": "8",
+"tags": [
+"Mech",
+"Bandle City"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -2139,6 +3028,11 @@
 "cat": "Rune",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -2174,6 +3068,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fd883b646d1a3cdb1a03b0c19dc62c92ca552f4f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "1",
+"txt": "[Exhaust]: Give a unit -1 [Might] this turn, to a minimum of 1 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -2199,6 +3100,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8023223b55adc44bafe1f8c5f305d3dde6f6d114-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "3",
+"might": "3",
+"tags": [
+"Bandle City"
+],
+"txt": "When you play a gear, ready me."
+},
 "variants": [
 {
 "k": "normal",
@@ -2224,6 +3136,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e09bf1fb6d72da31d415ea31ae7413fe7f02d650-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "6",
+"pow": "2",
+"might": "6",
+"tags": [
+"Pirate",
+"Bilgewater"
+],
+"txt": "When you play me, deal 6 to an enemy unit at a battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -2249,6 +3174,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "2",
+"pow": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Give a unit -4 [Might] this turn, to a minimum of 1 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -2274,6 +3207,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ab3db48dcbb12b01151d3a08c2412020380b7ca5-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "3",
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) [Action] (Play on your turn or in showdowns.) Play a ready 3 [Might] Sprite unit token with [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -2299,6 +3239,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/837a5976192bbf8bdb4086429802167548ecc119-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Give a unit -1 [Might] this turn, to a minimum of 1 [Might]. Draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -2324,6 +3271,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d84da2c62b1e218a0a74b227c49ce8a953918ebd-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "2",
+"might": "1",
+"tags": [
+"Freljord"
+],
+"txt": "[Deathknell] — Draw 1. (When I die, get the effect.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -2349,6 +3307,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fac53b2216490c99ad7ce11dc5e663a692d6c104-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "2",
+"pow": "1",
+"might": "2",
+"tags": [
+"Fae",
+"Bandle City"
+],
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) When you play me, give a unit -2 [Might] this turn, to a minimum of 1 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -2374,6 +3345,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f0e0a67e9e9b1d45d12d248df78b4e643b70bdc1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "3",
+"txt": "[Exhaust]: [Reaction] — [Add] [Energy 1]. (Abilities that add resources can't be reacted to.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -2399,6 +3377,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/199f21237aeee2582904463a15ec62ce29452c10-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "2",
+"txt": "Recycle 3 from your trash, [Energy 1], [Exhaust]: Draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -2424,6 +3409,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4b6965bd592a5f602ab932094d677b6c85b2372b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "3",
+"pow": "1",
+"might": "3",
+"tags": [
+"Mount Targon"
+],
+"txt": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.) Other friendly units have [Vision]."
+},
 "variants": [
 {
 "k": "normal",
@@ -2449,6 +3446,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ef5b3125fda91c0d0a02b7e6dfb7d3d5bafa8bd0-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "2",
+"txt": "At the start of your Beginning Phase, if you control a facedown card at a battlefield, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -2474,6 +3478,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bafb4c68fa9a3eb71fecd0cdffb9e20b9f68d532-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "3",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Banish a friendly unit, then play it to base, ignoring its cost."
+},
 "variants": [
 {
 "k": "normal",
@@ -2499,6 +3511,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Noxus"
+],
+"txt": "When you play a spell, give me +1 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -2524,6 +3547,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/71ecf6c06d3110a81ac0f01c726c06921f479a13-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Return a friendly unit to its owner's hand. Its owner channels 1 rune exhausted."
+},
 "variants": [
 {
 "k": "normal",
@@ -2549,6 +3579,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/792edce1a64d4a92740aa3fa240e21e161513944-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "6",
+"pow": "2",
+"txt": "Deal 6 to each of up to two units."
+},
 "variants": [
 {
 "k": "normal",
@@ -2574,6 +3612,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/65c06528f88de1ac207b382d4830ccfdd08a2d12-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "4",
+"pow": "1",
+"might": "3",
+"tags": [
+"Fae"
+],
+"txt": "When you play me, play a ready 3 [Might] Sprite unit token with [Temporary] here. (Kill it at the start of its controller's Beginning Phase, before scoring.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -2599,6 +3649,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/93e91aa99eb09baa68dd95b0013a89d9ffde5240-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "5",
+"might": "4",
+"tags": [
+"Yordle"
+],
+"txt": "When I attack, you may pay [Mind] to play a card with [Hidden] from your hand here, ignoring its cost."
+},
 "variants": [
 {
 "k": "normal",
@@ -2619,6 +3680,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/61d414fc67ff52b9082e282e628dd0916afd8454-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "2",
+"pow": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Choose a friendly unit. This turn, increase its Might to the Might of another friendly unit."
+},
 "variants": [
 {
 "k": "normal",
@@ -2639,6 +3708,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cf51fe8bedf5139e8cc1fc062969949ea7b121f0-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "8",
+"pow": "2",
+"might": "6",
+"tags": [
+"Dr. Mundo",
+"Zaun"
+],
+"txt": "My Might is increased by the number of cards in your trash. At the start of your Beginning Phase, recycle 3 from your trash."
+},
 "variants": [
 {
 "k": "normal",
@@ -2659,6 +3741,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/65da19325b6def53d33c07bc1aa8f91fd2f1e723-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "5",
+"pow": "1",
+"might": "5",
+"tags": [
+"Ekko",
+"Zaun"
+],
+"txt": "[Accelerate] (You may pay [Energy 1][Mind] as an additional cost to have me enter ready.) [Deathknell] — Recycle me to ready your runes. (When I die, get the effect.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -2679,6 +3774,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5b14a5f9d567c90329c151a8cc72d870b47b1434-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "3",
+"pow": "1",
+"might": "3",
+"tags": [
+"Yordle",
+"Heimerdinger",
+"Piltover"
+],
+"txt": "I have all [Exhaust] abilities of all friendly legends, units, and gear."
+},
 "variants": [
 {
 "k": "normal",
@@ -2699,6 +3808,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fc4ee60eaedd5c56a9222fd07482b6a86b11baa4-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "6",
+"pow": "1",
+"might": "6",
+"tags": [
+"Kai'Sa",
+"The Void"
+],
+"txt": "[Ganking] (I can move from battlefield to battlefield.) When I conquer, you may play a spell from your trash with Energy cost less than your points without paying its Energy cost. Then recycle it. (You must still pay its Power cost.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -2729,6 +3851,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ba1fa3a18b1c2ff132ad536577e53deb49bce1f9-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "4",
+"might": "3",
+"tags": [
+"Malzahar",
+"The Void"
+],
+"txt": "Kill a friendly unit or gear, [Exhaust]: [Action] — [Add] [Rainbow][Rainbow]. (Use on your turn or in showdowns. Abilities that add resources can't be reacted to.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -2749,6 +3883,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b15f479a8f29e31b6e4c06cf2d7c8cb8630073ef-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "6",
+"pow": "1",
+"txt": "Draw 4."
+},
 "variants": [
 {
 "k": "normal",
@@ -2769,6 +3911,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1ea5e7e50aaecee0b2ee2657d3c829dff0718fba-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "5",
+"pow": "1",
+"txt": "Each player looks at the top 5 cards of their Main Deck, chooses one, then recycles the rest. Starting with the next player, each player plays those cards, ignoring Energy costs. (They must still pay Power costs.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -2789,6 +3939,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "7",
+"pow": "1",
+"might": "7",
+"tags": [
+"Ionia"
+],
+"txt": "[Accelerate] (You may pay [Energy 1][Mind] as an additional cost to have me enter ready.) When you play me, give enemy units -3 [Might] this turn, to a minimum of 1 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -2809,6 +3971,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/35be0b10f13611b4f5d828f2a79001036ab57ba1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "4",
+"pow": "1",
+"might": "3",
+"tags": [
+"Viktor",
+"Zaun"
+],
+"txt": "When you play a card on an opponent's turn, play a 1 [Might] Recruit unit token in your base."
+},
 "variants": [
 {
 "k": "normal",
@@ -2839,6 +4014,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/10785ab5267ca3ff2dea081d8d18ba47c3858517-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "6",
+"pow": "1",
+"might": "5",
+"tags": [
+"Spirit",
+"Shadow Isles"
+],
+"txt": "The first time a friendly unit dies each turn, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -2859,6 +4047,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cfa28e1abcac1db780d11e82985e13ee5978290d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "3",
+"pow": "1",
+"might": "3",
+"tags": [
+"Ahri",
+"Ionia"
+],
+"txt": "When I attack or defend, give an enemy unit here -2 [Might] this turn, to a minimum of 1 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -2889,6 +4090,14 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9ee0dc0221f83d569e0f458374e40f7238f306c2-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "0",
+"pow": "1",
+"txt": "[Exhaust]: [Reaction] — [Add] [Mind]. (Abilities that add resources can't be reacted to.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -2909,6 +4118,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b05f31bf744972983f61a9f5801b4ffd68fb9ebf-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "2",
+"pow": "1",
+"might": "2",
+"tags": [
+"Yordle",
+"Teemo",
+"Bandle City"
+],
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) When I defend or I'm played from [Hidden], reveal the top 5 cards of your Main Deck. Deal 1 to an enemy unit here for each card with [Hidden], then recycle them."
+},
 "variants": [
 {
 "k": "normal",
@@ -2939,6 +4162,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b97bbcf3cf6cb6e5f4baaa1bfbb85dc860eb950b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "10",
+"pow": "4",
+"txt": "Take a turn after this one. Banish this."
+},
 "variants": [
 {
 "k": "normal",
@@ -2959,6 +4190,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c44cd1f6f41144c770ac79f10e5ae75f0c6d6435-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "7",
+"pow": "2",
+"txt": "Exhaust all friendly units, then deal 12 to all units at battlefields."
+},
 "variants": [
 {
 "k": "normal",
@@ -2979,6 +4218,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/519306d1d4a36f2d54fe0982268a197a257f5e5d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "3",
+"txt": "[Exhaust]: Buff an exhausted friendly unit. (If it doesn't have a buff, it gets a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -3004,6 +4250,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/474f66ffa1ecebd9e0341d644cb82a3b8135eece-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "6",
+"might": "6",
+"tags": [
+"Bilgewater"
+],
+"txt": "While I'm buffed, I have [Ganking]. (I can move from battlefield to battlefield.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -3029,6 +4286,11 @@
 "cat": "Rune",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -3064,6 +4326,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/07ef531829e5c6084a8d31044ebd783a9266f59e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "2",
+"pow": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Deal 2 to all enemy units in combat."
+},
 "variants": [
 {
 "k": "normal",
@@ -3089,6 +4359,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "2",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Choose a friendly unit and an enemy unit. They deal damage equal to their Mights to each other."
+},
 "variants": [
 {
 "k": "normal",
@@ -3114,6 +4392,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/691a38a7c344fdb5ee86e34d41321d99754286a7-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "2",
+"txt": "[Action] (Play on your turn or in showdowns.) Units you play this turn enter ready. Draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -3139,6 +4424,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9106ab084e02d7a489cb351e98112e5833b0bb11-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "3",
+"might": "3",
+"tags": [
+"Pirate",
+"Bilgewater"
+],
+"txt": "When I attack, deal 1 to an enemy unit here."
+},
 "variants": [
 {
 "k": "normal",
@@ -3164,6 +4461,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ba18bf4a5fa9777a0cb5ae69cc7e6f049bbceaa0-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "5",
+"might": "5",
+"tags": [
+"Dragon",
+"Shurima"
+],
+"txt": "When I attack, give me +2 [Might] this turn if there is a ready enemy unit here."
+},
 "variants": [
 {
 "k": "normal",
@@ -3189,6 +4498,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/85e2b436ea482d53563cc5fa955f2a867ee6c32f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "3",
+"might": "3",
+"tags": [
+"Pirate",
+"Bilgewater"
+],
+"txt": "When you play me, ready another unit."
+},
 "variants": [
 {
 "k": "normal",
@@ -3214,6 +4535,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c72f872e7e71b55b2074c5be4f2d7a44fa6fafca-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Deal 1 to all units at battlefields."
+},
 "variants": [
 {
 "k": "normal",
@@ -3239,6 +4567,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cb22153e84ce250192b8e6e75e7f4dc0b66a728c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "2",
+"txt": "Channel 1 rune exhausted. If you can't, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -3264,6 +4599,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/156a66d7d44165367cc5a470fb35c86f337f9429-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "3",
+"might": "3",
+"tags": [
+"Cat",
+"Ixtal"
+],
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].)"
+},
 "variants": [
 {
 "k": "normal",
@@ -3289,6 +4636,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ec19eeaee85c7e5669387a3f6ccb7718f5a0f570-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Bilgewater"
+],
+"txt": "When you play me, buff another friendly unit. (If it doesn't have a buff, it gets a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -3314,6 +4672,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/137e5a1faec1c8b26a5a0abc7802f6461cc725c8-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "7",
+"might": "6",
+"tags": [
+"Freljord"
+],
+"txt": "[Tank] (I must be assigned combat damage first.) When you play me, channel 1 rune exhausted."
+},
 "variants": [
 {
 "k": "normal",
@@ -3339,6 +4708,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4753707323ab6f9ac572c097f29f2f76ac62f54f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "4",
+"txt": "Channel 2 runes exhausted. If you couldn't channel 2 runes this way, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -3364,6 +4740,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6f0931db65e25e0a8d8351ffb97f8deed5dc0aa9-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "2",
+"might": "1",
+"tags": [
+"Elite",
+"Demacia"
+],
+"txt": "When you play another unit, buff me. (If I don't have a buff, I get a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -3389,6 +4777,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/be49bceea1d328769774fb4daac4732861f6e4fd-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "4",
+"might": "3",
+"tags": [
+"Mount Targon"
+],
+"txt": "Your Dragons' Energy costs are reduced by [Energy 2], to a minimum of [Energy 1]."
+},
 "variants": [
 {
 "k": "normal",
@@ -3414,6 +4813,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/648b22c6f419ee55723247bbf4c3ac10f0be9ab5-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "4",
+"pow": "1",
+"might": "4",
+"tags": [
+"Ionia"
+],
+"txt": "When you play me, buff up to two other friendly units. (Each one that doesn't have a buff gets a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -3439,6 +4850,16 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8a9c1d334b217e9bd0b23dfca2054de4d0b90ff1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "9",
+"might": "10",
+"tags": [
+"Dragon"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -3464,6 +4885,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1991b64d58cbd3698574f44b404f7a88d6403134-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "3",
+"txt": "When you ready a friendly unit, give it +1 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -3489,6 +4917,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b8d59d015d6b8e15822b360447fcb364e14d550f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "4",
+"pow": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) If an enemy unit has died this turn, this costs [Energy 2] less. Draw 2."
+},
 "variants": [
 {
 "k": "normal",
@@ -3514,6 +4950,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "1",
+"pow": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Prevent all spell and ability damage this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -3539,6 +4983,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7bbd2eb8ce224e1872a1c920d7c64d796b2355cd-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "2",
+"txt": "[Action] (Play on your turn or in showdowns.) As you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost. Ready a unit."
+},
 "variants": [
 {
 "k": "normal",
@@ -3564,6 +5015,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7abc938fee4ba397f52c8ea60d350857a7517b0c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "4",
+"might": "3",
+"tags": [
+"Freljord"
+],
+"txt": "When you play me, you may spend a buff to buff me and ready me. (If I don't have a buff, I get a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -3589,6 +5051,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ca1a56035333e31b3a04d67ee9131bb4d533e5db-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "7",
+"pow": "2",
+"might": "8",
+"tags": [
+"Bird",
+"Anivia",
+"Freljord"
+],
+"txt": "When I attack, deal 3 to all enemy units here."
+},
 "variants": [
 {
 "k": "normal",
@@ -3609,6 +5085,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5ceaec3452d623931b5ac93d0af26b180b9646de-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "5",
+"pow": "2",
+"might": "6",
+"tags": [
+"Shadow Isles"
+],
+"txt": "When you play me, choose an enemy unit at a battlefield. We deal damage equal to our Mights to each other."
+},
 "variants": [
 {
 "k": "normal",
@@ -3629,6 +5117,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/51aab4710d000a9c1e665a37ef8c919ff11b0282-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "3",
+"pow": "2",
+"might": "5",
+"tags": [
+"Pirate",
+"Bilgewater"
+],
+"txt": "[Accelerate] (You may pay [Energy 1][Body] as an additional cost to have me enter ready.) [Assault] (+1 [Might] while I'm an attacker.) As you play me, you may spend any number of buffs as an additional cost. Reduce my cost by [Body] for each buff you spend."
+},
 "variants": [
 {
 "k": "normal",
@@ -3649,6 +5150,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eca1aec1304de9c237751eb0aeed620b9ad0408e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "6",
+"might": "6",
+"tags": [
+"Lee Sin",
+"Ionia"
+],
+"txt": "[Accelerate] (You may pay [Energy 1][Body] as an additional cost to have me enter ready.) Other buffed friendly units at my battlefield have +2 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -3679,6 +5192,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1cedf0dcd6c4a44ae867e9f04f9f179d9b91c357-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "3",
+"txt": "When you buff a friendly unit, you may pay [Body] and exhaust this to ready it."
+},
 "variants": [
 {
 "k": "normal",
@@ -3699,6 +5219,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/69dba13c930ba3962851346d2bc6cbeb4ca48455-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "5",
+"pow": "2",
+"txt": "[Action] (Play on your turn or in showdowns.) For each friendly unit, you may spend its buff to ready it. Then buff all friendly units. (Each one that doesn't have a buff gets a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -3719,6 +5247,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dfd910a9836cd36340d0ffdb5fe8cb92a1069963-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "4",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Give a unit +7 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -3739,6 +5275,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/90d1a07ef0c6c8282e6eee77e479254f50752eb2-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "4",
+"pow": "1",
+"might": "4",
+"tags": [
+"Qiyana",
+"Ixtal"
+],
+"txt": "[Deflect] (Opponents must pay [Rainbow] to choose me with a spell or ability.) When I conquer, draw 1 or channel 1 rune exhausted."
+},
 "variants": [
 {
 "k": "normal",
@@ -3759,6 +5308,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "1",
+"pow": "1",
+"txt": "Choose an opponent. They reveal their hand. Choose a non-unit card from it, and recycle that card."
+},
 "variants": [
 {
 "k": "normal",
@@ -3779,6 +5336,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2e461e5d05b5ee86e47a425c42c6f3b3c12bc4cf-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "6",
+"pow": "1",
+"might": "6",
+"tags": [
+"Udyr",
+"Freljord"
+],
+"txt": "Spend my buff: Choose one you've not chosen this turn —Deal 2 to a unit at a battlefield.Stun a unit at a battlefield.Ready me.Give me [Ganking] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -3799,6 +5369,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bcb15f95f4a72f8b070a3b1cd54e6482fe1a4b3e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "12",
+"pow": "2",
+"might": "10",
+"tags": [
+"Volibear",
+"Freljord"
+],
+"txt": "[Shield 3] (+3 [Might] while I'm a defender.) [Tank] (I must be assigned combat damage first.) When an opponent moves to a battlefield other than mine, draw 1. (Bases are not battlefields.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -3829,6 +5412,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fcbf878905001fa81858e9f081346fd05425f264-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "6",
+"pow": "1",
+"might": "5",
+"tags": [
+"Dog",
+"Warwick",
+"Zaun"
+],
+"txt": "I enter ready. When I attack, kill all damaged enemy units here."
+},
 "variants": [
 {
 "k": "normal",
@@ -3849,6 +5446,14 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c023856a50c75058465f283d181277ce265ba108-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "9",
+"pow": "2",
+"txt": "At the end of your turn, reveal cards from the top of your Main Deck until you reveal a unit. Play it, ignoring its cost, and recycle the rest."
+},
 "variants": [
 {
 "k": "normal",
@@ -3869,6 +5474,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/112b4b3847b26ea2d245ac0976717d109be7b032-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "8",
+"pow": "2",
+"might": "8",
+"tags": [
+"Shadow Isles"
+],
+"txt": "[Deflect] (Opponents must pay [Rainbow] to choose me with a spell or ability.) You may play me to an occupied enemy battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -3889,6 +5506,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3c7b219245cd6c6ee835974dd74771bc605289de-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "5",
+"pow": "1",
+"might": "5",
+"tags": [
+"Pirate",
+"Miss Fortune",
+"Bilgewater"
+],
+"txt": "[Accelerate] (You may pay [Energy 1][Body] as an additional cost to have me enter ready.) [Ganking] (I can move from battlefield to battlefield.) The first time I move each turn, you may ready something else that's exhausted."
+},
 "variants": [
 {
 "k": "normal",
@@ -3919,6 +5550,14 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/415644b2798348e3d7198ec900cc40aaa4eb8bdf-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "0",
+"pow": "1",
+"txt": "[Exhaust]: [Reaction] — [Add] [Body]. (Abilities that add resources can't be reacted to.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -3939,6 +5578,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/00ddd4d478f2e49e18a60ed67f4d1452041b7da3-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "5",
+"pow": "1",
+"might": "4",
+"tags": [
+"Sett",
+"Ionia"
+],
+"txt": "When I'm played and when I conquer, buff me. (If I don't have a buff, I get a +1 [Might] buff.) Spend my buff: Give me +4 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -3969,6 +5621,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6bbbe6923105c53fc6b2a44430db940e009609b6-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "3",
+"pow": "1",
+"might": "3",
+"tags": [
+"Dog",
+"Shadow Isles"
+],
+"txt": "When you play me, return a unit from your trash to your hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -3994,6 +5659,11 @@
 "cat": "Rune",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -4029,6 +5699,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0441f70a7acc377d8cbe08559b7a2fc3139c903b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "4",
+"might": "4",
+"tags": [
+"Bandle City"
+],
+"txt": "When you play a card from [Hidden], give me +2 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -4054,6 +5735,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) [Action] (Play on your turn or in showdowns.) Move a unit from a battlefield to its base."
+},
 "variants": [
 {
 "k": "normal",
@@ -4079,6 +5767,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "1",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Return a unit at a battlefield with 3 [Might] or less to its owner's hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -4104,6 +5799,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/33b5ca4e580b94f2056bd884a4a35e8c630920a2-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"txt": "[Action] (Play on your turn or in showdowns.) Return a unit from your trash to your hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -4129,6 +5831,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/11af57d045768e886d05e1c0933b0d57cb1e459d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Poro"
+],
+"txt": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -4154,6 +5867,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"pow": "2",
+"txt": "[Action] (Play on your turn or in showdowns.) Return a unit at a battlefield to its owner's hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -4179,6 +5900,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Move a friendly unit and ready it."
+},
 "variants": [
 {
 "k": "normal",
@@ -4204,6 +5933,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eab1fc8c95931519319c4c80681a261d75214c48-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "6",
+"might": "5",
+"tags": [
+"Shurima"
+],
+"txt": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.) You may play me to an open battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -4229,6 +5969,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/000634f32b897638760b82e5365961f6d85bc0cb-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "3",
+"might": "3",
+"tags": [
+"Pirate",
+"Bilgewater"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -4254,6 +6005,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6f95b6aac293d8e477192281df47d8466da502bf-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "3",
+"might": "2",
+"tags": [
+"Pirate",
+"Bilgewater"
+],
+"txt": "You may play me to an open battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -4279,6 +6042,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ab23fd84badd67e9981512acbe6c3e9a8f97f42d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "4",
+"pow": "1",
+"might": "4",
+"tags": [
+"Shurima"
+],
+"txt": "When a friendly unit moves from my location, I may be moved with it."
+},
 "variants": [
 {
 "k": "normal",
@@ -4304,6 +6079,15 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3e4e318c0cc97b13646ee454da71046a09236e47-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "5",
+"pow": "1",
+"might": "5",
+"txt": "[Deathknell] — Discard 2, then draw 2. (When I die, get the effect.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -4329,6 +6113,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b2b470bab1ae511ab9de0b1ce576e2050532a081-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Each player kills one of their gear."
+},
 "variants": [
 {
 "k": "normal",
@@ -4354,6 +6145,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a2b366942f1a7ec1f4bd3c1b17e10356214705d7-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "4",
+"pow": "1",
+"txt": "Give a unit at a battlefield or a gear [Temporary]. (Kill it at the start of its controller's Beginning Phase, before scoring.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -4379,6 +6178,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a0830f326c49abe7fb1d3c9787e7ce5d7b776eec-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"txt": "[Exhaust]: Return another friendly gear, unit, or [Hidden] card to its owner's hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -4404,6 +6210,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/198088dda16a95186a597433c3a62e8d982e666c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"txt": "When this is played, discarded, or killed, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -4429,6 +6242,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Look at the top 3 cards of your Main Deck. Put 1 into your hand and recycle the rest."
+},
 "variants": [
 {
 "k": "normal",
@@ -4454,6 +6274,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cafdd212b542243e10e5fac587616ab77e3d9cf1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"txt": "[Energy 1], [Exhaust]: Move a friendly unit at a battlefield to your base."
+},
 "variants": [
 {
 "k": "normal",
@@ -4479,6 +6306,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Bilgewater"
+],
+"txt": "When I move, discard 1, then draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -4504,6 +6342,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/682f5ee828ede4dbaf428cd0666db64ee8bae722-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"txt": "When this leaves the board, draw 1 and channel 1 rune exhausted. [Chaos], [Exhaust]: Kill this."
+},
 "variants": [
 {
 "k": "normal",
@@ -4529,6 +6374,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/24f5e0a8811b5a0e0930c0f6476600e2a37a5f93-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "4",
+"pow": "1",
+"txt": "Starting with the next player, each player may return a unit to its owner's hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -4554,6 +6407,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0f4e8258e3920e4a4654cfe74faf8c266f2aa5dd-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "4",
+"pow": "2",
+"might": "2",
+"tags": [
+"Zaun"
+],
+"txt": "When you play me, return another unit at a battlefield to its owner's hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -4579,6 +6444,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a1ce0e784264748f170bebb3b26a09a7f55efe0f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "6",
+"pow": "1",
+"might": "6",
+"tags": [
+"Kayn",
+"Ionia"
+],
+"txt": "[Ganking] (I can move from battlefield to battlefield.) If I have moved twice this turn, I don't take damage."
+},
 "variants": [
 {
 "k": "normal",
@@ -4599,6 +6477,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1ba2b780619714f2bf97597a180f3b118f4faf55-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "3",
+"pow": "1",
+"might": "1",
+"tags": [
+"Kog'Maw",
+"The Void"
+],
+"txt": "[Deathknell] — Deal 4 to all units at my battlefield. (When I die, get the effect.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -4619,6 +6510,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0f3a2ab8e5894e0dd1b625ee29f3304e7832ef9a-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "5",
+"might": "4",
+"tags": [
+"Pirate",
+"Bilgewater"
+],
+"txt": "[Tank] (I must be assigned combat damage first.) When you play me, move a unit from a battlefield to its base."
+},
 "variants": [
 {
 "k": "normal",
@@ -4639,6 +6542,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8753058698cff6455da6cccd13a7fe901a164051-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "7",
+"pow": "2",
+"might": "7",
+"tags": [
+"Dragon",
+"Mount Targon"
+],
+"txt": "When you play me, choose an opponent. They reveal their hand. Choose a card from it, and they discard that card."
+},
 "variants": [
 {
 "k": "normal",
@@ -4659,6 +6575,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e6ff9ad3d6e2b96ff76cda4c7bc75415c1cdcced-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "4",
+"pow": "1",
+"might": "4",
+"tags": [
+"Pirate",
+"Miss Fortune",
+"Bilgewater"
+],
+"txt": "You may play me to an open battlefield. Friendly units may be played to open battlefields."
+},
 "variants": [
 {
 "k": "normal",
@@ -4689,6 +6619,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/19a751364bc6eb5297596e8733d0d30a1111ac78-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "4",
+"pow": "1",
+"might": "4",
+"tags": [
+"Nocturne"
+],
+"txt": "[Ganking] (I can move from battlefield to battlefield.) When you look at cards from the top of your deck (and don't draw them) and see me, you may play me for [Rainbow]."
+},
 "variants": [
 {
 "k": "normal",
@@ -4709,6 +6651,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e34fe8a9ee533dee99f96b4e6677d1edbd6a262d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "10",
+"pow": "1",
+"might": "6",
+"tags": [
+"Spirit",
+"Shadow Isles"
+],
+"txt": "I cost [Energy 1] less for each card in your trash."
+},
 "variants": [
 {
 "k": "normal",
@@ -4729,6 +6684,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/439c4fa7c8c47cba41df8bce3fe3c8068d297382-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "8",
+"pow": "2",
+"might": "5",
+"tags": [
+"Spirit",
+"Shadow Isles"
+],
+"txt": "When you play me, you may play a unit from your trash, ignoring its Energy cost. (You must still pay its Power cost.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -4749,6 +6717,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ca8a2e11dd78dd09ad1c9ad3a23e5699254b947e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"might": "1",
+"tags": [
+"Yordle",
+"Teemo",
+"Bandle City"
+],
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) When you play me, give me +3 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -4779,6 +6760,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6914034f56dd50ab37df26e3541c997479bb5a6d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "6",
+"pow": "2",
+"txt": "Play a unit from your trash, ignoring its Energy cost. (You must still pay its Power cost.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -4799,6 +6788,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Bilgewater"
+],
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) When you play me, you may choose a friendly unit. Move me to its location and it to my original location."
+},
 "variants": [
 {
 "k": "normal",
@@ -4819,6 +6819,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9eff1a038528c4d633196f13259670d84b74c2a8-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "4",
+"might": "4",
+"tags": [
+"Twisted Fate",
+"Bilgewater"
+],
+"txt": "When I attack, reveal the top rune of your rune deck, then recycle it. Do one of the following based on its domain:[Fury] — Deal 2 to an enemy unit here and 1 to all other enemy units here.[Mind] — Draw 1.[Order] — Stun an enemy unit."
+},
 "variants": [
 {
 "k": "normal",
@@ -4839,6 +6851,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b916326fdcf61af4630d953c7540a4aa97e6db01-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "3",
+"pow": "1",
+"txt": "Each player discards their hand, then draws 4."
+},
 "variants": [
 {
 "k": "normal",
@@ -4859,6 +6879,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a7fe105f40df66525be51bd18e25506945a7b027-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "5",
+"pow": "1",
+"might": "5",
+"tags": [
+"Jinx",
+"Zaun"
+],
+"txt": "When you discard one or more cards, ready me and give me +1 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -4889,6 +6922,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f26462174fd01407f25f7d49a70862d2b9af35cc-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "8",
+"pow": "3",
+"txt": "[Action] (Play on your turn or in showdowns.) Choose an enemy unit at a battlefield. Take control of it and recall it. (Send it to your base. This isn't a move.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -4909,6 +6950,14 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dd8433e77e46ca77aaf0be35d1774218d9a2f037-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "0",
+"pow": "1",
+"txt": "[Exhaust]: [Reaction] — [Add] [Chaos]. (Abilities that add resources can't be reacted to.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -4929,6 +6978,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f5ba378ce4dad16d17e001814e091d5f484f2681-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "5",
+"pow": "1",
+"might": "4",
+"tags": [
+"Yasuo",
+"Ionia"
+],
+"txt": "[Ganking] (I can move from battlefield to battlefield.) The third time I move in a turn, you score 1 point."
+},
 "variants": [
 {
 "k": "normal",
@@ -4959,6 +7021,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7f5585dcd3e9c7866e3b99cb169a0404ea4c010f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "3",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Give two friendly units each +2 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -4984,6 +7053,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ced53bc3fb15f263471067fc3868295b09e62a07-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "3",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) As you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost. Give a unit +3 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -5009,6 +7085,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c1c2c08fa0032a245c1ffee6ba29fff2826bd468-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "4",
+"might": "6",
+"tags": [
+"Noxus"
+],
+"txt": "As an additional cost to play me, kill a friendly unit."
+},
 "variants": [
 {
 "k": "normal",
@@ -5034,6 +7121,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/49338a4b31727c6ef50e7dbc54e7004dcd2b6f4c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "2",
+"pow": "1",
+"txt": "Each player kills one of their units."
+},
 "variants": [
 {
 "k": "normal",
@@ -5059,6 +7154,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Poro"
+],
+"txt": "[Assault] (+1 [Might] while I'm an attacker.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5084,6 +7190,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b41107b7456a2a38d203983b1e504e3789d6b6ea-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "3",
+"might": "2",
+"tags": [
+"Piltover"
+],
+"txt": "When you play me, play a 1 [Might] Recruit unit token here."
+},
 "variants": [
 {
 "k": "normal",
@@ -5109,6 +7226,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8e6a76d28590bcd835b0a9a1e806fe0fa6883141-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "2",
+"txt": "When you play this, play a 1 [Might] Recruit unit token at your base. Kill this: Recycle up to 4 cards from trashes."
+},
 "variants": [
 {
 "k": "normal",
@@ -5134,6 +7258,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0437ab8a0b67f43ef5483a103bbae9e57fd05822-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "2",
+"pow": "1",
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) [Action] (Play on your turn or in showdowns.) Kill a unit at a battlefield. Its controller draws 2."
+},
 "variants": [
 {
 "k": "normal",
@@ -5159,6 +7291,11 @@
 "cat": "Rune",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -5194,6 +7331,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/29e062c4a38c0be12056568a2f8563557e2611c6-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "5",
+"might": "5",
+"tags": [
+"Pirate",
+"Bilgewater"
+],
+"txt": "[Assault] (+1 [Might] while I'm an attacker.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5219,6 +7368,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/75b6ce420888035b566c3795cabe0999a9a918b0-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "2",
+"might": "1",
+"tags": [
+"Bird",
+"Freljord"
+],
+"txt": "[Deathknell] — Channel 1 rune exhausted. (When I die, get the effect.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5244,6 +7405,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/19ad6a0e743b56021b9651a2105034a488e172e8-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "2",
+"might": "2",
+"tags": [
+"Trifarian",
+"Noxus"
+],
+"txt": "[Legion] — When you play me, buff me. (If I don't have a buff, I get a +1 [Might] buff. Get the effect if you've played another card this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5269,6 +7442,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f0c9ddb2af7a0d4991938cf1e3058eb0f5d2e357-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "3",
+"pow": "1",
+"might": "3",
+"tags": [
+"Elite",
+"Demacia"
+],
+"txt": "[Legion] — When you play me, play two 1 [Might] Recruit unit tokens here. (Get the effect if you've played another card this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5294,6 +7480,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6bcff5c718cfcff1c2466bf5e1a2a1ea9a9cf09b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "4",
+"might": "4",
+"tags": [
+"Elite",
+"Demacia"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -5319,6 +7516,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b7cddc717b886bb955b900ffaae4db9154a19280-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "2",
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) [Action] (Play on your turn or in showdowns.) Stun a friendly unit and an enemy unit at the same battlefield. (They don't deal combat damage this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5344,6 +7548,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fc6ab617f1ce20c82ed76dc6446d42d416c08b34-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "5",
+"pow": "2",
+"txt": "[Action] (Play on your turn or in showdowns.) When any unit takes damage this turn, kill it."
+},
 "variants": [
 {
 "k": "normal",
@@ -5369,6 +7581,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/45a69adf92b6951c8c8fa974273c22aade312068-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "3",
+"might": "3",
+"tags": [
+"Trifarian",
+"Noxus"
+],
+"txt": "When I move to a battlefield, play a 1 [Might] Recruit unit token here. (It is also at the battlefield.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5394,6 +7618,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bb56433bc032fd31a957923c43babc48b66db24c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "6",
+"pow": "1",
+"might": "5",
+"tags": [
+"Mount Targon"
+],
+"txt": "When you play me, buff me. Then, if I am at a battlefield, buff all other friendly units there. (To buff a unit, give it a +1 [Might] buff if it doesn't already have one.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5419,6 +7655,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "2",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) You may kill a gear. Draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -5444,6 +7688,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/02fd791fdaa7d1c63221655e889fb412de103ca2-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "5",
+"pow": "1",
+"might": "4",
+"tags": [
+"Mount Targon"
+],
+"txt": "When you play me, choose an enemy unit. If it is stunned, kill it. Otherwise, stun it. (It doesn't deal combat damage this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5469,6 +7725,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c8aebd03c8722d485ebfc38774488778c756ff5c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "4",
+"pow": "2",
+"might": "4",
+"tags": [
+"Spirit",
+"Shadow Isles"
+],
+"txt": "When you play me, you may play a unit costing no more than [Energy 3] and no more than [Rainbow] from your trash, ignoring its cost."
+},
 "variants": [
 {
 "k": "normal",
@@ -5494,6 +7763,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d4f746c396df48623ef8a4df763b5deb47f59339-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "1",
+"txt": "If a combat where you are the attacker ends in a tie, recall ALL units instead. (Send them to base. This isn't a move. Ties are calculated after combat damage is dealt.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5519,6 +7795,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9718c666cbf789a572760c826d0a06b26b787ae5-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "2",
+"txt": "When a buffed friendly unit dies, buff another friendly unit. (If it doesn't have a buff, it gets a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5544,6 +7827,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a21e2ffee47ecdd1575bf48edb8c2a84722cc6b9-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "4",
+"pow": "2",
+"txt": "Kill a unit."
+},
 "variants": [
 {
 "k": "normal",
@@ -5569,6 +7860,17 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ec0be8d2a79196b689fccf9ee42ce8baa7e9c35e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "4",
+"might": "3",
+"tags": [
+"Piltover"
+],
+"txt": "When you play me, spend any number of buffs. For each buff spent, channel 1 rune exhausted."
+},
 "variants": [
 {
 "k": "normal",
@@ -5589,6 +7891,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1183be5effc6275f17da09b983feb36632752af4-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "6",
+"pow": "4",
+"might": "8",
+"tags": [
+"Spirit",
+"Shadow Isles"
+],
+"txt": "As you play me, you may kill any number of friendly units as an additional cost. Reduce my cost by [Order] for each killed this way. [Deflect] (Opponents must pay [Rainbow] to choose me with a spell or ability.) [Ganking] (I can move from battlefield to battlefield.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5609,6 +7924,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/24d4d1997e6a5b145412e402fc69399d590ecda0-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "4",
+"might": "4",
+"tags": [
+"Fiora",
+"Demacia"
+],
+"txt": "While I'm [Mighty], I have [Deflect], [Ganking], and [Shield]. (I'm Mighty while I have 5+ [Might].)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5629,6 +7956,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bda7514aefa94ac3f368690cdd2d0f955d44c089-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "6",
+"pow": "3",
+"txt": "[Action] (Play on your turn or in showdowns.) Give friendly units +5 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -5649,6 +7984,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/00bc15bc1c2f5b8e6d1713819998df1c04864dcb-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "8",
+"pow": "2",
+"might": "6",
+"tags": [
+"Dragon",
+"Demacia"
+],
+"txt": "When you play me, kill an enemy unit."
+},
 "variants": [
 {
 "k": "normal",
@@ -5669,6 +8017,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/aca8664b334f2fa40cc7bae2811dd4e1b4f06388-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "6",
+"pow": "1",
+"might": "6",
+"tags": [
+"Vi",
+"Ionia"
+],
+"txt": "[Vision] (When you play me, look at the top card of your Main Deck. You may recycle it.) When you recycle one or more cards, buff a friendly unit. (If it doesn't have a buff, it gets a +1 [Might] buff. Runes aren't cards.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5689,6 +8050,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/df3497ce6a602da554813340f572240675c7f0e2-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "3",
+"pow": "1",
+"might": "3",
+"tags": [
+"Spirit",
+"Karthus",
+"Shadow Isles"
+],
+"txt": "Your [Deathknell] effects trigger an additional time."
+},
 "variants": [
 {
 "k": "normal",
@@ -5709,6 +8084,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ec1b8b98e1ca7a34939322883309c71605bb8bc5-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "6",
+"pow": "2",
+"txt": "Starting with the next player, each other player chooses a unit you don't control that hasn't been chosen for this spell. Kill those units."
+},
 "variants": [
 {
 "k": "normal",
@@ -5729,6 +8112,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/39a1e121031cfb4bdb009b071ed5d70411966cd9-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "4",
+"pow": "1",
+"might": "4",
+"tags": [
+"Leona",
+"Mount Targon"
+],
+"txt": "[Shield] (+1 [Might] while I'm a defender.) When I attack, stun an enemy unit here. (It doesn't deal combat damage this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5759,6 +8155,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ad15d4ff89548e83dcede9b209b12233652cf3a1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "5",
+"pow": "1",
+"might": "4",
+"tags": [
+"Piltover"
+],
+"txt": "[Deathknell] — Play three 1 [Might] Recruit unit tokens into your base. (When I die, get the effect.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5779,6 +8187,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bd43f1dcef824b66f1af994b59b961fc3705f9c3-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "4",
+"pow": "1",
+"might": "5",
+"tags": [
+"Sett",
+"Ionia"
+],
+"txt": "[Tank] (I must be assigned combat damage first.) I get +1 [Might] for each buffed friendly unit at my battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -5809,6 +8230,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/25f3a9fa33201278ebf475b2d02dae8c0c0cb20c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "3",
+"pow": "1",
+"might": "3",
+"tags": [
+"Shen",
+"Ionia"
+],
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve, including to a battlefield you control.) [Shield 2] (+2 [Might] while I'm a defender.) [Tank] (I must be assigned combat damage first.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5829,6 +8263,13 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b4e6a1e32878a7d5fe4e40869c83e47ea08de7c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "3",
+"txt": "[Energy 1][Order], [Exhaust]: Kill a friendly unit. Look at the top 5 cards of your Main Deck. You may banish a unit from among them that has Might up to 1 more than the killed unit and play it, ignoring its cost. Then recycle the rest."
+},
 "variants": [
 {
 "k": "normal",
@@ -5849,6 +8290,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b71cf13a07074a6eccbe88ae6c74133d989cb68-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "6",
+"pow": "1",
+"might": "6",
+"tags": [
+"Trifarian",
+"Darius",
+"Noxus"
+],
+"txt": "[Legion] — When you play me, ready me. (Get the effect if you've played another card this turn) Other friendly units have +1 [Might] here."
+},
 "variants": [
 {
 "k": "normal",
@@ -5879,6 +8334,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/995778eea2e24fdc62ade38c2baa25b9f1e6ab79-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "7",
+"pow": "2",
+"txt": "Each player chooses 2 units, 2 gear, 2 runes, and 2 cards in their hands. Recycle the rest."
+},
 "variants": [
 {
 "k": "normal",
@@ -5899,6 +8362,14 @@
 "cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e6fbd41d69bc0d235ea7993d2e9fa74e75e17dff-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "0",
+"pow": "1",
+"txt": "[Exhaust]: [Reaction] — [Add] [Order]. (Abilities that add resources can't be reacted to.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5919,6 +8390,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ab390d6d074c3f07abba000cc166faa1796ec464-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "4",
+"pow": "1",
+"might": "4",
+"tags": [
+"Viktor",
+"Zaun"
+],
+"txt": "When another non-Recruit unit you control dies, play a 1 [Might] Recruit unit token into your base."
+},
 "variants": [
 {
 "k": "normal",
@@ -5949,6 +8433,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury",
+"Mind"
+],
+"tags": [
+"Kai'Sa"
+],
+"txt": "[Exhaust]: [Reaction] — [Add] [Rainbow]. Use only to play spells. (Abilities that add resources can't be reacted to.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -5989,6 +8483,18 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8df37f633d3da734f3f2d85808a7cb9eadec1b04-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury",
+"Mind"
+],
+"en": "7",
+"pow": "3",
+"tags": [
+"Kai'Sa"
+],
+"txt": "Do this 6 times: Deal 2 to a unit. (You can choose different units)."
+},
 "variants": [
 {
 "k": "normal",
@@ -6009,6 +8515,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8ef9c1827ccbba313d4591275e831854afffa5b1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury",
+"Body"
+],
+"tags": [
+"Volibear"
+],
+"txt": "When you play a [Mighty] unit, you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+ [Might].)"
+},
 "variants": [
 {
 "k": "normal",
@@ -6049,6 +8565,18 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d86c4137cc7f77f103cd7d6228125df8cb9a54e1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury",
+"Body"
+],
+"en": "6",
+"pow": "2",
+"tags": [
+"Volibear"
+],
+"txt": "Choose a friendly unit in your base. Deal damage equal to its Might to all enemy units at a battlefield, then move your unit there."
+},
 "variants": [
 {
 "k": "normal",
@@ -6069,6 +8597,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f57c14381b126e9f5a7b5bc4913151cb24c14fc3-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury",
+"Chaos"
+],
+"tags": [
+"Jinx"
+],
+"txt": "At start of your Beginning Phase, draw 1 if you have one or fewer cards in your hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -6109,6 +8647,18 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/95d6fd4d7944e759cfe7ee5e208fa329b719333b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury",
+"Chaos"
+],
+"en": "4",
+"pow": "1",
+"tags": [
+"Jinx"
+],
+"txt": "Deal 5 to a unit. When you conquer, you may discard 1 to return this from your trash to your hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -6129,6 +8679,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5b9a904048b7fb936377844ec2d31564b7fedf81-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury",
+"Order"
+],
+"tags": [
+"Darius"
+],
+"txt": "[Exhaust]: [Reaction], [Legion] — [Add] [Energy 1]. (Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -6169,6 +8729,18 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/57f646b0393b58b657cfabf66357d9fc4a34e046-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury",
+"Order"
+],
+"en": "4",
+"pow": "1",
+"tags": [
+"Darius"
+],
+"txt": "[Action] (Play on your turn or in showdowns.) Choose a unit. Kill it the next time it takes damage this turn. [Legion] — Kill it now instead. (Get the effect if you've played another card this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -6189,6 +8761,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/56457c7986d3f140b7123a988149cc30a83493a7-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm",
+"Mind"
+],
+"tags": [
+"Ahri"
+],
+"txt": "When an enemy unit attacks a battlefield you control, give it -1 [Might] this turn, to a minimum of 1 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -6229,6 +8811,17 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7ad9d6a46a1c54080d54950a0044da3a82e32b45-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm",
+"Mind"
+],
+"en": "3",
+"tags": [
+"Ahri"
+],
+"txt": "[Hidden] (Hide now for [Rainbow] to react with later for [Energy 0].) [Action] (Play on your turn or in showdowns.) Kill any number of units at a battlefield with total Might 4 or less."
+},
 "variants": [
 {
 "k": "normal",
@@ -6249,6 +8842,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ffe064e002d3b9a366748eb85102a769b2545835-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm",
+"Body"
+],
+"tags": [
+"Lee Sin"
+],
+"txt": "[Energy 1], [Exhaust]: Buff a friendly unit. (If it doesn't have a buff, it gets a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -6289,6 +8892,18 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7f4cbd4fb340cc13b3fbe0ec0db706464d9b29f4-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm",
+"Body"
+],
+"en": "4",
+"pow": "1",
+"tags": [
+"Lee Sin"
+],
+"txt": "Move an enemy unit. Then choose another enemy unit at its destination. They deal damage equal to their Mights to each other."
+},
 "variants": [
 {
 "k": "normal",
@@ -6309,6 +8924,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/33e3d5596de0f560087d40414d62b8245d1dbb0d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm",
+"Chaos"
+],
+"tags": [
+"Yasuo"
+],
+"txt": "[Energy 2], [Exhaust]: Move a friendly unit to or from your base."
+},
 "variants": [
 {
 "k": "normal",
@@ -6349,6 +8974,18 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e7e6dc840210124825f787095541a66ae5cea178-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm",
+"Chaos"
+],
+"en": "3",
+"pow": "2",
+"tags": [
+"Yasuo"
+],
+"txt": "[Action] (Play on your turn or in showdowns.) Ready a friendly unit. It deals damage equal to its Might to an enemy unit at a battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -6369,6 +9006,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/822b8bc7987a47498550708b18ef166b121fd620-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm",
+"Order"
+],
+"tags": [
+"Leona"
+],
+"txt": "When you stun one or more enemy units, buff a friendly unit. (If it doesn't have a buff, it gets a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -6409,6 +9056,18 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a572f0bc3ed1bd47c5759d36f5b951b15338e57e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm",
+"Order"
+],
+"en": "3",
+"pow": "2",
+"tags": [
+"Leona"
+],
+"txt": "[Action] (Play on your turn or in showdowns.) Stun an enemy unit at a battlefield. You may move a friendly unit to that enemy unit's battlefield. (A stunned unit doesn't deal combat damage this turn.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -6429,6 +9088,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9723181e3392bb61c2aabc804a44f7b0558cedf1-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind",
+"Chaos"
+],
+"tags": [
+"Teemo"
+],
+"txt": "You may pay [Energy 1] to hide a card with [Hidden] instead of [Rainbow]. [Energy 1], [Exhaust]: Put a Teemo unit you own into your hand from your Champion Zone or the board."
+},
 "variants": [
 {
 "k": "normal",
@@ -6469,6 +9138,18 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3a1f70e49f1fdbac907a3395f517e96717e8afea-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind",
+"Chaos"
+],
+"en": "2",
+"pow": "1",
+"tags": [
+"Teemo"
+],
+"txt": "Return up to two cards with [Hidden] from your trash to your hand. You can hide ignoring costs this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -6489,6 +9170,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind",
+"Order"
+],
+"tags": [
+"Viktor"
+],
+"txt": "[Energy 1], [Exhaust]: Play a 1 [Might] Recruit unit token."
+},
 "variants": [
 {
 "k": "normal",
@@ -6529,6 +9220,18 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b449170ba312711c82708d1fea2b044822ce5eaa-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind",
+"Order"
+],
+"en": "2",
+"pow": "1",
+"tags": [
+"Viktor"
+],
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Choose a battlefield. Give friendly units there +1 [Might] this turn and enemy units there -1 [Might] this turn, to a minimum of 1 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -6549,6 +9252,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e0635cebc3dd8ee5355dbbc090ca27ebeacebad7-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body",
+"Chaos"
+],
+"tags": [
+"Miss Fortune"
+],
+"txt": "[Exhaust]: Give a unit [Ganking] this turn. (It can move from battlefield to battlefield.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -6589,6 +9302,17 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/96ed7f6b121a7f46003534393350838efe2776f0-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body",
+"Chaos"
+],
+"en": "1",
+"tags": [
+"Miss Fortune"
+],
+"txt": "[Action] (Play on your turn or in showdowns.) Pay any amount of [Rainbow] to deal that much damage to all enemy units at a battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -6609,6 +9333,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b132becb843b2cf418cb110ead64758f49f51554-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body",
+"Order"
+],
+"tags": [
+"Sett"
+],
+"txt": "When a buffed unit you control would die, you may pay [Rainbow] and exhaust me to spend its buff and recall it exhausted instead. (Send it to base. This isn't a move.) When you conquer, ready me."
+},
 "variants": [
 {
 "k": "normal",
@@ -6649,6 +9383,18 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c9b6f7a7cca1589fb53276f74ac8bc547b31e5ec-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body",
+"Order"
+],
+"en": "1",
+"pow": "1",
+"tags": [
+"Sett"
+],
+"txt": "Buff a friendly unit in your base, then move it to a battlefield. (If it doesn't have a buff, it gets a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -6669,6 +9415,12 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7c3362dc6e6e6fb724ef31b061a44d2976f5b01f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"might": "1",
+"tags": [
+"Recruit"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -6691,6 +9443,12 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c168ca334739090a060710dfc440982c3462ac8c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"might": "1",
+"tags": [
+"Recruit"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -6713,6 +9471,12 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d93ec9a524a2989b9d7ef23c6fc02e8ce39959c2-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"might": "1",
+"tags": [
+"Recruit"
+]
+},
 "variants": [
 {
 "k": "normal",
@@ -6735,6 +9499,13 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/055892752559d2d3d32e76f491a7a0b540e1a669-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"might": "3",
+"tags": [
+"Fae"
+],
+"txt": "[Temporary] (Kill me at the start of your Beginning Phase, before scoring.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -6760,6 +9531,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2392529560dc9af72596c6fc65b4c0356bbc44d1-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you hold here, play a 1 [Might] Recruit unit token in your base."
+},
 "variants": [
 {
 "k": "normal",
@@ -6785,6 +9559,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9301593f3800e68427469d38181b578a672473c3-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "Increase the points needed to win the game by 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -6810,6 +9587,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3e9f659a32e390b45bc87a01bdd6af4a8a3565f7-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When a unit moves from here, give it +1 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -6835,6 +9615,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/538f93a34006c4afaddb890cbc75b4db222f1783-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "You may hide an additional card here."
+},
 "variants": [
 {
 "k": "normal",
@@ -6860,6 +9643,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/45363bbd907f4f3717868cb04b3cfed814b3bb32-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you defend here, choose a unit. It gains [Shield 2] this combat. (+2 [Might] while it's a defender.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -6885,6 +9671,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1574863000ab23d69cbd388a32b1a09f29f78d5f-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you hold here, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -6910,6 +9699,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2f29ea42fb3e1c8ce05d2e82f2a2fe0d45851953-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you hold here, you may return your Chosen Champion from your trash to your Champion Zone if it is empty."
+},
 "variants": [
 {
 "k": "normal",
@@ -6935,6 +9727,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8767d9ed30e2873d3fa1045f973be229da56175d-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you conquer here, you may spend a buff to draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -6960,6 +9755,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c03ed3ddf8b764963e4b0745e86a12a5ebcef2a3-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you hold here, buff a unit here. (If it doesn't have a buff, it gets a +1 [Might] buff.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -6985,6 +9783,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/649437d1dec8abcaae4fbbef64f06b8b679a8c2f-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "At the start of each player's first Beginning Phase, that player channels 1 rune."
+},
 "variants": [
 {
 "k": "normal",
@@ -7010,6 +9811,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/364af10bac81e6ffb8658b0dc0db551608d207ce-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you defend here, you may move a friendly unit here to base."
+},
 "variants": [
 {
 "k": "normal",
@@ -7035,6 +9839,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6b7d867487efcbefa8c3d67043a839497ec50388-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you hold here, activate the conquer effects of units here."
+},
 "variants": [
 {
 "k": "normal",
@@ -7060,6 +9867,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9b795e7a2af421aabc01dc6f35c0b5d547fe3c0e-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you conquer here, recycle one of your runes."
+},
 "variants": [
 {
 "k": "normal",
@@ -7085,6 +9895,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/05adde1d8ab40e2a2f832a89ac5c9174ee78796f-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you hold here, you may channel 1 rune exhausted."
+},
 "variants": [
 {
 "k": "normal",
@@ -7110,6 +9923,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6ff1b34ad231645910f670496e1662de0b545a44-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you conquer here, ready 2 runes at the end of this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -7135,6 +9951,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2afd8bdfdd42b1595af0746a6c6b92879ac770d6-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "At the start of each player's first Beginning Phase, that player gains 1 point."
+},
 "variants": [
 {
 "k": "normal",
@@ -7160,6 +9979,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f14fe78f2b7f3909eadb07bce24bd582e190653d-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you conquer here, look at the top two cards of your Main Deck. You may recycle one or both of them. Put those you don't back in any order."
+},
 "variants": [
 {
 "k": "normal",
@@ -7185,6 +10007,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/82a30070a1461db889539b4b4b3c678990e19b6c-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When a player chooses a friendly unit here with a spell for the first time each turn, they draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -7210,6 +10035,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f9ca8d04cb269ad99bca7e6dae874cad1bec336a-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you hold here, if you have 7+ units here, you win the game."
+},
 "variants": [
 {
 "k": "normal",
@@ -7235,6 +10063,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3788cf718e716e35a7fa20ec1dc56991644e6484-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "Units here have +1 [Might]. (This includes attackers.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -7260,6 +10091,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f374b90a0bec11a5f423e7d4ebd869ab1a146471-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "Units can't move from here to base."
+},
 "variants": [
 {
 "k": "normal",
@@ -7285,6 +10119,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/14a52a367fd41fd84745e050e62d1f281f733467-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "Spells and abilities affecting units here each deal 1 Bonus Damage. (Each instance of damage the spell deals is increased by 1.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -7310,6 +10147,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/aba557a4053fd76c6aa95b2b907ec682bad70d9f-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "Units here have [Ganking]. (They can move from battlefield to battlefield.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -7335,6 +10175,9 @@
 "cat": "Champ de bataille",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/458ee40086c77b43b98c2decbaf33a4aa2359bb9-1038x744.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"txt": "When you conquer here, discard 1, then draw 1."
+},
 "variants": [
 {
 "k": "normal",

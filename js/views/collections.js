@@ -1,6 +1,6 @@
 // Collections : tuiles par extension, classeur d'une extension (saisie rapide, ajout par numéros),
 // et catalogue complet pour ouvrir une extension pas encore dans ma collection.
-import { scope, filter } from '../app.js';
+import { scope, scopeName, filter } from '../app.js';
 import { loadIndex, LICENCES, searchCards, setCodes } from '../catalogue.js';
 import { auth } from '../store.js';
 import {
@@ -9,6 +9,7 @@ import {
 } from '../state.js';
 import { esc, eur, html, thumb, toast, openSheet, plural, dateFr } from '../ui.js';
 import { withData, bindCards, setHref, cardRow } from './common.js';
+import { exportCards } from '../export.js';
 
 // ---------------------------------------------------------------- liste des extensions
 // Rangées par licence puis par bloc (série TCGdex : Méga-Évolution, Écarlate et Violet…), blocs repliables.
@@ -110,10 +111,19 @@ export async function viewCollections() {
         ${b.list.map(tileHtml).join('')}</details>`;
     }
   }
-  node.innerHTML = `<div class="tools"><input class="inp grow" id="cs" type="search" placeholder="Extension, carte, numéro…" value="${esc(colQ)}" aria-label="Rechercher dans ma collection"></div>
+  node.innerHTML = `<div class="tools"><input class="inp grow" id="cs" type="search" placeholder="Extension, carte, numéro…" value="${esc(colQ)}" aria-label="Rechercher dans ma collection"><button class="btn ghost" id="cx" type="button">Exporter</button></div>
     <div id="cres"></div><div id="ccat"></div><div id="cblocs">${body}</div>
     <p class="note" style="text-align:center"><a href="#/catalogue">Parcourir tout le catalogue</a> pour ajouter une autre extension.</p>`;
 
+  node.querySelector('#cx').addEventListener('click', async (e) => {
+    const b = e.currentTarget;
+    b.disabled = true;
+    try {
+      const { how, cards, copies } = await exportCards(data, filter.lic === 'all' && filter.ext === 'all' ? 'toutes' : await scopeName());
+      if (how === 'telecharge') toast(`${plural(cards, 'carte')} (${plural(copies, 'exemplaire')}) : fichier dans les téléchargements`);
+    } catch (err) { if (err?.name !== 'AbortError') toast(`Export impossible : ${err?.message || err}`); }
+    b.disabled = false;
+  });
   node.querySelectorAll('details.bloc').forEach((d) => d.addEventListener('toggle', () => {
     if (colQ.trim()) return; // ouverture forcée pendant une recherche : pas mémorisée
     const c = closedBlocs();

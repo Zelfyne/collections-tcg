@@ -75,6 +75,24 @@ def image(x, w=600):
     return f"{url}&w={w}&fm=webp" if url else ""
 
 
+def plain(rich):
+    """Texte de règles sans balises : « :rb_might: » → [Might], « :rb_rune_fury: » → [Fury]."""
+    t = ((rich or {}).get("richText") or {}).get("body") or ""
+    t = html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>|</p>\s*<p>", " ", t)))
+    t = re.sub(r":rb_(?:rune_)?([a-z0-9_]+):", lambda m: "[" + m.group(1).replace("_", " ").capitalize() + "]", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def game(x):
+    """Données de jeu, pour l'export d'un deck : domaines, coûts, puissance, tags, texte (anglais)."""
+    val = lambda k: ((x.get(k) or {}).get("value") or {}).get("label", "")
+    g = {"dom": [v["label"] for v in (x.get("domain") or {}).get("values") or [] if v["id"] != "colorless"],
+         "en": val("energy"), "pow": val("power"), "might": val("might") or val("mightBonus"),
+         "tags": (x.get("tags") or {}).get("tags") or [],
+         "txt": " ".join(t for t in (plain(x.get("text")), plain(x.get("effect"))) if t)}
+    return {k: v for k, v in g.items() if v}
+
+
 def build(sid, en, fr, size, prods):
     gcode, exp = SETS[sid]
     cm, added = {}, {}
@@ -138,9 +156,13 @@ def build(sid, en, fr, size, prods):
                 if not v.get("cm"):
                     missing.append(f"{num} {display_name(base)} [{v['label']}]")
             cat = re.sub(r"\s*\(.*\)$", "", ctype(f).get("label", ""))
-            cards.append({"id": f"{sid}-{num}", "num": str(num), "name": display_name(base), "rarity": rar, "cat": cat,
-                          "img": image(base), "imgLang": "en", "variants": variants})
-    cards.sort(key=lambda c: int(c["num"]))
+            cat = {"Unit": "Unité", "Spell": "Sort", "Gear": "Équipement", "Legend": "Légende", "Battlefield": "Champ de bataille"}.get(cat, cat)
+            # carte qui n'existe qu'en « spéciale » (VEN-SP3) : numéro SP3, distinct de la carte n° 3
+            n = f"SP{num}" if code(base)[0] else str(num)
+            cards.append({"id": f"{sid}-{n.lower()}", "num": n, "name": display_name(base), "rarity": rar, "cat": cat,
+                          "img": image(base), "imgLang": "en", "game": game(base), "variants": variants})
+    cards.sort(key=lambda c: (c["num"].startswith("SP"), int(c["num"].removeprefix("SP"))))
+    assert len({c["id"] for c in cards}) == len(cards), "identifiants en double"
     path = ROOT / "sources" / "riftbound" / f"{sid}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({"code": gcode, "cards": cards}, ensure_ascii=False, indent=0), encoding="utf-8")

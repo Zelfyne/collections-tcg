@@ -5,7 +5,7 @@
  * - Images des cartes (TCGdex, Scryfall) : cache d'abord, conservées pour le hors-ligne.
  * - Supabase et le reste : réseau direct.
  */
-const VERSION = 'v27';
+const VERSION = 'v28';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data-v1';
 const IMG = 'img-v1';
@@ -24,6 +24,7 @@ const SHELL_FILES = [
   './js/import.js',
   './js/config.js',
   './js/files.js',
+  './js/export.js',
   './js/backup.js',
   './js/state.js',
   './js/store.js',

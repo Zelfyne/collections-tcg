@@ -9,6 +9,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/532d75dc36a16eb5954253a77366fcceac7aec62-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "5",
+"pow": "1",
+"might": "4",
+"tags": [
+"Annie",
+"Noxus"
+],
+"txt": "Your spells and abilities deal 1 Bonus Damage. (Each instance of damage they deal is increased by 1.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -29,6 +42,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a7a34129e64f0296bf2da166c2b06ed156d568db-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "6",
+"pow": "1",
+"txt": "Deal 3 to all enemy units at a battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -54,6 +75,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/46e4eaada1412f9b6c24751bdb3932c6a51e905f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury"
+],
+"en": "2",
+"txt": "[Action] (Play on your turn or in showdowns.) Deal 2 to a unit at a battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -79,6 +107,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5508566c8f05f09492148faa803332a731095eb7-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "5",
+"pow": "1",
+"might": "4",
+"tags": [
+"Master Yi",
+"Ionia"
+],
+"txt": "While you have 8+ runes, I have +4 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -99,6 +140,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7664b03bb107954195153d9f2f86c5d63682fa4b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm"
+],
+"en": "6",
+"pow": "1",
+"might": "6",
+"tags": [
+"Ionia",
+"Bird"
+],
+"txt": "[Shield] (+1 [Might] while I'm a defender.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -124,6 +178,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a0d10edf30abb6fde21f5d386e9a7db3c1b0a098-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind"
+],
+"en": "6",
+"pow": "1",
+"might": "5",
+"tags": [
+"Lux",
+"Demacia"
+],
+"txt": "When you play a spell that costs [Energy 5] or more, give me +3 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
@@ -144,6 +211,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/67c22dc29a7a28dabe0f169a7848c25bef1fbda4-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "6",
+"pow": "1",
+"might": "5",
+"tags": [
+"Elite",
+"Garen",
+"Demacia"
+],
+"txt": "[Assault 2], [Shield 2] (+2 [Might] while I'm an attacker or defender.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -164,6 +245,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4568ab827fdcd42d6bb86b1c2de6182e286c9ee9-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "6",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Give a friendly unit +3 [Might] this turn. Then choose an enemy unit. They deal damage equal to their Mights to each other."
+},
 "variants": [
 {
 "k": "normal",
@@ -189,6 +278,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0e16976cd6d7ee5a874be9351b428671990fbd25-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body"
+],
+"en": "7",
+"pow": "1",
+"might": "6",
+"tags": [
+"Master Yi",
+"Ionia"
+],
+"txt": "[Ganking] (I can move from battlefield to battlefield.) I enter ready."
+},
 "variants": [
 {
 "k": "normal",
@@ -209,6 +311,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44eb968cf0c54e75970588b69eef5c5f5ccc9b24-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "4",
+"pow": "1",
+"might": "3",
+"tags": [
+"Annie",
+"Noxus"
+],
+"txt": "When you play me, return a spell from your trash to your hand."
+},
 "variants": [
 {
 "k": "normal",
@@ -229,6 +344,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Chaos"
+],
+"en": "2",
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Move up to 2 friendly units to base."
+},
 "variants": [
 {
 "k": "normal",
@@ -254,6 +376,14 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/026f851a703601fce4142c0791e913377c170b47-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "6",
+"pow": "1",
+"txt": "[Action] (Play on your turn or in showdowns.) Kill a unit at a battlefield."
+},
 "variants": [
 {
 "k": "normal",
@@ -279,6 +409,20 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cbf2c12d69a86566e4cda07050b2d4495e40187e-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "6",
+"pow": "1",
+"might": "5",
+"tags": [
+"Elite",
+"Garen",
+"Demacia"
+],
+"txt": "Other friendly units have +1 [Might] here."
+},
 "variants": [
 {
 "k": "normal",
@@ -299,6 +443,18 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/17d0793ad495727e67bb1c94ae0e11cd4705870f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "4",
+"might": "2",
+"tags": [
+"Lux",
+"Demacia"
+],
+"txt": "[Exhaust]: [Reaction] — [Add] [Energy 2]. Use only to play spells. (Abilities that add resources can't be reacted to.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -319,6 +475,13 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/81d1c47459606f7b627778cce9b5f0e44d80f7fa-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "6",
+"txt": "[Action] (Play on your turn or in showdowns.) Play four 1 [Might] Recruit unit tokens. (They can be played to your base or to battlefields you control.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -344,6 +507,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4ce467c1d51a65ab4fbae918dca38ae90b510844-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Order"
+],
+"en": "6",
+"pow": "1",
+"might": "5",
+"tags": [
+"Elite",
+"Demacia"
+],
+"txt": "I enter ready."
+},
 "variants": [
 {
 "k": "normal",
@@ -369,6 +545,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/89963e1d1cffd69c620fb5d6b037f50d5c334463-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury",
+"Chaos"
+],
+"tags": [
+"Annie"
+],
+"txt": "At the end of your turn, ready 2 runes."
+},
 "variants": [
 {
 "k": "normal",
@@ -389,6 +575,19 @@
 "cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/74f8bc78573b33d9979b0e9c121b858d770a490c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Fury",
+"Chaos"
+],
+"en": "8",
+"pow": "2",
+"might": "7",
+"tags": [
+"Annie"
+],
+"txt": "When you play me, deal 3 to all units at battlefields."
+},
 "variants": [
 {
 "k": "normal",
@@ -409,6 +608,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm",
+"Body"
+],
+"tags": [
+"Master Yi"
+],
+"txt": "While a friendly unit defends alone, it gets +2 [Might]."
+},
 "variants": [
 {
 "k": "normal",
@@ -429,6 +638,17 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/18c0818cbbfdf26a1237b4f7703b1f035f47b014-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Calm",
+"Body"
+],
+"en": "4",
+"tags": [
+"Master Yi"
+],
+"txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Choose a friendly unit. The next time it dies this turn, recall it exhausted instead. (Send it to base. This isn't a move.)"
+},
 "variants": [
 {
 "k": "normal",
@@ -449,6 +669,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44885d811b70621b188d9813b2b10b5cff1b81e6-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind",
+"Order"
+],
+"tags": [
+"Lux"
+],
+"txt": "When you play a spell that costs [Energy 5] or more, draw 1."
+},
 "variants": [
 {
 "k": "normal",
@@ -469,6 +699,17 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4558a2dc1bb1f1b8a73ec0d82244654e84b12687-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Mind",
+"Order"
+],
+"en": "8",
+"tags": [
+"Lux"
+],
+"txt": "[Action] (Play on your turn or in showdowns.) Deal 8 to a unit."
+},
 "variants": [
 {
 "k": "normal",
@@ -489,6 +730,16 @@
 "cat": "Légende",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e7185deb46f17770802d06aeddfe3b929afff880-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body",
+"Order"
+],
+"tags": [
+"Garen"
+],
+"txt": "When you conquer, if you have 4+ units at that battlefield, draw 2."
+},
 "variants": [
 {
 "k": "normal",
@@ -509,6 +760,18 @@
 "cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/986782271be078c184a8d1c196e375106459c6c5-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
+"game": {
+"dom": [
+"Body",
+"Order"
+],
+"en": "5",
+"pow": "1",
+"tags": [
+"Garen"
+],
+"txt": "[Action] (Play on your turn or in showdowns.) Give friendly units +2 [Might] this turn."
+},
 "variants": [
 {
 "k": "normal",
