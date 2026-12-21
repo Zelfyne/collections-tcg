@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-21T09:40:26Z",
+"generated": "2026-12-21T21:10:42Z",
 "date": "2026-12-21",
 "priceGuides": {
 "pokemon": "2026-12-21T02:46:58+0100",
@@ -13,7 +13,7 @@
 "magic": "f28e19d4a7",
 "op": "ea4cf1d0b4",
 "pokemon": "17a26a8329",
-"riftbound": "cd71bcceec",
+"riftbound": "21ab1549bb",
 "swu": "2e3b55662d",
 "topps": "8238ab4b61",
 "wow": "537ad874eb"
@@ -4139,7 +4139,7 @@
 "logo": "",
 "symbol": "",
 "priced": 295,
-"v": "495bc88831",
+"v": "542315c4ea",
 "pv": "1da5358e7a",
 "months": [
 "2026-12"
@@ -4158,7 +4158,7 @@
 "logo": "",
 "symbol": "",
 "priced": 24,
-"v": "730fc12aaf",
+"v": "d5f783792d",
 "pv": "7c6c956ea8",
 "months": [
 "2026-12"
@@ -4177,7 +4177,7 @@
 "logo": "",
 "symbol": "",
 "priced": 234,
-"v": "41ae3cc21b",
+"v": "ae443a5a6a",
 "pv": "7713231d24",
 "months": [
 "2026-12"
@@ -4196,7 +4196,7 @@
 "logo": "",
 "symbol": "",
 "priced": 225,
-"v": "3f9ad9dcbb",
+"v": "06639b03ee",
 "pv": "8afd04c8f4",
 "months": [
 "2026-12"
@@ -4215,7 +4215,7 @@
 "logo": "",
 "symbol": "",
 "priced": 172,
-"v": "529274e023",
+"v": "02da9cbb94",
 "pv": "113737136b",
 "months": [
 "2026-12"
@@ -4232,9 +4232,9 @@
 "cards": 182,
 "logo": "",
 "symbol": "",
-"priced": 176,
-"v": "81171fa2cc",
-"pv": "7d2464eae2",
+"priced": 182,
+"v": "8709278b72",
+"pv": "91c88ccd6f",
 "months": [
 "2026-12"
 ]
