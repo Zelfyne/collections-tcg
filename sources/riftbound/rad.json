@@ -80,7 +80,7 @@
 "imgLang": "en",
 "game": {
 "dom": [
-"Body"
+"Fury"
 ],
 "en": "3",
 "might": "3",
@@ -174,10 +174,13 @@
 "num": "6",
 "name": "Scorched Earth",
 "rarity": "Commun",
-"cat": "",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e646f9850571e20eca22e07af5d4dd68813fdd19-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
+"dom": [
+"Fury"
+],
 "en": "4",
 "pow": "1",
 "txt": "[Action] (Play on your turn or in showdowns.) Deal 5 damage split among units at a single battlefield."
@@ -204,7 +207,7 @@
 "num": "7",
 "name": "Rally for War",
 "rarity": "Commun",
-"cat": "Équipement",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/09c0fc35d8f4b72f58a95d1745b99c4133d02513-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -270,10 +273,13 @@
 "num": "9",
 "name": "Antagonistic Apparatus",
 "rarity": "Peu commun",
-"cat": "",
+"cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5be775464c8b897501317c6d32fd60c8b962b5c2-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
+"dom": [
+"Fury"
+],
 "en": "6",
 "pow": "1",
 "might": "3",
@@ -366,7 +372,7 @@
 "num": "12",
 "name": "Runeblade Anvil",
 "rarity": "Peu commun",
-"cat": "Unité",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/11e2ddea70ec4dd8e562681a1ab1dfbc2b2dca0f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -507,7 +513,7 @@
 "num": "16",
 "name": "Coalesced Energy",
 "rarity": "Rare",
-"cat": "Sort",
+"cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/59e551045ca75d932ff76c4820d873d4a2cde9e8-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -721,10 +727,13 @@
 "num": "22",
 "name": "Whirling Twirligig",
 "rarity": "Épique",
-"cat": "",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a05ff95e5bb933664e09656973c72f4d39d8e701-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
+"dom": [
+"Fury"
+],
 "en": "4",
 "pow": "1",
 "txt": "[Exhaust]: Play a Gold gear token exhausted. (It has \"[Reaction][>] Kill this, [Exhaust]: [Add] [Rainbow].\") Kill a friendly gear, [Exhaust]: Play a 1 [Might] Recruit unit token. Kill a friendly unit, [Exhaust]: Play a 3 [Might] Mech unit token."
@@ -824,7 +833,7 @@
 "num": "25",
 "name": "Consult the Heavens",
 "rarity": "Commun",
-"cat": "Unité",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/120b20ee26d221cea31f510090cef037e74c023f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -856,10 +865,13 @@
 "num": "26",
 "name": "Entrenched Boar",
 "rarity": "Commun",
-"cat": "",
+"cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8d8688f43e219f7f4b5f5fd17cff204dcebc3bdc-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
+"dom": [
+"Calm"
+],
 "en": "2",
 "might": "2",
 "txt": "You may have me enter ready. If you do, I can't move this turn."
@@ -1081,7 +1093,7 @@
 "num": "33",
 "name": "Command: Attack",
 "rarity": "Peu commun",
-"cat": "Équipement",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b025756992e22af480902e13b01e25acbc747221-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -1114,7 +1126,7 @@
 "num": "34",
 "name": "Hunker Down",
 "rarity": "Peu commun",
-"cat": "",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/111c518590b17919e5b851ef6c713c7eb7504ae2-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -1146,7 +1158,7 @@
 "num": "35",
 "name": "Invigorating Bloom",
 "rarity": "Peu commun",
-"cat": "Unité",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/66d4436ef5d7a7a81c60ee9b1b3ebae06162b7d2-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -1288,7 +1300,7 @@
 "num": "39",
 "name": "Ephemeral Ward",
 "rarity": "Rare",
-"cat": "Unité",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d2e562a1b69a42ebd9c8f95a9420750f45aca5dc-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -1345,10 +1357,13 @@
 "num": "41",
 "name": "Hush",
 "rarity": "Rare",
-"cat": "",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
+"dom": [
+"Calm"
+],
 "en": "1",
 "pow": "2",
 "txt": "[Reaction] (Play any time, even before spells and abilities resolve.) Counter a spell with Power cost [Rainbow][Rainbow] or more."
@@ -1453,7 +1468,7 @@
 "num": "44",
 "name": "Hunting Blind",
 "rarity": "Épique",
-"cat": "Unité",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0a625c22d828c83302132b0465dceb3ab11a08bc-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -1527,7 +1542,7 @@
 "num": "46",
 "name": "Resplendent Rostrum",
 "rarity": "Épique",
-"cat": "Sort",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/df1c12e65cc3c63c96fb6c96b2071795f37f30a6-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -1555,10 +1570,13 @@
 "num": "47",
 "name": "Fanfare",
 "rarity": "Commun",
-"cat": "",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/75a3d8fbfd8caeabfd5be38513a6624c61f5230f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
+"dom": [
+"Mind"
+],
 "en": "3",
 "txt": "The next three times you play a unit this turn, draw 1."
 },
@@ -1616,10 +1634,13 @@
 "num": "49",
 "name": "Industrious Mechsmith",
 "rarity": "Commun",
-"cat": "",
+"cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c8f6b4191874f23b522566f8ebeeb6e5ee18eb7f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
+"dom": [
+"Mind"
+],
 "en": "4",
 "might": "1",
 "txt": "When you play me, play a 3 [Might] Mech unit token here."
@@ -1846,7 +1867,7 @@
 "num": "56",
 "name": "Improvised Projectile",
 "rarity": "Peu commun",
-"cat": "Équipement",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ecbb970f955b8e12369921f30ad08cab04e59a3f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -1946,12 +1967,12 @@
 "num": "59",
 "name": "Supernova",
 "rarity": "Peu commun",
-"cat": "Unité",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bea8e402f99b0afb5af1b19c0ee8ea34052e736f-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
 "dom": [
-"Order"
+"Mind"
 ],
 "en": "9",
 "pow": "1",
@@ -2062,7 +2083,7 @@
 "imgLang": "en",
 "game": {
 "dom": [
-"Calm"
+"Mind"
 ],
 "en": "5",
 "pow": "1",
@@ -2131,7 +2152,7 @@
 "num": "64",
 "name": "Scrutinizing Scope",
 "rarity": "Rare",
-"cat": "Sort",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6a028fc372c14dda73864aba3d3e84063f6da98d-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -2304,7 +2325,7 @@
 "num": "69",
 "name": "Zero Point Inflection",
 "rarity": "Épique",
-"cat": "Sort",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5e0646270d27f9fa78f4c3a637695e5cdeb8ee67-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -2369,7 +2390,7 @@
 "imgLang": "en",
 "game": {
 "dom": [
-"Order"
+"Body"
 ],
 "en": "1",
 "might": "0",
@@ -2397,7 +2418,7 @@
 "num": "72",
 "name": "Overloaded Traveler",
 "rarity": "Commun",
-"cat": "Sort",
+"cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6db2839d8702b15ab62413028c0321c75e87801c-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -2910,7 +2931,7 @@
 "num": "87",
 "name": "Portable Portal",
 "rarity": "Rare",
-"cat": "Unité",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/dba5c879aae5c614198eb8408e0104a1b0618102-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -3247,7 +3268,7 @@
 "num": "97",
 "name": "Siren of the Shallows",
 "rarity": "Commun",
-"cat": "Sort",
+"cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e666029dcebc507cc80435eee17db435305d1361-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -3377,7 +3398,7 @@
 "num": "101",
 "name": "An Offer You Can't Refuse",
 "rarity": "Peu commun",
-"cat": "Équipement",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f724f95257abeacee82c774eff64973b56035357-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -3474,10 +3495,13 @@
 "num": "104",
 "name": "Pitiless Stalker",
 "rarity": "Peu commun",
-"cat": "",
+"cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fc61b244fb3ed01d61617c3c2633a71424604130-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
+"dom": [
+"Chaos"
+],
 "en": "5",
 "pow": "1",
 "might": "5",
@@ -3602,7 +3626,7 @@
 "num": "108",
 "name": "Bushwhack Trap",
 "rarity": "Rare",
-"cat": "Unité",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/120762e23a599ee14d3f88856fcf707154338fb0-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -4021,7 +4045,7 @@
 "num": "120",
 "name": "Meticulous Restorationist",
 "rarity": "Commun",
-"cat": "Équipement",
+"cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ee50fbf5e902e7109a3d54b417edc440b5a37198-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -4057,10 +4081,13 @@
 "num": "121",
 "name": "One-Two Punch",
 "rarity": "Commun",
-"cat": "",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1f246286c658d44dc4e7d51c158b2f822da39825-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
+"dom": [
+"Order"
+],
 "en": "3",
 "txt": "[Action] (Play on your turn or in showdowns.) [Buff] a friendly unit and [Stun] an enemy unit. (Give the friendly unit a +1 [Might] buff if it doesn't have one. The enemy unit doesn't deal combat damage this turn.)"
 },
@@ -4120,10 +4147,13 @@
 "num": "123",
 "name": "Protector's Shield",
 "rarity": "Commun",
-"cat": "",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/97618bc30e9b65a2e5223e6f94db58d7098d30a6-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
+"dom": [
+"Order"
+],
 "en": "2",
 "pow": "1",
 "might": "1",
@@ -4151,12 +4181,12 @@
 "num": "124",
 "name": "Burn Away",
 "rarity": "Peu commun",
-"cat": "Équipement",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/751629a34ee6ba6476ce2f0a821b9f84b5562acd-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
 "dom": [
-"Body"
+"Order"
 ],
 "en": "3",
 "pow": "1",
@@ -4254,7 +4284,7 @@
 "num": "127",
 "name": "Rousing Display",
 "rarity": "Peu commun",
-"cat": "",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/18aa7cab082fd0e293260bcf480a1a76d12b64d9-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -4352,7 +4382,7 @@
 "num": "130",
 "name": "Battlefield Armorer",
 "rarity": "Rare",
-"cat": "Sort",
+"cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eb04c39763de8fb8e56153d1f0e4f799e15dced9-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -4380,7 +4410,7 @@
 "num": "131",
 "name": "Demacian Illuminators",
 "rarity": "Rare",
-"cat": "Sort",
+"cat": "Unité",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/127c2700ee4e2557dfd463ed84c45f4600ad9723-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
@@ -4486,10 +4516,13 @@
 "num": "134",
 "name": "Raucous Anthem",
 "rarity": "Rare",
-"cat": "",
+"cat": "Sort",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0c307d5f4785efc4f0a4c8e486b53735f8cf04aa-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {
+"dom": [
+"Order"
+],
 "en": "7",
 "pow": "1",
 "txt": "Ready your units and give them +3 [Might] this turn."
@@ -4539,7 +4572,7 @@
 "num": "136",
 "name": "Dockside Lock-Up",
 "rarity": "Épique",
-"cat": "Unité",
+"cat": "Équipement",
 "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4f477ccc474cb16e4e9d681b388f0673f77fae5b-744x1039.png?accountingTag=RB&w=600&fm=webp",
 "imgLang": "en",
 "game": {

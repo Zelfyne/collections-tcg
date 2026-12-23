@@ -27,6 +27,18 @@ SETS = {"ogn": ("OGN", 6286), "ogs": ("OGS", 6289), "sfd": ("SFD", 6399), "unl":
         "ven": ("VEN", 6587), "rad": ("RAD", 6659)}
 SUFFIX = {"": (0, None), "a": (1, ("alt", "Art alternatif")), "*": (2, ("signature", "Signature"))}
 
+# Radiance : la galerie donne un type ou un domaine faux ou absent pour ces cartes (constaté le 23/12/2026) ;
+# valeurs lues sur l'image officielle de chaque carte. numéro -> (type, domaine)
+U, S, E = "Unité", "Sort", "Équipement"
+FIX = {"rad": {
+    3: (U, "Fury"), 6: (S, "Fury"), 7: (S, "Fury"), 9: (U, "Fury"), 12: (E, "Fury"), 16: (U, "Fury"), 22: (E, "Fury"),
+    25: (S, "Calm"), 26: (U, "Calm"), 33: (S, "Calm"), 34: (S, "Calm"), 35: (E, "Calm"), 39: (E, "Calm"), 41: (S, "Calm"),
+    44: (E, "Calm"), 46: (E, "Calm"), 47: (S, "Mind"), 49: (U, "Mind"), 56: (S, "Mind"), 59: (S, "Mind"), 62: (E, "Mind"),
+    64: (E, "Mind"), 69: (E, "Mind"), 71: (E, "Body"), 72: (U, "Body"), 87: (E, "Body"), 97: (U, "Chaos"),
+    101: (S, "Chaos"), 104: (U, "Chaos"), 108: (E, "Chaos"), 120: (U, "Order"), 121: (S, "Order"), 123: (E, "Order"),
+    124: (S, "Order"), 127: (S, "Order"), 130: (U, "Order"), 131: (U, "Order"), 134: (S, "Order"), 136: (E, "Order"),
+}}
+
 
 def items(loc):
     req = urllib.request.Request(GALLERY.format(loc=loc), headers={"User-Agent": UA})
@@ -157,10 +169,14 @@ def build(sid, en, fr, size, prods):
                     missing.append(f"{num} {display_name(base)} [{v['label']}]")
             cat = re.sub(r"\s*\(.*\)$", "", ctype(f).get("label", ""))
             cat = {"Unit": "Unité", "Spell": "Sort", "Gear": "Équipement", "Legend": "Légende", "Battlefield": "Champ de bataille"}.get(cat, cat)
+            g = game(base)
+            if not code(base)[0] and num in FIX.get(sid, {}):
+                cat, dom = FIX[sid][num]
+                g = {"dom": [dom], **{k2: v2 for k2, v2 in g.items() if k2 != "dom"}}
             # carte qui n'existe qu'en « spéciale » (VEN-SP3) : numéro SP3, distinct de la carte n° 3
             n = f"SP{num}" if code(base)[0] else str(num)
             cards.append({"id": f"{sid}-{n.lower()}", "num": n, "name": display_name(base), "rarity": rar, "cat": cat,
-                          "img": image(base), "imgLang": "en", "game": game(base), "variants": variants})
+                          "img": image(base), "imgLang": "en", "game": g, "variants": variants})
     cards.sort(key=lambda c: (c["num"].startswith("SP"), int(c["num"].removeprefix("SP"))))
     assert len({c["id"] for c in cards}) == len(cards), "identifiants en double"
     path = ROOT / "sources" / "riftbound" / f"{sid}.json"
