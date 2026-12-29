@@ -3,10 +3,13 @@
 // sur l'image filmée et on cherche la plus proche. Le calcul doit rester identique des deux côtés.
 // Pas de DOM ici : ce module tourne dans un worker (js/scan-worker.js) et se teste avec Node.
 
+import { WASM } from './scan-simd.js';
+
 export const FORMAT = 1;
 const W = 12, H = 16, CW = 6, CH = 8;
 const NL = W * H, NC = CW * CH * 2, RAW = NL + NC, DIM = 128, WORDS = DIM / 32;
 const RATIO = 88 / 63; // hauteur / largeur d'une carte
+const SLOTS = 2048, KEEP = 64; // empreintes gardées pendant l'examen d'une image
 
 /** Seuils : ressemblance minimale, et avance minimale sur la première carte vraiment différente. */
 export const MIN_SCORE = 0.48, MIN_MARGIN = 0.1;
@@ -23,7 +26,10 @@ export function readDb(meta, buf) {
   const cards = Array.from({ length: n }, () => []);
   for (const [set, rows] of meta.sets) for (const [id, vk, k] of rows) cards[k]?.push({ set, id, vk });
   if (n !== Math.floor(n) || !cards.at(-1)?.length) throw new Error('Données de reconnaissance incomplètes.');
-  const db = { n, cards, mu: head.subarray(0, RAW), P: head.subarray(RAW), Q: new Int8Array(n * DIM), N: new Float32Array(n), B: new Int32Array(n * WORDS) };
+  const db = memory(n);
+  db.cards = cards;
+  db.mu.set(head.subarray(0, RAW));
+  db.P.set(head.subarray(RAW));
   for (let k = 0; k < n; k++) {
     const q = db.Q.subarray(k * DIM, (k + 1) * DIM);
     let s = 0;
@@ -33,6 +39,62 @@ export function readDb(meta, buf) {
   }
   return db;
 }
+
+/** Tableaux de la base ; dans la mémoire du module WebAssembly quand le navigateur le permet (5 à 10 fois plus rapide). */
+function memory(n) {
+  let at = 0;
+  const lay = (bytes) => { const o = at; at = (at + bytes + 15) & ~15; return o; };
+  let bin = null;
+  try { bin = SIMD && new WebAssembly.Module(Uint8Array.from(atob(WASM), (c) => c.charCodeAt(0))); } catch (e) { /* calcul en JavaScript */ }
+  const mem = bin && new WebAssembly.Memory({ initial: 20 });
+  const x = bin && new WebAssembly.Instance(bin, { env: { memory: mem } }).exports;
+  if (x) lay(x.__heap_base.value);
+  const o = { mu: lay(RAW * 4), P: lay(RAW * DIM * 4), Q: lay(n * DIM), N: lay(n * 4), B: lay(n * 16), near: lay(n * 2), from: lay(n * 2), D: lay(SLOTS * DIM * 4), S: lay(16) };
+  const db = { n, x, mem, o, end: at, used: 0, cache: new Map(), room: 0 };
+  view(db, mem ? grow(mem, at) : new ArrayBuffer(at));
+  return db;
+}
+let SIMD = true;
+/** Pour les tests : comparer avec le calcul en JavaScript. */
+export const useSimd = (on) => { SIMD = on; };
+function grow(mem, bytes) {
+  const more = Math.ceil((bytes - mem.buffer.byteLength) / 65536);
+  if (more > 0) mem.grow(more);
+  return mem.buffer;
+}
+function view(db, b) {
+  const { n, o } = db;
+  db.mu = new Float32Array(b, o.mu, RAW); db.P = new Float32Array(b, o.P, RAW * DIM);
+  db.Q = new Int8Array(b, o.Q, n * DIM); db.N = new Float32Array(b, o.N, n); db.B = new Int32Array(b, o.B, n * WORDS);
+  db.near = new Uint16Array(b, o.near, n); db.from = new Uint16Array(b, o.from, n);
+  db.D = new Float32Array(b, o.D, SLOTS * DIM); db.S = new Int32Array(b, o.S, WORDS);
+}
+/** Nouvelle image à examiner. */
+function load(f, db) {
+  if (db.frame === f) return;
+  db.frame = f;
+  db.cache.clear(); db.used = 0;
+  if (!db.x) return;
+  const n = f.w * f.h, px = db.end, src = px + n * 16;
+  if (n > db.room) { view(db, grow(db.mem, src + n * 4)); db.room = n; }
+  new Uint8Array(db.mem.buffer, src, n * 4).set(f.data);
+  db.x.init(db.o.mu, db.o.P, db.o.Q, db.o.N, db.o.B, db.o.near, db.o.from, px);
+  db.x.frame(src, n);
+}
+/** Empreinte de la zone p, calculée une seule fois par cadrage (au 1/8 de point près) : rend sa place dans db.D. */
+function feat(f, p, db) {
+  load(f, db);
+  const key = ((Math.round((p.cx + 512) * 8) * 16384 + Math.round((p.cy + 512) * 8)) * 16384 + Math.round(p.w * 8)) * 8192 + Math.round((p.r + 8) * 500);
+  let i = db.cache.get(key);
+  if (i !== undefined) return i;
+  if (db.used === SLOTS) { db.cache.clear(); db.used = KEEP; } // les premières places servent au balayage en cours
+  i = db.used++;
+  if (db.x) db.x.describe(db.o.D + i * DIM * 4, f.w, f.h, p.cx, p.cy, p.w, Math.cos(p.r), Math.sin(p.r));
+  else describe(f, p, db, db.D.subarray(i * DIM, (i + 1) * DIM));
+  db.cache.set(key, i);
+  return i;
+}
+const simAt = (db, k, i) => (db.x ? db.x.sim(k, db.o.D + i * DIM * 4) : sim(db, k, db.D.subarray(i * DIM, (i + 1) * DIM)));
 
 /** Signes des nombres, 32 par entier : premier tri très rapide. */
 function bits(v, B, o) {
@@ -105,19 +167,18 @@ function sim(db, k, d) {
   return a * db.N[k];
 }
 
-const buf = new Float32Array(DIM);
 const move = (p, d) => ({ cx: p.cx + d[0] * p.w, cy: p.cy + d[1] * p.w, w: p.w * d[2], r: p.r + d[3] });
 
 /** Ajuste le cadrage au plus près de la carte k. */
 export function refine(f, p, k, db, rounds = 3, step = 1) {
-  let v = sim(db, k, describe(f, p, db, buf));
+  let v = simAt(db, k, feat(f, p, db));
   const st = [0.03 * step, 0.03 * step, 0.035 * step, 0.035 * step];
   for (let n = 0; n < rounds; n++) {
     for (let i = 0; i < 4; i++) {
       for (const s of [-1, 1]) {
         const d = [0, 0, 1, 0];
         d[i] += s * st[i];
-        const q = move(p, d), z = sim(db, k, describe(f, q, db, buf));
+        const q = move(p, d), z = simAt(db, k, feat(f, q, db));
         if (z > v) { v = z; p = q; break; }
       }
     }
@@ -131,11 +192,15 @@ for (const s of [0.92, 1, 1.08]) for (const y of [-0.07, 0, 0.07]) for (const x 
 
 /** Meilleure carte pour la zone p : {k, v, p, margin, alt:[k…]} ; alt = cartes à l'illustration quasi identique. */
 export function search(f, p, db, top = 24) {
-  const { n, B } = db, near = new Uint16Array(n).fill(999), from = new Uint8Array(n), count = new Uint32Array(DIM + 1), D = [];
-  const go = (turn) => GRID.forEach((g, i) => {
-    const d = describe(f, { ...move(p, g), r: p.r + turn }, db, new Float32Array(DIM)), q = new Int32Array(WORDS), c = i + (turn ? 128 : 0);
-    D[c] = d;
-    bits(d, q, 0);
+  load(f, db);
+  db.cache.clear(); db.used = 0;
+  const { n } = db, count = new Uint32Array(DIM + 1), { near, from } = db;
+  near.fill(999);
+  const go = (turn) => GRID.forEach((g) => {
+    const c = feat(f, { ...move(p, g), r: p.r + turn }, db);
+    bits(db.D.subarray(c * DIM, (c + 1) * DIM), db.S, 0);
+    if (db.x) return db.x.scan(db.o.S, n, c);
+    const { B, S: q } = db;
     for (let k = 0, o = 0; k < n; k++, o += WORDS) {
       let h = 0;
       for (let w = 0; w < WORDS; w++) h += pop(B[o + w] ^ q[w]);
@@ -149,20 +214,21 @@ export function search(f, p, db, top = 24) {
     let lim = 0;
     for (let t = 0; lim < DIM && (t += count[lim]) < 300;) lim++;
     const l = [];
-    for (let k = 0; k < n; k++) if (near[k] <= lim) l.push({ k, v: sim(db, k, D[from[k]]) });
+    for (let k = 0; k < n; k++) if (near[k] <= lim) l.push({ k, v: simAt(db, k, from[k]) });
     return l.sort((a, b) => b.v - a.v).slice(0, top);
   };
   go(0);
   let l = leaders();
   if (l[0].v < 0.3) { go(Math.PI); l = leaders(); } // carte rangée à l'envers
-  return judge(f, l.map(({ k }) => ({ k, p: { ...move(p, GRID[from[k] & 127]), r: p.r + (from[k] & 128 ? Math.PI : 0) } })), db);
+  return judge(f, l.map(({ k }) => ({ k, p: { ...move(p, GRID[from[k] % 27]), r: p.r + (from[k] >= 27 ? Math.PI : 0) } })), db);
 }
 
 /** Départage des candidates [{k, p}] : cadrage affiné vite pour toutes, puis à fond pour les meilleures. */
 export function judge(f, list, db) {
   const byV = (a, b) => b.v - a.v;
   const quick = list.map((x) => refine(f, x.p, x.k, db, 2)).sort(byV);
-  const r = quick.slice(0, 9).map((x) => refine(f, x.p, x.k, db, 3, 0.5)).sort(byV);
+  // les candidates loin derrière ne rattraperont pas la première : inutile de les affiner
+  const r = quick.slice(0, 9).map((x) => (x.v > quick[0].v - 0.16 ? refine(f, x.p, x.k, db, 3, 0.5) : x)).sort(byV);
   const b = r[0], own = db.Q.subarray(b.k * DIM, (b.k + 1) * DIM);
   const same = (x) => db.cards[x.k].some((c) => db.cards[b.k].some((e) => c.id === e.id && c.set === e.set));
   const twin = (x) => same(x) || sim(db, x.k, own) * db.N[b.k] > TWIN; // autre version, ou réédition avec la même image
@@ -170,52 +236,132 @@ export function judge(f, list, db) {
   return { ...b, margin: b.v - (other ? other.v : 0), alt: r.filter((x) => x !== b && twin(x) && x.v > b.v - 0.06).map((x) => x.k), list: quick };
 }
 
+/** Cadrages essayés tant qu'aucune carte n'est trouvée : [décalage x, y (en largeurs de carte), échelle], du plus au moins probable. */
+const TRY = [];
+for (const z of [1, 0.85, 1.17]) for (const [x, y] of [[0, 0], [0.22, 0], [-0.22, 0], [0, 0.22], [0, -0.22], [0.22, 0.22], [-0.22, -0.22], [0.22, -0.22], [-0.22, 0.22]]) TRY.push([x, y, z]);
+TRY.sort((a, b) => Math.hypot(a[0], a[1], a[2] - 1) - Math.hypot(b[0], b[1], b[2] - 1));
+const TRY1 = [...TRY, [0, 0, 0.72], [0, 0, 0.6], [0.2, 0, 0.72], [-0.2, 0, 0.72], [0, 0.2, 0.72], [0, -0.2, 0.72]]; // carte seule : souvent tenue plus loin
+const NUDGE = [[0, 0], [0.1, 0], [-0.1, 0], [0, 0.1], [0, -0.1]];
+const HOLD = 800, TRIES = 6, AGAIN = 500; // après TRIES échecs, un essai toutes les AGAIN ms
+
 /**
  * Suivi d'une grille de cases d'une image à l'autre. Une carte est affichée quand deux images successives
  * donnent la même réponse (ou une seule, très nette) ; ensuite on ne vérifie plus qu'elle, ce qui est rapide.
+ * Le cadrage n'a pas besoin d'être exact : on en essaie plusieurs, puis la première carte trouvée donne la place des autres.
+ * Une carte perdue de vue un instant (main qui tremble, reflet) reste affichée HOLD ms, le temps de la retrouver.
  */
 export class Tracker {
-  constructor(db) { this.db = db; this.cells = []; this.next = 0; }
+  constructor(db) { this.db = db; this.reset(); }
+
+  reset() { this.cells = []; this.next = 0; this.tried = 0; this.last = null; this.fit = null; }
+
+  /** La page a bougé nettement (page tournée) : on oublie les cartes perdues et on redonne sa chance à chaque case. */
+  moved() { this.cells.forEach((c) => { c.n = 0; c.was = null; }); this.tried = 0; }
+
+  /** Rien trouvé encore, et tous les cadrages n'ont pas été essayés deux fois. */
+  probing() { return !this.fit && this.tried < 2 * TRY1.length + this.cells.length; }
+
+  /** Où en est chaque case : 'ok' reconnue, 'empty' pochette vide, 'out' hors de l'image, 'unknown' rien trouvé après plusieurs essais, 'search'. */
+  states() { return this.cells.map((c) => (c.hit ? 'ok' : c.empty ? 'empty' : c.out ? 'out' : c.n >= TRIES && !this.probing() ? 'unknown' : 'search')); }
 
   /** cells : [{cx, cy, w}] attendues ; budget : temps de calcul par image (ms). */
   step(f, cells, budget = 220, now = () => performance.now()) {
     const t0 = now(), S = this.cells;
-    if (S.length !== cells.length) { this.cells = cells.map(() => ({})); return this.step(f, cells, budget, now); }
+    if (S.length !== cells.length) { this.reset(); this.cells = cells.map(() => ({ n: 0 })); return this.step(f, cells, budget, now); }
+    const lose = (i) => { S[i] = { was: S[i].hit, until: t0 + HOLD, n: 0 }; };
     S.forEach((c, i) => {
       if (!c.hit) return;
       const r = refine(f, c.hit.p, c.hit.k, this.db, 2, 0.7);
-      const far = Math.hypot(r.p.cx - cells[i].cx, r.p.cy - cells[i].cy) > cells[i].w * 0.45;
-      if (r.v > MIN_SCORE - 0.03 && r.v > c.hit.v * 0.6 && !far) { c.hit = { ...c.hit, ...r, v: Math.max(r.v, c.hit.v * 0.97) }; c.miss = 0; }
-      else if (++c.miss > 2) S[i] = {};
+      if (r.v > MIN_SCORE - 0.03 && r.v > c.hit.v * 0.6) { c.hit = { ...c.hit, ...r, v: Math.max(r.v, c.hit.v * 0.97) }; c.miss = 0; }
+      else if (++c.miss > 2) lose(i);
     });
-    const shift = drift(cells, S);
-    for (let n = 0; n < cells.length; n++) {
+    this.settle(cells, S);
+    for (let n = 0, jobs = Math.max(cells.length, 6); n < jobs; n++) {
       const i = this.next++ % cells.length, c = S[i];
-      if (c.hit) continue;
+      if (c.hit || c.seen === f || (c.n >= TRIES && t0 - c.at < AGAIN && !this.probing())) continue; // une seule réponse par image
       if (n && now() - t0 > budget) { this.next--; break; }
+      const keep = { was: c.was, until: c.until }, fit = this.fit;
+      let at;
+      if (fit && (fit.n > 1 || !(c.n & 1))) { // une seule carte trouvée peut être une fausse piste : on continue aussi à chercher ailleurs
+        at = fit.at(cells[i]);
+        const [x, y] = NUDGE[c.n % NUDGE.length];
+        at = { ...at, cx: at.cx + x * at.w, cy: at.cy + y * at.w };
+        const out = Math.max(-at.cx + at.w * 0.12, at.cx + at.w * 0.12 - f.w, -at.cy + at.w * RATIO * 0.12, at.cy + at.w * RATIO * 0.12 - f.h) > 0;
+        if (out) { S[i] = { ...keep, out: true, n: 0 }; continue; }
+      } else {
+        // une hypothèse différente par case : quelques images suffisent à les passer toutes en revue
+        const L = cells.length > 1 ? TRY : TRY1, h = this.tried++;
+        if (h < cells.length) at = (this.last || guess([0, 0, 1], cells, f)).at(cells[i]);
+        else at = guess(L[(h - cells.length + 1) % L.length], cells, f).at(cells[i]);
+      }
+      if (flat(f, at)) { S[i] = { ...keep, empty: true, n: 0 }; continue; }
       // deuxième image : on ne redépartage que les candidates de la première, c'est bien plus rapide
-      const r = c.list ? judge(f, c.list, this.db) : search(f, { ...shift(cells[i]), r: 0 }, this.db);
-      const ok = r.v >= MIN_SCORE && r.margin >= MIN_MARGIN;
-      if (ok && ((r.v > 0.62 && r.margin > 0.2) || c.maybe === r.k)) S[i] = { hit: { ...r, list: null }, miss: 0 };
-      else S[i] = ok ? { maybe: r.k, list: r.list } : {};
+      const r = c.list ? judge(f, c.list, this.db) : search(f, at, this.db);
+      const near = !fit || fit.n < 2 || Math.hypot(r.p.cx - at.cx, r.p.cy - at.cy) < at.w * 0.3;
+      const ok = near && r.v >= MIN_SCORE && r.margin >= MIN_MARGIN;
+      if (ok && ((r.v > 0.62 && r.margin > 0.2) || c.maybe === r.k)) {
+        S[i] = { hit: { ...r, list: null }, miss: 0 };
+        this.settle(cells, S);
+      } else S[i] = ok ? { ...keep, maybe: r.k, list: r.list, n: (c.n || 0) + 1, seen: f } : { ...keep, n: (c.n || 0) + 1, at: t0 };
     }
-    return this.cells.map((c) => c.hit || null);
+    return S.map((c) => c.hit || (c.was && t0 < c.until ? { ...c.was, held: true } : null));
+  }
+
+  /** Cale la grille sur les cartes trouvées, et écarte celles qui ne tombent pas à leur place. */
+  settle(cells, S) {
+    const had = this.fit;
+    for (;;) {
+      const pts = S.map((c, i) => c.hit && { i, c: cells[i], p: c.hit.p }).filter(Boolean);
+      this.fit = layout(cells, pts);
+      if (!this.fit) break;
+      const off = pts.map((q) => { const e = this.fit.at(q.c); return { i: q.i, d: Math.hypot(e.cx - q.p.cx, e.cy - q.p.cy) / e.w + Math.abs(q.p.w / e.w - 1) }; }).sort((a, b) => b.d - a.d);
+      let bad = -1;
+      if (off[0].d > 0.4) bad = pts.length > 2 ? off[0].i : pts.sort((a, b) => S[a.i].hit.margin - S[b.i].hit.margin)[0].i; // à deux, on garde la plus nette
+      // deux cases sur la même carte : on garde la mieux placée
+      for (const { i } of off) if (bad < 0 && pts.some((q) => q.i !== i && Math.hypot(q.p.cx - S[i].hit.p.cx, q.p.cy - S[i].hit.p.cy) < q.p.w * 0.5)) bad = i;
+      if (bad < 0) break;
+      S[bad] = { n: 0 };
+    }
+    if (this.fit) this.last = this.fit;
+    if (!!this.fit !== !!had) { this.tried = 0; S.forEach((c) => { if (!c.hit) c.n = 0; }); }
   }
 }
 
-/** Décalage commun de la page d'après les cartes déjà trouvées (position + échelle + biais, amorti). */
-function drift(cells, S) {
-  const pts = [];
-  S.forEach((c, i) => { if (c.hit) pts.push([cells[i], c.hit.p]); });
-  if (!pts.length) return (c) => c;
-  const u = cells[0].w, mx = pts.reduce((a, [c]) => a + c.cx, 0) / pts.length, my = pts.reduce((a, [c]) => a + c.cy, 0) / pts.length;
-  const fit = (get) => {
-    const m = pts.reduce((a, q) => a + get(q), 0) / pts.length;
+/** Grille supposée : décalée de x, y largeurs de carte et agrandie de z autour du centre de l'image. */
+function guess([x, y, z], cells, f) {
+  return { n: 0, at: (c) => ({ cx: f.w / 2 + (c.cx - f.w / 2) * z + x * c.w * z, cy: f.h / 2 + (c.cy - f.h / 2) * z + y * c.w * z, w: c.w * z, r: 0 }) };
+}
+
+const median = (l) => { const s = [...l].sort((a, b) => a - b), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+
+/** Place de toutes les cases d'après les cartes trouvées pts [{c : case, p : position}] : échelle, rotation, décalage, puis écartement réel des pochettes. */
+function layout(cells, pts) {
+  if (!pts.length) return null;
+  const z = median(pts.map(({ c, p }) => p.w / c.w)), r = median(pts.map(({ p }) => p.r - Math.PI * Math.round(p.r / Math.PI))); // carte à l'envers : même place
+  const u = cells[0].w, co = Math.cos(r) * z, si = Math.sin(r) * z, turn = (c) => [c.cx * co - c.cy * si, c.cx * si + c.cy * co];
+  const d = pts.map(({ c, p }) => { const [x, y] = turn(c); return [p.cx - x, p.cy - y]; }), tx = median(d.map((q) => q[0])), ty = median(d.map((q) => q[1]));
+  const mx = pts.reduce((a, q) => a + q.c.cx, 0) / pts.length, my = pts.reduce((a, q) => a + q.c.cy, 0) / pts.length;
+  const slope = (j, t) => {
     let xx = 1, yy = 1, xy = 0, xd = 0, yd = 0; // 1 : amortissement, en largeurs de carte²
-    for (const q of pts) { const x = (q[0].cx - mx) / u, y = (q[0].cy - my) / u, d = get(q) - m; xx += x * x; yy += y * y; xy += x * y; xd += x * d; yd += y * d; }
+    pts.forEach(({ c }, i) => {
+      const x = (c.cx - mx) / u, y = (c.cy - my) / u, e = Math.max(-0.4 * u, Math.min(0.4 * u, d[i][j] - t));
+      xx += x * x; yy += y * y; xy += x * y; xd += x * e; yd += y * e;
+    });
     const det = xx * yy - xy * xy, a = (xd * yy - yd * xy) / det, b = (yd * xx - xd * xy) / det;
-    return (c) => m + a * ((c.cx - mx) / u) + b * ((c.cy - my) / u);
+    return (c) => t + a * ((c.cx - mx) / u) + b * ((c.cy - my) / u);
   };
-  const fx = fit(([c, p]) => p.cx - c.cx), fy = fit(([c, p]) => p.cy - c.cy), fw = pts.reduce((a, [c, p]) => a + p.w / c.w, 0) / pts.length;
-  return (c) => ({ cx: c.cx + fx(c), cy: c.cy + fy(c), w: c.w * fw });
+  const fx = slope(0, tx), fy = slope(1, ty);
+  return { n: pts.length, at: (c) => { const [x, y] = turn(c); return { cx: x + fx(c), cy: y + fy(c), w: c.w * z, r }; } };
+}
+
+/** Zone presque unie : pochette vide, table, mur. */
+function flat(f, p) {
+  let s = 0, s2 = 0, n = 0;
+  for (let y = -0.55; y <= 0.56; y += 0.11) for (let x = -0.4; x <= 0.41; x += 0.1) {
+    const X = Math.round(p.cx + x * p.w), Y = Math.round(p.cy + y * p.w);
+    if (X < 0 || Y < 0 || X >= f.w || Y >= f.h) continue;
+    const i = (Y * f.w + X) * 4, v = 0.3 * f.data[i] + 0.59 * f.data[i + 1] + 0.11 * f.data[i + 2];
+    s += v; s2 += v * v; n++;
+  }
+  return !n || s2 / n - (s / n) ** 2 < 49;
 }

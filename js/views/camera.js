@@ -14,7 +14,7 @@ const GRIDS = { 1: [1, 1, '1 carte'], 4: [2, 2, 'Page de 4'], 9: [3, 3, 'Page de
 
 const S = {
   root: null, lic: null, grid: 9, on: false, stream: null, worker: null, ready: false, busy: false, frame: 0,
-  hits: [], seen: new Map(), info: new Map(), dbs: new Map(), gen: 0,
+  hits: [], st: [], page: null, seen: new Map(), info: new Map(), dbs: new Map(), gen: 0,
 };
 try { Object.assign(S, JSON.parse(localStorage.getItem('ctcg-scan') || '{}')); } catch (e) { /* défaut */ }
 if (!GRIDS[S.grid]) S.grid = 9;
@@ -40,10 +40,10 @@ export async function viewCamera() {
   S.root = html(`<section class="scan">
     <div class="chips" role="group" aria-label="Jeu">${lics.map((l) => `<button class="chip" data-lic="${l}">${esc(LICENCES[l])}</button>`).join('')}</div>
     <div class="seg" role="group" aria-label="Nombre de cartes à l'image">${Object.entries(GRIDS).map(([k, g]) => `<button data-grid="${k}">${g[2]}</button>`).join('')}</div>
-    <div class="stage" id="stage"><video playsinline muted autoplay></video><svg viewBox="0 0 ${FW} ${FH}" aria-hidden="true"></svg><div class="pills"></div>
+    <div class="stage" id="stage"><video playsinline muted autoplay></video><div class="boxes" aria-hidden="true"></div><div class="pills"></div>
       <div class="stmsg"><p id="smsg"></p><button class="btn y" id="sgo">Démarrer la caméra</button></div>
       <button class="btn light" id="light" aria-pressed="false" hidden>Lampe</button></div>
-    <p class="note" id="stip" role="status"></p>
+    <div class="scst" id="scst"><div class="scbar"><i></i></div><p id="stip" role="status"></p></div>
     <div class="scsum"><div><p class="lbl" id="sn"></p><p class="big" id="stot"></p></div><button class="btn ghost" id="sclr">Effacer</button></div>
     <div class="scall" id="sall"></div>
     <div id="slist"></div>
@@ -61,6 +61,7 @@ export async function viewCamera() {
     else if (b.id === 'saddall') addAll();
     else if (b.dataset.glang) { localStorage.setItem(`ctcg-lang-${S.lic}`, b.dataset.glang); S.seen.forEach((o) => { if (o.lic === S.lic) o.sel.lang = null; }); drawSeen(); }
     else if (b.dataset.a) onChoice(e);
+    else if (b.dataset.unk) toast(S.grid === 1 ? 'Carte non reconnue : évitez les reflets, remplissez bien le cadre, et vérifiez le jeu choisi.' : 'Carte non reconnue : évitez les reflets, ou filmez-la seule avec « 1 carte ».', null, 6000);
     else if (b.id === 'light') toggleLight(b);
   });
   // retirer puis remettre la vidéo dans la page la met en pause
@@ -68,6 +69,7 @@ export async function viewCamera() {
   drawControls();
   drawSeen();
   message('Placez vos cartes dans le cadre : le prix s’affiche dessus.', true);
+  status('');
   autostart();
   return S.root;
 }
@@ -95,7 +97,13 @@ function message(text, button = false) {
   q('#smsg').textContent = text || '';
   q('#sgo').hidden = !button;
 }
-const tip = (t) => { if (q('#stip').textContent !== t) q('#stip').textContent = t; };
+/** Ligne d'état sous l'image : texte, avancement (0 à 1), page terminée ou non. */
+function status(t, part = null, done = false) {
+  if (q('#stip').textContent !== t) q('#stip').textContent = t;
+  q('#scst').classList.toggle('done', done);
+  q('.scbar').hidden = part == null;
+  q('.scbar i').style.transform = `scaleX(${part || 0})`;
+}
 
 // ---------------------------------------------------------------- caméra
 async function start() {
@@ -126,10 +134,10 @@ async function start() {
 
 function stop() {
   S.gen++;
-  S.on = false;
+  S.on = false; S.ready = false;
   S.stream?.getTracks().forEach((t) => t.stop());
   S.stream = null;
-  if (S.root) { q('video').srcObject = null; q('#light').hidden = true; clearHits(); }
+  if (S.root) { q('video').srcObject = null; q('#light').hidden = true; clearHits(); status(''); }
 }
 
 async function toggleLight(b) {
@@ -144,14 +152,32 @@ document.addEventListener('visibilitychange', () => {
 });
 
 // ---------------------------------------------------------------- reconnaissance
+/** Lecture d'un gros fichier avec son avancement. */
+async function download(r, size, onPart) {
+  const total = size + 4 * 288 * 129, reader = r.body?.getReader(), parts = []; // en-tête : projection
+  if (!reader) return r.arrayBuffer();
+  let got = 0, at = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    parts.push(value); got += value.length;
+    if (performance.now() - at > 150) { at = performance.now(); onPart(Math.min(1, got / total)); }
+  }
+  const out = new Uint8Array(got);
+  let o = 0;
+  for (const x of parts) { out.set(x, o); o += x.length; }
+  return out.buffer;
+}
+
 async function loadDb() {
   const lic = S.lic, gen = S.gen;
   S.ready = false;
   try {
     const idx = await loadIndex(), info = idx.scan[lic];
     message(`Préparation de ${plural(info.n, 'illustration')} ${LICENCES[lic]}…`);
+    status('Première ouverture : quelques secondes. Ensuite, c’est immédiat.');
     const get = (ext) => fetch(new URL(`empreintes/${lic}.${ext}?v=${info.v}`, DATA)).then((r) => { if (!r.ok) throw new Error('données indisponibles, vérifiez la connexion'); return r; });
-    if (!S.dbs.has(lic)) S.dbs.set(lic, Promise.all([get('json').then((r) => r.json()), get('bin').then((r) => r.arrayBuffer())]));
+    if (!S.dbs.has(lic)) S.dbs.set(lic, Promise.all([get('json').then((r) => r.json()), get('bin').then((r) => download(r, info.n * 64, (x) => { if (lic === S.lic && !S.ready && S.on) message(`Téléchargement des illustrations ${LICENCES[lic]} : ${Math.round(x * 100)} %`); }))]));
     const [meta, buf] = await S.dbs.get(lic);
     if (gen !== S.gen || lic !== S.lic) return;
     if (!S.worker) {
@@ -170,12 +196,13 @@ async function loadDb() {
 }
 
 function onWorker({ data: m }) {
-  if (m.type === 'ready') { S.ready = true; S.busy = false; S.frame++; message(''); tip('Alignez les cartes sur les cases, bien à plat, sans reflet.'); }
+  if (m.type === 'ready') { S.ready = true; S.busy = false; S.frame++; message(''); drawHits(); }
   else if (m.type === 'error') { S.busy = false; stop(); message(m.message, true); }
   else if (m.type === 'hits') {
     S.busy = false;
     if (m.id !== S.frame || !S.on) return; // image d'avant un changement de jeu ou de grille
     S.hits = m.hits;
+    S.st = m.st;
     m.hits.forEach((h) => h && note(h));
     countCopies();
     drawHits();
@@ -185,16 +212,35 @@ function onWorker({ data: m }) {
 const cv = document.createElement('canvas');
 cv.width = FW; cv.height = FH;
 const cx = cv.getContext('2d', { willReadFrequently: true });
-function loop() {
+const M = { at: 0, time: -1, last: null, ref: null, refAt: 0, shaky: 0 }; // rythme et mouvements de l'image
+
+/** Aperçu très réduit de l'image, pour repérer une main qui bouge ou une page tournée. */
+function glance(d) {
+  const o = [];
+  let m = 0;
+  for (let y = 8; y < FH; y += 16) for (let x = 8; x < FW; x += 16) { const v = d[(y * FW + x) * 4 + 1]; o.push(v); m += v; }
+  m /= o.length;
+  return o.map((v) => v - m);
+}
+const gap = (a, b) => (a && b ? a.reduce((s, v, i) => s + Math.abs(v - b[i]), 0) / a.length : 0);
+
+function loop(t) {
   if (!S.worker) return;
   requestAnimationFrame(loop);
   const v = S.root && q('video');
   if (!S.on || !S.ready || S.busy || !v.videoWidth || v.readyState < 2 || document.body.classList.contains('open') || !stageVisible()) return;
+  // 10 images par seconde pendant la recherche, 5 quand tout est trouvé (batterie)
+  if (t - M.at < (S.page?.done ? 200 : 100) || v.currentTime === M.time) return;
+  M.at = t; M.time = v.currentTime;
   const sw = Math.min(v.videoWidth, (v.videoHeight * FW) / FH), sh = (sw * FH) / FW; // même recadrage que object-fit: cover
   cx.drawImage(v, (v.videoWidth - sw) / 2, (v.videoHeight - sh) / 2, sw, sh, 0, 0, FW, FH);
-  const { data } = cx.getImageData(0, 0, FW, FH);
+  const { data } = cx.getImageData(0, 0, FW, FH), now = glance(data);
+  M.shaky = gap(now, M.last) > 25 ? M.shaky + 1 : 0;
+  M.last = now;
+  const moved = gap(now, M.ref) > 34;
+  if (moved || t - M.refAt > 700) { M.ref = now; M.refAt = t; }
   S.busy = true;
-  S.worker.postMessage({ type: 'frame', id: S.frame, data: data.buffer, w: FW, h: FH, cells: cells() }, [data.buffer]);
+  S.worker.postMessage({ type: 'frame', id: S.frame, data: data.buffer, w: FW, h: FH, cells: cells(), moved }, [data.buffer]);
 }
 
 /** Pendant qu'on règle la liste plus bas, la reconnaissance attend : rien ne bouge sous le doigt. */
@@ -205,7 +251,7 @@ function stageVisible() {
 
 function clearHits() {
   S.frame++;
-  S.hits = [];
+  S.hits = []; S.st = []; S.page = null;
   S.worker?.postMessage({ type: 'reset' });
   drawHits();
 }
@@ -239,7 +285,7 @@ function note(h) {
     S.info.set(key, info);
     see(info);
     drawHits();
-  }).catch(() => S.info.delete(key));
+  }).catch(() => setTimeout(() => S.info.delete(key), 2000)); // réseau coupé : nouvel essai un peu plus tard
 }
 function see(info) {
   info.sel = { e: 0, k: info.eds[0].k, lang: null, q: 1, auto: true };
@@ -248,30 +294,61 @@ function see(info) {
   drawSeen();
 }
 
-let drawn = '';
+/** Un cadre et une étiquette par case, gardés d'une image à l'autre : seuls leur place et leur état changent. */
+function slots() {
+  const box = q('.boxes'), pills = q('.pills'), n = cells().length;
+  if (box.children.length !== n) {
+    box.innerHTML = '<div class="bx"><i></i></div>'.repeat(n);
+    pills.innerHTML = '<div class="ps"></div>'.repeat(n);
+  }
+  return { box, pills };
+}
+
 function drawHits() {
   if (!S.root) return;
-  const list = cells(), P = [];
-  let svg = '';
+  const list = cells(), { box, pills } = slots(), run = S.on && S.ready;
+  let found = 0, unknown = 0, empty = 0, out = 0, wait = 0, sum = 0, fresh = false;
   list.forEach((c, i) => {
-    const h = S.hits[i], p = h ? h.p : { ...c, r: 0 }, w = p.w, t = p.w * RATIO;
-    svg += `<rect class="${h ? 'on' : ''}" x="${(p.cx - w / 2).toFixed(1)}" y="${(p.cy - t / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${t.toFixed(1)}" rx="${(w * 0.05).toFixed(1)}" transform="rotate(${((p.r * 180) / Math.PI).toFixed(1)} ${p.cx.toFixed(1)} ${p.cy.toFixed(1)})"/>`;
-    const o = h && S.info.get(cid(h));
-    if (o?.ok) P.push({ i, o, ...chosen(o), x: (p.cx / FW) * 100, y: ((p.cy + t * 0.3) / FH) * 100 });
+    const h = S.hits[i], p = h ? h.p : { ...c, r: 0 }, el = box.children[i], ps = pills.children[i];
+    const o = h && S.info.get(cid(h)), st = !run ? 'off' : h ? 'ok' : S.st[i] || 'search';
+    el.style.width = `${(c.w / FW) * 100}%`;
+    el.style.left = `${(c.cx / FW) * 100}%`;
+    el.style.top = `${(c.cy / FH) * 100}%`;
+    // déplacement en % de la taille du cadre
+    el.style.transform = `translate(-50%, -50%) translate(${(((p.cx - c.cx) / c.w) * 100).toFixed(1)}%, ${(((p.cy - c.cy) / (c.w * RATIO)) * 100).toFixed(1)}%) rotate(${((p.r * 180) / Math.PI).toFixed(1)}deg) scale(${(p.w / c.w).toFixed(3)})`;
+    if (el.dataset.st !== st) { if (st === 'ok' && el.dataset.st) fresh = true; el.dataset.st = st; }
+    let sig = '', tag = '';
+    if (h) {
+      if (h.held) wait++;
+      found++;
+      if (o?.ok) {
+        const { ed, k, price } = chosen(o);
+        sum += price;
+        sig = `${o.key}:${ed.sd.id}:${k}:${price}:${unsure(o)}`;
+        tag = `<button class="pill${price >= 10 ? ' hot' : ''}${S.grid > 4 ? ' sm' : ''}" data-card="${esc(`${o.lic}/${ed.sd.id}/${ed.card.id}`)}" data-ver="${esc(k)}" aria-label="${esc(`${ed.card.name}, ${price ? eur(price) : 'pas de prix'}`)}">${price ? esc(eur(price)) : '—'}${unsure(o) ? ' ?' : ''}</button>`;
+      } else { wait++; sig = 'wait'; tag = `<span class="pill wait${S.grid > 4 ? ' sm' : ''}">Prix…</span>`; }
+    } else if (st === 'unknown') { unknown++; sig = 'unk'; tag = `<button class="pill unk${S.grid > 4 ? ' sm' : ''}" data-unk="1" aria-label="Carte non reconnue">?</button>`; }
+    else if (st === 'empty') empty++;
+    else if (st === 'out') out++;
+    if (ps.dataset.sig !== sig) { ps.dataset.sig = sig; ps.innerHTML = tag; }
+    ps.style.left = `${Math.max(10, Math.min(90, (p.cx / FW) * 100)).toFixed(2)}%`;
+    ps.style.top = `${(((p.cy + (h ? p.w * RATIO * 0.3 : 0)) / FH) * 100).toFixed(2)}%`;
   });
-  q('svg').innerHTML = svg;
-  // étiquettes : recréées seulement si les cartes changent, sinon simplement déplacées (le toucher reste fiable)
-  const sig = P.map((x) => `${x.i}:${x.o.key}:${x.ed.sd.id}:${x.k}:${x.price}`).join();
-  const box = q('.pills');
-  if (sig !== drawn) {
-    drawn = sig;
-    box.innerHTML = P.map(({ o, ed, k, price }) => `<button class="pill${price >= 10 ? ' hot' : ''}${S.grid > 4 ? ' sm' : ''}" data-card="${esc(`${o.lic}/${ed.sd.id}/${ed.card.id}`)}" data-ver="${esc(k)}" aria-label="${esc(`${ed.card.name}, ${price ? eur(price) : 'pas de prix'}`)}">${price ? esc(eur(price)) : '—'}${unsure(o) ? ' ?' : ''}</button>`).join('');
-  }
-  P.forEach((x, i) => { box.children[i].style.left = `${x.x.toFixed(2)}%`; box.children[i].style.top = `${x.y.toFixed(2)}%`; });
-  if (S.on && S.ready) {
-    const n = S.hits.filter(Boolean).length, sum = P.reduce((a, x) => a + x.price, 0);
-    tip(n ? `${plural(n, 'carte reconnue', 'cartes reconnues')} à l'image${S.grid > 1 ? ` · ${eur(sum)}` : ''}` : 'Alignez les cartes sur les cases, bien à plat, sans reflet.');
-  }
+  if (!run) { S.page = null; return; }
+
+  // avancement : la page est terminée quand chaque case a sa réponse
+  const all = list.length, left = all - found - unknown - empty - out, g = S.page ||= { done: false };
+  const keys = S.hits.filter((h) => h && !h.held).map(cid);
+  if (g.done && (left > all / 3 || !found || keys.filter((k) => !g.keys.has(k)).length > all / 2)) g.done = false; // page tournée
+  const ended = !g.done && found > 0 && !left && !wait && !out;
+  if (ended) { g.done = true; g.keys = new Set(keys); }
+  if (ended) navigator.vibrate?.([40, 60, 40]); else if (fresh) navigator.vibrate?.(20);
+  const one = S.grid === 1, extra = unknown ? ` · ${`${unknown} non reconnue${unknown > 1 ? 's' : ''}`}` : '';
+  if (g.done) status(one ? '✓ Carte reconnue, passez à la suivante' : unknown ? `✓ ${plural(found, 'carte')}${extra} · ${eur(sum)}` : `✓ Page terminée · ${plural(found, 'carte')} · ${eur(sum)}`, 1, true);
+  else if (out && !left) status(`${plural(found, 'carte reconnue', 'cartes reconnues')}. Reculez un peu : ${out > 1 ? `${out} cartes dépassent` : 'une carte dépasse'} de l’image.`, found / (all - empty));
+  else if (M.shaky > 4 && left) status('Ça bouge trop : tenez le téléphone immobile.', found / all);
+  else if (!found && !left) status(empty === all ? 'Aucune carte dans le cadre.' : one ? 'Carte non reconnue : évitez les reflets et remplissez le cadre.' : 'Rien de reconnu : alignez les cartes sur les cases, sans reflet.', 0);
+  else status(one ? 'Je cherche la carte…' : `Je cherche… ${found} sur ${all - empty}`, found / Math.max(1, all - empty));
 }
 
 // ---------------------------------------------------------------- liste : version, langue, quantité, ajout à la collection

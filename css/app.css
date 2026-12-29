@@ -267,12 +267,31 @@ body:has(.qver) .toast { bottom: calc(184px + env(safe-area-inset-bottom)); }
 /* ---- scanner (appareil photo) ---- */
 .scan .seg { margin: 8px 0 12px; }
 .stage { position: relative; aspect-ratio: 3 / 4; width: min(100%, max(260px, (100dvh - 250px) * .75)); margin: 0 auto; border-radius: 14px; overflow: hidden; background: #111; }
-.stage video, .stage svg, .pills { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stage video, .boxes, .pills { position: absolute; inset: 0; width: 100%; height: 100%; }
 .stage video { object-fit: cover; }
-.stage rect { fill: none; stroke: #fff; stroke-opacity: .55; stroke-width: 1.5; stroke-dasharray: 8 6; vector-effect: non-scaling-stroke; }
-.stage rect.on { stroke: var(--y); stroke-opacity: 1; stroke-width: 3; stroke-dasharray: none; }
+.bx { position: absolute; aspect-ratio: 63 / 88; border-radius: 5%; border: 2px dashed rgb(255 255 255 / .6); overflow: hidden; transition: transform .1s linear, border-color .2s; }
+.bx i { display: none; position: absolute; left: 0; right: 0; top: 0; height: 35%; background: linear-gradient(to bottom, transparent, rgb(255 255 255 / .45)); border-bottom: 2px solid #fff; animation: sweep 1.3s ease-in-out infinite alternate; }
+.bx[data-st=search] i { display: block; }
+.bx[data-st=ok] { border: 3px solid var(--y); animation: found .45s ease-out; }
+.bx[data-st=unknown] { border-color: rgb(255 255 255 / .9); background: rgb(0 0 0 / .35); }
+.bx[data-st=empty], .bx[data-st=out] { border-color: rgb(255 255 255 / .25); }
+@keyframes sweep { from { transform: translateY(-100%); } to { transform: translateY(286%); } }
+@keyframes found { from { background: rgb(255 191 0 / .7); } to { background: transparent; } }
 .pills { pointer-events: none; }
-.pills .pill { position: absolute; transform: translate(-50%, -50%); pointer-events: auto; border: 0; border-radius: 999px; background: #111; color: #fff; font-weight: 700; font-size: 20px; padding: 8px 16px; min-height: 44px; cursor: pointer; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ps { position: absolute; width: 0; height: 0; transition: left .1s linear, top .1s linear; }
+.pills .pill { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); pointer-events: auto; border: 0; border-radius: 999px; background: #111; color: #fff; font-weight: 700; font-size: 20px; padding: 8px 16px; min-height: 44px; cursor: pointer; white-space: nowrap; font-variant-numeric: tabular-nums; animation: pop .25s ease-out; }
+@keyframes pop { from { transform: translate(-50%, -50%) scale(.6); opacity: 0; } }
+.pills .pill.wait { display: flex; align-items: center; font-weight: 500; opacity: .85; pointer-events: none; }
+.pills .pill.unk { background: #fff; color: #111; min-width: 44px; }
+.scst { margin: 10px 0 0; }
+.scst p { margin: 6px 0 0; font-weight: 500; min-height: 1.5em; font-variant-numeric: tabular-nums; }
+.scst p:empty { display: none; }
+.scst.done p { color: var(--up); }
+.scbar { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.scbar[hidden] { display: none; }
+.scbar i { display: block; height: 100%; background: var(--y); transform-origin: left; transition: transform .25s ease-out; }
+.scst.done .scbar i { background: var(--up); }
+@media (prefers-reduced-motion: reduce) { .bx i, .bx, .pills .pill { animation: none; } .bx i { inset: 0; height: auto; opacity: .4; } }
 .pills .pill.sm { font-size: 14px; padding: 4px 10px; min-height: 32px; }
 .pills .pill.hot { background: var(--y); color: #111; }
 .pills .pill:focus-visible { outline: 3px solid var(--b); outline-offset: 2px; }
