@@ -40,6 +40,7 @@ NL, NC = W * H, CW * CH * 2
 RAW, DIM = NL + NC, 128
 NOISE_L, NOISE_C = 2.0, 8.0  # bruit attendu, en part de la variance : fort pour la couleur (reflets, lumière chaude)
 HEAD = 4 * RAW * (1 + DIM)
+BLANK = {("magic", "unk"), ("magic", "ounk")}  # prototypes « Unknown Event », presque vierges : ressemblent à tout
 UA = {"User-Agent": "collections-tcg-catalogue/1.0"}
 
 
@@ -129,6 +130,8 @@ def wanted(lic: str) -> list[tuple[str, str, str, str]]:
     first: dict[str, str] = {}
     out = []
     for f in sorted((DATA / "catalogue" / lic).glob("*.json")):
+        if (lic, f.stem) in BLANK:
+            continue
         s = json.loads(f.read_text(encoding="utf-8"))
         for c in s.get("cards", []):
             seen = set()
