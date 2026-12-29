@@ -3,7 +3,8 @@
 fichiers et y ajoute les prix Cardmarket.
 
 Sources :
-- cartes, noms et raretés en français : liste officielle fr.onepiece-cardgame.com (le français existe depuis OP-09) ;
+- cartes, noms et raretés en français : liste officielle fr.onepiece-cardgame.com (le français existe depuis OP-09 ;
+  liste anglaise avant) ;
   noms anglais : en.onepiece-cardgame.com ;
 - images : Limitless TCG (scans anglais) ; le site officiel interdit l'affichage de ses images sur un autre site
   (en-tête Cross-Origin-Resource-Policy: same-site), on ne les utilise donc pas ;
@@ -27,6 +28,8 @@ UA = "CollectionsTCG/1.0 (+https://github.com/Zelfyne/collections-tcg)"
 OFFICIAL = "https://{lang}.onepiece-cardgame.com/cardlist/?series={series}"
 LIMITLESS = "https://onepiece.limitlesstcg.com/cards/{slug}"
 CM = "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_18.json"
+CM_PRICES = "https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_18.json"
+TREND = {}  # produit Cardmarket -> tendance, seulement pour départager les versions des decks
 
 # id -> (n° de série du site officiel, sans le préfixe de langue 622 / 569 ; page Limitless ; extension Cardmarket)
 SETS = {
@@ -43,7 +46,61 @@ SETS = {
     "eb02": ("202", "eb02-anime-25th-collection", 6028),
     "eb03": ("203", "eb03-one-piece-heroines-edition", 6449),
     "eb05": ("205", "eb05-one-piece-heroines-edition-vol-2", 6562),
+    # avant OP-09, les extensions n'existent pas en français : noms anglais
+    "op01": ("101", "op01-romance-dawn", 5229),
+    "op02": ("102", "op02-paramount-war", 5263),
+    "op03": ("103", "op03-pillars-of-strength", 5364),
+    "op04": ("104", "op04-kingdoms-of-intrigue", 5365),
+    "op05": ("105", "op05-awakening-of-the-new-era", 5426),
+    "op06": ("106", "op06-wings-of-the-captain", 5524),
+    "op07": ("107", "op07-500-years-in-the-future", 5586),
+    "op08": ("108", "op08-two-legends", 5610),
+    "eb01": ("201", "eb01-memorial-collection", 5585),
+    "prb01": ("301", "prb01-premium-booster-one-piece-the-best", 5805),
+    "prb02": ("302", "prb02-one-piece-card-the-best-vol2", 6242),
+    # decks : en français depuis ST-15
+    "st01": ("001", "st01-straw-hat-crew", 5237),
+    "st02": ("002", "st02-worst-generation", 5238),
+    "st03": ("003", "st03-the-seven-warlords-of-the-sea", 5239),
+    "st04": ("004", "st04-animal-kingdom-pirates", 5240),
+    "st05": ("005", "st05-one-piece-film-edition", 5255),
+    "st06": ("006", "st06-absolute-justice", 5265),
+    "st07": ("007", "st07-big-mom-pirates", 5377),
+    "st08": ("008", "st08-monkey-d-luffy", 5366),
+    "st09": ("009", "st09-yamato", 5367),
+    "st10": ("010", "st10-the-three-captains", 5380),
+    "st11": ("011", "st11-uta", 5427),
+    "st12": ("012", "st12-zoro-sanji", 5593),
+    "st13": ("013", "st13-the-three-brothers", 5595),
+    "st14": ("014", "", 5611),
+    "st15": ("015", "st15-red-edward-newgate", 5747),
+    "st16": ("016", "st16-green-uta", 5748),
+    "st17": ("017", "st17-blue-donquixote-doflamingo", 5749),
+    "st18": ("018", "st18-purple-monkey-d-luffy", 5750),
+    "st19": ("019", "st19-black-smoker", 5751),
+    "st20": ("020", "st20-yellow-charlotte-katakuri", 5752),
+    "st21": ("021", "st21-ex-gear-5", 5998),
+    "st22": ("022", "st22-ace-newgate", 6270),
+    "st23": ("023", "st23-red-shanks", 6152),
+    "st24": ("024", "st24-green-jewelry-bonney", 6151),
+    "st25": ("025", "st25-blue-buggy", 6150),
+    "st26": ("026", "st26-purple-black-monkey-d-luffy", 6149),
+    "st27": ("027", "st27-black-marshall-d-teach", 6148),
+    "st28": ("028", "st28-green-yellow-yamato", 6147),
+    "st29": ("029", "st29-egghead", 6444),
+    "st30": ("030", "st30-ex-luffy-ace", 6608),
+    "st31": ("031", "st31-red-monkey-d-luffy", 6650),
+    "st32": ("032", "st32-green-roronoa-zoro", 6649),
+    "st33": ("033", "st33-blue-kuzan", 6648),
+    "st34": ("034", "st34-purple-charlotte-katakuri", 6647),
+    "st35": ("035", "st35-red-black-sabo", 6646),
+    "st36": ("036", "st36-yellow-eustass-captain-kid", 6645),
+    "st37": ("037", "st37-the-desert-princess-and-the-pirates", 7006),
+    "st38": ("038", "st38-baroque-works", 7005),
+    "promo": ("901", "promos", 5230),
 }
+# séries absentes du site français
+NO_FR = {"op01", "op02", "op03", "op04", "op05", "op06", "op07", "op08", "eb01"} | {f"st{n:02}" for n in range(1, 15)}
 # codes où l'ordre Cardmarket ne suit pas celui du site officiel (vérifié avec les prix affichés par Limitless) :
 # OP13-119 a un produit de plus (version de tournoi), placé avant les deux « manga »
 CM_FIX = {"OP13-119": [857342, 857343, 857346, 857347, 857344]}
@@ -109,11 +166,12 @@ def labels(vs):
 
 def build(sid, prods):
     series, slug, exp = SETS[sid]
-    fr = official("fr", "622" + series)
+    listed = official("en", "569" + series)
+    en = {x["id"]: x["name"] for x in listed}
     time.sleep(1)
-    en = {x["id"]: x["name"] for x in official("en", "569" + series)}
+    fr = listed if sid in NO_FR else official("fr", "622" + series)
     time.sleep(1)
-    imgs = limitless(slug)
+    imgs = limitless(slug) if slug else {}
     time.sleep(1)
     cm = {}
     for p in prods:
@@ -130,6 +188,10 @@ def build(sid, prods):
         ids = CM_FIX.get(code) or sorted(cm.get(code, []))
         if len(ids) != len(vs):
             odd.append(f"{code} : {len(vs)} versions, {len(ids)} produits Cardmarket")
+            # decks : la carte y figure aussi en version spéciale, plus chère, absente du site officiel (vérifié avec
+            # les prix de Limitless) ; ailleurs, l'ordre des produits commence par la version normale
+            if len(vs) == 1 and len(ids) > 1:
+                ids = [min(ids, key=lambda i: TREND.get(i) or 1e9)]
             ids = ids[:1] if "_" not in vs[0]["id"] else []
         variants = []
         for i, (v, (k, label, typ)) in enumerate(zip(vs, labels(vs))):
@@ -175,6 +237,7 @@ def build(sid, prods):
 
 def main(only):
     prods = json.loads(get(CM))["products"]
+    TREND.update({x["idProduct"]: x.get("trend") for x in json.loads(get(CM_PRICES))["priceGuides"]})
     for sid in only or SETS:
         build(sid, prods)
 

@@ -1,0 +1,273 @@
+{
+"code": "ST20",
+"cards": [
+{
+"id": "st20-op03-099",
+"num": "OP03-099",
+"name": "Charlotte Katakuri",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP03/OP03-099_p2_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 794673
+}
+]
+},
+{
+"id": "st20-op03-106",
+"num": "OP03-106",
+"name": "Charlotte Opéra",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP03/OP03-106_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+],
+"nameEn": "Charlotte Opera"
+},
+{
+"id": "st20-op03-107",
+"num": "OP03-107",
+"name": "Charlotte Galette",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP03/OP03-107_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "st20-op03-110",
+"num": "OP03-110",
+"name": "Charlotte Smoothie",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP03/OP03-110_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 794674
+}
+]
+},
+{
+"id": "st20-op03-112",
+"num": "OP03-112",
+"name": "Charlotte Pudding",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP03/OP03-112_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 794675
+}
+]
+},
+{
+"id": "st20-op03-115",
+"num": "OP03-115",
+"name": "Streusen",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP03/OP03-115_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 794676
+}
+]
+},
+{
+"id": "st20-op03-118",
+"num": "OP03-118",
+"name": "Térébration",
+"rarity": "Peu commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP03/OP03-118_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+],
+"nameEn": "Ikoku Sovereignty"
+},
+{
+"id": "st20-op03-121",
+"num": "OP03-121",
+"name": "Colonne foudroyante",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP03/OP03-121_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+],
+"nameEn": "Thunder Bolt"
+},
+{
+"id": "st20-st07-005",
+"num": "ST07-005",
+"name": "Charlotte Daifuku",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST07/ST07-005_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "st20-st07-014",
+"num": "ST07-014",
+"name": "Pekoms",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST07/ST07-014_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "st20-st20-001",
+"num": "ST20-001",
+"name": "Charlotte Katakuri",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST20/ST20-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 794677
+}
+]
+},
+{
+"id": "st20-st20-002",
+"num": "ST20-002",
+"name": "Charlotte Cracker",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST20/ST20-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 794678
+}
+]
+},
+{
+"id": "st20-st20-003",
+"num": "ST20-003",
+"name": "Charlotte Brûlée",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST20/ST20-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 794679
+}
+],
+"nameEn": "Charlotte Brulee"
+},
+{
+"id": "st20-st20-004",
+"num": "ST20-004",
+"name": "Charlotte Pudding",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST20/ST20-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 794680
+}
+]
+},
+{
+"id": "st20-st20-005",
+"num": "ST20-005",
+"name": "Charlotte Linlin",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST20/ST20-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 794681
+}
+]
+}
+]
+}

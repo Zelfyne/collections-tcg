@@ -1,0 +1,281 @@
+{
+"code": "ST31",
+"cards": [
+{
+"id": "st31-op01-016",
+"num": "OP01-016",
+"name": "Nami",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP01/OP01-016_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900273
+}
+]
+},
+{
+"id": "st31-op04-016",
+"num": "OP04-016",
+"name": "Menu \"Bonnes manières\", Kick Course",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP04/OP04-016_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900274
+}
+],
+"nameEn": "Bad Manners Kick Course"
+},
+{
+"id": "st31-op11-003",
+"num": "OP11-003",
+"name": "Usopp",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP11/OP11-003_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900275
+}
+]
+},
+{
+"id": "st31-op11-009",
+"num": "OP11-009",
+"name": "Nico Robin",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP11/OP11-009_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900276
+}
+]
+},
+{
+"id": "st31-op11-012",
+"num": "OP11-012",
+"name": "Franky",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP11/OP11-012_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900277
+}
+]
+},
+{
+"id": "st31-op13-021",
+"num": "OP13-021",
+"name": "Gum Gum Rafale",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP13/OP13-021_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900278
+}
+],
+"nameEn": "Gum-Gum Gatling Gun"
+},
+{
+"id": "st31-op14-015",
+"num": "OP14-015",
+"name": "Roronoa Zoro",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP14/OP14-015_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900279
+}
+]
+},
+{
+"id": "st31-p-101",
+"num": "P-101",
+"name": "Tony-Tony Chopper",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-101_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900280
+}
+],
+"nameEn": "Tony Tony.Chopper"
+},
+{
+"id": "st31-st21-001",
+"num": "ST21-001",
+"name": "Monkey D. Luffy",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-001_p3_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900281
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "st31-st23-004",
+"num": "ST23-004",
+"name": "Monkey D. Luffy",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST23/ST23-004_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900282
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "st31-st31-001",
+"num": "ST31-001",
+"name": "Sanji",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST31/ST31-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900283
+}
+]
+},
+{
+"id": "st31-st31-002",
+"num": "ST31-002",
+"name": "Jinbe",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST31/ST31-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900284
+}
+]
+},
+{
+"id": "st31-st31-003",
+"num": "ST31-003",
+"name": "Brook",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST31/ST31-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900285
+}
+]
+},
+{
+"id": "st31-st31-004",
+"num": "ST31-004",
+"name": "Monkey D. Luffy",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST31/ST31-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900286
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "st31-st31-005",
+"num": "ST31-005",
+"name": "Thousand Sunny",
+"rarity": "Commune",
+"cat": "Lieu",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST31/ST31-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900287
+}
+]
+}
+]
+}

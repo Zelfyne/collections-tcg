@@ -1,0 +1,275 @@
+{
+"code": "ST08",
+"cards": [
+{
+"id": "st08-st08-001",
+"num": "ST08-001",
+"name": "Monkey.D.Luffy",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727572
+}
+]
+},
+{
+"id": "st08-st08-002",
+"num": "ST08-002",
+"name": "Uta",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727573
+}
+]
+},
+{
+"id": "st08-st08-003",
+"num": "ST08-003",
+"name": "Gaimon",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727574
+}
+]
+},
+{
+"id": "st08-st08-004",
+"num": "ST08-004",
+"name": "Koby",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727575
+}
+]
+},
+{
+"id": "st08-st08-005",
+"num": "ST08-005",
+"name": "Shanks",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727576
+}
+]
+},
+{
+"id": "st08-st08-006",
+"num": "ST08-006",
+"name": "Shirahoshi",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-006_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727577
+}
+]
+},
+{
+"id": "st08-st08-007",
+"num": "ST08-007",
+"name": "Nefeltari Vivi",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-007_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727578
+}
+]
+},
+{
+"id": "st08-st08-008",
+"num": "ST08-008",
+"name": "Higuma",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-008_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727579
+}
+]
+},
+{
+"id": "st08-st08-009",
+"num": "ST08-009",
+"name": "Makino",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-009_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727580
+}
+]
+},
+{
+"id": "st08-st08-010",
+"num": "ST08-010",
+"name": "Monkey.D.Garp",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-010_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727581
+}
+]
+},
+{
+"id": "st08-st08-011",
+"num": "ST08-011",
+"name": "Monkey.D.Luffy",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-011_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727582
+}
+]
+},
+{
+"id": "st08-st08-012",
+"num": "ST08-012",
+"name": "Laboon",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-012_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727583
+}
+]
+},
+{
+"id": "st08-st08-013",
+"num": "ST08-013",
+"name": "Mr.2.Bon.Kurei(Bentham)",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-013_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727584
+}
+]
+},
+{
+"id": "st08-st08-014",
+"num": "ST08-014",
+"name": "Gum-Gum Bell",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-014_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727585
+}
+]
+},
+{
+"id": "st08-st08-015",
+"num": "ST08-015",
+"name": "Gum-Gum Pistol",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST08/ST08-015_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727586
+}
+]
+}
+]
+}

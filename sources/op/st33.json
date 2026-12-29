@@ -1,0 +1,280 @@
+{
+"code": "ST33",
+"cards": [
+{
+"id": "st33-eb04-026",
+"num": "EB04-026",
+"name": "Bluegrass",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/EB04/EB04-026_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900303
+}
+]
+},
+{
+"id": "st33-eb04-028",
+"num": "EB04-028",
+"name": "Ice Time",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/EB04/EB04-028_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900304
+}
+]
+},
+{
+"id": "st33-op12-040",
+"num": "OP12-040",
+"name": "Kuzan",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-040_p2_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900305
+}
+]
+},
+{
+"id": "st33-op12-043",
+"num": "OP12-043",
+"name": "Kuzan",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-043_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900306
+}
+]
+},
+{
+"id": "st33-op12-045",
+"num": "OP12-045",
+"name": "Jango",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-045_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900307
+}
+]
+},
+{
+"id": "st33-op12-046",
+"num": "OP12-046",
+"name": "Zéphyr",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-046_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900308
+}
+],
+"nameEn": "Zephyr(Navy)"
+},
+{
+"id": "st33-op12-047",
+"num": "OP12-047",
+"name": "Sengoku",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-047_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900309
+}
+]
+},
+{
+"id": "st33-op12-050",
+"num": "OP12-050",
+"name": "Haguar D. Sauro",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-050_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900310
+}
+],
+"nameEn": "Jaguar.D.Saul"
+},
+{
+"id": "st33-op12-052",
+"num": "OP12-052",
+"name": "Fullbody",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-052_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900311
+}
+]
+},
+{
+"id": "st33-op12-057",
+"num": "OP12-057",
+"name": "Ice Block, bec de faisan",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-057_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900312
+}
+],
+"nameEn": "Ice Block Pheasant Peck"
+},
+{
+"id": "st33-st33-001",
+"num": "ST33-001",
+"name": "Kobby",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST33/ST33-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900313
+}
+],
+"nameEn": "Koby"
+},
+{
+"id": "st33-st33-002",
+"num": "ST33-002",
+"name": "Sakazuki",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST33/ST33-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900314
+}
+]
+},
+{
+"id": "st33-st33-003",
+"num": "ST33-003",
+"name": "Smoker",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST33/ST33-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900315
+}
+]
+},
+{
+"id": "st33-st33-004",
+"num": "ST33-004",
+"name": "Borsalino",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST33/ST33-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900316
+}
+]
+},
+{
+"id": "st33-st33-005",
+"num": "ST33-005",
+"name": "Monkey D. Garp",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST33/ST33-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900317
+}
+],
+"nameEn": "Monkey.D.Garp"
+}
+]
+}

@@ -1,0 +1,443 @@
+{
+"code": "ST30",
+"cards": [
+{
+"id": "st30-st30-001",
+"num": "ST30-001",
+"name": "Luffy et Ace",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891016
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891017,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-001_p1_EN.webp"
+}
+],
+"nameEn": "Luffy & Ace"
+},
+{
+"id": "st30-st30-002",
+"num": "ST30-002",
+"name": "Inazuma",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891018
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891019,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-002_p1_EN.webp"
+}
+]
+},
+{
+"id": "st30-st30-003",
+"num": "ST30-003",
+"name": "Edward Newgate",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891020
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891021,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-003_p1_EN.webp"
+}
+],
+"nameEn": "Edward.Newgate"
+},
+{
+"id": "st30-st30-004",
+"num": "ST30-004",
+"name": "Emporio Ivankov",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891022
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891023,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-004_p1_EN.webp"
+}
+],
+"nameEn": "Emporio.Ivankov"
+},
+{
+"id": "st30-st30-005",
+"num": "ST30-005",
+"name": "Joz",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891024
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891025,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-005_p1_EN.webp"
+}
+],
+"nameEn": "Jozu"
+},
+{
+"id": "st30-st30-006",
+"num": "ST30-006",
+"name": "Jinbe",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-006_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891026
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891027,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-006_p1_EN.webp"
+}
+]
+},
+{
+"id": "st30-st30-007",
+"num": "ST30-007",
+"name": "Portgas D. Ace",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-007_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891028
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891029,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-007_p1_EN.webp"
+}
+],
+"nameEn": "Portgas.D.Ace"
+},
+{
+"id": "st30-st30-008",
+"num": "ST30-008",
+"name": "Marco",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-008_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891030
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891031,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-008_p1_EN.webp"
+}
+]
+},
+{
+"id": "st30-st30-009",
+"num": "ST30-009",
+"name": "Little Oz Junior",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-009_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891032
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891033,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-009_p1_EN.webp"
+}
+],
+"nameEn": "LittleOars Jr."
+},
+{
+"id": "st30-st30-010",
+"num": "ST30-010",
+"name": "Crocodile",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-010_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891034
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891035,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-010_p1_EN.webp"
+}
+]
+},
+{
+"id": "st30-st30-011",
+"num": "ST30-011",
+"name": "Baggy",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-011_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891036
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891037,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-011_p1_EN.webp"
+}
+],
+"nameEn": "Buggy"
+},
+{
+"id": "st30-st30-012",
+"num": "ST30-012",
+"name": "Monkey D. Luffy",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-012_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891038
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891039,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-012_p1_EN.webp"
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "st30-st30-013",
+"num": "ST30-013",
+"name": "Mr 2 Bonclay(Bentham)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-013_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891040
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891041,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-013_p1_EN.webp"
+}
+],
+"nameEn": "Mr.2.Bon.Kurei(Bentham)"
+},
+{
+"id": "st30-st30-014",
+"num": "ST30-014",
+"name": "Mr 3(Galdino)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-014_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891042
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891043,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-014_p1_EN.webp"
+}
+],
+"nameEn": "Mr.3(Galdino)"
+},
+{
+"id": "st30-st30-015",
+"num": "ST30-015",
+"name": "Cette ère... c'est celle de Barbe Blanche !!",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-015_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891044
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891045,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-015_p1_EN.webp"
+}
+],
+"nameEn": "The Name of This Era Is \"Whitebeard\"!!"
+},
+{
+"id": "st30-st30-016",
+"num": "ST30-016",
+"name": "Prêt à te battre, Luffy ?! Moi ? Toujours !",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-016_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891046
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891047,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-016_p1_EN.webp"
+}
+],
+"nameEn": "Can You Still Fight, Luffy?! Of Course!!"
+},
+{
+"id": "st30-st30-017",
+"num": "ST30-017",
+"name": "Tu fonces toujours tête baissée vers le danger !!",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-017_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 891048
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 891049,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST30/ST30-017_p1_EN.webp"
+}
+],
+"nameEn": "And You Get Yourself in Big Trouble!!"
+}
+]
+}

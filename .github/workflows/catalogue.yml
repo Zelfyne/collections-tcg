@@ -54,6 +54,16 @@ jobs:
         if: steps.deja.outputs.fait != '1'
         run: python catalogue/build.py ${{ inputs.full && '--full' || '' }}
 
+      # Reconnaissance par l'appareil photo : seules les images nouvelles sont téléchargées.
+      # Un échec ici ne doit pas bloquer la mise à jour des prix.
+      - name: Empreintes visuelles des cartes
+        if: steps.deja.outputs.fait != '1'
+        continue-on-error: true
+        timeout-minutes: 30
+        run: |
+          pip install -q numpy pillow
+          python catalogue/empreintes.py --minutes 20
+
       - name: Volume des fichiers produits
         if: steps.deja.outputs.fait != '1'
         run: |

@@ -1,0 +1,421 @@
+{
+"code": "ST22",
+"cards": [
+{
+"id": "st22-st22-001",
+"num": "ST22-001",
+"name": "Ace et Newgate",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846352
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846353,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-001_p1_EN.webp"
+}
+],
+"nameEn": "Ace & Newgate"
+},
+{
+"id": "st22-st22-002",
+"num": "ST22-002",
+"name": "Izo",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846354
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846355,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-002_p1_EN.webp"
+}
+]
+},
+{
+"id": "st22-st22-003",
+"num": "ST22-003",
+"name": "Edward Newgate",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846356
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846357,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-003_p1_EN.webp"
+}
+],
+"nameEn": "Edward.Newgate"
+},
+{
+"id": "st22-st22-004",
+"num": "ST22-004",
+"name": "Elmy",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846358
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846359,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-004_p1_EN.webp"
+}
+]
+},
+{
+"id": "st22-st22-005",
+"num": "ST22-005",
+"name": "Oden Kozuki",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846360
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846361,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-005_p1_EN.webp"
+}
+],
+"nameEn": "Kouzuki Oden"
+},
+{
+"id": "st22-st22-006",
+"num": "ST22-006",
+"name": "Joz",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-006_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846362
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846363,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-006_p1_EN.webp"
+}
+],
+"nameEn": "Jozu"
+},
+{
+"id": "st22-st22-007",
+"num": "ST22-007",
+"name": "Squardo",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-007_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846364
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846365,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-007_p1_EN.webp"
+}
+],
+"nameEn": "Squard"
+},
+{
+"id": "st22-st22-008",
+"num": "ST22-008",
+"name": "Les frères Decalvan",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-008_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846366
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846367,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-008_p1_EN.webp"
+}
+],
+"nameEn": "Decalvan Brothers"
+},
+{
+"id": "st22-st22-009",
+"num": "ST22-009",
+"name": "Vista",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-009_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846368
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846369,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-009_p1_EN.webp"
+}
+]
+},
+{
+"id": "st22-st22-010",
+"num": "ST22-010",
+"name": "Portgas D. Ace",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-010_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846370
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846371,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-010_p1_EN.webp"
+}
+],
+"nameEn": "Portgas.D.Ace"
+},
+{
+"id": "st22-st22-011",
+"num": "ST22-011",
+"name": "Whitey Bay",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-011_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846372
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846373,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-011_p1_EN.webp"
+}
+]
+},
+{
+"id": "st22-st22-012",
+"num": "ST22-012",
+"name": "Marco",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-012_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846374
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846375,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-012_p1_EN.webp"
+}
+]
+},
+{
+"id": "st22-st22-013",
+"num": "ST22-013",
+"name": "Little Oz Junior",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-013_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846376
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846377,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-013_p1_EN.webp"
+}
+],
+"nameEn": "LittleOars Jr."
+},
+{
+"id": "st22-st22-014",
+"num": "ST22-014",
+"name": "A.O",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-014_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846378
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 846379,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-014_p1_EN.webp"
+}
+],
+"nameEn": "A.O."
+},
+{
+"id": "st22-st22-015",
+"num": "ST22-015",
+"name": "Je suis \"Barbe Blanche\" !!",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-015_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846380
+}
+],
+"nameEn": "I Am Whitebeard!!"
+},
+{
+"id": "st22-st22-016",
+"num": "ST22-016",
+"name": "Retire immédiatement... ce que tu viens de dire !!",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-016_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846381
+}
+],
+"nameEn": "Take That Back!! Take Back What You Said!!"
+},
+{
+"id": "st22-st22-017",
+"num": "ST22-017",
+"name": "Poing ardent",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST22/ST22-017_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 846382
+}
+],
+"nameEn": "Fire Fist"
+}
+]
+}

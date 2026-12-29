@@ -1,0 +1,311 @@
+{
+"code": "ST14",
+"cards": [
+{
+"id": "st14-st14-001",
+"num": "ST14-001",
+"name": "Monkey.D.Luffy",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783324
+}
+]
+},
+{
+"id": "st14-st14-002",
+"num": "ST14-002",
+"name": "Usopp",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783325
+}
+]
+},
+{
+"id": "st14-st14-003",
+"num": "ST14-003",
+"name": "Sanji",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783326
+}
+]
+},
+{
+"id": "st14-st14-004",
+"num": "ST14-004",
+"name": "Jinbe",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783327
+}
+]
+},
+{
+"id": "st14-st14-005",
+"num": "ST14-005",
+"name": "Tony Tony.Chopper",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783328
+}
+]
+},
+{
+"id": "st14-st14-006",
+"num": "ST14-006",
+"name": "Nami",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-006_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783329
+}
+]
+},
+{
+"id": "st14-st14-007",
+"num": "ST14-007",
+"name": "Nico Robin",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-007_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783330
+}
+]
+},
+{
+"id": "st14-st14-008",
+"num": "ST14-008",
+"name": "Haredas",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-008_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783331
+}
+]
+},
+{
+"id": "st14-st14-009",
+"num": "ST14-009",
+"name": "Franky",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-009_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783332
+}
+]
+},
+{
+"id": "st14-st14-010",
+"num": "ST14-010",
+"name": "Brook",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-010_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783333
+}
+]
+},
+{
+"id": "st14-st14-011",
+"num": "ST14-011",
+"name": "Heracles",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-011_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783334
+}
+]
+},
+{
+"id": "st14-st14-012",
+"num": "ST14-012",
+"name": "Monkey.D.Luffy",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-012_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783335
+}
+]
+},
+{
+"id": "st14-st14-013",
+"num": "ST14-013",
+"name": "Roronoa Zoro",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-013_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783336
+}
+]
+},
+{
+"id": "st14-st14-014",
+"num": "ST14-014",
+"name": "Gum-Gum Giant Rifle",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-014_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783337
+}
+]
+},
+{
+"id": "st14-st14-015",
+"num": "ST14-015",
+"name": "Gum-Gum Diable Three-Swords Style Mouten Jet Six Hundred Pound Phoenix Cannon",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-015_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783338
+}
+]
+},
+{
+"id": "st14-st14-016",
+"num": "ST14-016",
+"name": "I Have My Crew!!",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-016_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783339
+}
+]
+},
+{
+"id": "st14-st14-017",
+"num": "ST14-017",
+"name": "Thousand Sunny",
+"rarity": "Commune",
+"cat": "Stage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-017_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 783340
+}
+]
+}
+]
+}

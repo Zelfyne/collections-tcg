@@ -1,0 +1,459 @@
+{
+"code": "ST13",
+"cards": [
+{
+"id": "st13-st13-001",
+"num": "ST13-001",
+"name": "Sabo",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766214
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766215,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-001_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-002",
+"num": "ST13-002",
+"name": "Portgas.D.Ace",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766216
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766217,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-002_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-003",
+"num": "ST13-003",
+"name": "Monkey.D.Luffy",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766218
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766219,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-003_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-004",
+"num": "ST13-004",
+"name": "Edward.Newgate",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766220
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766221,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-004_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-005",
+"num": "ST13-005",
+"name": "Emporio.Ivankov",
+"rarity": "Rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766222
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766223,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-005_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-006",
+"num": "ST13-006",
+"name": "Curly.Dadan",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-006_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766224
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766225,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-006_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-007",
+"num": "ST13-007",
+"name": "Sabo",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-007_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766226
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766227,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-007_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-008",
+"num": "ST13-008",
+"name": "Sabo",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-008_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766228
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766229,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-008_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-009",
+"num": "ST13-009",
+"name": "Shanks",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-009_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766230
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766231,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-009_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-010",
+"num": "ST13-010",
+"name": "Portgas.D.Ace",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-010_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766232
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766233,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-010_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-011",
+"num": "ST13-011",
+"name": "Portgas.D.Ace",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-011_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766234
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766235,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-011_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-012",
+"num": "ST13-012",
+"name": "Makino",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-012_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766236
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766237,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-012_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-013",
+"num": "ST13-013",
+"name": "Monkey.D.Garp",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-013_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766238
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766239,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-013_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-014",
+"num": "ST13-014",
+"name": "Monkey.D.Luffy",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-014_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766240
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766241,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-014_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-015",
+"num": "ST13-015",
+"name": "Monkey.D.Luffy",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-015_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766242
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766243,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-015_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-016",
+"num": "ST13-016",
+"name": "Yamato",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-016_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766244
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 766245,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-016_p1_EN.webp"
+}
+]
+},
+{
+"id": "st13-st13-017",
+"num": "ST13-017",
+"name": "Flame Dragon King",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-017_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766246
+}
+]
+},
+{
+"id": "st13-st13-018",
+"num": "ST13-018",
+"name": "Gum-Gum Jet Spear",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-018_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766247
+}
+]
+},
+{
+"id": "st13-st13-019",
+"num": "ST13-019",
+"name": "The Three Brothers' Bond",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-019_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 766248
+}
+]
+}
+]
+}

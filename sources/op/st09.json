@@ -1,0 +1,275 @@
+{
+"code": "ST09",
+"cards": [
+{
+"id": "st09-st09-001",
+"num": "ST09-001",
+"name": "Yamato",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727587
+}
+]
+},
+{
+"id": "st09-st09-002",
+"num": "ST09-002",
+"name": "Uzuki Tempura",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727588
+}
+]
+},
+{
+"id": "st09-st09-003",
+"num": "ST09-003",
+"name": "Ulti",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727589
+}
+]
+},
+{
+"id": "st09-st09-004",
+"num": "ST09-004",
+"name": "Kaido",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727590
+}
+]
+},
+{
+"id": "st09-st09-005",
+"num": "ST09-005",
+"name": "Kouzuki Oden",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727591
+}
+]
+},
+{
+"id": "st09-st09-006",
+"num": "ST09-006",
+"name": "Kouzuki Momonosuke",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-006_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727592
+}
+]
+},
+{
+"id": "st09-st09-007",
+"num": "ST09-007",
+"name": "Shinobu",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-007_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727593
+}
+]
+},
+{
+"id": "st09-st09-008",
+"num": "ST09-008",
+"name": "Shimotsuki Ushimaru",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-008_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727594
+}
+]
+},
+{
+"id": "st09-st09-009",
+"num": "ST09-009",
+"name": "Fugetsu Omusubi",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-009_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727595
+}
+]
+},
+{
+"id": "st09-st09-010",
+"num": "ST09-010",
+"name": "Portgas.D.Ace",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-010_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727596
+}
+]
+},
+{
+"id": "st09-st09-011",
+"num": "ST09-011",
+"name": "Monkey.D.Luffy",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-011_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727597
+}
+]
+},
+{
+"id": "st09-st09-012",
+"num": "ST09-012",
+"name": "Yamato",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-012_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727598
+}
+]
+},
+{
+"id": "st09-st09-013",
+"num": "ST09-013",
+"name": "Yamato",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-013_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727599
+}
+]
+},
+{
+"id": "st09-st09-014",
+"num": "ST09-014",
+"name": "Narikabura Arrow",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-014_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727600
+}
+]
+},
+{
+"id": "st09-st09-015",
+"num": "ST09-015",
+"name": "Thunder Bagua",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST09/ST09-015_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 727601
+}
+]
+}
+]
+}

@@ -1,0 +1,347 @@
+{
+"code": "ST10",
+"cards": [
+{
+"id": "st10-op01-016",
+"num": "OP01-016",
+"name": "Nami",
+"rarity": "Rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP01/OP01-016_p3_EN.webp",
+"variants": [
+{
+"k": "p3",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 744745
+}
+]
+},
+{
+"id": "st10-op01-025",
+"num": "OP01-025",
+"name": "Roronoa Zoro",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP01/OP01-025_p3_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 744746
+}
+]
+},
+{
+"id": "st10-st10-001",
+"num": "ST10-001",
+"name": "Trafalgar Law",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744747
+}
+]
+},
+{
+"id": "st10-st10-002",
+"num": "ST10-002",
+"name": "Monkey.D.Luffy",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744748
+}
+]
+},
+{
+"id": "st10-st10-003",
+"num": "ST10-003",
+"name": "Eustass\"Captain\"Kid",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744749
+}
+]
+},
+{
+"id": "st10-st10-004",
+"num": "ST10-004",
+"name": "Sanji",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744750
+}
+]
+},
+{
+"id": "st10-st10-005",
+"num": "ST10-005",
+"name": "Jinbe",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744751
+}
+]
+},
+{
+"id": "st10-st10-006",
+"num": "ST10-006",
+"name": "Monkey.D.Luffy",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-006_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744752
+}
+]
+},
+{
+"id": "st10-st10-007",
+"num": "ST10-007",
+"name": "Killer",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-007_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744753
+}
+]
+},
+{
+"id": "st10-st10-008",
+"num": "ST10-008",
+"name": "Shachi & Penguin",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-008_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744754
+}
+]
+},
+{
+"id": "st10-st10-009",
+"num": "ST10-009",
+"name": "Jean Bart",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-009_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744755
+}
+]
+},
+{
+"id": "st10-st10-010",
+"num": "ST10-010",
+"name": "Trafalgar Law",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-010_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744756
+}
+]
+},
+{
+"id": "st10-st10-011",
+"num": "ST10-011",
+"name": "Heat",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-011_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744757
+}
+]
+},
+{
+"id": "st10-st10-012",
+"num": "ST10-012",
+"name": "Bepo",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-012_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744758
+}
+]
+},
+{
+"id": "st10-st10-013",
+"num": "ST10-013",
+"name": "Eustass\"Captain\"Kid",
+"rarity": "Super rare",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-013_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744759
+}
+]
+},
+{
+"id": "st10-st10-014",
+"num": "ST10-014",
+"name": "Wire",
+"rarity": "Commune",
+"cat": "Character",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-014_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744760
+}
+]
+},
+{
+"id": "st10-st10-015",
+"num": "ST10-015",
+"name": "Gum-Gum Giant Sumo Slap",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-015_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744761
+}
+]
+},
+{
+"id": "st10-st10-016",
+"num": "ST10-016",
+"name": "Gum-Gum Kong Gatling",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-016_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744762
+}
+]
+},
+{
+"id": "st10-st10-017",
+"num": "ST10-017",
+"name": "Punk Vise",
+"rarity": "Commune",
+"cat": "Event",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-017_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 744763
+}
+]
+}
+]
+}

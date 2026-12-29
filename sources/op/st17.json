@@ -1,0 +1,274 @@
+{
+"code": "ST17",
+"cards": [
+{
+"id": "st17-op01-060",
+"num": "OP01-060",
+"name": "Don Quijote Doflamingo",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP01/OP01-060_p2_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 794648
+}
+],
+"nameEn": "Donquixote Doflamingo"
+},
+{
+"id": "st17-op01-073",
+"num": "OP01-073",
+"name": "Don Quijote Doflamingo",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP01/OP01-073_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 794649
+}
+],
+"nameEn": "Donquixote Doflamingo"
+},
+{
+"id": "st17-op01-086",
+"num": "OP01-086",
+"name": "Overheat",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP01/OP01-086_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 794650
+}
+]
+},
+{
+"id": "st17-op02-054",
+"num": "OP02-054",
+"name": "Gecko Moria",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP02/OP02-054_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "st17-op02-057",
+"num": "OP02-057",
+"name": "Bartholomew Kuma",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP02/OP02-057_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "st17-p-030",
+"num": "P-030",
+"name": "Jinbe",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-030_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 794651
+}
+]
+},
+{
+"id": "st17-st03-002",
+"num": "ST03-002",
+"name": "Edward Weeble",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST03/ST03-002_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+],
+"nameEn": "Edward Weevil"
+},
+{
+"id": "st17-st03-004",
+"num": "ST03-004",
+"name": "Gecko Moria",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST03/ST03-004_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "st17-st03-005",
+"num": "ST03-005",
+"name": "Dracule Mihawk",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST03/ST03-005_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "st17-st03-008",
+"num": "ST03-008",
+"name": "Trafalgar Law",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST03/ST03-008_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "st17-st17-001",
+"num": "ST17-001",
+"name": "Crocodile",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST17/ST17-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 794652
+}
+]
+},
+{
+"id": "st17-st17-002",
+"num": "ST17-002",
+"name": "Trafalgar Law",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST17/ST17-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 794653
+}
+]
+},
+{
+"id": "st17-st17-003",
+"num": "ST17-003",
+"name": "Baggy",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST17/ST17-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 794654
+}
+],
+"nameEn": "Buggy"
+},
+{
+"id": "st17-st17-004",
+"num": "ST17-004",
+"name": "Boa Hancock",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST17/ST17-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 794655
+}
+]
+},
+{
+"id": "st17-st17-005",
+"num": "ST17-005",
+"name": "Marshall D. Teach",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST17/ST17-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 794656
+}
+],
+"nameEn": "Marshall.D.Teach"
+}
+]
+}

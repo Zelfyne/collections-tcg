@@ -1,0 +1,281 @@
+{
+"code": "ST28",
+"cards": [
+{
+"id": "st28-op06-022",
+"num": "OP06-022",
+"name": "Yamato",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP06/OP06-022_p3_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829172
+}
+]
+},
+{
+"id": "st28-op06-100",
+"num": "OP06-100",
+"name": "Caborage",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP06/OP06-100_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829173
+}
+],
+"nameEn": "Inuarashi"
+},
+{
+"id": "st28-op06-103",
+"num": "OP06-103",
+"name": "Kawamatsu",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP06/OP06-103_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829174
+}
+]
+},
+{
+"id": "st28-op06-104",
+"num": "OP06-104",
+"name": "Kikunojo",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP06/OP06-104_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829175
+}
+]
+},
+{
+"id": "st28-op06-109",
+"num": "OP06-109",
+"name": "Denjiro",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP06/OP06-109_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829176
+}
+]
+},
+{
+"id": "st28-op06-110",
+"num": "OP06-110",
+"name": "Chavipère",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP06/OP06-110_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829177
+}
+],
+"nameEn": "Nekomamushi"
+},
+{
+"id": "st28-op06-112",
+"num": "OP06-112",
+"name": "Raizo",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP06/OP06-112_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829178
+}
+]
+},
+{
+"id": "st28-op07-116",
+"num": "OP07-116",
+"name": "Brise-flammes",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP07/OP07-116_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829179
+}
+],
+"nameEn": "Blaze Slice"
+},
+{
+"id": "st28-op09-035",
+"num": "OP09-035",
+"name": "Portgas D. Ace",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-035_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829180
+}
+],
+"nameEn": "Portgas.D.Ace"
+},
+{
+"id": "st28-st13-016",
+"num": "ST13-016",
+"name": "Yamato",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-016_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829181
+}
+]
+},
+{
+"id": "st28-st28-001",
+"num": "ST28-001",
+"name": "Ashura Doji",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST28/ST28-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829182
+}
+]
+},
+{
+"id": "st28-st28-002",
+"num": "ST28-002",
+"name": "Izo",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST28/ST28-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829183
+}
+]
+},
+{
+"id": "st28-st28-003",
+"num": "ST28-003",
+"name": "Kinémon",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST28/ST28-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829184
+}
+],
+"nameEn": "Kin'emon"
+},
+{
+"id": "st28-st28-004",
+"num": "ST28-004",
+"name": "Momonosuké Kozuki",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST28/ST28-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829185
+}
+],
+"nameEn": "Kouzuki Momonosuke"
+},
+{
+"id": "st28-st28-005",
+"num": "ST28-005",
+"name": "Yamato",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST28/ST28-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829186
+}
+]
+}
+]
+}

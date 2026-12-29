@@ -1,0 +1,422 @@
+{
+"code": "ST21",
+"cards": [
+{
+"id": "st21-st21-001",
+"num": "ST21-001",
+"name": "Monkey D. Luffy",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816813
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816814,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-001_p1_EN.webp"
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "st21-st21-002",
+"num": "ST21-002",
+"name": "Usopp",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816815
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816816,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-002_p1_EN.webp"
+}
+]
+},
+{
+"id": "st21-st21-003",
+"num": "ST21-003",
+"name": "Sanji",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816817
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816818,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-003_p1_EN.webp"
+}
+]
+},
+{
+"id": "st21-st21-004",
+"num": "ST21-004",
+"name": "Jewelry Bonney",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816819
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816820,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-004_p1_EN.webp"
+}
+]
+},
+{
+"id": "st21-st21-005",
+"num": "ST21-005",
+"name": "Jinbe",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816821
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816822,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-005_p1_EN.webp"
+}
+]
+},
+{
+"id": "st21-st21-006",
+"num": "ST21-006",
+"name": "Stussy",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-006_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816823
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816824,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-006_p1_EN.webp"
+}
+]
+},
+{
+"id": "st21-st21-007",
+"num": "ST21-007",
+"name": "Sentomaru",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-007_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816825
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816826,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-007_p1_EN.webp"
+}
+]
+},
+{
+"id": "st21-st21-008",
+"num": "ST21-008",
+"name": "Tony-Tony Chopper",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-008_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816827
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816828,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-008_p1_EN.webp"
+}
+],
+"nameEn": "Tony Tony.Chopper"
+},
+{
+"id": "st21-st21-009",
+"num": "ST21-009",
+"name": "Nami",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-009_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816829
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816830,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-009_p1_EN.webp"
+}
+]
+},
+{
+"id": "st21-st21-010",
+"num": "ST21-010",
+"name": "Nico Robin",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-010_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816831
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816832,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-010_p1_EN.webp"
+}
+]
+},
+{
+"id": "st21-st21-011",
+"num": "ST21-011",
+"name": "Franky",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-011_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816833
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816834,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-011_p1_EN.webp"
+}
+]
+},
+{
+"id": "st21-st21-012",
+"num": "ST21-012",
+"name": "Brook",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-012_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816835
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816836,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-012_p1_EN.webp"
+}
+]
+},
+{
+"id": "st21-st21-013",
+"num": "ST21-013",
+"name": "Végapunk",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-013_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816837
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816838,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-013_p1_EN.webp"
+}
+],
+"nameEn": "Vegapunk"
+},
+{
+"id": "st21-st21-014",
+"num": "ST21-014",
+"name": "Monkey D. Luffy",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-014_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816839
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816840,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-014_p1_EN.webp"
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "st21-st21-015",
+"num": "ST21-015",
+"name": "Roronoa Zoro",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-015_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816841
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 816842,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-015_p1_EN.webp"
+}
+]
+},
+{
+"id": "st21-st21-016",
+"num": "ST21-016",
+"name": "Gum Gum Dawn Whip",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-016_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816843
+}
+],
+"nameEn": "Gum-Gum Dawn Whip"
+},
+{
+"id": "st21-st21-017",
+"num": "ST21-017",
+"name": "Gum Gum Taupe Bullet",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-017_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 816844
+}
+],
+"nameEn": "Gum-Gum Mole Pistol"
+}
+]
+}

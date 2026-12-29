@@ -1,0 +1,446 @@
+{
+"code": "ST38",
+"cards": [
+{
+"id": "st38-st38-001",
+"num": "ST38-001",
+"name": "Mr 0(Crocodile)",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928834
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929598,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-001_p1_EN.webp"
+}
+],
+"nameEn": "Mr.0(Crocodile)"
+},
+{
+"id": "st38-st38-002",
+"num": "ST38-002",
+"name": "Miss Wednesday",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928835
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929599,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-002_p1_EN.webp"
+}
+],
+"nameEn": "Ms. Wednesday"
+},
+{
+"id": "st38-st38-003",
+"num": "ST38-003",
+"name": "Miss Allsunday",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928836
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929600,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-003_p1_EN.webp"
+}
+],
+"nameEn": "Ms. All Sunday"
+},
+{
+"id": "st38-st38-004",
+"num": "ST38-004",
+"name": "Miss Goldenweek(Marianne)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928837
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929601,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-004_p1_EN.webp"
+}
+],
+"nameEn": "Miss.Goldenweek(Marianne)"
+},
+{
+"id": "st38-st38-005",
+"num": "ST38-005",
+"name": "Miss Doublefinger(Zala)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928838
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929602,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-005_p1_EN.webp"
+}
+]
+},
+{
+"id": "st38-st38-006",
+"num": "ST38-006",
+"name": "Miss Valentine(Mikita)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-006_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928839
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929603,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-006_p1_EN.webp"
+}
+],
+"nameEn": "Miss.Valentine(Mikita)"
+},
+{
+"id": "st38-st38-007",
+"num": "ST38-007",
+"name": "Miss Merrychristmas(Drophy)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-007_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928840
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929604,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-007_p1_EN.webp"
+}
+],
+"nameEn": "Miss.MerryChristmas(Drophy)"
+},
+{
+"id": "st38-st38-008",
+"num": "ST38-008",
+"name": "Mr 0(Crocodile)",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-008_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928841
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929605,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-008_p1_EN.webp"
+}
+],
+"nameEn": "Mr.0(Crocodile)"
+},
+{
+"id": "st38-st38-009",
+"num": "ST38-009",
+"name": "Mr 1(Das Bones)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-009_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928842
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929606,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-009_p1_EN.webp"
+}
+],
+"nameEn": "Mr.1(Daz.Bonez)"
+},
+{
+"id": "st38-st38-010",
+"num": "ST38-010",
+"name": "Mr 2 Bonclay(Bentham)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-010_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928843
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929607,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-010_p1_EN.webp"
+}
+],
+"nameEn": "Mr.2.Bon.Kurei(Bentham)"
+},
+{
+"id": "st38-st38-011",
+"num": "ST38-011",
+"name": "Mr 3(Galdino)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-011_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928844
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929608,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-011_p1_EN.webp"
+}
+],
+"nameEn": "Mr.3(Galdino)"
+},
+{
+"id": "st38-st38-012",
+"num": "ST38-012",
+"name": "Mr 4(Babe)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-012_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928845
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929609,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-012_p1_EN.webp"
+}
+],
+"nameEn": "Mr.4(Babe)"
+},
+{
+"id": "st38-st38-013",
+"num": "ST38-013",
+"name": "Mr 5(Gem)",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-013_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928846
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929610,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-013_p1_EN.webp"
+}
+],
+"nameEn": "Mr.5(Gem)"
+},
+{
+"id": "st38-st38-014",
+"num": "ST38-014",
+"name": "Mr 9",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-014_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928847
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929611,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-014_p1_EN.webp"
+}
+],
+"nameEn": "Mr.9"
+},
+{
+"id": "st38-st38-015",
+"num": "ST38-015",
+"name": "Ne te surestime pas trop... misérable avorton !",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-015_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928848
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929612,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-015_p1_EN.webp"
+}
+],
+"nameEn": "Don't Be So Full of Yourself. Fish Bait."
+},
+{
+"id": "st38-st38-016",
+"num": "ST38-016",
+"name": "C'est que tu n'as pas bien compris à qui tu avais affaire !!",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-016_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928849
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929613,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-016_p1_EN.webp"
+}
+],
+"nameEn": "Do You Realize Who I Am?!"
+},
+{
+"id": "st38-st38-017",
+"num": "ST38-017",
+"name": "Le poison va bientôt se répandre dans ton corps... Tu as perdu !",
+"rarity": "Commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-017_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 928850
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 929614,
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST38/ST38-017_p1_EN.webp"
+}
+],
+"nameEn": "I've Won. Soon the Poison Will Start to Take Effect."
+}
+]
+}

@@ -11,6 +11,7 @@ import { viewStats } from './views/stats.js';
 import { viewDoubles } from './views/doubles.js';
 import { viewDecks } from './views/decks.js';
 import { viewImport } from './views/import.js';
+import { viewCamera } from './views/camera.js';
 
 // ---------------------------------------------------------------- filtre global
 export const filter = { lic: 'all', ext: 'all' }; // ext = "licence/id"
@@ -54,7 +55,7 @@ $('#fext').addEventListener('change', (e) => {
 });
 
 // ---------------------------------------------------------------- routeur
-const TITLES = { accueil: 'Mes collections', collections: 'Collections', completer: 'Compléter', stats: 'Statistiques', compte: 'Compte', catalogue: 'Catalogue', import: 'Importer', doubles: 'Doubles', decks: 'Decks' };
+const TITLES = { accueil: 'Mes collections', collections: 'Collections', completer: 'Compléter', stats: 'Statistiques', compte: 'Compte', catalogue: 'Catalogue', import: 'Importer', doubles: 'Doubles', decks: 'Decks', camera: 'Scanner' };
 
 function parseHash() {
   const [name, ...args] = (location.hash.replace(/^#\/?/, '') || 'accueil').split('/').map(decodeURIComponent);
@@ -68,21 +69,21 @@ export async function render(toTop = false) {
   const inSet = name === 'collections' && args.length >= 2;
   const tab = name === 'catalogue' || name === 'decks' ? 'collections' : name === 'import' ? 'compte' : name === 'doubles' ? 'stats' : name;
   document.querySelectorAll('.tab').forEach((a) => a.setAttribute('aria-current', a.dataset.tab === tab ? 'page' : 'false'));
-  $('#back').hidden = !(inSet || ['catalogue', 'compte', 'import', 'doubles', 'decks'].includes(name));
+  $('#back').hidden = !(inSet || ['catalogue', 'compte', 'import', 'doubles', 'decks', 'camera'].includes(name));
   const my = ++seq;
   const y = window.scrollY;
   try {
-    await drawFilter(inSet || ['compte', 'catalogue', 'import', 'decks'].includes(name));
+    await drawFilter(inSet || ['compte', 'catalogue', 'import', 'decks', 'camera'].includes(name));
     let title = TITLES[name];
     let node;
-    if (!auth.user && !['compte', 'catalogue', 'collections', 'import'].includes(name)) node = await welcome();
+    if (!auth.user && !['compte', 'catalogue', 'collections', 'import', 'camera'].includes(name)) node = await welcome();
     else if (inSet) {
       const r = await viewSet(args[0], args[1]);
       title = r.title;
       node = r.node;
     } else {
       node = await ({ accueil: viewAccueil, collections: viewCollections, completer: viewCompleter, stats: viewStats,
-        compte: viewCompte, catalogue: viewCatalogue, import: viewImport, doubles: viewDoubles, decks: viewDecks })[name](...args);
+        compte: viewCompte, catalogue: viewCatalogue, import: viewImport, doubles: viewDoubles, decks: viewDecks, camera: viewCamera })[name](...args);
     }
     if (my !== seq) return;
     $('#title').textContent = title;
@@ -120,6 +121,7 @@ async function welcome() {
 }
 
 // ---------------------------------------------------------------- compte + synchro
+$('#btn-scan').addEventListener('click', () => { location.hash = '#/camera'; });
 $('#btn-account').addEventListener('click', () => { location.hash = '#/compte'; });
 function updateHeader() {
   const b = $('#btn-account');

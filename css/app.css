@@ -263,3 +263,22 @@ body:has(.qver) .toast { bottom: calc(184px + env(safe-area-inset-bottom)); }
 .row .dq { text-align: right; flex: none; }
 .row .dq small { display: block; }
 .code { display: inline-block; margin-left: 7px; padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; font-size: 11px; font-weight: 500; letter-spacing: .04em; color: var(--mute); vertical-align: middle; }
+
+/* ---- scanner (appareil photo) ---- */
+.scan .seg { margin: 8px 0 12px; }
+.stage { position: relative; aspect-ratio: 3 / 4; width: min(100%, max(260px, (100dvh - 250px) * .75)); margin: 0 auto; border-radius: 14px; overflow: hidden; background: #111; }
+.stage video, .stage svg, .pills { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stage video { object-fit: cover; }
+.stage rect { fill: none; stroke: #fff; stroke-opacity: .55; stroke-width: 1.5; stroke-dasharray: 8 6; vector-effect: non-scaling-stroke; }
+.stage rect.on { stroke: var(--y); stroke-opacity: 1; stroke-width: 3; stroke-dasharray: none; }
+.pills { pointer-events: none; }
+.pill { position: absolute; transform: translate(-50%, -50%); pointer-events: auto; border: 0; border-radius: 999px; background: #111; color: #fff; font-weight: 700; font-size: 20px; padding: 8px 16px; min-height: 44px; cursor: pointer; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pill.sm { font-size: 14px; padding: 4px 10px; min-height: 32px; }
+.pill.hot { background: var(--y); color: #111; }
+.pill:focus-visible { outline: 3px solid var(--b); outline-offset: 2px; }
+.stmsg { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; text-align: center; background: rgba(17, 17, 17, .72); color: #fff; }
+.stmsg p { margin: 0; max-width: 30ch; }
+.light { position: absolute; right: 10px; top: 10px; background: rgba(17, 17, 17, .75); color: #fff; }
+.light[aria-pressed=true] { background: var(--y); color: #111; }
+.scsum { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-top: 16px; }
+.scsum .big { font-size: 34px; }

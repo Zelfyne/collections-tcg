@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-29T10:05:43Z",
+"generated": "2026-12-29T17:25:18Z",
 "date": "2026-12-29",
 "priceGuides": {
 "pokemon": "2026-12-29T02:44:54+0100",
@@ -11,12 +11,38 @@
 },
 "search": {
 "magic": "f28e19d4a7",
-"op": "ea4cf1d0b4",
+"op": "491da0b706",
 "pokemon": "17a26a8329",
 "riftbound": "21ab1549bb",
 "swu": "2e3b55662d",
 "topps": "8238ab4b61",
 "wow": "537ad874eb"
+},
+"scan": {
+"magic": {
+"v": "cfd92f7ff8",
+"n": 2055
+},
+"riftbound": {
+"v": "afd94a5f59",
+"n": 1380
+},
+"op": {
+"v": "6ac086bde6",
+"n": 4142
+},
+"wow": {
+"v": "32d4bb0773",
+"n": 2094
+},
+"swu": {
+"v": "46fddb7005",
+"n": 7722
+},
+"pokemon": {
+"v": "1887baba01",
+"n": 19748
+}
 },
 "sets": [
 {
@@ -163,6 +189,585 @@
 },
 {
 "licence": "op",
+"id": "promo",
+"name": "Cartes promo",
+"serie": "Promos",
+"releaseDate": "2022-12-01",
+"official": 93,
+"total": 93,
+"cards": 93,
+"logo": "",
+"symbol": "",
+"priced": 28,
+"v": "02206cae7d",
+"pv": "113685f1ab",
+"months": [
+"2026-12"
+],
+"nameEn": "Promotion cards"
+},
+{
+"licence": "op",
+"id": "op01",
+"name": "Romance Dawn (OP-01)",
+"serie": "Booster",
+"releaseDate": "2022-12-02",
+"official": 121,
+"total": 121,
+"cards": 121,
+"logo": "",
+"symbol": "",
+"priced": 121,
+"v": "1ee84b513b",
+"pv": "004dcadb75",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "op",
+"id": "st01",
+"name": "Deck Straw Hat Crew (ST-01)",
+"serie": "Deck",
+"releaseDate": "2022-12-02",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "2d5d777874",
+"pv": "ed668682aa",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck Straw Hat Crew (ST-01)"
+},
+{
+"licence": "op",
+"id": "st02",
+"name": "Deck Worst Generation (ST-02)",
+"serie": "Deck",
+"releaseDate": "2022-12-02",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "e8c1c3cc24",
+"pv": "0d081004fd",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck Worst Generation (ST-02)"
+},
+{
+"licence": "op",
+"id": "st03",
+"name": "Deck The Seven Warlords of the Sea (ST-03)",
+"serie": "Deck",
+"releaseDate": "2022-12-02",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "bfae239b07",
+"pv": "622c971af4",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck The Seven Warlords of the Sea (ST-03)"
+},
+{
+"licence": "op",
+"id": "st04",
+"name": "Deck Animal Kingdom Pirates (ST-04)",
+"serie": "Deck",
+"releaseDate": "2022-12-02",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "bc29697a3d",
+"pv": "8c3d910aa9",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck Animal Kingdom Pirates (ST-04)"
+},
+{
+"licence": "op",
+"id": "st05",
+"name": "Deck ONE PIECE FILM edition (ST-05)",
+"serie": "Deck",
+"releaseDate": "2023-02-03",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "c1c062acc7",
+"pv": "c334b50e70",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck ONE PIECE FILM edition (ST-05)"
+},
+{
+"licence": "op",
+"id": "op02",
+"name": "Paramount War (OP-02)",
+"serie": "Booster",
+"releaseDate": "2023-03-10",
+"official": 121,
+"total": 121,
+"cards": 121,
+"logo": "",
+"symbol": "",
+"priced": 121,
+"v": "4e071bc128",
+"pv": "4425812598",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "op",
+"id": "st06",
+"name": "Deck Absolute Justice (ST-06)",
+"serie": "Deck",
+"releaseDate": "2023-03-10",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "2ee98086c2",
+"pv": "d2a02bd156",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck Absolute Justice (ST-06)"
+},
+{
+"licence": "op",
+"id": "op03",
+"name": "Pillars of Strength (OP-03)",
+"serie": "Booster",
+"releaseDate": "2023-06-30",
+"official": 127,
+"total": 127,
+"cards": 127,
+"logo": "",
+"symbol": "",
+"priced": 127,
+"v": "b9bd6ad627",
+"pv": "d0b4f85523",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "op",
+"id": "st07",
+"name": "Deck Big Mom Pirates (ST-07)",
+"serie": "Deck",
+"releaseDate": "2023-06-30",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "2331d3dc99",
+"pv": "eaec3d31fc",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck Big Mom Pirates (ST-07)"
+},
+{
+"licence": "op",
+"id": "st08",
+"name": "Deck Monkey D. Luffy (ST-08)",
+"serie": "Deck",
+"releaseDate": "2023-08-11",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "93633bad3d",
+"pv": "6b68f25009",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck Monkey D. Luffy (ST-08)"
+},
+{
+"licence": "op",
+"id": "st09",
+"name": "Deck Yamato (ST-09)",
+"serie": "Deck",
+"releaseDate": "2023-08-11",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "0372ff3698",
+"pv": "e9d0eeb424",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck Yamato (ST-09)"
+},
+{
+"licence": "op",
+"id": "op04",
+"name": "Kingdoms of Intrigue (OP-04)",
+"serie": "Booster",
+"releaseDate": "2023-09-22",
+"official": 124,
+"total": 124,
+"cards": 124,
+"logo": "",
+"symbol": "",
+"priced": 124,
+"v": "ec0d6da65e",
+"pv": "a69c652678",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "op",
+"id": "st10",
+"name": "Deck The Three Captains (ST-10)",
+"serie": "Deck",
+"releaseDate": "2023-11-10",
+"official": 19,
+"total": 19,
+"cards": 19,
+"logo": "",
+"symbol": "",
+"priced": 19,
+"v": "adf4a09948",
+"pv": "cc663f0c8f",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck The Three Captains (ST-10)"
+},
+{
+"licence": "op",
+"id": "op05",
+"name": "Awakening of the New Era (OP-05)",
+"serie": "Booster",
+"releaseDate": "2023-12-08",
+"official": 125,
+"total": 125,
+"cards": 125,
+"logo": "",
+"symbol": "",
+"priced": 125,
+"v": "221cd68fe1",
+"pv": "e56ebe6446",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "op",
+"id": "st11",
+"name": "Deck Uta (ST-11)",
+"serie": "Deck",
+"releaseDate": "2024-02-02",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 3,
+"v": "a1066fc4d7",
+"pv": "cb006390f7",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck Uta (ST-11)"
+},
+{
+"licence": "op",
+"id": "op06",
+"name": "Wings of the Captain (OP-06)",
+"serie": "Booster",
+"releaseDate": "2024-03-15",
+"official": 126,
+"total": 126,
+"cards": 126,
+"logo": "",
+"symbol": "",
+"priced": 126,
+"v": "d70d8583ee",
+"pv": "8723bc45ee",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "op",
+"id": "st12",
+"name": "Deck Zoro and Sanji (ST-12)",
+"serie": "Deck",
+"releaseDate": "2024-03-15",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "38382efba6",
+"pv": "0699fc7cb1",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck Zoro and Sanji (ST-12)"
+},
+{
+"licence": "op",
+"id": "st13",
+"name": "Deck The Three Brothers (ST-13)",
+"serie": "Deck",
+"releaseDate": "2024-04-19",
+"official": 19,
+"total": 19,
+"cards": 19,
+"logo": "",
+"symbol": "",
+"priced": 19,
+"v": "4a8803a64e",
+"pv": "9894c51094",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck The Three Brothers (ST-13)"
+},
+{
+"licence": "op",
+"id": "eb01",
+"name": "Memorial Collection (EB-01)",
+"serie": "Extra Booster",
+"releaseDate": "2024-05-03",
+"official": 61,
+"total": 61,
+"cards": 61,
+"logo": "",
+"symbol": "",
+"priced": 61,
+"v": "e146d8cde2",
+"pv": "e9da62de00",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "op",
+"id": "op07",
+"name": "500 Years in the Future (OP-07)",
+"serie": "Booster",
+"releaseDate": "2024-06-28",
+"official": 126,
+"total": 126,
+"cards": 126,
+"logo": "",
+"symbol": "",
+"priced": 126,
+"v": "9da485886b",
+"pv": "a3fae0277f",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "op",
+"id": "op08",
+"name": "Two Legends (OP-08)",
+"serie": "Booster",
+"releaseDate": "2024-09-13",
+"official": 126,
+"total": 126,
+"cards": 126,
+"logo": "",
+"symbol": "",
+"priced": 126,
+"v": "33469c3c79",
+"pv": "69c43c42a1",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "op",
+"id": "st14",
+"name": "Deck 3D2Y (ST-14)",
+"serie": "Deck",
+"releaseDate": "2024-10-25",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "e6806744fe",
+"pv": "13b6759956",
+"months": [
+"2026-12"
+],
+"nameEn": "Starter Deck 3D2Y (ST-14)"
+},
+{
+"licence": "op",
+"id": "st15",
+"name": "Deck ROUGE Edward Newgate (ST-15)",
+"serie": "Deck",
+"releaseDate": "2024-10-25",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 9,
+"v": "0425db2b16",
+"pv": "3862ea80ac",
+"months": [
+"2026-12"
+],
+"nameEn": "Red Edward.Newgate (ST-15)"
+},
+{
+"licence": "op",
+"id": "st16",
+"name": "Deck VERT Uta (ST-16)",
+"serie": "Deck",
+"releaseDate": "2024-10-25",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 14,
+"v": "d3a3e18bb4",
+"pv": "9b90a65552",
+"months": [
+"2026-12"
+],
+"nameEn": "Green Uta (ST-16)"
+},
+{
+"licence": "op",
+"id": "st17",
+"name": "Deck BLEU Don Quijote Doflamingo (ST-17)",
+"serie": "Deck",
+"releaseDate": "2024-10-25",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 9,
+"v": "de6627fe87",
+"pv": "5736757e21",
+"months": [
+"2026-12"
+],
+"nameEn": "Blue Donquixote Doflamingo (ST-17)"
+},
+{
+"licence": "op",
+"id": "st18",
+"name": "Deck VIOLET Monkey D. Luffy (ST-18)",
+"serie": "Deck",
+"releaseDate": "2024-10-25",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 9,
+"v": "26606b6af5",
+"pv": "f9c3463690",
+"months": [
+"2026-12"
+],
+"nameEn": "Purple Monkey.D.Luffy (ST-18)"
+},
+{
+"licence": "op",
+"id": "st19",
+"name": "Deck NOIR Smoker (ST-19)",
+"serie": "Deck",
+"releaseDate": "2024-10-25",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 8,
+"v": "72dcb06494",
+"pv": "cdaf13fd1d",
+"months": [
+"2026-12"
+],
+"nameEn": "Black Smoker (ST-19)"
+},
+{
+"licence": "op",
+"id": "st20",
+"name": "Deck JAUNE Charlotte Katakuri (ST-20)",
+"serie": "Deck",
+"releaseDate": "2024-10-25",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 9,
+"v": "bee887e21d",
+"pv": "6098a1bea6",
+"months": [
+"2026-12"
+],
+"nameEn": "Yellow Charlotte Katakuri (ST-20)"
+},
+{
+"licence": "op",
+"id": "prb01",
+"name": "Premium Booster — The Best (PRB-01)",
+"serie": "Premium Booster",
+"releaseDate": "2024-11-08",
+"official": 111,
+"total": 111,
+"cards": 111,
+"logo": "",
+"symbol": "",
+"priced": 110,
+"v": "f63ef43b64",
+"pv": "18c46bb436",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "op",
 "id": "op09",
 "name": "Les Nouveaux Empereurs (OP-09)",
 "serie": "Booster",
@@ -179,6 +784,25 @@
 "2026-12"
 ],
 "nameEn": "Emperors in the New World (OP-09)"
+},
+{
+"licence": "op",
+"id": "st21",
+"name": "Deck Gear 5th (ST-21)",
+"serie": "Deck",
+"releaseDate": "2025-03-14",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "f8605fda06",
+"pv": "1f792a49d8",
+"months": [
+"2026-12"
+],
+"nameEn": "Gear5 (ST-21)"
 },
 {
 "licence": "op",
@@ -216,6 +840,120 @@
 "months": [
 "2026-12"
 ]
+},
+{
+"licence": "op",
+"id": "st23",
+"name": "Deck ROUGE Shanks (ST-23)",
+"serie": "Deck",
+"releaseDate": "2025-06-06",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "3dfb9d8545",
+"pv": "fdf6b363a9",
+"months": [
+"2026-12"
+],
+"nameEn": "RED Shanks (ST-23)"
+},
+{
+"licence": "op",
+"id": "st24",
+"name": "Deck VERT Jewelry Bonney (ST-24)",
+"serie": "Deck",
+"releaseDate": "2025-06-06",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "ef8a0c065c",
+"pv": "1f1c1ea298",
+"months": [
+"2026-12"
+],
+"nameEn": "GREEN Jewelry Bonney (ST-24)"
+},
+{
+"licence": "op",
+"id": "st25",
+"name": "Deck BLEU Baggy (ST-25)",
+"serie": "Deck",
+"releaseDate": "2025-06-06",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "4561643e99",
+"pv": "4834e26d32",
+"months": [
+"2026-12"
+],
+"nameEn": "BLUE Buggy (ST-25)"
+},
+{
+"licence": "op",
+"id": "st26",
+"name": "Deck VIOLET/NOIR Monkey D. Luffy (ST-26)",
+"serie": "Deck",
+"releaseDate": "2025-06-06",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "98da9d427d",
+"pv": "dc57f2a566",
+"months": [
+"2026-12"
+],
+"nameEn": "PURPLE/BLACK Monkey.D.Luffy (ST-26)"
+},
+{
+"licence": "op",
+"id": "st27",
+"name": "Deck NOIR Marshall D. Teach (ST-27)",
+"serie": "Deck",
+"releaseDate": "2025-06-06",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "cfb22b3f06",
+"pv": "c913b60054",
+"months": [
+"2026-12"
+],
+"nameEn": "BLACK Marshall.D.Teach (ST-27)"
+},
+{
+"licence": "op",
+"id": "st28",
+"name": "Deck VERT/JAUNE Yamato (ST-28)",
+"serie": "Deck",
+"releaseDate": "2025-06-06",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "16f9facf6c",
+"pv": "ee97a6f09d",
+"months": [
+"2026-12"
+],
+"nameEn": "GREEN/YELLOW Yamato (ST-28)"
 },
 {
 "licence": "op",
@@ -257,6 +995,43 @@
 },
 {
 "licence": "op",
+"id": "st22",
+"name": "Deck Ace et Newgate (ST-22)",
+"serie": "Deck",
+"releaseDate": "2025-09-05",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "4bc97c89af",
+"pv": "e3cb00f0a8",
+"months": [
+"2026-12"
+],
+"nameEn": "Ace & Newgate (ST-22)"
+},
+{
+"licence": "op",
+"id": "prb02",
+"name": "Premium Booster — The Best vol. 2 (PRB-02)",
+"serie": "Premium Booster",
+"releaseDate": "2025-10-03",
+"official": 173,
+"total": 173,
+"cards": 173,
+"logo": "",
+"symbol": "",
+"priced": 173,
+"v": "ead1cb63c2",
+"pv": "5228b287b7",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "op",
 "id": "op13",
 "name": "Successeurs (OP-13)",
 "serie": "Booster",
@@ -273,6 +1048,25 @@
 "2026-12"
 ],
 "nameEn": "Carrying on His Will (OP-13)"
+},
+{
+"licence": "op",
+"id": "st29",
+"name": "Deck Egg Head (ST-29)",
+"serie": "Deck",
+"releaseDate": "2026-01-16",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "0662e7f0a9",
+"pv": "0c40fc8654",
+"months": [
+"2026-12"
+],
+"nameEn": "Egghead (ST-29)"
 },
 {
 "licence": "op",
@@ -351,6 +1145,139 @@
 },
 {
 "licence": "op",
+"id": "st30",
+"name": "Deck Luffy et Ace (ST-30)",
+"serie": "Deck",
+"releaseDate": "2026-06-12",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "02c1dc4cc5",
+"pv": "a26d3f979c",
+"months": [
+"2026-12"
+],
+"nameEn": "Luffy & Ace (ST-30)"
+},
+{
+"licence": "op",
+"id": "st31",
+"name": "Deck ROUGE Monkey D. Luffy (ST-31)",
+"serie": "Deck",
+"releaseDate": "2026-07-31",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "dd82a5443f",
+"pv": "0f9d00470b",
+"months": [
+"2026-12"
+],
+"nameEn": "RED Monkey.D.Luffy (ST-31)"
+},
+{
+"licence": "op",
+"id": "st32",
+"name": "Deck VERT Roronoa Zoro (ST-32)",
+"serie": "Deck",
+"releaseDate": "2026-07-31",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "3121538d9c",
+"pv": "81661ddb39",
+"months": [
+"2026-12"
+],
+"nameEn": "GREEN Roronoa Zoro (ST-32)"
+},
+{
+"licence": "op",
+"id": "st33",
+"name": "Deck BLEU Kuzan (ST-33)",
+"serie": "Deck",
+"releaseDate": "2026-07-31",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "4a4891358c",
+"pv": "188724ad7f",
+"months": [
+"2026-12"
+],
+"nameEn": "BLUE Kuzan (ST-33)"
+},
+{
+"licence": "op",
+"id": "st34",
+"name": "Deck VIOLET Charlotte Katakuri (ST-34)",
+"serie": "Deck",
+"releaseDate": "2026-07-31",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "645dbc1923",
+"pv": "a49565e29d",
+"months": [
+"2026-12"
+],
+"nameEn": "PURPLE Charlotte Katakuri (ST-34)"
+},
+{
+"licence": "op",
+"id": "st35",
+"name": "Deck ROUGE/NOIR Sabo (ST-35)",
+"serie": "Deck",
+"releaseDate": "2026-07-31",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 13,
+"v": "814d4cc77d",
+"pv": "08c0264dcd",
+"months": [
+"2026-12"
+],
+"nameEn": "RED/BLACK Sabo (ST-35)"
+},
+{
+"licence": "op",
+"id": "st36",
+"name": "Deck JAUNE Eustass \"Captain\" Kidd (ST-36)",
+"serie": "Deck",
+"releaseDate": "2026-07-31",
+"official": 15,
+"total": 15,
+"cards": 15,
+"logo": "",
+"symbol": "",
+"priced": 15,
+"v": "b72b112a91",
+"pv": "06bf504ab0",
+"months": [
+"2026-12"
+],
+"nameEn": "YELLOW Eustass\"Captain\"Kid (ST-36)"
+},
+{
+"licence": "op",
 "id": "op17",
 "name": "Les Guerriers les plus Puissants au Monde (OP-17)",
 "serie": "Booster",
@@ -404,6 +1331,44 @@
 "2026-12"
 ],
 "nameEn": "The Dominance of God (OP-18)"
+},
+{
+"licence": "op",
+"id": "st37",
+"name": "Deck Les Pirates et la Princesse du Désert (ST-37)",
+"serie": "Deck",
+"releaseDate": "2026-12-18",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "bb24be9985",
+"pv": "f0ca6ee084",
+"months": [
+"2026-12"
+],
+"nameEn": "The Desert Princess and the Pirates (ST-37)"
+},
+{
+"licence": "op",
+"id": "st38",
+"name": "Deck Baroque Works (ST-38)",
+"serie": "Deck",
+"releaseDate": "2026-12-18",
+"official": 17,
+"total": 17,
+"cards": 17,
+"logo": "",
+"symbol": "",
+"priced": 17,
+"v": "819a7b6d35",
+"pv": "f2346a3011",
+"months": [
+"2026-12"
+],
+"nameEn": "Baroque Works (ST-38)"
 },
 {
 "licence": "pokemon",

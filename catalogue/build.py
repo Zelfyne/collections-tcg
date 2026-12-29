@@ -11,6 +11,7 @@ Sources
 Fichiers produits (aucune donnée de collection personnelle) :
 - data/index.json                              liste des extensions + empreintes
 - data/search/<licence>.json                   index de recherche des cartes (numéro, nom)
+- data/empreintes/<licence>.{json,bin}         empreintes visuelles (voir empreintes.py)
 - data/catalogue/<licence>/<extension>.json    cartes et variantes (change rarement)
 - data/prices/<licence>/<extension>.json       prix du jour
 - data/history/<licence>/<extension>/<AAAA-MM>.jsonl
@@ -85,12 +86,12 @@ _scry_last = [0.0]
 
 
 def scryfall(path: str, params: dict | None = None):
-    """Appel Scryfall poli : 1 appel à la fois, ≥ 250 ms d'écart (Scryfall demande ≥ 100 ms)."""
+    """Appel Scryfall poli : 1 appel à la fois, ≥ 550 ms d’écart (la recherche Scryfall accepte 2 appels par seconde)."""
     url = path if path.startswith("http") else SCRYFALL + path
     if params:
         url += "?" + urllib.parse.urlencode(params)
     with _scry_lock:
-        wait = 0.25 - (time.time() - _scry_last[0])
+        wait = 0.55 - (time.time() - _scry_last[0])
         if wait > 0:
             time.sleep(wait)
         try:
@@ -714,7 +715,7 @@ def build_magic(guide: dict, *, only_sets: set[str] | None) -> list[dict]:
 
 
 # ---------------------------------------------------------------- prix + historique
-def finish_set(meta: dict, guide: dict, price_fn) -> dict:
+def finish_set(meta: dict, guide: dict, price_fn, *, history: bool = True) -> dict:
     lic, sid = meta["licence"], meta["id"]
     prices: dict[str, dict[str, list]] = {}
     for card in meta["cards"]:
@@ -728,7 +729,8 @@ def finish_set(meta: dict, guide: dict, price_fn) -> dict:
             prices[card["id"]] = pc
     ptext = dump({"date": TODAY.isoformat(), "p": prices})
     write_if_changed(DATA / "prices" / lic / f"{sid}.json", ptext)
-    append_history(lic, sid, prices)
+    if history:
+        append_history(lic, sid, prices)
     mtext = (DATA / "catalogue" / lic / f"{sid}.json").read_text(encoding="utf-8")
     return {
         "licence": lic, "id": sid, "name": meta["name"], "serie": meta.get("serie", ""),
@@ -980,6 +982,7 @@ def main():
         "date": TODAY.isoformat(),
         "priceGuides": {**index.get("priceGuides", {}), **guides},
         "search": build_search(sets),
+        "scan": index.get("scan", {}),  # empreintes visuelles, tenues à jour par empreintes.py
         "sets": sets,
     }
     (DATA / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=0), encoding="utf-8")

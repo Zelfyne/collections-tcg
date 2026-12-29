@@ -1,0 +1,284 @@
+{
+"code": "ST26",
+"cards": [
+{
+"id": "st26-op05-065",
+"num": "OP05-065",
+"name": "Sangoro",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP05/OP05-065_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829142
+}
+],
+"nameEn": "San-Gorou"
+},
+{
+"id": "st26-op05-066",
+"num": "OP05-066",
+"name": "Jinbe",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP05/OP05-066_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829143
+}
+]
+},
+{
+"id": "st26-op05-070",
+"num": "OP05-070",
+"name": "Fransuké",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP05/OP05-070_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829144
+}
+],
+"nameEn": "Fra-Nosuke"
+},
+{
+"id": "st26-op09-061",
+"num": "OP09-061",
+"name": "Monkey D. Luffy",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-061_p2_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829145
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "st26-op09-063",
+"num": "OP09-063",
+"name": "Usopp",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-063_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829146
+}
+]
+},
+{
+"id": "st26-op09-070",
+"num": "OP09-070",
+"name": "Nami",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-070_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829147
+}
+]
+},
+{
+"id": "st26-op09-076",
+"num": "OP09-076",
+"name": "Roronoa Zoro",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-076_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829148
+}
+]
+},
+{
+"id": "st26-op09-077",
+"num": "OP09-077",
+"name": "Gum Gum Foudre",
+"rarity": "Peu commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-077_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829149
+}
+],
+"nameEn": "Gum-Gum Lightning"
+},
+{
+"id": "st26-op09-078",
+"num": "OP09-078",
+"name": "Gum Gum Gigant",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-078_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 829150
+}
+],
+"nameEn": "Gum-Gum Giant"
+},
+{
+"id": "st26-st14-010",
+"num": "ST14-010",
+"name": "Brook",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-010_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829151
+}
+]
+},
+{
+"id": "st26-st26-001",
+"num": "ST26-001",
+"name": "O-Soba Mask",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST26/ST26-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829152
+}
+],
+"nameEn": "Soba Mask"
+},
+{
+"id": "st26-st26-002",
+"num": "ST26-002",
+"name": "Tony-Tony Chopper",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST26/ST26-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829153
+}
+],
+"nameEn": "Tony Tony.Chopper"
+},
+{
+"id": "st26-st26-003",
+"num": "ST26-003",
+"name": "Nico Robin",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST26/ST26-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829154
+}
+]
+},
+{
+"id": "st26-st26-004",
+"num": "ST26-004",
+"name": "Général Franky",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST26/ST26-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829155
+}
+],
+"nameEn": "General Franky"
+},
+{
+"id": "st26-st26-005",
+"num": "ST26-005",
+"name": "Monkey D. Luffy",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST26/ST26-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 829156
+}
+],
+"nameEn": "Monkey.D.Luffy"
+}
+]
+}

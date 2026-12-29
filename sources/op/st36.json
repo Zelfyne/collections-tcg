@@ -1,0 +1,281 @@
+{
+"code": "ST36",
+"cards": [
+{
+"id": "st36-op10-099",
+"num": "OP10-099",
+"name": "Eustass \"Captain\" Kidd",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-099_p2_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900568
+}
+],
+"nameEn": "Eustass\"Captain\"Kid"
+},
+{
+"id": "st36-op10-101",
+"num": "OP10-101",
+"name": "Urouge",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-101_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900569
+}
+]
+},
+{
+"id": "st36-op10-103",
+"num": "OP10-103",
+"name": "Capone \"Gang\" Bege",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-103_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900570
+}
+],
+"nameEn": "Capone\"Gang\"Bege"
+},
+{
+"id": "st36-op10-109",
+"num": "OP10-109",
+"name": "Basil Hawkins",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-109_EN.webp",
+"variants": [
+{
+"k": "r2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900571
+}
+]
+},
+{
+"id": "st36-op10-111",
+"num": "OP10-111",
+"name": "Monkey D. Luffy",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-111_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900572
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "st36-op10-114",
+"num": "OP10-114",
+"name": "X-Drake",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP10/OP10-114_EN.webp",
+"variants": [
+{
+"k": "r2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900573
+}
+],
+"nameEn": "X.Drake"
+},
+{
+"id": "st36-op12-113",
+"num": "OP12-113",
+"name": "Roronoa Zoro",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-113_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900574
+}
+]
+},
+{
+"id": "st36-op13-116",
+"num": "OP13-116",
+"name": "Le plus libre des hommes au monde, c'est le roi des pirates !!",
+"rarity": "Peu commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP13/OP13-116_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900575
+}
+],
+"nameEn": "The One Who Is the Most Free Is the Pirate King!!!"
+},
+{
+"id": "st36-p-085",
+"num": "P-085",
+"name": "Jewelry Bonney",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-085_EN.webp",
+"variants": [
+{
+"k": "r2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900576
+}
+]
+},
+{
+"id": "st36-p-088",
+"num": "P-088",
+"name": "Trafalgar Law",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-088_EN.webp",
+"variants": [
+{
+"k": "r1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 900577
+}
+]
+},
+{
+"id": "st36-st36-001",
+"num": "ST36-001",
+"name": "Cavendish",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST36/ST36-001_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900578
+}
+]
+},
+{
+"id": "st36-st36-002",
+"num": "ST36-002",
+"name": "Killer",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST36/ST36-002_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900579
+}
+]
+},
+{
+"id": "st36-st36-003",
+"num": "ST36-003",
+"name": "Scratchmen Apoo",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST36/ST36-003_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900580
+}
+]
+},
+{
+"id": "st36-st36-004",
+"num": "ST36-004",
+"name": "Bartolomeo",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST36/ST36-004_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900581
+}
+]
+},
+{
+"id": "st36-st36-005",
+"num": "ST36-005",
+"name": "Eustass \"Captain\" Kidd",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST36/ST36-005_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 900582
+}
+],
+"nameEn": "Eustass\"Captain\"Kid"
+}
+]
+}

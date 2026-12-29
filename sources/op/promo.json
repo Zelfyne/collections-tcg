@@ -1,0 +1,1913 @@
+{
+"code": "PROMO",
+"cards": [
+{
+"id": "promo-eb01-014",
+"num": "EB01-014",
+"name": "Sanji",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/EB01/EB01-014_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-eb01-015",
+"num": "EB01-015",
+"name": "Scratchmen Apoo",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/EB01/EB01-015_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-eb02-017",
+"num": "EB02-017",
+"name": "Nami",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/EB02/EB02-017_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-eb02-026",
+"num": "EB02-026",
+"name": "Nefertari Vivi",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/EB02/EB02-026_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+],
+"nameEn": "Nefeltari Vivi"
+},
+{
+"id": "promo-eb02-037",
+"num": "EB02-037",
+"name": "Franky",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/EB02/EB02-037_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-eb02-055",
+"num": "EB02-055",
+"name": "Jinbe",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/EB02/EB02-055_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op02-022",
+"num": "OP02-022",
+"name": "Équipage de Barbe Blanche",
+"rarity": "Peu commune",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP02/OP02-022_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Whitebeard Pirates"
+},
+{
+"id": "promo-op02-034",
+"num": "OP02-034",
+"name": "Tony-Tony Chopper",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP02/OP02-034_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Tony Tony.Chopper"
+},
+{
+"id": "promo-op03-044",
+"num": "OP03-044",
+"name": "Kaya",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP03/OP03-044_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op03-116",
+"num": "OP03-116",
+"name": "Shirahoshi",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP03/OP03-116_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-op04-092",
+"num": "OP04-092",
+"name": "Rebecca",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP04/OP04-092_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-op05-006",
+"num": "OP05-006",
+"name": "Koala",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP05/OP05-006_EN.webp",
+"variants": [
+{
+"k": "p3",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op05-037",
+"num": "OP05-037",
+"name": "La justice est toujours du côté des vainqueurs !!",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP05/OP05-037_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+},
+{
+"k": "p3",
+"label": "Parallèle 3",
+"type": "parallel"
+}
+],
+"nameEn": "Because the Side of Justice Will Be Whichever Side Wins!!"
+},
+{
+"id": "promo-op05-076",
+"num": "OP05-076",
+"name": "En mer... ce sont les pirates qu'on affronte !!",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP05/OP05-076_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+],
+"nameEn": "When You're at Sea You Fight against Pirates!!"
+},
+{
+"id": "promo-op06-047",
+"num": "OP06-047",
+"name": "Charlotte Pudding",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP06/OP06-047_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-op06-051",
+"num": "OP06-051",
+"name": "Tsuru",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP06/OP06-051_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-op06-076",
+"num": "OP06-076",
+"name": "Kamazo, le tueur à la faucille",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP06/OP06-076_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Hitokiri Kamazo"
+},
+{
+"id": "promo-op06-115",
+"num": "OP06-115",
+"name": "C'est toi qui vas nous faire le plaisir de disparaître",
+"rarity": "Rare",
+"cat": "Événements",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP06/OP06-115_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op07-040",
+"num": "OP07-040",
+"name": "Crocodile",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP07/OP07-040_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-op07-053",
+"num": "OP07-053",
+"name": "Portgas D. Ace",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP07/OP07-053_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Portgas.D.Ace"
+},
+{
+"id": "promo-op07-080",
+"num": "OP07-080",
+"name": "Kaku",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP07/OP07-080_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-op08-047",
+"num": "OP08-047",
+"name": "Joz",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP08/OP08-047_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op08-082",
+"num": "OP08-082",
+"name": "Sasaki",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP08/OP08-082_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op08-110",
+"num": "OP08-110",
+"name": "Wiper",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP08/OP08-110_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Wyper"
+},
+{
+"id": "promo-op09-011",
+"num": "OP09-011",
+"name": "Hongo",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-011_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-op09-027",
+"num": "OP09-027",
+"name": "Sabo",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-027_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p3",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-op09-034",
+"num": "OP09-034",
+"name": "Perona",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-034_EN.webp",
+"variants": [
+{
+"k": "p3",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op09-105",
+"num": "OP09-105",
+"name": "Sanji",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-105_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op09-108",
+"num": "OP09-108",
+"name": "Bartholomew Kuma",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP09/OP09-108_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-op11-009",
+"num": "OP11-009",
+"name": "Nico Robin",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP11/OP11-009_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op11-053",
+"num": "OP11-053",
+"name": "Tony-Tony Chopper",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP11/OP11-053_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op12-028",
+"num": "OP12-028",
+"name": "Hiyori Kozuki",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-028_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Kouzuki Hiyori"
+},
+{
+"id": "promo-op12-036",
+"num": "OP12-036",
+"name": "Roronoa Zoro",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-036_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op12-062",
+"num": "OP12-062",
+"name": "Sora Vinsmoke",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-062_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Vinsmoke Sora"
+},
+{
+"id": "promo-op12-093",
+"num": "OP12-093",
+"name": "Morley",
+"rarity": "Peu commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-093_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-op12-112",
+"num": "OP12-112",
+"name": "Baby 5",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP12/OP12-112_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-op14-014",
+"num": "OP14-014",
+"name": "Eustass \"Captain\" Kidd",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP14/OP14-014_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+],
+"nameEn": "Eustass\"Captain\"Kid"
+},
+{
+"id": "promo-op14-029",
+"num": "OP14-029",
+"name": "Tashigi",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP14/OP14-029_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op14-043",
+"num": "OP14-043",
+"name": "Aladdin",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP14/OP14-043_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+],
+"nameEn": "Aladine"
+},
+{
+"id": "promo-op14-074",
+"num": "OP14-074",
+"name": "Monet",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP14/OP14-074_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-op14-087",
+"num": "OP14-087",
+"name": "Miss Valentine(Mikita)",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP14/OP14-087_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+],
+"nameEn": "Miss.Valentine(Mikita)"
+},
+{
+"id": "promo-op14-108",
+"num": "OP14-108",
+"name": "Silvers Rayleigh",
+"rarity": "Rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/OP14/OP14-108_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-p-008",
+"num": "P-008",
+"name": "Yamato",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-008_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 691239
+}
+]
+},
+{
+"id": "promo-p-009",
+"num": "P-009",
+"name": "Trafalgar Law",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-009_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 691240
+}
+]
+},
+{
+"id": "promo-p-023",
+"num": "P-023",
+"name": "Yasopp",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-023_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1,
+"cm": 692221
+}
+]
+},
+{
+"id": "promo-p-028",
+"num": "P-028",
+"name": "Portgas D. Ace",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-028_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 692222
+}
+],
+"nameEn": "Portgas.D.Ace"
+},
+{
+"id": "promo-p-031",
+"num": "P-031",
+"name": "Uta",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-031_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 692225
+}
+]
+},
+{
+"id": "promo-p-034",
+"num": "P-034",
+"name": "Sanji",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-034_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 696721
+}
+]
+},
+{
+"id": "promo-p-035",
+"num": "P-035",
+"name": "Monkey D. Luffy",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-035_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 704113
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "promo-p-041",
+"num": "P-041",
+"name": "Monkey D. Luffy",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-041_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 750655
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "promo-p-043",
+"num": "P-043",
+"name": "Monkey D. Luffy",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-043_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "promo-p-045",
+"num": "P-045",
+"name": "Roronoa Zoro",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-045_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-p-092",
+"num": "P-092",
+"name": "Kobby",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-092_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 840705
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 843119
+}
+],
+"nameEn": "Koby"
+},
+{
+"id": "promo-p-096",
+"num": "P-096",
+"name": "Jeune Fille",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-096_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 865617
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 865618
+}
+],
+"nameEn": "Girl"
+},
+{
+"id": "promo-p-099",
+"num": "P-099",
+"name": "Monkey D. Luffy",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-099_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 878020
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "promo-p-101",
+"num": "P-101",
+"name": "Tony-Tony Chopper",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-101_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 858533
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel"
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Tony Tony.Chopper"
+},
+{
+"id": "promo-p-102",
+"num": "P-102",
+"name": "Nami",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-102_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 858534
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel"
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-p-103",
+"num": "P-103",
+"name": "Portgas D. Ace",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-103_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 858535
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel"
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Portgas.D.Ace"
+},
+{
+"id": "promo-p-104",
+"num": "P-104",
+"name": "Shanks",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-104_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 858536
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 884251
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel",
+"cm": 894431
+}
+]
+},
+{
+"id": "promo-p-105",
+"num": "P-105",
+"name": "Sabo",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-105_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 858537
+},
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel"
+},
+{
+"k": "p3",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-p-106",
+"num": "P-106",
+"name": "Monkey D. Luffy",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-106_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 858538
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel"
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "promo-p-107",
+"num": "P-107",
+"name": "Gol D. Roger",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-107_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 858539
+}
+],
+"nameEn": "Gol.D.Roger"
+},
+{
+"id": "promo-p-110",
+"num": "P-110",
+"name": "Monkey D. Luffy",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-110_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 904171
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel"
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "promo-p-111",
+"num": "P-111",
+"name": "Nico Robin",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-111_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 875027
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-p-112",
+"num": "P-112",
+"name": "Nami",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-112_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 875029
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 875030
+}
+]
+},
+{
+"id": "promo-p-113",
+"num": "P-113",
+"name": "Jewelry Bonney",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-113_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 875032
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"cm": 875033
+}
+]
+},
+{
+"id": "promo-p-115",
+"num": "P-115",
+"name": "Boa Hancock",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-115_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 880064
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-p-117",
+"num": "P-117",
+"name": "Nami",
+"rarity": "Promo",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-117_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 858532
+}
+]
+},
+{
+"id": "promo-p-119",
+"num": "P-119",
+"name": "Portgas D. Ace",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-119_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 888109
+}
+],
+"nameEn": "Portgas.D.Ace"
+},
+{
+"id": "promo-p-135",
+"num": "P-135",
+"name": "Monkey D. Luffy",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-135_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 888110
+},
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel"
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "promo-p-155",
+"num": "P-155",
+"name": "Trafalgar Law",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-155_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 896418
+}
+]
+},
+{
+"id": "promo-p-157",
+"num": "P-157",
+"name": "Monkey D. Luffy",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/P/P-157_EN.webp",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1,
+"cm": 907970
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "promo-p-162",
+"num": "P-162",
+"name": "Mr Prince",
+"rarity": "Promo",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "",
+"variants": [
+{
+"k": "normal",
+"label": "Normale",
+"type": "normal",
+"main": 1
+}
+],
+"nameEn": "Mr.Prince"
+},
+{
+"id": "promo-st01-007",
+"num": "ST01-007",
+"name": "Nami",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST01/ST01-007_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-st01-012",
+"num": "ST01-012",
+"name": "Monkey D. Luffy",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST01/ST01-012_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "promo-st02-007",
+"num": "ST02-007",
+"name": "Jewelry Bonney",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST02/ST02-007_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-st04-005",
+"num": "ST04-005",
+"name": "Queen",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST04/ST04-005_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-st06-004",
+"num": "ST06-004",
+"name": "Smoker",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST06/ST06-004_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-st06-006",
+"num": "ST06-006",
+"name": "Tashigi",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST06/ST06-006_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-st07-010",
+"num": "ST07-010",
+"name": "Charlotte Linlin",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST07/ST07-010_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-st10-008",
+"num": "ST10-008",
+"name": "Shachi et Pingouin",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST10/ST10-008_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Shachi & Penguin"
+},
+{
+"id": "promo-st13-001",
+"num": "ST13-001",
+"name": "Sabo",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-001_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-st13-002",
+"num": "ST13-002",
+"name": "Portgas D. Ace",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-002_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-st13-003",
+"num": "ST13-003",
+"name": "Monkey D. Luffy",
+"rarity": "Leader",
+"cat": "Leader",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST13/ST13-003_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+],
+"nameEn": "Monkey.D.Luffy"
+},
+{
+"id": "promo-st14-010",
+"num": "ST14-010",
+"name": "Brook",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST14/ST14-010_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-st15-005",
+"num": "ST15-005",
+"name": "Portgas D. Ace",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST15/ST15-005_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+],
+"nameEn": "Portgas.D.Ace"
+},
+{
+"id": "promo-st16-004",
+"num": "ST16-004",
+"name": "Shanks",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST16/ST16-004_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-st17-004",
+"num": "ST17-004",
+"name": "Boa Hancock",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST17/ST17-004_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-st18-002",
+"num": "ST18-002",
+"name": "O-Nami",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST18/ST18-002_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+},
+{
+"id": "promo-st18-005",
+"num": "ST18-005",
+"name": "Luffytaro",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST18/ST18-005_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-st19-003",
+"num": "ST19-003",
+"name": "Tashigi",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST19/ST19-003_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-st20-005",
+"num": "ST20-005",
+"name": "Charlotte Linlin",
+"rarity": "Super rare",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST20/ST20-005_EN.webp",
+"variants": [
+{
+"k": "p1",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+},
+{
+"k": "p2",
+"label": "Parallèle 2",
+"type": "parallel"
+}
+]
+},
+{
+"id": "promo-st21-002",
+"num": "ST21-002",
+"name": "Usopp",
+"rarity": "Commune",
+"cat": "Personnage",
+"imgLang": "en",
+"img": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/one-piece/ST21/ST21-002_EN.webp",
+"variants": [
+{
+"k": "p2",
+"label": "Parallèle",
+"type": "parallel",
+"main": 1
+}
+]
+}
+]
+}

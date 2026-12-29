@@ -295,7 +295,7 @@
     }
   },
   "op": {
-    "_doc": "One Piece Card Game : cartes = sources/op/<id>.json (générées par catalogue/op_source.py depuis la liste officielle française ; images Limitless TCG, scans anglais), prix = Cardmarket price_guide_18. Le français existe depuis OP-09.",
+    "_doc": "One Piece Card Game : cartes = sources/op/<id>.json (générées par catalogue/op_source.py depuis la liste officielle française ; images Limitless TCG, scans anglais), prix = Cardmarket price_guide_18. Le français existe depuis OP-09 (et ST-15 pour les decks) ; avant, noms anglais.",
     "sets": {
       "op09": {
         "name": "Les Nouveaux Empereurs (OP-09)",
@@ -371,6 +371,295 @@
         "serie": "Booster",
         "releaseDate": "2026-11-20",
         "nameEn": "The Dominance of God (OP-18)"
+      },
+      "op01": {
+        "name": "Romance Dawn (OP-01)",
+        "serie": "Booster",
+        "releaseDate": "2022-12-02"
+      },
+      "op02": {
+        "name": "Paramount War (OP-02)",
+        "serie": "Booster",
+        "releaseDate": "2023-03-10"
+      },
+      "op03": {
+        "name": "Pillars of Strength (OP-03)",
+        "serie": "Booster",
+        "releaseDate": "2023-06-30"
+      },
+      "op04": {
+        "name": "Kingdoms of Intrigue (OP-04)",
+        "serie": "Booster",
+        "releaseDate": "2023-09-22"
+      },
+      "op05": {
+        "name": "Awakening of the New Era (OP-05)",
+        "serie": "Booster",
+        "releaseDate": "2023-12-08"
+      },
+      "op06": {
+        "name": "Wings of the Captain (OP-06)",
+        "serie": "Booster",
+        "releaseDate": "2024-03-15"
+      },
+      "op07": {
+        "name": "500 Years in the Future (OP-07)",
+        "serie": "Booster",
+        "releaseDate": "2024-06-28"
+      },
+      "op08": {
+        "name": "Two Legends (OP-08)",
+        "serie": "Booster",
+        "releaseDate": "2024-09-13"
+      },
+      "eb01": {
+        "name": "Memorial Collection (EB-01)",
+        "serie": "Extra Booster",
+        "releaseDate": "2024-05-03"
+      },
+      "prb01": {
+        "name": "Premium Booster — The Best (PRB-01)",
+        "serie": "Premium Booster",
+        "releaseDate": "2024-11-08"
+      },
+      "prb02": {
+        "name": "Premium Booster — The Best vol. 2 (PRB-02)",
+        "serie": "Premium Booster",
+        "releaseDate": "2025-10-03"
+      },
+      "st01": {
+        "name": "Deck Straw Hat Crew (ST-01)",
+        "serie": "Deck",
+        "releaseDate": "2022-12-02",
+        "nameEn": "Starter Deck Straw Hat Crew (ST-01)"
+      },
+      "st02": {
+        "name": "Deck Worst Generation (ST-02)",
+        "serie": "Deck",
+        "releaseDate": "2022-12-02",
+        "nameEn": "Starter Deck Worst Generation (ST-02)"
+      },
+      "st03": {
+        "name": "Deck The Seven Warlords of the Sea (ST-03)",
+        "serie": "Deck",
+        "releaseDate": "2022-12-02",
+        "nameEn": "Starter Deck The Seven Warlords of the Sea (ST-03)"
+      },
+      "st04": {
+        "name": "Deck Animal Kingdom Pirates (ST-04)",
+        "serie": "Deck",
+        "releaseDate": "2022-12-02",
+        "nameEn": "Starter Deck Animal Kingdom Pirates (ST-04)"
+      },
+      "st05": {
+        "name": "Deck ONE PIECE FILM edition (ST-05)",
+        "serie": "Deck",
+        "releaseDate": "2023-02-03",
+        "nameEn": "Starter Deck ONE PIECE FILM edition (ST-05)"
+      },
+      "st06": {
+        "name": "Deck Absolute Justice (ST-06)",
+        "serie": "Deck",
+        "releaseDate": "2023-03-10",
+        "nameEn": "Starter Deck Absolute Justice (ST-06)"
+      },
+      "st07": {
+        "name": "Deck Big Mom Pirates (ST-07)",
+        "serie": "Deck",
+        "releaseDate": "2023-06-30",
+        "nameEn": "Starter Deck Big Mom Pirates (ST-07)"
+      },
+      "st08": {
+        "name": "Deck Monkey D. Luffy (ST-08)",
+        "serie": "Deck",
+        "releaseDate": "2023-08-11",
+        "nameEn": "Starter Deck Monkey D. Luffy (ST-08)"
+      },
+      "st09": {
+        "name": "Deck Yamato (ST-09)",
+        "serie": "Deck",
+        "releaseDate": "2023-08-11",
+        "nameEn": "Starter Deck Yamato (ST-09)"
+      },
+      "st10": {
+        "name": "Deck The Three Captains (ST-10)",
+        "serie": "Deck",
+        "releaseDate": "2023-11-10",
+        "nameEn": "Starter Deck The Three Captains (ST-10)"
+      },
+      "st11": {
+        "name": "Deck Uta (ST-11)",
+        "serie": "Deck",
+        "releaseDate": "2024-02-02",
+        "nameEn": "Starter Deck Uta (ST-11)"
+      },
+      "st12": {
+        "name": "Deck Zoro and Sanji (ST-12)",
+        "serie": "Deck",
+        "releaseDate": "2024-03-15",
+        "nameEn": "Starter Deck Zoro and Sanji (ST-12)"
+      },
+      "st13": {
+        "name": "Deck The Three Brothers (ST-13)",
+        "serie": "Deck",
+        "releaseDate": "2024-04-19",
+        "nameEn": "Starter Deck The Three Brothers (ST-13)"
+      },
+      "st14": {
+        "name": "Deck 3D2Y (ST-14)",
+        "serie": "Deck",
+        "releaseDate": "2024-10-25",
+        "nameEn": "Starter Deck 3D2Y (ST-14)"
+      },
+      "st15": {
+        "name": "Deck ROUGE Edward Newgate (ST-15)",
+        "serie": "Deck",
+        "releaseDate": "2024-10-25",
+        "nameEn": "Red Edward.Newgate (ST-15)"
+      },
+      "st16": {
+        "name": "Deck VERT Uta (ST-16)",
+        "serie": "Deck",
+        "releaseDate": "2024-10-25",
+        "nameEn": "Green Uta (ST-16)"
+      },
+      "st17": {
+        "name": "Deck BLEU Don Quijote Doflamingo (ST-17)",
+        "serie": "Deck",
+        "releaseDate": "2024-10-25",
+        "nameEn": "Blue Donquixote Doflamingo (ST-17)"
+      },
+      "st18": {
+        "name": "Deck VIOLET Monkey D. Luffy (ST-18)",
+        "serie": "Deck",
+        "releaseDate": "2024-10-25",
+        "nameEn": "Purple Monkey.D.Luffy (ST-18)"
+      },
+      "st19": {
+        "name": "Deck NOIR Smoker (ST-19)",
+        "serie": "Deck",
+        "releaseDate": "2024-10-25",
+        "nameEn": "Black Smoker (ST-19)"
+      },
+      "st20": {
+        "name": "Deck JAUNE Charlotte Katakuri (ST-20)",
+        "serie": "Deck",
+        "releaseDate": "2024-10-25",
+        "nameEn": "Yellow Charlotte Katakuri (ST-20)"
+      },
+      "st21": {
+        "name": "Deck Gear 5th (ST-21)",
+        "serie": "Deck",
+        "releaseDate": "2025-03-14",
+        "nameEn": "Gear5 (ST-21)"
+      },
+      "st22": {
+        "name": "Deck Ace et Newgate (ST-22)",
+        "serie": "Deck",
+        "releaseDate": "2025-09-05",
+        "nameEn": "Ace & Newgate (ST-22)"
+      },
+      "st23": {
+        "name": "Deck ROUGE Shanks (ST-23)",
+        "serie": "Deck",
+        "releaseDate": "2025-06-06",
+        "nameEn": "RED Shanks (ST-23)"
+      },
+      "st24": {
+        "name": "Deck VERT Jewelry Bonney (ST-24)",
+        "serie": "Deck",
+        "releaseDate": "2025-06-06",
+        "nameEn": "GREEN Jewelry Bonney (ST-24)"
+      },
+      "st25": {
+        "name": "Deck BLEU Baggy (ST-25)",
+        "serie": "Deck",
+        "releaseDate": "2025-06-06",
+        "nameEn": "BLUE Buggy (ST-25)"
+      },
+      "st26": {
+        "name": "Deck VIOLET/NOIR Monkey D. Luffy (ST-26)",
+        "serie": "Deck",
+        "releaseDate": "2025-06-06",
+        "nameEn": "PURPLE/BLACK Monkey.D.Luffy (ST-26)"
+      },
+      "st27": {
+        "name": "Deck NOIR Marshall D. Teach (ST-27)",
+        "serie": "Deck",
+        "releaseDate": "2025-06-06",
+        "nameEn": "BLACK Marshall.D.Teach (ST-27)"
+      },
+      "st28": {
+        "name": "Deck VERT/JAUNE Yamato (ST-28)",
+        "serie": "Deck",
+        "releaseDate": "2025-06-06",
+        "nameEn": "GREEN/YELLOW Yamato (ST-28)"
+      },
+      "st29": {
+        "name": "Deck Egg Head (ST-29)",
+        "serie": "Deck",
+        "releaseDate": "2026-01-16",
+        "nameEn": "Egghead (ST-29)"
+      },
+      "st30": {
+        "name": "Deck Luffy et Ace (ST-30)",
+        "serie": "Deck",
+        "releaseDate": "2026-06-12",
+        "nameEn": "Luffy & Ace (ST-30)"
+      },
+      "st31": {
+        "name": "Deck ROUGE Monkey D. Luffy (ST-31)",
+        "serie": "Deck",
+        "releaseDate": "2026-07-31",
+        "nameEn": "RED Monkey.D.Luffy (ST-31)"
+      },
+      "st32": {
+        "name": "Deck VERT Roronoa Zoro (ST-32)",
+        "serie": "Deck",
+        "releaseDate": "2026-07-31",
+        "nameEn": "GREEN Roronoa Zoro (ST-32)"
+      },
+      "st33": {
+        "name": "Deck BLEU Kuzan (ST-33)",
+        "serie": "Deck",
+        "releaseDate": "2026-07-31",
+        "nameEn": "BLUE Kuzan (ST-33)"
+      },
+      "st34": {
+        "name": "Deck VIOLET Charlotte Katakuri (ST-34)",
+        "serie": "Deck",
+        "releaseDate": "2026-07-31",
+        "nameEn": "PURPLE Charlotte Katakuri (ST-34)"
+      },
+      "st35": {
+        "name": "Deck ROUGE/NOIR Sabo (ST-35)",
+        "serie": "Deck",
+        "releaseDate": "2026-07-31",
+        "nameEn": "RED/BLACK Sabo (ST-35)"
+      },
+      "st36": {
+        "name": "Deck JAUNE Eustass \"Captain\" Kidd (ST-36)",
+        "serie": "Deck",
+        "releaseDate": "2026-07-31",
+        "nameEn": "YELLOW Eustass\"Captain\"Kid (ST-36)"
+      },
+      "st37": {
+        "name": "Deck Les Pirates et la Princesse du Désert (ST-37)",
+        "serie": "Deck",
+        "releaseDate": "2026-12-18",
+        "nameEn": "The Desert Princess and the Pirates (ST-37)"
+      },
+      "st38": {
+        "name": "Deck Baroque Works (ST-38)",
+        "serie": "Deck",
+        "releaseDate": "2026-12-18",
+        "nameEn": "Baroque Works (ST-38)"
+      },
+      "promo": {
+        "name": "Cartes promo",
+        "serie": "Promos",
+        "releaseDate": "2022-12-01",
+        "nameEn": "Promotion cards"
       }
     }
   },

@@ -9,6 +9,13 @@ Pokémon (cartes FR), Magic (The Hobbit, Le Seigneur des Anneaux) et Topps (Turb
 - **Catalogue public** (`data/`) : reconstruit chaque nuit par GitHub Actions (`catalogue/build.py`, Python sans dépendance).
 - **Ma collection** : dans Supabase (connexion par lien e-mail, RLS par utilisateur). Aucune donnée personnelle dans ce dépôt.
 
+## Scanner
+
+Le bouton « Scanner » (en-tête) filme une carte ou une page de classeur (4, 9 ou 12 pochettes) et affiche le prix
+sur chaque carte reconnue. Tout se passe sur l'appareil : `js/scan.js` compare l'image à des empreintes de 144 octets
+par illustration, calculées par `catalogue/empreintes.py` (`data/empreintes/`). Aucune photo n'est envoyée.
+Limites : pas de Topps (pas de visuels au catalogue) ; une version brillante ne se distingue pas de la normale.
+
 ## Catalogue
 
 | Fichier | Contenu |
