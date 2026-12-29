@@ -272,10 +272,10 @@ body:has(.qver) .toast { bottom: calc(184px + env(safe-area-inset-bottom)); }
 .stage rect { fill: none; stroke: #fff; stroke-opacity: .55; stroke-width: 1.5; stroke-dasharray: 8 6; vector-effect: non-scaling-stroke; }
 .stage rect.on { stroke: var(--y); stroke-opacity: 1; stroke-width: 3; stroke-dasharray: none; }
 .pills { pointer-events: none; }
-.pill { position: absolute; transform: translate(-50%, -50%); pointer-events: auto; border: 0; border-radius: 999px; background: #111; color: #fff; font-weight: 700; font-size: 20px; padding: 8px 16px; min-height: 44px; cursor: pointer; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.pill.sm { font-size: 14px; padding: 4px 10px; min-height: 32px; }
-.pill.hot { background: var(--y); color: #111; }
-.pill:focus-visible { outline: 3px solid var(--b); outline-offset: 2px; }
+.pills .pill { position: absolute; transform: translate(-50%, -50%); pointer-events: auto; border: 0; border-radius: 999px; background: #111; color: #fff; font-weight: 700; font-size: 20px; padding: 8px 16px; min-height: 44px; cursor: pointer; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pills .pill.sm { font-size: 14px; padding: 4px 10px; min-height: 32px; }
+.pills .pill.hot { background: var(--y); color: #111; }
+.pills .pill:focus-visible { outline: 3px solid var(--b); outline-offset: 2px; }
 .stmsg { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; text-align: center; background: rgba(17, 17, 17, .72); color: #fff; }
 .stmsg p { margin: 0; max-width: 30ch; }
 .light { position: absolute; right: 10px; top: 10px; background: rgba(17, 17, 17, .75); color: #fff; }
