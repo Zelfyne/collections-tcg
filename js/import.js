@@ -124,7 +124,8 @@ export async function analyseCollection(rows, onProgress = () => {}) {
   const toppsIndex = new Map();
   const cardIndex = async (licence, target) => {
     if (target.size) return target;
-    for (const s of idx.sets.filter((x) => x.licence === licence)) {
+    // le fonds Magic (weekly) est trop grand pour être parcouru : ses cartes se retrouvent par leur extension, plus bas
+    for (const s of idx.sets.filter((x) => x.licence === licence && !x.weekly)) {
       const sd = await getSetData(licence, s.id).catch(() => null);
       if (sd) for (const c of sd.cards) if (!target.has(c.id.toLowerCase())) target.set(c.id.toLowerCase(), sd);
     }

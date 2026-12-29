@@ -164,12 +164,15 @@ def main():
         jf, bf, kf = OUT / f"{lic}.json", OUT / f"{lic}.bin", OUT / f"{lic}.cles.json"
         have: dict[str, bytes] = {}
         proj = None
-        if jf.exists() and bf.exists() and kf.exists() and json.loads(jf.read_text(encoding="utf-8")).get("format") == FORMAT:
+        urls = {key(u): u for *_, u in todo}
+        meta = json.loads(jf.read_text(encoding="utf-8")) if jf.exists() and bf.exists() and kf.exists() else {}
+        # projection calculée sur « fit » images ; si le jeu a beaucoup grandi depuis, on recommence tout avec une nouvelle
+        base = meta.get("fit", 0)
+        if meta.get("format") == FORMAT and len(urls) < 8 * base:
             data = bf.read_bytes()
             head = np.frombuffer(data[:HEAD], "<f4").reshape(1 + DIM, RAW)
             proj = (head[0], head[1:])
             have = {k: data[HEAD + i * DIM // 2:HEAD + (i + 1) * DIM // 2] for i, k in enumerate(json.loads(kf.read_text(encoding="utf-8")))}
-        urls = {key(u): u for *_, u in todo}
         miss = [k for k in urls if k not in have]
         with ThreadPoolExecutor(args.workers) as ex:
             got = [(k, r) for k, r in zip(miss, ex.map(lambda k: fetch(urls[k]) if time.time() < end else None, miss)) if r is not None]
@@ -178,7 +181,7 @@ def main():
             if proj is None:
                 if len(got) < 2 * DIM:
                     continue
-                proj = fit(raw)
+                proj, base = fit(raw), len(got)
             have.update(zip([k for k, _ in got], pack(raw, *proj)))
         rank: dict[str, int] = {}
         sets: dict[str, list] = {}
@@ -189,7 +192,7 @@ def main():
         print(f"{lic} : {len(rank)} empreintes sur {len(urls)} images ({len(got)} nouvelles)", flush=True)
         if not rank:
             continue
-        text = json.dumps({"format": FORMAT, "sets": list(sets.items())}, ensure_ascii=False, separators=(",", ":"))
+        text = json.dumps({"format": FORMAT, "fit": base, "sets": list(sets.items())}, ensure_ascii=False, separators=(",", ":"))
         data = np.vstack([proj[0][None], proj[1]]).astype("<f4").tobytes() + b"".join(have[k] for k in rank)
         jf.write_text(text, encoding="utf-8")
         kf.write_text(json.dumps(list(rank), separators=(",", ":")), encoding="utf-8")

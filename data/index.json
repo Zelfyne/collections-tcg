@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-29T17:25:18Z",
+"generated": "2026-12-29T17:29:48Z",
 "date": "2026-12-29",
 "priceGuides": {
 "pokemon": "2026-12-29T02:44:54+0100",
@@ -16,31 +16,31 @@
 "riftbound": "21ab1549bb",
 "swu": "2e3b55662d",
 "topps": "8238ab4b61",
-"wow": "537ad874eb"
+"wow": "b324994e9a"
 },
 "scan": {
 "magic": {
-"v": "cfd92f7ff8",
+"v": "dd161c826b",
 "n": 2055
 },
 "riftbound": {
-"v": "afd94a5f59",
+"v": "64db603b63",
 "n": 1380
 },
 "op": {
-"v": "6ac086bde6",
+"v": "09960b1471",
 "n": 4142
 },
 "wow": {
-"v": "32d4bb0773",
-"n": 2094
+"v": "48dd620bbc",
+"n": 5792
 },
 "swu": {
-"v": "46fddb7005",
+"v": "9942e67b1e",
 "n": 7722
 },
 "pokemon": {
-"v": "1887baba01",
+"v": "a1b176d090",
 "n": 19748
 }
 },
@@ -5443,6 +5443,24 @@
 },
 {
 "licence": "wow",
+"id": "ony",
+"name": "Onyxia's Lair",
+"serie": "Raids et donjons",
+"releaseDate": "2006-12-01",
+"official": 33,
+"total": 33,
+"cards": 33,
+"logo": "",
+"symbol": "",
+"priced": 32,
+"v": "9a13666816",
+"pv": "7183e40d07",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
 "id": "tdp",
 "name": "Through the Dark Portal",
 "serie": "Azeroth",
@@ -5455,6 +5473,24 @@
 "priced": 319,
 "v": "a85579c348",
 "pv": "736661e383",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "mc",
+"name": "Molten Core",
+"serie": "Raids et donjons",
+"releaseDate": "2007-06-01",
+"official": 30,
+"total": 30,
+"cards": 30,
+"logo": "",
+"symbol": "",
+"priced": 30,
+"v": "b05d7bf6d6",
+"pv": "d223f361e9",
 "months": [
 "2026-12"
 ]
@@ -5479,6 +5515,60 @@
 },
 {
 "licence": "wow",
+"id": "mag",
+"name": "Magtheridon's Lair",
+"serie": "Raids et donjons",
+"releaseDate": "2007-10-01",
+"official": 20,
+"total": 20,
+"cards": 20,
+"logo": "",
+"symbol": "",
+"priced": 20,
+"v": "1cce6cd1ef",
+"pv": "d8e0d9329c",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "leg",
+"name": "March of the Legion",
+"serie": "Burning Crusade",
+"releaseDate": "2007-11-01",
+"official": 319,
+"total": 319,
+"cards": 319,
+"logo": "",
+"symbol": "",
+"priced": 299,
+"v": "683ff6b1e6",
+"pv": "c4e458be7a",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "sob",
+"name": "Servants of the Betrayer",
+"serie": "Burning Crusade",
+"releaseDate": "2008-03-01",
+"official": 255,
+"total": 255,
+"cards": 255,
+"logo": "",
+"symbol": "",
+"priced": 252,
+"v": "3ea4e527b4",
+"pv": "a2cf907c79",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
 "id": "ill",
 "name": "The Hunt for Illidan",
 "serie": "Burning Crusade",
@@ -5491,6 +5581,24 @@
 "priced": 252,
 "v": "a5c9db4be5",
 "pv": "c316696c54",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "bt",
+"name": "Black Temple",
+"serie": "Raids et donjons",
+"releaseDate": "2008-08-01",
+"official": 12,
+"total": 12,
+"cards": 12,
+"logo": "",
+"symbol": "",
+"priced": 12,
+"v": "7bc438ce49",
+"pv": "b46eefe91e",
 "months": [
 "2026-12"
 ]
@@ -5515,6 +5623,24 @@
 },
 {
 "licence": "wow",
+"id": "bog",
+"name": "Blood of Gladiators",
+"serie": "Drums of War",
+"releaseDate": "2009-03-01",
+"official": 208,
+"total": 208,
+"cards": 208,
+"logo": "",
+"symbol": "",
+"priced": 205,
+"v": "e6bb088e57",
+"pv": "d55d23a2f2",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
 "id": "foh",
 "name": "Fields of Honor",
 "serie": "Drums of War",
@@ -5527,6 +5653,78 @@
 "priced": 208,
 "v": "21811a5d8f",
 "pv": "2d331ad7e4",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "naxx",
+"name": "Naxxramas",
+"serie": "Raids et donjons",
+"releaseDate": "2009-08-01",
+"official": 40,
+"total": 40,
+"cards": 40,
+"logo": "",
+"symbol": "",
+"priced": 40,
+"v": "51e08ea249",
+"pv": "a847db49e4",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "sw",
+"name": "Scourgewar",
+"serie": "Scourgewar",
+"releaseDate": "2009-11-01",
+"official": 270,
+"total": 270,
+"cards": 270,
+"logo": "",
+"symbol": "",
+"priced": 265,
+"v": "902ebae5b1",
+"pv": "a58e91b29b",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "class",
+"name": "Class Starters 2010",
+"serie": "Decks",
+"releaseDate": "2010-04-01",
+"official": 234,
+"total": 234,
+"cards": 234,
+"logo": "",
+"symbol": "",
+"priced": 234,
+"v": "0abdc9c954",
+"pv": "e766cea03e",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "wg",
+"name": "Wrathgate",
+"serie": "Scourgewar",
+"releaseDate": "2010-05-01",
+"official": 220,
+"total": 220,
+"cards": 220,
+"logo": "",
+"symbol": "",
+"priced": 214,
+"v": "5c3fd88247",
+"pv": "3436556647",
 "months": [
 "2026-12"
 ]
@@ -5551,6 +5749,78 @@
 },
 {
 "licence": "wow",
+"id": "aicc",
+"name": "Assault on Icecrown Citadel",
+"serie": "Raids et donjons",
+"releaseDate": "2010-11-01",
+"official": 30,
+"total": 30,
+"cards": 30,
+"logo": "",
+"symbol": "",
+"priced": 30,
+"v": "d3cfe1fcb6",
+"pv": "b8c45fc0c0",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "wb",
+"name": "Worldbreaker",
+"serie": "Worldbreaker",
+"releaseDate": "2010-12-01",
+"official": 270,
+"total": 270,
+"cards": 270,
+"logo": "",
+"symbol": "",
+"priced": 267,
+"v": "fcee9e9d14",
+"pv": "0894388365",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "wote",
+"name": "War of the Elements",
+"serie": "Worldbreaker",
+"releaseDate": "2011-04-01",
+"official": 220,
+"total": 220,
+"cards": 220,
+"logo": "",
+"symbol": "",
+"priced": 218,
+"v": "1e0528495e",
+"pv": "fc3423812d",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "dun",
+"name": "Dungeons",
+"serie": "Raids et donjons",
+"releaseDate": "2011-06-01",
+"official": 60,
+"total": 60,
+"cards": 60,
+"logo": "",
+"symbol": "",
+"priced": 56,
+"v": "14e9e2a3ef",
+"pv": "415688f35c",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
 "id": "tod",
 "name": "Twilight of the Dragons",
 "serie": "Worldbreaker",
@@ -5563,6 +5833,168 @@
 "priced": 220,
 "v": "1cc73028a0",
 "pv": "2a227d1a6e",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "tott",
+"name": "Throne of the Tides",
+"serie": "Aftermath",
+"releaseDate": "2011-10-01",
+"official": 263,
+"total": 263,
+"cards": 263,
+"logo": "",
+"symbol": "",
+"priced": 260,
+"v": "6b5b14b846",
+"pv": "cc4b42f6d1",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "coh",
+"name": "Crown of the Heavens",
+"serie": "Aftermath",
+"releaseDate": "2012-02-01",
+"official": 198,
+"total": 198,
+"cards": 198,
+"logo": "",
+"symbol": "",
+"priced": 194,
+"v": "6cd2e0e712",
+"pv": "f37669b4d1",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "aspects",
+"name": "Battle of the Aspects",
+"serie": "Raids et donjons",
+"releaseDate": "2012-04-01",
+"official": 75,
+"total": 75,
+"cards": 75,
+"logo": "",
+"symbol": "",
+"priced": 74,
+"v": "2e6fed1f02",
+"pv": "1d689b4b84",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "tomb",
+"name": "Tomb of the Forgotten",
+"serie": "Aftermath",
+"releaseDate": "2012-06-01",
+"official": 202,
+"total": 202,
+"cards": 202,
+"logo": "",
+"symbol": "",
+"priced": 196,
+"v": "636fd39d98",
+"pv": "93f7448ed8",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "tw",
+"name": "Timewalkers (Hero Set)",
+"serie": "Timewalkers",
+"releaseDate": "2012-10-01",
+"official": 30,
+"total": 30,
+"cards": 30,
+"logo": "",
+"symbol": "",
+"priced": 29,
+"v": "57075805f1",
+"pv": "80a184566a",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "wota",
+"name": "War of the Ancients",
+"serie": "Timewalkers",
+"releaseDate": "2012-10-01",
+"official": 240,
+"total": 240,
+"cards": 240,
+"logo": "",
+"symbol": "",
+"priced": 234,
+"v": "85ca414fb0",
+"pv": "1e444e42f7",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "botg",
+"name": "Betrayal of the Guardian",
+"serie": "Timewalkers",
+"releaseDate": "2013-02-01",
+"official": 202,
+"total": 202,
+"cards": 202,
+"logo": "",
+"symbol": "",
+"priced": 195,
+"v": "2d40e3ba68",
+"pv": "557c22596d",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "cot",
+"name": "Caverns of Time",
+"serie": "Raids et donjons",
+"releaseDate": "2013-05-01",
+"official": 70,
+"total": 70,
+"cards": 70,
+"logo": "",
+"symbol": "",
+"priced": 68,
+"v": "9db0423adf",
+"pv": "df562d5565",
+"months": [
+"2026-12"
+]
+},
+{
+"licence": "wow",
+"id": "rof",
+"name": "Reign of Fire",
+"serie": "Timewalkers",
+"releaseDate": "2013-07-01",
+"official": 197,
+"total": 197,
+"cards": 197,
+"logo": "",
+"symbol": "",
+"priced": 192,
+"v": "d7e6bc7ff3",
+"pv": "a85927330a",
 "months": [
 "2026-12"
 ]

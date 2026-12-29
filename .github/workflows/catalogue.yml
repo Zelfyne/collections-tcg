@@ -14,6 +14,10 @@ on:
         description: "Rafraîchir toutes les cartes Pokémon (sinon : récentes + rotation hebdomadaire)"
         type: boolean
         default: false
+      magic:
+        description: "Relire tout le fonds Magic (sinon : le vendredi)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -52,17 +56,17 @@ jobs:
 
       - name: Construire le catalogue
         if: steps.deja.outputs.fait != '1'
-        run: python catalogue/build.py ${{ inputs.full && '--full' || '' }}
+        run: python catalogue/build.py ${{ inputs.full && '--full' || '' }} ${{ inputs.magic && '--magic' || '' }}
 
       # Reconnaissance par l'appareil photo : seules les images nouvelles sont téléchargées.
       # Un échec ici ne doit pas bloquer la mise à jour des prix.
       - name: Empreintes visuelles des cartes
         if: steps.deja.outputs.fait != '1'
         continue-on-error: true
-        timeout-minutes: 30
+        timeout-minutes: 35
         run: |
           pip install -q numpy pillow
-          python catalogue/empreintes.py --minutes 20
+          python catalogue/empreintes.py --minutes 25 --workers 16
 
       - name: Volume des fichiers produits
         if: steps.deja.outputs.fait != '1'

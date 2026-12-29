@@ -176,6 +176,7 @@ export async function viewCollections() {
 
 // ---------------------------------------------------------------- catalogue complet
 let catQ = '';
+const openLic = new Set(); // jeux dépliés
 export async function viewCatalogue() {
   const idx = await loadIndex();
   const mine = new Set((await mySets()).map((s) => s.key));
@@ -186,18 +187,28 @@ export async function viewCatalogue() {
   const draw = () => {
     const q = fold(catQ.trim());
     const list = idx.sets.filter((s) => !q || hasAll(fold(`${s.name} ${s.nameEn || ''} ${s.serie} ${s.id} ${s.abbr || ''} ${s.abbrFr || ''}`), q))
-      .sort((a, b) => a.licence.localeCompare(b.licence) || (b.releaseDate || '').localeCompare(a.releaseDate || ''));
-    let lic = null, serie = null, out = '';
-    for (const s of list) {
-      if (s.licence !== lic) { out += `<h2>${esc(LICENCES[s.licence] || s.licence)}</h2>`; lic = s.licence; serie = null; }
-      if (s.serie !== serie) { out += `<p class="lbl" style="margin-top:12px">${esc(s.serie || 'Autres')}</p>`; serie = s.serie; }
-      out += `<a class="row" href="${setHref(s)}"><span class="t"><b>${esc(s.name)}${mine.has(`${s.licence}/${s.id}`) ? '<span class="badge y">dans ma collection</span>' : ''}</b>
-        <small>${s.abbr ? `${esc(s.abbr)} · ` : ''}${esc(s.id)}${s.nameEn ? ` · ${esc(s.nameEn)}` : ''} · ${plural(s.cards, 'carte')}${s.releaseDate ? ` · ${esc(s.releaseDate.slice(0, 4))}` : ''}</small></span></a>`;
+      .sort((a, b) => (b.releaseDate || '').localeCompare(a.releaseDate || ''));
+    // jeu (repliable) > série, la plus récente d'abord (promos et divers à la fin) > extension
+    const LAST = ['Deck', 'Decks', 'Promos', 'Coffrets et Secret Lair', 'Autres'];
+    let out = '';
+    for (const lic of Object.keys(LICENCES)) {
+      const series = new Map();
+      for (const s of list) if (s.licence === lic) { const k = s.serie || 'Autres'; if (!series.has(k)) series.set(k, []); series.get(k).push(s); }
+      if (!series.size) continue;
+      const groups = [...series].sort((x, y) => LAST.indexOf(x[0]) - LAST.indexOf(y[0]));
+      const n = groups.reduce((t, [, l]) => t + l.length, 0);
+      out += `<details class="bloc" data-lic="${lic}" ${q || openLic.has(lic) ? 'open' : ''}><summary><b>${esc(LICENCES[lic])}</b><small>${plural(n, 'extension')}</small></summary>`;
+      for (const [serie, sets] of groups) {
+        out += `<p class="lbl" style="margin-top:12px">${esc(serie)}</p>${sets.map((s) => `<a class="row" href="${setHref(s)}"><span class="t"><b>${esc(s.name)}${mine.has(`${s.licence}/${s.id}`) ? '<span class="badge y">dans ma collection</span>' : ''}</b>
+        <small>${s.abbr ? `${esc(s.abbr)} · ` : ''}${s.abbr && s.abbr.toLowerCase() === s.id ? '' : `${esc(s.id)} · `}${s.nameEn ? `${esc(s.nameEn)} · ` : ''}${plural(s.cards, 'carte')}${s.releaseDate ? ` · ${esc(s.releaseDate.slice(0, 4))}` : ''}</small></span></a>`).join('')}`;
+      }
+      out += '</details>';
     }
     node.querySelector('#cl').innerHTML = out || (q.length < 3 ? '<p class="empty">Aucune extension</p>' : '');
     drawCatalogueHits(node.querySelector('#ccards'), catQ);
   };
   bindCards(node.querySelector('#ccards'));
+  node.querySelector('#cl').addEventListener('toggle', (e) => { if (!catQ.trim()) openLic[e.target.open ? 'add' : 'delete'](e.target.dataset.lic); }, true);
   node.querySelector('#cq').addEventListener('input', (e) => { catQ = e.target.value; draw(); });
   draw();
   return node;

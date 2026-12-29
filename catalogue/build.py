@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures as cf
 import datetime as dt
+import gzip
 import hashlib
 import json
 import os
@@ -714,6 +715,88 @@ def build_magic(guide: dict, *, only_sets: set[str] | None) -> list[dict]:
     return entries
 
 
+MTG_TYPES = {  # type d'extension Scryfall -> série affichée
+    "expansion": "Extensions", "core": "Éditions de base", "commander": "Commander", "masters": "Masters",
+    "draft_innovation": "Draft spéciaux", "masterpiece": "Masterpiece", "eternal": "Eternal", "funny": "Un-sets",
+    "promo": "Promos", "box": "Coffrets et Secret Lair", "starter": "Decks de découverte", "duel_deck": "Duel Decks",
+}
+MTG_SKIP = "token memorabilia minigame vanguard".split()  # jetons, art cards, objets : pas des cartes jouables
+MTG_FIELDS = ("set set_name set_type digital games collector_number finishes cardmarket_id name printed_name rarity promo_types "
+              "type_line image_uris card_faces prices illustration_id frame border_color full_art").split()
+MTG_DAY = 4  # vendredi : le fonds Magic (100 000 cartes) est rafraîchi une fois par semaine
+
+
+def mtg_same(c: dict) -> str:
+    """Même illustration, même cadre : deux impressions que l'œil ne distingue pas (sert au scanner)."""
+    ill = c.get("illustration_id") or ((c.get("card_faces") or [{}])[0].get("illustration_id"))
+    return short_hash("|".join(map(str, (ill, c.get("frame"), c.get("border_color"), c.get("full_art"))))) if ill else ""
+
+
+def mtg_bulk(kind: str, must: bytes = b""):
+    """Cartes d'un fichier groupé Scryfall (une par ligne, compressé) ; must : texte que la ligne doit contenir."""
+    url = next(b["jsonl_download_uri"] for b in scryfall("/bulk-data")["data"] if b["type"] == kind)
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=120) as r:
+        for line in gzip.GzipFile(fileobj=r):
+            line = line.strip().rstrip(b",")
+            if line.startswith(b"{") and must in line:
+                c = json.loads(line)
+                yield {k: c[k] for k in MTG_FIELDS if k in c}  # le reste (textes, légalités…) prendrait 1 Go en mémoire
+
+
+def build_magic_rest(guide: dict, old_sets: dict, *, full: bool) -> list[dict]:
+    """Toutes les autres extensions Magic. Elles ne sont relues sur Scryfall qu'une fois par semaine, fiches et prix
+    ensemble (fichiers groupés), et n'ont pas d'historique quotidien : le dépôt grossirait trop vite.
+    Pour suivre une extension tous les jours, l'ajouter à magic.sets dans config.json."""
+    daily = {g["id"] for g in CONFIG["magic"]["sets"]} | {p["id"] for p in CONFIG["magic"].get("promo_groups", [])}
+    keep = [e for (lic, sid), e in old_sets.items() if lic == "magic" and sid not in daily]
+    if keep and not full and TODAY.weekday() != MTG_DAY:
+        return keep
+    try:
+        sf_sets = {x["code"]: x for x in scryfall("/sets")["data"]}
+        by_set: dict[str, list] = {}
+        for c in mtg_bulk("default_cards"):
+            if c["set"] not in daily and c.get("set_type") not in MTG_SKIP and not c.get("digital") and "paper" in c.get("games", []):
+                by_set.setdefault(c["set"], []).append(c)
+        fr: dict[tuple, str] = {}
+        for c in mtg_bulk("all_cards", b'"lang":"fr"'):
+            name = c.get("printed_name") or " // ".join(f.get("printed_name") or f["name"] for f in c.get("card_faces") or [])
+            if name:
+                fr[(c["set"], c["collector_number"])] = name
+    except Exception as e:
+        log(f"  ATTENTION : fonds Magic non rafraîchi ({e})")
+        WARNINGS.append("fonds Magic")
+        return keep
+    if sum(map(len, by_set.values())) < 0.9 * sum(e["cards"] for e in keep):
+        log("  ATTENTION : fonds Magic incomplet, version précédente conservée")
+        WARNINGS.append("fonds Magic")
+        return keep
+    count: dict[str, int] = {}
+    for c in (c for cards in by_set.values() for c in cards):
+        count[mtg_same(c)] = count.get(mtg_same(c), 0) + 1
+    entries = []
+    for code, cards in by_set.items():
+        cards.sort(key=lambda c: (int(re.sub(r"\D", "", c["collector_number"]) or 0), c["collector_number"]))
+        x = sf_sets.get(code) or {}
+        out = []
+        for c in cards:
+            card = mtg_card(c, fr, False)
+            if card.get("img"):
+                card["img"] = card["img"].split("?")[0]
+            if count.get(mtg_same(c), 0) > 1:
+                card["same"] = mtg_same(c)
+            out.append(card)
+        meta = {
+            "licence": "magic", "id": code, "name": x.get("name") or cards[0].get("set_name") or code.upper(),
+            "serie": MTG_TYPES.get(x.get("set_type"), "Autres"), "releaseDate": x.get("released_at", ""),
+            "official": x.get("printed_size") or len(cards), "total": len(cards), "logo": "",
+            "symbol": (x.get("icon_svg_uri") or "").split("?")[0], "cards": out,
+        }
+        write_if_changed(DATA / "catalogue" / "magic" / f"{code}.json", dump(meta))
+        entries.append({**finish_set(meta, guide, mtg_price, history=False), "abbr": code.upper(), "weekly": 1})
+    log(f"  fonds Magic : {len(entries)} extensions, {sum(map(len, by_set.values()))} cartes")
+    return entries
+
+
 # ---------------------------------------------------------------- prix + historique
 def finish_set(meta: dict, guide: dict, price_fn, *, history: bool = True) -> dict:
     lic, sid = meta["licence"], meta["id"]
@@ -931,6 +1014,7 @@ def main():
     ap.add_argument("--full", action="store_true", help="rafraîchir toutes les cartes Pokémon")
     ap.add_argument("--only", choices=["pokemon", "magic", "topps", "wow", "swu", "op", "riftbound"], help="une seule licence")
     ap.add_argument("--sets", help="liste d'extensions (séparées par des virgules), pour tester")
+    ap.add_argument("--magic", action="store_true", help="relire tout le fonds Magic sans attendre le jour prévu")
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
     only_sets = set(args.sets.split(",")) if args.sets else None
@@ -950,6 +1034,8 @@ def main():
         guides["magic"] = created1
         log("Magic :")
         entries += build_magic(g1, only_sets=only_sets)
+        if not only_sets:
+            entries += build_magic_rest(g1, old_sets, full=args.full or args.magic)
     if args.only in (None, "wow"):
         g2, created2 = load_price_guide(2)
         guides["wow"] = created2

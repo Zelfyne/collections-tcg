@@ -121,7 +121,6 @@ async function welcome() {
 }
 
 // ---------------------------------------------------------------- compte + synchro
-$('#btn-scan').addEventListener('click', () => { location.hash = '#/camera'; });
 $('#btn-account').addEventListener('click', () => { location.hash = '#/compte'; });
 function updateHeader() {
   const b = $('#btn-account');

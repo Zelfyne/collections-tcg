@@ -232,6 +232,150 @@
         "serie": "Worldbreaker",
         "releaseDate": "2011-07-01",
         "scans": "twilight"
+      },
+      "leg": {
+        "name": "March of the Legion",
+        "serie": "Burning Crusade",
+        "releaseDate": "2007-11-01",
+        "scans": "legion"
+      },
+      "sob": {
+        "name": "Servants of the Betrayer",
+        "serie": "Burning Crusade",
+        "releaseDate": "2008-03-01",
+        "scans": "betrayer"
+      },
+      "bog": {
+        "name": "Blood of Gladiators",
+        "serie": "Drums of War",
+        "releaseDate": "2009-03-01",
+        "scans": "gladiators"
+      },
+      "sw": {
+        "name": "Scourgewar",
+        "serie": "Scourgewar",
+        "releaseDate": "2009-11-01",
+        "scans": "scourgewar"
+      },
+      "wg": {
+        "name": "Wrathgate",
+        "serie": "Scourgewar",
+        "releaseDate": "2010-05-01",
+        "scans": "wrathgate"
+      },
+      "wb": {
+        "name": "Worldbreaker",
+        "serie": "Worldbreaker",
+        "releaseDate": "2010-12-01",
+        "scans": "worldbreaker"
+      },
+      "wote": {
+        "name": "War of the Elements",
+        "serie": "Worldbreaker",
+        "releaseDate": "2011-04-01",
+        "scans": "elements"
+      },
+      "tott": {
+        "name": "Throne of the Tides",
+        "serie": "Aftermath",
+        "releaseDate": "2011-10-01",
+        "scans": "throne"
+      },
+      "coh": {
+        "name": "Crown of the Heavens",
+        "serie": "Aftermath",
+        "releaseDate": "2012-02-01",
+        "scans": "crown"
+      },
+      "tomb": {
+        "name": "Tomb of the Forgotten",
+        "serie": "Aftermath",
+        "releaseDate": "2012-06-01",
+        "scans": "tomb"
+      },
+      "wota": {
+        "name": "War of the Ancients",
+        "serie": "Timewalkers",
+        "releaseDate": "2012-10-01",
+        "scans": "ancients"
+      },
+      "botg": {
+        "name": "Betrayal of the Guardian",
+        "serie": "Timewalkers",
+        "releaseDate": "2013-02-01",
+        "scans": "betrayal"
+      },
+      "rof": {
+        "name": "Reign of Fire",
+        "serie": "Timewalkers",
+        "releaseDate": "2013-07-01",
+        "scans": "reign"
+      },
+      "tw": {
+        "name": "Timewalkers (Hero Set)",
+        "serie": "Timewalkers",
+        "releaseDate": "2012-10-01",
+        "scans": "timewalkers"
+      },
+      "ony": {
+        "name": "Onyxia's Lair",
+        "serie": "Raids et donjons",
+        "releaseDate": "2006-12-01",
+        "scans": "onyxia"
+      },
+      "mc": {
+        "name": "Molten Core",
+        "serie": "Raids et donjons",
+        "releaseDate": "2007-06-01",
+        "scans": "molten-core"
+      },
+      "mag": {
+        "name": "Magtheridon's Lair",
+        "serie": "Raids et donjons",
+        "releaseDate": "2007-10-01",
+        "scans": "magtheridon"
+      },
+      "bt": {
+        "name": "Black Temple",
+        "serie": "Raids et donjons",
+        "releaseDate": "2008-08-01",
+        "scans": "black-temple"
+      },
+      "naxx": {
+        "name": "Naxxramas",
+        "serie": "Raids et donjons",
+        "releaseDate": "2009-08-01",
+        "scans": "naxxramas"
+      },
+      "aicc": {
+        "name": "Assault on Icecrown Citadel",
+        "serie": "Raids et donjons",
+        "releaseDate": "2010-11-01",
+        "scans": "citadel"
+      },
+      "dun": {
+        "name": "Dungeons",
+        "serie": "Raids et donjons",
+        "releaseDate": "2011-06-01",
+        "scans": "dungeon-treasure"
+      },
+      "aspects": {
+        "name": "Battle of the Aspects",
+        "serie": "Raids et donjons",
+        "releaseDate": "2012-04-01",
+        "scans": "aspects-treasure"
+      },
+      "cot": {
+        "name": "Caverns of Time",
+        "serie": "Raids et donjons",
+        "releaseDate": "2013-05-01",
+        "scans": "caverns-treasure"
+      },
+      "class": {
+        "name": "Class Starters 2010",
+        "serie": "Decks",
+        "releaseDate": "2010-04-01",
+        "scans": "class"
       }
     }
   },
