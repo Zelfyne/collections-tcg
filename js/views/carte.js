@@ -16,6 +16,7 @@ export async function openCard(licence, ext, cardId, show = null) {
   if (!card) return toast('Carte introuvable');
   const langs = LANGS[licence] || ['fr'];
   const owned = ownedRows(sd, card.id);
+  lang = localStorage.getItem(`ctcg-lang-${licence}`); // dernière langue choisie pour ce jeu
   if (!langs.includes(lang)) lang = langs[0];
   // si je ne possède la carte que dans une autre langue, ouvrir sur celle-là
   if (owned.length && !owned.some((r) => r.langue === lang)) lang = owned[0].langue;

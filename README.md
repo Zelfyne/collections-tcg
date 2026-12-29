@@ -14,6 +14,8 @@ Pokémon (cartes FR), Magic (The Hobbit, Le Seigneur des Anneaux) et Topps (Turb
 Le bouton « Scanner » (en-tête) filme une carte ou une page de classeur (4, 9 ou 12 pochettes) et affiche le prix
 sur chaque carte reconnue. Tout se passe sur l'appareil : `js/scan.js` compare l'image à des empreintes de 144 octets
 par illustration, calculées par `catalogue/empreintes.py` (`data/empreintes/`). Aucune photo n'est envoyée.
+Sous l'image, chaque carte scannée se règle (version, langue, quantité, extension en cas d'illustration identique) puis s'ajoute
+à la collection, une par une ou toutes ensemble.
 Limites : pas de Topps (pas de visuels au catalogue) ; une version brillante ne se distingue pas de la normale.
 
 ## Catalogue

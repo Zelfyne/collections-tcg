@@ -189,12 +189,18 @@ window.addEventListener('online', () => { flush().catch(() => {}); flushDecks().
 
 /** Fixe la quantité (absolue) d'une carte × variante × langue. */
 export function setQty(licence, extension, carte, variante, langue, quantite, source = 'saisie') {
+  putRow(licence, extension, carte, variante, langue, quantite, source);
+  written();
+}
+function putRow(licence, extension, carte, variante, langue, quantite, source) {
   const k = keyRow({ licence, extension, carte, variante, langue });
   const old = db.rows.get(k);
   const before = getPending().get(k)?._before ?? old?.quantite ?? 0;
   const row = { licence, extension, carte, variante, langue, quantite: Math.max(0, quantite | 0), note: old?.note ?? null, source, _before: before };
   db.rows.set(k, row);
   getPending().set(k, row);
+}
+function written() {
   savePending();
   reindex();
   saveCache();
@@ -204,6 +210,11 @@ export function setQty(licence, extension, carte, variante, langue, quantite, so
 export function addQty(licence, extension, carte, variante, langue, delta, source = 'saisie') {
   const cur = db.rows.get(keyRow({ licence, extension, carte, variante, langue }))?.quantite || 0;
   setQty(licence, extension, carte, variante, langue, cur + delta, source);
+}
+/** Ajoute (ou retire) plusieurs cartes d'un coup : une seule sauvegarde. items : [{licence, extension, carte, variante, langue, delta}] */
+export function addMany(items, source = 'saisie') {
+  for (const i of items) putRow(i.licence, i.extension, i.carte, i.variante, i.langue, getQty(i.licence, i.extension, i.carte, i.variante, i.langue) + i.delta, source);
+  if (items.length) written();
 }
 export function getQty(licence, extension, carte, variante, langue) {
   return db.rows.get(keyRow({ licence, extension, carte, variante, langue }))?.quantite || 0;
