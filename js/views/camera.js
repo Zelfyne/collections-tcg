@@ -13,7 +13,7 @@ const FW = 480, FH = 640; // image analysée (même format que le cadre affiché
 const GRIDS = { 1: [1, 1, '1 carte'], 4: [2, 2, 'Page de 4'], 9: [3, 3, 'Page de 9'], 12: [4, 3, 'Page de 12'] };
 
 const S = {
-  root: null, lic: null, grid: 9, on: false, stream: null, worker: null, ready: false, busy: false, frame: 0,
+  root: null, lic: null, grid: 9, on: false, paused: false, stream: null, worker: null, ready: false, busy: false, frame: 0,
   hits: [], st: [], page: null, seen: new Map(), info: new Map(), dbs: new Map(), gen: 0,
 };
 try { Object.assign(S, JSON.parse(localStorage.getItem('ctcg-scan') || '{}')); } catch (e) { /* défaut */ }
@@ -40,10 +40,10 @@ export async function viewCamera() {
   S.root = html(`<section class="scan">
     <div class="chips" role="group" aria-label="Jeu">${lics.map((l) => `<button class="chip" data-lic="${l}">${esc(LICENCES[l])}</button>`).join('')}</div>
     <div class="seg" role="group" aria-label="Nombre de cartes à l'image">${Object.entries(GRIDS).map(([k, g]) => `<button data-grid="${k}">${g[2]}</button>`).join('')}</div>
-    <div class="stage" id="stage"><video playsinline muted autoplay></video><div class="boxes" aria-hidden="true"></div><div class="pills"></div>
+    <div class="stage" id="stage"><video playsinline muted autoplay></video><canvas id="still" hidden></canvas><div class="boxes" aria-hidden="true"></div><div class="pills"></div>
       <div class="stmsg"><p id="smsg"></p><button class="btn y" id="sgo">Démarrer la caméra</button></div>
       <button class="btn light" id="light" aria-pressed="false" hidden>Lampe</button></div>
-    <div class="scst" id="scst"><div class="scbar"><i></i></div><p id="stip" role="status"></p></div>
+    <div class="scst" id="scst"><div class="scbar"><i></i></div><div class="scln"><p id="stip" role="status"></p><button class="btn ghost" id="spause" hidden></button></div></div>
     <div class="scsum"><div><p class="lbl" id="sn"></p><p class="big" id="stot"></p></div><button class="btn ghost" id="sclr">Effacer</button></div>
     <div class="scall" id="sall"></div>
     <div id="slist"></div>
@@ -54,9 +54,10 @@ export async function viewCamera() {
   S.root.addEventListener('click', (e) => {
     const b = e.target.closest('button');
     if (!b) return;
-    if (b.dataset.lic && b.dataset.lic !== S.lic) { S.lic = b.dataset.lic; save(); drawControls(); clearHits(); if (S.on) loadDb(); }
-    else if (b.dataset.grid && +b.dataset.grid !== S.grid) { S.grid = +b.dataset.grid; save(); drawControls(); clearHits(); }
+    if (b.dataset.lic && b.dataset.lic !== S.lic) { S.lic = b.dataset.lic; save(); drawControls(); clearHits(); if (S.paused) start(); else if (S.on) loadDb(); }
+    else if (b.dataset.grid && +b.dataset.grid !== S.grid) { S.grid = +b.dataset.grid; save(); drawControls(); clearHits(); if (S.paused) start(); }
     else if (b.id === 'sgo') start();
+    else if (b.id === 'spause') { if (S.paused) start(); else pause(); }
     else if (b.id === 'sclr') { S.seen.clear(); S.info.forEach((o) => { o.hide = 0; }); drawSeen(); drawHits(); }
     else if (b.id === 'saddall') addAll();
     else if (b.dataset.glang) { localStorage.setItem(`ctcg-lang-${S.lic}`, b.dataset.glang); S.seen.forEach((o) => { if (o.lic === S.lic) o.sel.lang = null; }); drawSeen(); }
@@ -108,8 +109,10 @@ function status(t, part = null, done = false) {
 // ---------------------------------------------------------------- caméra
 async function start() {
   if (S.on) return;
+  if (S.paused) { unfreeze(); clearHits(); status(''); }
   if (!navigator.mediaDevices?.getUserMedia) return message('Ce navigateur ne donne pas accès à la caméra.');
   S.on = true;
+  pauseButton();
   const gen = ++S.gen;
   message('Ouverture de la caméra…');
   try {
@@ -132,12 +135,43 @@ async function start() {
   }
 }
 
-function stop() {
+/** Pause : l'image reste figée avec ses prix, la caméra s'éteint. */
+function pause() {
+  const v = q('video'), c = q('#still');
+  if (v.videoWidth) {
+    c.width = v.videoWidth; c.height = v.videoHeight;
+    c.getContext('2d').drawImage(v, 0, 0);
+    c.hidden = false;
+  }
+  S.paused = true;
+  halt();
+  message('');
+  drawHits();
+  const n = S.hits.filter(Boolean).length;
+  status(`En pause${n ? ` · ${plural(n, 'carte')} à l'image` : ''}`);
+  pauseButton();
+}
+function unfreeze() { S.paused = false; q('#still').hidden = true; }
+function pauseButton() {
+  const b = q('#spause');
+  b.hidden = !S.on && !S.paused;
+  b.textContent = S.paused ? 'Reprendre' : 'Pause';
+  b.classList.toggle('y', S.paused);
+  b.classList.toggle('ghost', !S.paused);
+}
+
+/** Éteint la caméra. */
+function halt() {
   S.gen++;
   S.on = false; S.ready = false;
   S.stream?.getTracks().forEach((t) => t.stop());
   S.stream = null;
-  if (S.root) { q('video').srcObject = null; q('#light').hidden = true; clearHits(); status(''); }
+  S.frame++; // une réponse encore en calcul ne compte plus
+  if (S.root) { q('video').srcObject = null; q('#light').hidden = true; }
+}
+function stop() {
+  halt();
+  if (S.root) { unfreeze(); clearHits(); status(''); pauseButton(); }
 }
 
 async function toggleLight(b) {
@@ -306,11 +340,11 @@ function slots() {
 
 function drawHits() {
   if (!S.root) return;
-  const list = cells(), { box, pills } = slots(), run = S.on && S.ready;
+  const list = cells(), { box, pills } = slots(), run = (S.on && S.ready) || S.paused;
   let found = 0, unknown = 0, empty = 0, out = 0, wait = 0, sum = 0, fresh = false;
   list.forEach((c, i) => {
     const h = S.hits[i], p = h ? h.p : { ...c, r: 0 }, el = box.children[i], ps = pills.children[i];
-    const o = h && S.info.get(cid(h)), st = !run ? 'off' : h ? 'ok' : S.st[i] || 'search';
+    const o = h && S.info.get(cid(h)), st = !run ? 'off' : h ? 'ok' : S.paused ? 'off' : S.st[i] || 'search';
     el.style.width = `${(c.w / FW) * 100}%`;
     el.style.left = `${(c.cx / FW) * 100}%`;
     el.style.top = `${(c.cy / FH) * 100}%`;
@@ -334,6 +368,7 @@ function drawHits() {
     ps.style.left = `${Math.max(10, Math.min(90, (p.cx / FW) * 100)).toFixed(2)}%`;
     ps.style.top = `${(((p.cy + (h ? p.w * RATIO * 0.3 : 0)) / FH) * 100).toFixed(2)}%`;
   });
+  if (S.paused) return;
   if (!run) { S.page = null; return; }
 
   // avancement : la page est terminée quand chaque case a sa réponse
@@ -344,7 +379,7 @@ function drawHits() {
   if (ended) { g.done = true; g.keys = new Set(keys); }
   if (ended) navigator.vibrate?.([40, 60, 40]); else if (fresh) navigator.vibrate?.(20);
   const one = S.grid === 1, extra = unknown ? ` · ${`${unknown} non reconnue${unknown > 1 ? 's' : ''}`}` : '';
-  if (g.done) status(one ? '✓ Carte reconnue, passez à la suivante' : unknown ? `✓ ${plural(found, 'carte')}${extra} · ${eur(sum)}` : `✓ Page terminée · ${plural(found, 'carte')} · ${eur(sum)}`, 1, true);
+  if (g.done) status(one ? '✓ Carte reconnue, passez à la suivante' : unknown ? `✓ ${plural(found, 'carte')}${extra} · ${eur(sum)}` : `✓ Page terminée · ${eur(sum)}`, 1, true);
   else if (out && !left) status(`${plural(found, 'carte reconnue', 'cartes reconnues')}. Reculez un peu : ${out > 1 ? `${out} cartes dépassent` : 'une carte dépasse'} de l’image.`, found / (all - empty));
   else if (M.shaky > 4 && left) status('Ça bouge trop : tenez le téléphone immobile.', found / all);
   else if (!found && !left) status(empty === all ? 'Aucune carte dans le cadre.' : one ? 'Carte non reconnue : évitez les reflets et remplissez le cadre.' : 'Rien de reconnu : alignez les cartes sur les cases, sans reflet.', 0);

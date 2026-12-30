@@ -268,7 +268,9 @@ body:has(.qver) .toast { bottom: calc(184px + env(safe-area-inset-bottom)); }
 .scan .seg { margin: 8px 0 12px; }
 .stage { position: relative; aspect-ratio: 3 / 4; width: min(100%, max(260px, (100dvh - 250px) * .75)); margin: 0 auto; border-radius: 14px; overflow: hidden; background: #111; }
 .stage video, .boxes, .pills { position: absolute; inset: 0; width: 100%; height: 100%; }
-.stage video { object-fit: cover; }
+.stage video, .stage canvas { object-fit: cover; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stage canvas[hidden] { display: none; }
 .bx { position: absolute; aspect-ratio: 63 / 88; border-radius: 5%; border: 2px dashed rgb(255 255 255 / .6); overflow: hidden; transition: transform .1s linear, border-color .2s; }
 .bx i { display: none; position: absolute; left: 0; right: 0; top: 0; height: 35%; background: linear-gradient(to bottom, transparent, rgb(255 255 255 / .45)); border-bottom: 2px solid #fff; animation: sweep 1.3s ease-in-out infinite alternate; }
 .bx[data-st=search] i { display: block; }
@@ -284,7 +286,10 @@ body:has(.qver) .toast { bottom: calc(184px + env(safe-area-inset-bottom)); }
 .pills .pill.wait { display: flex; align-items: center; font-weight: 500; opacity: .85; pointer-events: none; }
 .pills .pill.unk { background: #fff; color: #111; min-width: 44px; }
 .scst { margin: 10px 0 0; }
-.scst p { margin: 6px 0 0; font-weight: 500; min-height: 1.5em; font-variant-numeric: tabular-nums; }
+.scln { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 8px; }
+.scln .btn { flex: none; min-width: 112px; }
+.scln .btn[hidden] { display: none; }
+.scst p { margin: 0; font-weight: 500; min-height: 1.5em; font-variant-numeric: tabular-nums; }
 .scst p:empty { display: none; }
 .scst.done p { color: var(--up); }
 .scbar { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
