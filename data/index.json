@@ -1,13 +1,13 @@
 {
-"generated": "2026-12-30T09:58:10Z",
-"date": "2026-12-30",
+"generated": "2026-12-31T09:54:49Z",
+"date": "2026-12-31",
 "priceGuides": {
-"pokemon": "2026-12-30T02:48:02+0100",
-"magic": "2026-12-30T02:47:53+0100",
-"wow": "2026-12-30T02:48:22+0100",
-"swu": "2026-12-30T02:48:17+0100",
-"op": "2026-12-30T02:48:07+0100",
-"riftbound": "2026-12-30T02:48:14+0100"
+"pokemon": "2026-12-31T02:45:54+0100",
+"magic": "2026-12-31T02:45:45+0100",
+"wow": "2026-12-31T02:46:15+0100",
+"swu": "2026-12-31T02:46:10+0100",
+"op": "2026-12-31T02:46:00+0100",
+"riftbound": "2026-12-31T02:46:06+0100"
 },
 "search": {
 "magic": "34e9950af6",
@@ -9940,7 +9940,7 @@
 "symbol": "https://svgs.scryfall.io/sets/ltc.svg?1798434000",
 "priced": 591,
 "v": "1835612139",
-"pv": "fc7381163b",
+"pv": "aec83f2418",
 "months": [
 "2026-12"
 ]
@@ -9958,7 +9958,7 @@
 "symbol": "https://svgs.scryfall.io/sets/ltr.svg?1798434000",
 "priced": 854,
 "v": "6257da3b51",
-"pv": "bfac6b47b1",
+"pv": "c236f8e457",
 "months": [
 "2026-12"
 ]
@@ -9976,7 +9976,7 @@
 "symbol": "https://svgs.scryfall.io/sets/ltr.svg?1798434000",
 "priced": 86,
 "v": "d5fabd03fb",
-"pv": "dde5dda3a8",
+"pv": "6bd72f6e3e",
 "months": [
 "2026-12"
 ]
@@ -9994,7 +9994,7 @@
 "symbol": "https://svgs.scryfall.io/sets/ltr.svg?1798434000",
 "priced": 12,
 "v": "18c8832aa4",
-"pv": "c31ed4a596",
+"pv": "ce0dc75faf",
 "months": [
 "2026-12"
 ]
@@ -11776,7 +11776,7 @@
 "symbol": "",
 "priced": 5,
 "v": "b6459d7860",
-"pv": "2a634d7e32",
+"pv": "20f24fcc8c",
 "months": [
 "2026-12"
 ]
@@ -11830,7 +11830,7 @@
 "symbol": "https://svgs.scryfall.io/sets/hob.svg?1798434000",
 "priced": 321,
 "v": "74032e60a3",
-"pv": "a5cb57c2c5",
+"pv": "7f744d2ab9",
 "months": [
 "2026-12"
 ]
@@ -11848,7 +11848,7 @@
 "symbol": "https://svgs.scryfall.io/sets/hoc.svg?1798434000",
 "priced": 158,
 "v": "7f4a367291",
-"pv": "9a903ae078",
+"pv": "6fcf0fdadf",
 "months": [
 "2026-12"
 ]
@@ -11866,7 +11866,7 @@
 "symbol": "https://svgs.scryfall.io/sets/hob.svg?1798434000",
 "priced": 0,
 "v": "65d92d6bc7",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": []
 },
 {
@@ -12152,7 +12152,7 @@
 "symbol": "",
 "priced": 28,
 "v": "02206cae7d",
-"pv": "ac4987c317",
+"pv": "7f4dfaa6c9",
 "months": [
 "2026-12"
 ],
@@ -12171,7 +12171,7 @@
 "symbol": "",
 "priced": 121,
 "v": "1ee84b513b",
-"pv": "f324c95140",
+"pv": "166592e5ae",
 "months": [
 "2026-12"
 ]
@@ -12189,7 +12189,7 @@
 "symbol": "",
 "priced": 17,
 "v": "2d5d777874",
-"pv": "0132c1658e",
+"pv": "6e7273be92",
 "months": [
 "2026-12"
 ],
@@ -12208,7 +12208,7 @@
 "symbol": "",
 "priced": 17,
 "v": "e8c1c3cc24",
-"pv": "8a8b01d57c",
+"pv": "a3146a7f36",
 "months": [
 "2026-12"
 ],
@@ -12227,7 +12227,7 @@
 "symbol": "",
 "priced": 17,
 "v": "bfae239b07",
-"pv": "159f71352a",
+"pv": "f4859a8458",
 "months": [
 "2026-12"
 ],
@@ -12246,7 +12246,7 @@
 "symbol": "",
 "priced": 17,
 "v": "bc29697a3d",
-"pv": "254b5d895e",
+"pv": "e0d46e0c23",
 "months": [
 "2026-12"
 ],
@@ -12265,7 +12265,7 @@
 "symbol": "",
 "priced": 17,
 "v": "c1c062acc7",
-"pv": "c68b1c3387",
+"pv": "b07f446890",
 "months": [
 "2026-12"
 ],
@@ -12284,7 +12284,7 @@
 "symbol": "",
 "priced": 121,
 "v": "4e071bc128",
-"pv": "b1b0f61ee6",
+"pv": "54e5b3c5f6",
 "months": [
 "2026-12"
 ]
@@ -12302,7 +12302,7 @@
 "symbol": "",
 "priced": 17,
 "v": "2ee98086c2",
-"pv": "3c6c1fb66c",
+"pv": "67443c5b31",
 "months": [
 "2026-12"
 ],
@@ -12321,7 +12321,7 @@
 "symbol": "",
 "priced": 127,
 "v": "b9bd6ad627",
-"pv": "ffc81799ee",
+"pv": "81e06b4919",
 "months": [
 "2026-12"
 ]
@@ -12339,7 +12339,7 @@
 "symbol": "",
 "priced": 17,
 "v": "2331d3dc99",
-"pv": "3d426aaa8d",
+"pv": "52ec1d9a29",
 "months": [
 "2026-12"
 ],
@@ -12358,7 +12358,7 @@
 "symbol": "",
 "priced": 15,
 "v": "93633bad3d",
-"pv": "8bf65c8f1c",
+"pv": "962b247639",
 "months": [
 "2026-12"
 ],
@@ -12377,7 +12377,7 @@
 "symbol": "",
 "priced": 15,
 "v": "0372ff3698",
-"pv": "4844f17332",
+"pv": "7ad4a5079f",
 "months": [
 "2026-12"
 ],
@@ -12396,7 +12396,7 @@
 "symbol": "",
 "priced": 124,
 "v": "ec0d6da65e",
-"pv": "4f25f2d76a",
+"pv": "12178d1ee2",
 "months": [
 "2026-12"
 ]
@@ -12414,7 +12414,7 @@
 "symbol": "",
 "priced": 19,
 "v": "adf4a09948",
-"pv": "9f68471852",
+"pv": "58930679d7",
 "months": [
 "2026-12"
 ],
@@ -12433,7 +12433,7 @@
 "symbol": "",
 "priced": 125,
 "v": "221cd68fe1",
-"pv": "e80d9b09f8",
+"pv": "6a3c75d5e8",
 "months": [
 "2026-12"
 ]
@@ -12451,7 +12451,7 @@
 "symbol": "",
 "priced": 3,
 "v": "a1066fc4d7",
-"pv": "ce41846482",
+"pv": "26a4ed75d5",
 "months": [
 "2026-12"
 ],
@@ -12470,7 +12470,7 @@
 "symbol": "",
 "priced": 126,
 "v": "d70d8583ee",
-"pv": "1a14db9c5f",
+"pv": "577f408261",
 "months": [
 "2026-12"
 ]
@@ -12488,7 +12488,7 @@
 "symbol": "",
 "priced": 17,
 "v": "38382efba6",
-"pv": "07df085e0d",
+"pv": "b1acd5ca50",
 "months": [
 "2026-12"
 ],
@@ -12507,7 +12507,7 @@
 "symbol": "",
 "priced": 19,
 "v": "4a8803a64e",
-"pv": "ecfc6c34af",
+"pv": "85371d4c73",
 "months": [
 "2026-12"
 ],
@@ -12526,7 +12526,7 @@
 "symbol": "",
 "priced": 61,
 "v": "e146d8cde2",
-"pv": "6b716c42a7",
+"pv": "42913a65b2",
 "months": [
 "2026-12"
 ]
@@ -12544,7 +12544,7 @@
 "symbol": "",
 "priced": 126,
 "v": "9da485886b",
-"pv": "c73cda6ca5",
+"pv": "069dbcf8a0",
 "months": [
 "2026-12"
 ]
@@ -12562,7 +12562,7 @@
 "symbol": "",
 "priced": 126,
 "v": "33469c3c79",
-"pv": "214c5964c5",
+"pv": "aaf1c35e6f",
 "months": [
 "2026-12"
 ]
@@ -12580,7 +12580,7 @@
 "symbol": "",
 "priced": 17,
 "v": "e6806744fe",
-"pv": "e43fe482a0",
+"pv": "b23178543b",
 "months": [
 "2026-12"
 ],
@@ -12599,7 +12599,7 @@
 "symbol": "",
 "priced": 9,
 "v": "0425db2b16",
-"pv": "2cfb7d0810",
+"pv": "1fdd74b124",
 "months": [
 "2026-12"
 ],
@@ -12618,7 +12618,7 @@
 "symbol": "",
 "priced": 14,
 "v": "d3a3e18bb4",
-"pv": "e90ed72001",
+"pv": "00919149de",
 "months": [
 "2026-12"
 ],
@@ -12637,7 +12637,7 @@
 "symbol": "",
 "priced": 9,
 "v": "de6627fe87",
-"pv": "ae00d9c3d5",
+"pv": "63d39190c9",
 "months": [
 "2026-12"
 ],
@@ -12656,7 +12656,7 @@
 "symbol": "",
 "priced": 9,
 "v": "26606b6af5",
-"pv": "e887ad402f",
+"pv": "a23581e482",
 "months": [
 "2026-12"
 ],
@@ -12675,7 +12675,7 @@
 "symbol": "",
 "priced": 8,
 "v": "72dcb06494",
-"pv": "d9bc326afc",
+"pv": "2cd988ee1f",
 "months": [
 "2026-12"
 ],
@@ -12694,7 +12694,7 @@
 "symbol": "",
 "priced": 9,
 "v": "bee887e21d",
-"pv": "bc9749104a",
+"pv": "8c61de3ba1",
 "months": [
 "2026-12"
 ],
@@ -12713,7 +12713,7 @@
 "symbol": "",
 "priced": 110,
 "v": "f63ef43b64",
-"pv": "e9fe9f0eff",
+"pv": "0bd83a032b",
 "months": [
 "2026-12"
 ]
@@ -12731,7 +12731,7 @@
 "symbol": "",
 "priced": 127,
 "v": "f64d96248e",
-"pv": "ca8d6c5b53",
+"pv": "4b9be768ef",
 "months": [
 "2026-12"
 ],
@@ -12750,7 +12750,7 @@
 "symbol": "",
 "priced": 17,
 "v": "f8605fda06",
-"pv": "9323195c0d",
+"pv": "dd100a6d6b",
 "months": [
 "2026-12"
 ],
@@ -12769,7 +12769,7 @@
 "symbol": "",
 "priced": 126,
 "v": "14eb6e9bc3",
-"pv": "f75ffc7554",
+"pv": "17d5ebd018",
 "months": [
 "2026-12"
 ],
@@ -12788,7 +12788,7 @@
 "symbol": "",
 "priced": 87,
 "v": "cec82b0c19",
-"pv": "c4236edc07",
+"pv": "43a3d2d76d",
 "months": [
 "2026-12"
 ]
@@ -12806,7 +12806,7 @@
 "symbol": "",
 "priced": 15,
 "v": "3dfb9d8545",
-"pv": "dacb4e399b",
+"pv": "04b42f4de0",
 "months": [
 "2026-12"
 ],
@@ -12825,7 +12825,7 @@
 "symbol": "",
 "priced": 15,
 "v": "ef8a0c065c",
-"pv": "7e619763eb",
+"pv": "2700f7b183",
 "months": [
 "2026-12"
 ],
@@ -12844,7 +12844,7 @@
 "symbol": "",
 "priced": 15,
 "v": "4561643e99",
-"pv": "5d50d6d9d8",
+"pv": "db0e6adc62",
 "months": [
 "2026-12"
 ],
@@ -12863,7 +12863,7 @@
 "symbol": "",
 "priced": 15,
 "v": "98da9d427d",
-"pv": "c0fb8742eb",
+"pv": "caa5a3901a",
 "months": [
 "2026-12"
 ],
@@ -12882,7 +12882,7 @@
 "symbol": "",
 "priced": 15,
 "v": "cfb22b3f06",
-"pv": "e5cc13a1bf",
+"pv": "234885b469",
 "months": [
 "2026-12"
 ],
@@ -12901,7 +12901,7 @@
 "symbol": "",
 "priced": 15,
 "v": "16f9facf6c",
-"pv": "f19cbd18f2",
+"pv": "498cff94f3",
 "months": [
 "2026-12"
 ],
@@ -12920,7 +12920,7 @@
 "symbol": "",
 "priced": 127,
 "v": "d88cca90e0",
-"pv": "d18dfdf3be",
+"pv": "c164fb6f0a",
 "months": [
 "2026-12"
 ],
@@ -12939,7 +12939,7 @@
 "symbol": "",
 "priced": 127,
 "v": "37a4a0d0f1",
-"pv": "7eb1d052e1",
+"pv": "b227959cb1",
 "months": [
 "2026-12"
 ],
@@ -12958,7 +12958,7 @@
 "symbol": "",
 "priced": 17,
 "v": "4bc97c89af",
-"pv": "33c80440ad",
+"pv": "95374500a2",
 "months": [
 "2026-12"
 ],
@@ -12977,7 +12977,7 @@
 "symbol": "",
 "priced": 173,
 "v": "ead1cb63c2",
-"pv": "6dcbd6bfbb",
+"pv": "97feaf219d",
 "months": [
 "2026-12"
 ]
@@ -12995,7 +12995,7 @@
 "symbol": "",
 "priced": 129,
 "v": "62f1f37419",
-"pv": "ed09ff3c02",
+"pv": "1f28a44a81",
 "months": [
 "2026-12"
 ],
@@ -13014,7 +13014,7 @@
 "symbol": "",
 "priced": 17,
 "v": "0662e7f0a9",
-"pv": "d852c916e1",
+"pv": "95b0b0aa49",
 "months": [
 "2026-12"
 ],
@@ -13033,7 +13033,7 @@
 "symbol": "",
 "priced": 160,
 "v": "ab92d6c080",
-"pv": "9cce718fbe",
+"pv": "3748a40107",
 "months": [
 "2026-12"
 ],
@@ -13052,7 +13052,7 @@
 "symbol": "",
 "priced": 62,
 "v": "e9b3dd08c0",
-"pv": "5a6bf933df",
+"pv": "691fa90525",
 "months": [
 "2026-12"
 ]
@@ -13070,7 +13070,7 @@
 "symbol": "",
 "priced": 158,
 "v": "3546e9fc73",
-"pv": "e5330b84cc",
+"pv": "c593b63856",
 "months": [
 "2026-12"
 ],
@@ -13089,7 +13089,7 @@
 "symbol": "",
 "priced": 125,
 "v": "185dd2135d",
-"pv": "6d91928cd0",
+"pv": "b39c2831c4",
 "months": [
 "2026-12"
 ],
@@ -13108,7 +13108,7 @@
 "symbol": "",
 "priced": 17,
 "v": "02c1dc4cc5",
-"pv": "f53db8a93d",
+"pv": "874662df60",
 "months": [
 "2026-12"
 ],
@@ -13127,7 +13127,7 @@
 "symbol": "",
 "priced": 15,
 "v": "dd82a5443f",
-"pv": "b7dea52d50",
+"pv": "3be47f72bb",
 "months": [
 "2026-12"
 ],
@@ -13146,7 +13146,7 @@
 "symbol": "",
 "priced": 15,
 "v": "3121538d9c",
-"pv": "f47011e981",
+"pv": "ec22f15df8",
 "months": [
 "2026-12"
 ],
@@ -13165,7 +13165,7 @@
 "symbol": "",
 "priced": 15,
 "v": "4a4891358c",
-"pv": "8212bd0ba6",
+"pv": "66b1389771",
 "months": [
 "2026-12"
 ],
@@ -13184,7 +13184,7 @@
 "symbol": "",
 "priced": 15,
 "v": "645dbc1923",
-"pv": "269601ea73",
+"pv": "793b99fde7",
 "months": [
 "2026-12"
 ],
@@ -13203,7 +13203,7 @@
 "symbol": "",
 "priced": 13,
 "v": "814d4cc77d",
-"pv": "4dd22287cf",
+"pv": "8066db24dd",
 "months": [
 "2026-12"
 ],
@@ -13222,7 +13222,7 @@
 "symbol": "",
 "priced": 15,
 "v": "b72b112a91",
-"pv": "bdd8f2fdf7",
+"pv": "264ab7e1c4",
 "months": [
 "2026-12"
 ],
@@ -13241,7 +13241,7 @@
 "symbol": "",
 "priced": 130,
 "v": "2f4a59dbe6",
-"pv": "5f54ba0bcb",
+"pv": "d32a4bb615",
 "months": [
 "2026-12"
 ],
@@ -13260,7 +13260,7 @@
 "symbol": "",
 "priced": 72,
 "v": "7271b34ce0",
-"pv": "c82af1373c",
+"pv": "2ce168ed60",
 "months": [
 "2026-12"
 ]
@@ -13278,7 +13278,7 @@
 "symbol": "",
 "priced": 125,
 "v": "ae6099876a",
-"pv": "7687adde2c",
+"pv": "da33a07d45",
 "months": [
 "2026-12"
 ],
@@ -13297,7 +13297,7 @@
 "symbol": "",
 "priced": 17,
 "v": "bb24be9985",
-"pv": "80c33fe6fd",
+"pv": "2563ebc7a4",
 "months": [
 "2026-12"
 ],
@@ -13316,7 +13316,7 @@
 "symbol": "",
 "priced": 17,
 "v": "819a7b6d35",
-"pv": "4032bf8e10",
+"pv": "004cfd3fb4",
 "months": [
 "2026-12"
 ],
@@ -13335,7 +13335,7 @@
 "symbol": "",
 "priced": 102,
 "v": "5a0f8af21a",
-"pv": "6192573943",
+"pv": "0c0a7688c0",
 "months": [
 "2026-12"
 ],
@@ -13356,7 +13356,7 @@
 "symbol": "https://assets.tcgdex.net/univ/base/base2/symbol",
 "priced": 64,
 "v": "6f1be3ba98",
-"pv": "1d75b4ea10",
+"pv": "e077839fc7",
 "months": [
 "2026-12"
 ],
@@ -13376,7 +13376,7 @@
 "symbol": "https://assets.tcgdex.net/univ/base/basep/symbol",
 "priced": 21,
 "v": "87d0d21d55",
-"pv": "c937f89702",
+"pv": "27dfa9c815",
 "months": [
 "2026-12"
 ]
@@ -13394,7 +13394,7 @@
 "symbol": "https://assets.tcgdex.net/univ/base/base3/symbol",
 "priced": 62,
 "v": "abb1c9af22",
-"pv": "e8f0b75c46",
+"pv": "e1cbd42ed3",
 "months": [
 "2026-12"
 ],
@@ -13415,7 +13415,7 @@
 "symbol": "https://assets.tcgdex.net/univ/base/base5/symbol",
 "priced": 83,
 "v": "63b27dd706",
-"pv": "e6c3dc1f5a",
+"pv": "115cc2c498",
 "months": [
 "2026-12"
 ],
@@ -13435,7 +13435,7 @@
 "symbol": "https://assets.tcgdex.net/univ/neo/neo1/symbol",
 "priced": 111,
 "v": "53bb395ba3",
-"pv": "b59764497c",
+"pv": "da80731073",
 "months": [
 "2026-12"
 ],
@@ -13455,7 +13455,7 @@
 "symbol": "https://assets.tcgdex.net/univ/neo/neo2/symbol",
 "priced": 75,
 "v": "819d3a95f5",
-"pv": "af47c17d5a",
+"pv": "93dd32751a",
 "months": [
 "2026-12"
 ],
@@ -13475,7 +13475,7 @@
 "symbol": "https://assets.tcgdex.net/univ/neo/neo3/symbol",
 "priced": 66,
 "v": "d7953c9382",
-"pv": "caa73a2591",
+"pv": "b57249a9ba",
 "months": [
 "2026-12"
 ],
@@ -13495,7 +13495,7 @@
 "symbol": "https://assets.tcgdex.net/univ/neo/neo4/symbol",
 "priced": 112,
 "v": "36f2c91d15",
-"pv": "45246b0a9f",
+"pv": "be3f7e4205",
 "months": [
 "2026-12"
 ],
@@ -13515,7 +13515,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ecard/ecard1/symbol",
 "priced": 165,
 "v": "3c3669f9d1",
-"pv": "39b0f8fbd1",
+"pv": "c98af5807d",
 "months": [
 "2026-12"
 ],
@@ -13536,7 +13536,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ecard/ecard2/symbol",
 "priced": 186,
 "v": "e393cf76cc",
-"pv": "186a6a6a28",
+"pv": "3a3850c307",
 "months": [
 "2026-12"
 ],
@@ -13556,7 +13556,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex1/symbol",
 "priced": 109,
 "v": "d7b3c5baca",
-"pv": "e7df35f4c2",
+"pv": "0d38259ef9",
 "months": [
 "2026-12"
 ],
@@ -13577,7 +13577,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex2/symbol",
 "priced": 100,
 "v": "a17eee4f42",
-"pv": "dcf1484224",
+"pv": "8c00952f84",
 "months": [
 "2026-12"
 ],
@@ -13598,7 +13598,7 @@
 "symbol": "https://assets.tcgdex.net/univ/pop/np/symbol",
 "priced": 0,
 "v": "69b687ba8d",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Nintendo Black Star Promos"
 },
@@ -13615,7 +13615,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex3/symbol",
 "priced": 100,
 "v": "91cfca8af6",
-"pv": "6b057773de",
+"pv": "24b24e2aac",
 "months": [
 "2026-12"
 ],
@@ -13636,7 +13636,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex4/symbol",
 "priced": 97,
 "v": "1268f60247",
-"pv": "efe1727c1c",
+"pv": "4d51f34ed3",
 "months": [
 "2026-12"
 ],
@@ -13657,7 +13657,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex5/symbol",
 "priced": 102,
 "v": "2d59b3281d",
-"pv": "4649d11aa8",
+"pv": "a6b08baf7a",
 "months": [
 "2026-12"
 ],
@@ -13678,7 +13678,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-latia/symbol",
 "priced": 10,
 "v": "69f294b3d0",
-"pv": "c4e1eb813b",
+"pv": "647df7ba72",
 "months": [
 "2026-12"
 ],
@@ -13699,7 +13699,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-latio/symbol",
 "priced": 10,
 "v": "4b99e73843",
-"pv": "97c1fcdf71",
+"pv": "d422a63e95",
 "months": [
 "2026-12"
 ],
@@ -13720,7 +13720,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex6/symbol",
 "priced": 116,
 "v": "e9201213b5",
-"pv": "2e3b71b193",
+"pv": "26716e4577",
 "months": [
 "2026-12"
 ],
@@ -13741,7 +13741,7 @@
 "symbol": "https://assets.tcgdex.net/univ/pop/pop1/symbol",
 "priced": 17,
 "v": "65ff9f7bc2",
-"pv": "ef67e9544d",
+"pv": "7c056f4eec",
 "months": [
 "2026-12"
 ],
@@ -13762,7 +13762,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex8/symbol",
 "priced": 106,
 "v": "7be2550e8b",
-"pv": "d5245e0d36",
+"pv": "b451586c5d",
 "months": [
 "2026-12"
 ],
@@ -13783,7 +13783,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex9/symbol",
 "priced": 107,
 "v": "1dc0d3c8dc",
-"pv": "9b50a8b041",
+"pv": "bb55dc8c8d",
 "months": [
 "2026-12"
 ],
@@ -13804,7 +13804,7 @@
 "symbol": "https://assets.tcgdex.net/univ/pop/pop2/symbol",
 "priced": 16,
 "v": "0fa3f97ecf",
-"pv": "a9084b6cb7",
+"pv": "8aa4855d86",
 "months": [
 "2026-12"
 ],
@@ -13825,7 +13825,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex10/symbol",
 "priced": 114,
 "v": "c982e51920",
-"pv": "da3fd7b5f7",
+"pv": "6f5316c917",
 "months": [
 "2026-12"
 ],
@@ -13846,7 +13846,7 @@
 "symbol": "",
 "priced": 28,
 "v": "e7105a945d",
-"pv": "fa155bc32a",
+"pv": "9f9bb8ef59",
 "months": [
 "2026-12"
 ],
@@ -13865,7 +13865,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex11/symbol",
 "priced": 0,
 "v": "b78e19fc0f",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Delta Species",
 "abbr": "DS",
@@ -13884,7 +13884,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex12/symbol",
 "priced": 0,
 "v": "d0d8f5c402",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Legend Maker",
 "abbr": "LM",
@@ -13903,7 +13903,7 @@
 "symbol": "",
 "priced": 11,
 "v": "dab21d1633",
-"pv": "6b74579630",
+"pv": "d14bda4576",
 "months": [
 "2026-12"
 ],
@@ -13924,7 +13924,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-p/symbol",
 "priced": 8,
 "v": "b97dab1aad",
-"pv": "fa9fdbb4c3",
+"pv": "024f171db8",
 "months": [
 "2026-12"
 ],
@@ -13945,7 +13945,7 @@
 "symbol": "https://assets.tcgdex.net/univ/pop/pop3/symbol",
 "priced": 17,
 "v": "0bd59a949a",
-"pv": "353cd031f9",
+"pv": "9cdcddde06",
 "months": [
 "2026-12"
 ],
@@ -13966,7 +13966,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex13/symbol",
 "priced": 0,
 "v": "5bba814bde",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Holon Phantoms",
 "abbr": "HP",
@@ -13985,7 +13985,7 @@
 "symbol": "https://assets.tcgdex.net/univ/pop/pop4/symbol",
 "priced": 17,
 "v": "a1757524a6",
-"pv": "626cfb1681",
+"pv": "8c8523a408",
 "months": [
 "2026-12"
 ],
@@ -14006,7 +14006,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex14/symbol",
 "priced": 0,
 "v": "cbf861c521",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Crystal Guardians",
 "abbr": "CG",
@@ -14025,7 +14025,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex15/symbol",
 "priced": 0,
 "v": "98288201da",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Dragon Frontiers",
 "abbr": "DF",
@@ -14044,7 +14044,7 @@
 "symbol": "https://assets.tcgdex.net/univ/ex/ex16/symbol",
 "priced": 0,
 "v": "6f76d2622f",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Power Keepers",
 "abbr": "PK",
@@ -14063,7 +14063,7 @@
 "symbol": "https://assets.tcgdex.net/univ/dp/dp1/symbol",
 "priced": 0,
 "v": "d7ed00fca2",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Diamond & Pearl",
 "abbr": "DP",
@@ -14082,7 +14082,7 @@
 "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol",
 "priced": 0,
 "v": "50f507e9d1",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "DP Black Star Promos"
 },
@@ -14099,7 +14099,7 @@
 "symbol": "https://assets.tcgdex.net/univ/dp/dp2/symbol",
 "priced": 0,
 "v": "d0d4f624cc",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Mysterious Treasures",
 "abbr": "MT",
@@ -14118,7 +14118,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-dp-l/symbol",
 "priced": 11,
 "v": "eeb501052c",
-"pv": "f39c7236f5",
+"pv": "d002982cf3",
 "months": [
 "2026-12"
 ],
@@ -14139,7 +14139,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-dp-m/symbol",
 "priced": 12,
 "v": "c34c1881ea",
-"pv": "cd39977be7",
+"pv": "bd81f6be3f",
 "months": [
 "2026-12"
 ],
@@ -14160,7 +14160,7 @@
 "symbol": "https://assets.tcgdex.net/univ/dp/dp3/symbol",
 "priced": 0,
 "v": "05c13f5d68",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Secret Wonders",
 "abbr": "SW",
@@ -14179,7 +14179,7 @@
 "symbol": "https://assets.tcgdex.net/univ/dp/dp4/symbol",
 "priced": 0,
 "v": "00e604749d",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Great Encounters",
 "abbr": "GE",
@@ -14198,7 +14198,7 @@
 "symbol": "https://assets.tcgdex.net/univ/pop/pop7/symbol",
 "priced": 17,
 "v": "b2b63c24bd",
-"pv": "0f73b2c768",
+"pv": "5e6548e1f4",
 "months": [
 "2026-12"
 ],
@@ -14219,7 +14219,7 @@
 "symbol": "https://assets.tcgdex.net/univ/dp/dp5/symbol",
 "priced": 0,
 "v": "36633d2eef",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Majestic Dawn",
 "abbr": "MD",
@@ -14238,7 +14238,7 @@
 "symbol": "https://assets.tcgdex.net/univ/dp/dp6/symbol",
 "priced": 0,
 "v": "45fdcfa8f1",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Legends Awakened",
 "abbr": "LA",
@@ -14257,7 +14257,7 @@
 "symbol": "https://assets.tcgdex.net/univ/dp/dp7/symbol",
 "priced": 0,
 "v": "e47883b2b1",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Stormfront",
 "abbr": "SF",
@@ -14276,7 +14276,7 @@
 "symbol": "https://assets.tcgdex.net/univ/pl/pl1/symbol",
 "priced": 133,
 "v": "76b05856fa",
-"pv": "fb20eb69fd",
+"pv": "688a029799",
 "months": [
 "2026-12"
 ],
@@ -14297,7 +14297,7 @@
 "symbol": "https://assets.tcgdex.net/univ/pop/pop9/symbol",
 "priced": 17,
 "v": "19e4c551ec",
-"pv": "ef2a918281",
+"pv": "aa8949f798",
 "months": [
 "2026-12"
 ],
@@ -14318,7 +14318,7 @@
 "symbol": "https://assets.tcgdex.net/univ/pl/pl2/symbol",
 "priced": 120,
 "v": "8cffc14f29",
-"pv": "dba3bfb873",
+"pv": "6d42a1300e",
 "months": [
 "2026-12"
 ],
@@ -14339,7 +14339,7 @@
 "symbol": "https://assets.tcgdex.net/univ/pl/pl3/symbol",
 "priced": 162,
 "v": "2020a0ea1f",
-"pv": "93171a9846",
+"pv": "34fb76d001",
 "months": [
 "2026-12"
 ],
@@ -14360,7 +14360,7 @@
 "symbol": "https://assets.tcgdex.net/univ/hgss/hgss1/symbol",
 "priced": 121,
 "v": "6103c1685c",
-"pv": "b7b4665a91",
+"pv": "8c5329be02",
 "months": [
 "2026-12"
 ],
@@ -14380,7 +14380,7 @@
 "symbol": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol",
 "priced": 25,
 "v": "0dfa973e6f",
-"pv": "a6c7ca92d6",
+"pv": "631a40140d",
 "months": [
 "2026-12"
 ],
@@ -14399,7 +14399,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-hs-g/symbol",
 "priced": 29,
 "v": "73a5c30abb",
-"pv": "e504ba7822",
+"pv": "90a58178bf",
 "months": [
 "2026-12"
 ],
@@ -14420,7 +14420,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-hs-r/symbol",
 "priced": 30,
 "v": "463b0c4ff2",
-"pv": "0beb8a948b",
+"pv": "97d96da6f2",
 "months": [
 "2026-12"
 ],
@@ -14441,7 +14441,7 @@
 "symbol": "https://assets.tcgdex.net/univ/hgss/hgss2/symbol",
 "priced": 96,
 "v": "f962a9df17",
-"pv": "47d7ad595c",
+"pv": "f472703ff2",
 "months": [
 "2026-12"
 ],
@@ -14462,7 +14462,7 @@
 "symbol": "https://assets.tcgdex.net/univ/hgss/hgss3/symbol",
 "priced": 90,
 "v": "275da533d0",
-"pv": "e41602af6e",
+"pv": "dd0cd10909",
 "months": [
 "2026-12"
 ],
@@ -14483,7 +14483,7 @@
 "symbol": "https://assets.tcgdex.net/univ/hgss/hgss4/symbol",
 "priced": 101,
 "v": "579ce9caa2",
-"pv": "4eb79d7c10",
+"pv": "1c16844c09",
 "months": [
 "2026-12"
 ],
@@ -14503,7 +14503,7 @@
 "symbol": "https://assets.tcgdex.net/univ/col/col1/symbol",
 "priced": 106,
 "v": "9edb934d77",
-"pv": "688b5d79b9",
+"pv": "6bf865307f",
 "months": [
 "2026-12"
 ],
@@ -14524,7 +14524,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/bw1/symbol",
 "priced": 115,
 "v": "77ffcc41e5",
-"pv": "e94b591df0",
+"pv": "a285faa4a1",
 "months": [
 "2026-12"
 ],
@@ -14545,7 +14545,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/bwp/symbol",
 "priced": 0,
 "v": "400200e5f9",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "BW Black Star Promos",
 "abbr": "BWP",
@@ -14564,7 +14564,7 @@
 "symbol": "",
 "priced": 12,
 "v": "0d2bedfa9c",
-"pv": "f435cb8308",
+"pv": "797f9ccf5c",
 "months": [
 "2026-12"
 ],
@@ -14585,7 +14585,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/bw2/symbol",
 "priced": 98,
 "v": "a115931467",
-"pv": "3d6bba3828",
+"pv": "ce3b61b342",
 "months": [
 "2026-12"
 ],
@@ -14606,7 +14606,7 @@
 "symbol": "",
 "priced": 30,
 "v": "ac2c4602b4",
-"pv": "1f275a3c91",
+"pv": "3b47ab520b",
 "months": [
 "2026-12"
 ],
@@ -14627,7 +14627,7 @@
 "symbol": "",
 "priced": 30,
 "v": "a631c4be19",
-"pv": "fd34082ad2",
+"pv": "de2aa1675a",
 "months": [
 "2026-12"
 ],
@@ -14648,7 +14648,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/bw3/symbol",
 "priced": 102,
 "v": "d305798ff6",
-"pv": "d983664d65",
+"pv": "03a8d932bd",
 "months": [
 "2026-12"
 ],
@@ -14668,7 +14668,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/bw4/symbol",
 "priced": 103,
 "v": "fa43541e83",
-"pv": "2d9b6886ff",
+"pv": "e8f9afacc3",
 "months": [
 "2026-12"
 ],
@@ -14689,7 +14689,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/bw5/symbol",
 "priced": 111,
 "v": "8284089348",
-"pv": "cd6131d87e",
+"pv": "de1528b5f6",
 "months": [
 "2026-12"
 ],
@@ -14710,7 +14710,7 @@
 "symbol": "",
 "priced": 12,
 "v": "6110787b01",
-"pv": "970c40761d",
+"pv": "db725f9594",
 "months": [
 "2026-12"
 ],
@@ -14731,7 +14731,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/bw6/symbol",
 "priced": 128,
 "v": "560e97d5b9",
-"pv": "dbe02c3c57",
+"pv": "7622ecb22d",
 "months": [
 "2026-12"
 ],
@@ -14752,7 +14752,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/dv1/symbol",
 "priced": 21,
 "v": "dc01421f3c",
-"pv": "256aeb6275",
+"pv": "d3e208add1",
 "months": [
 "2026-12"
 ],
@@ -14773,7 +14773,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/bw7/symbol",
 "priced": 153,
 "v": "f4024eaf95",
-"pv": "5dc9b15c9e",
+"pv": "eeae97cd54",
 "months": [
 "2026-12"
 ],
@@ -14794,7 +14794,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/bw8/symbol",
 "priced": 138,
 "v": "6ef67b084e",
-"pv": "76dfd5956b",
+"pv": "b3bb778c90",
 "months": [
 "2026-12"
 ],
@@ -14814,7 +14814,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/bw9/symbol",
 "priced": 122,
 "v": "8d14483df8",
-"pv": "84166a9bf9",
+"pv": "4739575ce3",
 "months": [
 "2026-12"
 ],
@@ -14835,7 +14835,7 @@
 "symbol": "https://assets.tcgdex.net/univ/bw/bw10/symbol",
 "priced": 105,
 "v": "161f4198ee",
-"pv": "375f07cacb",
+"pv": "0a49d960cc",
 "months": [
 "2026-12"
 ],
@@ -14856,7 +14856,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xyp/symbol",
 "priced": 0,
 "v": "c0c6bd36ad",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "XY Black Star Promos",
 "abbr": "XYP",
@@ -14875,7 +14875,7 @@
 "symbol": "",
 "priced": 12,
 "v": "afd0af6ed7",
-"pv": "77e028780d",
+"pv": "d6f4959300",
 "months": [
 "2026-12"
 ]
@@ -14893,7 +14893,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy0/symbol",
 "priced": 0,
 "v": "5db94d0682",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Kalos Starter Set",
 "abbr": "KSS",
@@ -14912,7 +14912,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy1/symbol",
 "priced": 0,
 "v": "4a1410eb3b",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "abbr": "XY"
 },
@@ -14929,7 +14929,7 @@
 "symbol": "",
 "priced": 0,
 "v": "80b4619d87",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Yellow A Alternate"
 },
@@ -14946,7 +14946,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-n/symbol",
 "priced": 0,
 "v": "35ce1b7123",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "XY trainer Kit (Noivern)",
 "abbr": "TK6N",
@@ -14965,7 +14965,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-sy/symbol",
 "priced": 0,
 "v": "cc6a55c03f",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "XY trainer Kit (Sylveon)",
 "abbr": "TK6S",
@@ -14984,7 +14984,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy2/symbol",
 "priced": 0,
 "v": "693cafcd3c",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Flashfire",
 "abbr": "FLF",
@@ -15003,7 +15003,7 @@
 "symbol": "",
 "priced": 12,
 "v": "7ac75a5632",
-"pv": "3c372782f6",
+"pv": "4683427fb5",
 "months": [
 "2026-12"
 ],
@@ -15024,7 +15024,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy3/symbol",
 "priced": 0,
 "v": "dbe9970689",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Furious Fists",
 "abbr": "FFI",
@@ -15043,7 +15043,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-b/symbol",
 "priced": 0,
 "v": "59ef71addb",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "XY trainer Kit (Bisharp)",
 "abbr": "TK7A",
@@ -15062,7 +15062,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-w/symbol",
 "priced": 0,
 "v": "a51cc68067",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "XY trainer Kit (Wigglytuff)",
 "abbr": "TK7B",
@@ -15081,7 +15081,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy4/symbol",
 "priced": 0,
 "v": "0fb56d8530",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Phantom Forces",
 "abbr": "PHF",
@@ -15100,7 +15100,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy5/symbol",
 "priced": 0,
 "v": "378b4fb5bc",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Primal Clash",
 "abbr": "PRC",
@@ -15119,7 +15119,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/dc1/symbol",
 "priced": 0,
 "v": "50d23bac18",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Double Crisis",
 "abbr": "DCR",
@@ -15138,7 +15138,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-latia/symbol",
 "priced": 0,
 "v": "ec99047f21",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "XY trainer Kit (Latias)",
 "abbr": "TK8A",
@@ -15157,7 +15157,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-latio/symbol",
 "priced": 0,
 "v": "4fb660cd88",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "XY trainer Kit (Latios)",
 "abbr": "TK8O",
@@ -15176,7 +15176,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy6/symbol",
 "priced": 0,
 "v": "5ce090407d",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Roaring Skies",
 "abbr": "ROS",
@@ -15195,7 +15195,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy7/symbol",
 "priced": 0,
 "v": "c405986d55",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Ancient Origins",
 "abbr": "AOR",
@@ -15214,7 +15214,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy8/symbol",
 "priced": 0,
 "v": "abc49167e8",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "BREAKthrough",
 "abbr": "BKT",
@@ -15233,7 +15233,7 @@
 "symbol": "",
 "priced": 12,
 "v": "9f4d066ff1",
-"pv": "aaa6a87b33",
+"pv": "93435e7458",
 "months": [
 "2026-12"
 ],
@@ -15254,7 +15254,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy9/symbol",
 "priced": 0,
 "v": "fe2507dbed",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "BREAKpoint",
 "abbr": "BKP",
@@ -15273,7 +15273,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/g1/symbol",
 "priced": 0,
 "v": "69f961b9d4",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Generations",
 "abbr": "GEN"
@@ -15291,7 +15291,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-p/symbol",
 "priced": 0,
 "v": "d417d3b068",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "XY trainer Kit (Pikachu Libre)",
 "abbr": "TK9P",
@@ -15310,7 +15310,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-su/symbol",
 "priced": 0,
 "v": "e8d77e7eb7",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "XY trainer Kit (Suicune)",
 "abbr": "TK9S",
@@ -15329,7 +15329,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy10/symbol",
 "priced": 0,
 "v": "f507d41ca1",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Fates Collide",
 "abbr": "FCO",
@@ -15348,7 +15348,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy11/symbol",
 "priced": 0,
 "v": "47d905b085",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Steam Siege",
 "abbr": "STS",
@@ -15367,7 +15367,7 @@
 "symbol": "",
 "priced": 12,
 "v": "4fe57ede21",
-"pv": "56ef11b801",
+"pv": "5cc65cad9b",
 "months": [
 "2026-12"
 ],
@@ -15388,7 +15388,7 @@
 "symbol": "https://assets.tcgdex.net/univ/xy/xy12/symbol",
 "priced": 83,
 "v": "1cc3d26543",
-"pv": "230d573cf6",
+"pv": "b2a6a7d433",
 "months": [
 "2026-12"
 ],
@@ -15408,7 +15408,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm1/symbol",
 "priced": 0,
 "v": "8bec9488fa",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Sun & Moon",
 "abbr": "SUM",
@@ -15427,7 +15427,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/smp/symbol",
 "priced": 248,
 "v": "46aa6458b5",
-"pv": "f31e87738e",
+"pv": "14f9f625d3",
 "months": [
 "2026-12"
 ],
@@ -15448,7 +15448,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-sm-l/symbol",
 "priced": 18,
 "v": "605fdbe400",
-"pv": "c1fe0ab9a4",
+"pv": "9682e62a76",
 "months": [
 "2026-12"
 ],
@@ -15469,7 +15469,7 @@
 "symbol": "https://assets.tcgdex.net/univ/tk/tk-sm-r/symbol",
 "priced": 19,
 "v": "1aa45a58f8",
-"pv": "a363a95166",
+"pv": "2ef74433f4",
 "months": [
 "2026-12"
 ],
@@ -15490,7 +15490,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm2/symbol",
 "priced": 0,
 "v": "b00c6f6b7a",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Guardians Rising",
 "abbr": "GRI",
@@ -15509,7 +15509,7 @@
 "symbol": "",
 "priced": 12,
 "v": "d988c50a35",
-"pv": "5120acf364",
+"pv": "6cc833abd5",
 "months": [
 "2026-12"
 ],
@@ -15530,7 +15530,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm3/symbol",
 "priced": 169,
 "v": "9f5ba24cc2",
-"pv": "d1caae1eec",
+"pv": "2de74d83b0",
 "months": [
 "2026-12"
 ],
@@ -15551,7 +15551,7 @@
 "symbol": "",
 "priced": 0,
 "v": "0c99a294e5",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Shining Legends",
 "abbr": "SLG",
@@ -15570,7 +15570,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm4/symbol",
 "priced": 0,
 "v": "a613f1ac03",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Crimson Invasion",
 "abbr": "CIN",
@@ -15589,7 +15589,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm5/symbol",
 "priced": 0,
 "v": "401a1c7ad0",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Ultra Prism",
 "abbr": "UPR"
@@ -15607,7 +15607,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm6/symbol",
 "priced": 1,
 "v": "c251ea9958",
-"pv": "989857f7ff",
+"pv": "d51a488fcc",
 "months": [
 "2026-12"
 ],
@@ -15628,7 +15628,7 @@
 "symbol": "",
 "priced": 40,
 "v": "163afcc172",
-"pv": "84ffc8630b",
+"pv": "51765d79ad",
 "months": [
 "2026-12"
 ]
@@ -15646,7 +15646,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm7/symbol",
 "priced": 0,
 "v": "984963c0d2",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Celestial Storm",
 "abbr": "CES",
@@ -15665,7 +15665,7 @@
 "symbol": "",
 "priced": 0,
 "v": "b932017a68",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Dragon Majesty",
 "abbr": "DRM",
@@ -15684,7 +15684,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm8/symbol",
 "priced": 0,
 "v": "877073f12f",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Lost Thunder",
 "abbr": "LOT",
@@ -15703,7 +15703,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm9/symbol",
 "priced": 1,
 "v": "b6708e6573",
-"pv": "ff96a127ff",
+"pv": "f24a39641f",
 "months": [
 "2026-12"
 ],
@@ -15724,7 +15724,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/det1/symbol",
 "priced": 0,
 "v": "ee270f9cf3",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Detective Pikachu",
 "abbr": "DET",
@@ -15743,7 +15743,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm10/symbol",
 "priced": 1,
 "v": "78f70bf0b3",
-"pv": "3e0bbe85e0",
+"pv": "bab0f753c5",
 "months": [
 "2026-12"
 ],
@@ -15764,7 +15764,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm11/symbol",
 "priced": 2,
 "v": "cba13f9db8",
-"pv": "de2731222d",
+"pv": "679d3185b6",
 "months": [
 "2026-12"
 ],
@@ -15785,7 +15785,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm115/symbol",
 "priced": 0,
 "v": "b83fe6192b",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Hidden Fates",
 "abbr": "HIF",
@@ -15804,7 +15804,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sma/symbol",
 "priced": 0,
 "v": "113a084c57",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Hidden Fates Shiny Vault"
 },
@@ -15821,7 +15821,7 @@
 "symbol": "",
 "priced": 41,
 "v": "d7e47b5bf4",
-"pv": "01620070e4",
+"pv": "4fccad73e5",
 "months": [
 "2026-12"
 ]
@@ -15839,7 +15839,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sm/sm12/symbol",
 "priced": 0,
 "v": "bf54d1d782",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Cosmic Eclipse",
 "abbr": "CEC",
@@ -15858,7 +15858,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swshp/symbol",
 "priced": 301,
 "v": "39be887eef",
-"pv": "2da5680834",
+"pv": "9ebe087bfd",
 "months": [
 "2026-12"
 ],
@@ -15877,7 +15877,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh1/symbol",
 "priced": 0,
 "v": "100df5779c",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Sword & Shield",
 "abbr": "SSH",
@@ -15896,7 +15896,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh2/symbol",
 "priced": 209,
 "v": "c3675b4e04",
-"pv": "a9a4cfc79f",
+"pv": "626537d5d7",
 "months": [
 "2026-12"
 ],
@@ -15917,7 +15917,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh3/symbol",
 "priced": 201,
 "v": "28c920d2a9",
-"pv": "eb9b214f71",
+"pv": "5d7fb25a21",
 "months": [
 "2026-12"
 ],
@@ -15938,7 +15938,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh3.5/symbol",
 "priced": 0,
 "v": "bad7291353",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Champion's Path",
 "abbr": "CPA",
@@ -15957,7 +15957,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh4/symbol",
 "priced": 203,
 "v": "3bb86db22b",
-"pv": "72e9dc4a7e",
+"pv": "e38bbb098e",
 "months": [
 "2026-12"
 ],
@@ -15978,7 +15978,7 @@
 "symbol": "https://assets.tcgdex.net/univ/mc/2021swsh/symbol",
 "priced": 25,
 "v": "97de0b495e",
-"pv": "5674405eac",
+"pv": "0715406ae0",
 "months": [
 "2026-12"
 ],
@@ -15999,7 +15999,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh4.5/symbol",
 "priced": 73,
 "v": "00c5e21e43",
-"pv": "3bc541b56f",
+"pv": "83a83a85eb",
 "months": [
 "2026-12"
 ],
@@ -16020,7 +16020,7 @@
 "symbol": "",
 "priced": 122,
 "v": "ae7e41e538",
-"pv": "44f861e4af",
+"pv": "b7030d9f1c",
 "months": [
 "2026-12"
 ],
@@ -16040,7 +16040,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh5/symbol",
 "priced": 183,
 "v": "2c3d4945be",
-"pv": "9efc80f624",
+"pv": "84839fce8b",
 "months": [
 "2026-12"
 ],
@@ -16061,7 +16061,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh6/symbol",
 "priced": 233,
 "v": "884da035bf",
-"pv": "033e0cef63",
+"pv": "b59ff9e388",
 "months": [
 "2026-12"
 ],
@@ -16082,7 +16082,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh7/symbol",
 "priced": 237,
 "v": "2e739bb4f9",
-"pv": "3066982368",
+"pv": "52a6f04ee3",
 "months": [
 "2026-12"
 ],
@@ -16103,7 +16103,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/cel25/symbol",
 "priced": 25,
 "v": "98ff5928de",
-"pv": "6cbc3c32f7",
+"pv": "c0fe25dcb3",
 "months": [
 "2026-12"
 ],
@@ -16123,7 +16123,7 @@
 "symbol": "",
 "priced": 25,
 "v": "3dec405e8f",
-"pv": "ad9818402f",
+"pv": "81a105bbd4",
 "months": [
 "2026-12"
 ],
@@ -16143,7 +16143,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh8/symbol",
 "priced": 284,
 "v": "fb01718dc1",
-"pv": "9b04b12664",
+"pv": "65e8d86830",
 "months": [
 "2026-12"
 ],
@@ -16164,7 +16164,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh9/symbol",
 "priced": 186,
 "v": "0074b2f4ba",
-"pv": "df9c68ca26",
+"pv": "2b4aa9da08",
 "months": [
 "2026-12"
 ],
@@ -16185,7 +16185,7 @@
 "symbol": "",
 "priced": 30,
 "v": "67734d63bb",
-"pv": "7a0d60615b",
+"pv": "3f0b8c9700",
 "months": [
 "2026-12"
 ],
@@ -16206,7 +16206,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh10/symbol",
 "priced": 216,
 "v": "e3fba8d34d",
-"pv": "ec05dc6d6c",
+"pv": "9a7feb86b6",
 "months": [
 "2026-12"
 ],
@@ -16226,7 +16226,7 @@
 "symbol": "",
 "priced": 30,
 "v": "8abb14485f",
-"pv": "3156830c5d",
+"pv": "c293b22b4e",
 "months": [
 "2026-12"
 ],
@@ -16246,7 +16246,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh10.5/symbol",
 "priced": 88,
 "v": "7c36847ec9",
-"pv": "611df91c85",
+"pv": "f8f49461fc",
 "months": [
 "2026-12"
 ],
@@ -16265,7 +16265,7 @@
 "symbol": "",
 "priced": 15,
 "v": "ff321d67a1",
-"pv": "e905359cc6",
+"pv": "f1e5e4e5ba",
 "months": [
 "2026-12"
 ],
@@ -16286,7 +16286,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh11/symbol",
 "priced": 217,
 "v": "75d89d45e4",
-"pv": "c448693ed5",
+"pv": "893d41e6ff",
 "months": [
 "2026-12"
 ],
@@ -16307,7 +16307,7 @@
 "symbol": "",
 "priced": 30,
 "v": "9dc112a117",
-"pv": "c663a09d04",
+"pv": "28242d10ff",
 "months": [
 "2026-12"
 ],
@@ -16327,7 +16327,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh12/symbol",
 "priced": 215,
 "v": "5c8c6227e0",
-"pv": "7a609e6b73",
+"pv": "d5e59c7493",
 "months": [
 "2026-12"
 ],
@@ -16348,7 +16348,7 @@
 "symbol": "",
 "priced": 30,
 "v": "8ad4758474",
-"pv": "78895eb94a",
+"pv": "43c3afe16d",
 "months": [
 "2026-12"
 ],
@@ -16368,7 +16368,7 @@
 "symbol": "https://assets.tcgdex.net/univ/swsh/swsh12.5/symbol",
 "priced": 160,
 "v": "5203ec9c86",
-"pv": "168ecdf09b",
+"pv": "efb769a164",
 "months": [
 "2026-12"
 ],
@@ -16389,7 +16389,7 @@
 "symbol": "",
 "priced": 70,
 "v": "a9829f1974",
-"pv": "e5a6fa7afd",
+"pv": "8435f0ebf2",
 "months": [
 "2026-12"
 ],
@@ -16409,7 +16409,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv01/symbol",
 "priced": 0,
 "v": "e8b092b05d",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": [],
 "nameEn": "Scarlet & Violet",
 "abbr": "SVI",
@@ -16428,7 +16428,7 @@
 "symbol": "",
 "priced": 24,
 "v": "021d542dfa",
-"pv": "ffc4fd9a77",
+"pv": "6923dbddb3",
 "months": [
 "2026-12"
 ],
@@ -16448,7 +16448,7 @@
 "symbol": "",
 "priced": 220,
 "v": "5995424f1f",
-"pv": "05df159b94",
+"pv": "5a70374ea4",
 "months": [
 "2026-12"
 ],
@@ -16467,7 +16467,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv02/symbol",
 "priced": 279,
 "v": "80ee719f4b",
-"pv": "bcef2cac80",
+"pv": "5367adcff5",
 "months": [
 "2026-12"
 ],
@@ -16488,7 +16488,7 @@
 "symbol": "",
 "priced": 15,
 "v": "bdbefab770",
-"pv": "2befac6fa1",
+"pv": "a7e4f4538f",
 "months": [
 "2026-12"
 ],
@@ -16509,7 +16509,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv03/symbol",
 "priced": 230,
 "v": "9f1f7904bc",
-"pv": "5b7fa95e52",
+"pv": "1b37a9cf68",
 "months": [
 "2026-12"
 ],
@@ -16530,7 +16530,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv03.5/symbol",
 "priced": 207,
 "v": "f0f8799c0d",
-"pv": "402e066948",
+"pv": "8d2d60b5e7",
 "months": [
 "2026-12"
 ],
@@ -16550,7 +16550,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv04/symbol",
 "priced": 266,
 "v": "ce0155de1c",
-"pv": "96dd14abba",
+"pv": "a892af7ed3",
 "months": [
 "2026-12"
 ],
@@ -16571,7 +16571,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv04.5/symbol",
 "priced": 245,
 "v": "40dc94841d",
-"pv": "2c621fbe8c",
+"pv": "f6d542a7e2",
 "months": [
 "2026-12"
 ],
@@ -16592,7 +16592,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv05/symbol",
 "priced": 218,
 "v": "0bbfc2bb6a",
-"pv": "9a416edc06",
+"pv": "7a8c82c894",
 "months": [
 "2026-12"
 ],
@@ -16613,7 +16613,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv06/symbol",
 "priced": 226,
 "v": "0a464bd0d5",
-"pv": "ae6d820d62",
+"pv": "e6ae39942e",
 "months": [
 "2026-12"
 ],
@@ -16634,7 +16634,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv06.5/symbol",
 "priced": 99,
 "v": "fe2888a503",
-"pv": "79079a2b29",
+"pv": "d92a4e38d3",
 "months": [
 "2026-12"
 ],
@@ -16655,7 +16655,7 @@
 "symbol": "",
 "priced": 175,
 "v": "c9f5c504f4",
-"pv": "8d46d38380",
+"pv": "faf12fc238",
 "months": [
 "2026-12"
 ],
@@ -16675,7 +16675,7 @@
 "symbol": "",
 "priced": 252,
 "v": "ff06ea33a0",
-"pv": "08aaf999d0",
+"pv": "9979c66681",
 "months": [
 "2026-12"
 ],
@@ -16696,7 +16696,7 @@
 "symbol": "",
 "priced": 15,
 "v": "5164a8f6b2",
-"pv": "5fa1423ef1",
+"pv": "8b651ce10f",
 "months": [
 "2026-12"
 ],
@@ -16717,7 +16717,7 @@
 "symbol": "",
 "priced": 180,
 "v": "4d786f57ee",
-"pv": "4f16c8cb85",
+"pv": "bd5824ec9b",
 "months": [
 "2026-12"
 ],
@@ -16737,7 +16737,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv09/symbol",
 "priced": 190,
 "v": "5dbba7aea0",
-"pv": "2e86279c69",
+"pv": "3da62f455b",
 "months": [
 "2026-12"
 ],
@@ -16757,7 +16757,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv10/symbol",
 "priced": 244,
 "v": "a03c2ff719",
-"pv": "ee0b3f1808",
+"pv": "843c57851f",
 "months": [
 "2026-12"
 ],
@@ -16778,7 +16778,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5b/symbol",
 "priced": 172,
 "v": "6c0ad535c5",
-"pv": "5fa33a57e2",
+"pv": "77c7061ce7",
 "months": [
 "2026-12"
 ],
@@ -16798,7 +16798,7 @@
 "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5w/symbol",
 "priced": 173,
 "v": "3eeef261c9",
-"pv": "d9ce3b546a",
+"pv": "d56bd8fd26",
 "months": [
 "2026-12"
 ],
@@ -16818,7 +16818,7 @@
 "symbol": "",
 "priced": 16,
 "v": "1cfa34e4c5",
-"pv": "af095d8366",
+"pv": "36e91cac57",
 "months": [
 "2026-12"
 ],
@@ -16838,7 +16838,7 @@
 "symbol": "https://assets.tcgdex.net/univ/me/me01/symbol",
 "priced": 188,
 "v": "e4ba1feafb",
-"pv": "580e1981cf",
+"pv": "03f78cd53a",
 "months": [
 "2026-12"
 ],
@@ -16858,7 +16858,7 @@
 "symbol": "",
 "priced": 108,
 "v": "c004312e06",
-"pv": "083f03ec3e",
+"pv": "5e2cb82455",
 "months": [
 "2026-12"
 ],
@@ -16877,7 +16877,7 @@
 "symbol": "",
 "priced": 130,
 "v": "db00e6716d",
-"pv": "2c108a4503",
+"pv": "b734a722ca",
 "months": [
 "2026-12"
 ],
@@ -16897,7 +16897,7 @@
 "symbol": "https://assets.tcgdex.net/univ/me/me02.5/symbol",
 "priced": 295,
 "v": "071a7952e2",
-"pv": "35c2e744e7",
+"pv": "4fd4a73af0",
 "months": [
 "2026-12"
 ],
@@ -16918,7 +16918,7 @@
 "symbol": "https://assets.tcgdex.net/univ/me/me03/symbol",
 "priced": 124,
 "v": "bc12b28f63",
-"pv": "f6165cb385",
+"pv": "b3e5648095",
 "months": [
 "2026-12"
 ],
@@ -16939,7 +16939,7 @@
 "symbol": "https://assets.tcgdex.net/univ/me/me04/symbol",
 "priced": 122,
 "v": "bd51ace4a8",
-"pv": "673ceb197b",
+"pv": "acbd8a8db2",
 "months": [
 "2026-12"
 ],
@@ -16959,7 +16959,7 @@
 "symbol": "https://assets.tcgdex.net/univ/me/me05/symbol",
 "priced": 120,
 "v": "e0ee3d7405",
-"pv": "03e8ddf20f",
+"pv": "4e17c1989e",
 "months": [
 "2026-12"
 ],
@@ -16979,7 +16979,7 @@
 "symbol": "",
 "priced": 161,
 "v": "5583ef114f",
-"pv": "9a711297dd",
+"pv": "1a4316e809",
 "months": [
 "2026-12"
 ],
@@ -16999,7 +16999,7 @@
 "symbol": "",
 "priced": 30,
 "v": "4117d0f695",
-"pv": "f00e768311",
+"pv": "1419ce21d3",
 "months": [
 "2026-12"
 ],
@@ -17019,7 +17019,7 @@
 "symbol": "",
 "priced": 15,
 "v": "98a13a47fd",
-"pv": "ab924621c4",
+"pv": "7c2e3219b7",
 "months": [
 "2026-12"
 ]
@@ -17037,7 +17037,7 @@
 "symbol": "",
 "priced": 141,
 "v": "bde7a8d730",
-"pv": "656c29e7b5",
+"pv": "0eaad80fbf",
 "months": [
 "2026-12"
 ],
@@ -17057,7 +17057,7 @@
 "symbol": "",
 "priced": 295,
 "v": "542315c4ea",
-"pv": "22030aea94",
+"pv": "b4dc3552d1",
 "months": [
 "2026-12"
 ],
@@ -17076,7 +17076,7 @@
 "symbol": "",
 "priced": 24,
 "v": "d5f783792d",
-"pv": "2bdf5ef181",
+"pv": "4c949341f4",
 "months": [
 "2026-12"
 ],
@@ -17095,7 +17095,7 @@
 "symbol": "",
 "priced": 234,
 "v": "ae443a5a6a",
-"pv": "f419cc3e19",
+"pv": "f99df7735c",
 "months": [
 "2026-12"
 ],
@@ -17114,7 +17114,7 @@
 "symbol": "",
 "priced": 225,
 "v": "06639b03ee",
-"pv": "292f991f95",
+"pv": "866e102e43",
 "months": [
 "2026-12"
 ],
@@ -17133,7 +17133,7 @@
 "symbol": "",
 "priced": 172,
 "v": "4b4143285e",
-"pv": "3d50821175",
+"pv": "ee5dee18b2",
 "months": [
 "2026-12"
 ]
@@ -17151,7 +17151,7 @@
 "symbol": "",
 "priced": 182,
 "v": "8709278b72",
-"pv": "14155a8a40",
+"pv": "382eb159a0",
 "months": [
 "2026-12"
 ]
@@ -17169,7 +17169,7 @@
 "symbol": "",
 "priced": 248,
 "v": "8a8bf5f108",
-"pv": "de5f8f1119",
+"pv": "0eb3e4127d",
 "months": [
 "2026-12"
 ],
@@ -17188,7 +17188,7 @@
 "symbol": "",
 "priced": 262,
 "v": "dd188444fb",
-"pv": "6a45ecc5d6",
+"pv": "98cd74d09e",
 "months": [
 "2026-12"
 ],
@@ -17207,7 +17207,7 @@
 "symbol": "",
 "priced": 257,
 "v": "0c1f68bd1e",
-"pv": "fd6792ede7",
+"pv": "e174d87574",
 "months": [
 "2026-12"
 ],
@@ -17226,7 +17226,7 @@
 "symbol": "",
 "priced": 262,
 "v": "b2cf9621f9",
-"pv": "d9969ae68a",
+"pv": "0a0f334e70",
 "months": [
 "2026-12"
 ],
@@ -17245,7 +17245,7 @@
 "symbol": "",
 "priced": 264,
 "v": "1cd4fa92bc",
-"pv": "0c9985739a",
+"pv": "f416cd6442",
 "months": [
 "2026-12"
 ],
@@ -17264,7 +17264,7 @@
 "symbol": "",
 "priced": 264,
 "v": "e844c113de",
-"pv": "62bdf61549",
+"pv": "7c00bb3e7f",
 "months": [
 "2026-12"
 ],
@@ -17283,7 +17283,7 @@
 "symbol": "",
 "priced": 264,
 "v": "640cd4e030",
-"pv": "fc8feb6e34",
+"pv": "0bdaff01d0",
 "months": [
 "2026-12"
 ],
@@ -17302,7 +17302,7 @@
 "symbol": "",
 "priced": 264,
 "v": "9cdd74f9d9",
-"pv": "eaac197f08",
+"pv": "5901d9046f",
 "months": [
 "2026-12"
 ],
@@ -17321,7 +17321,7 @@
 "symbol": "",
 "priced": 272,
 "v": "1654d2396f",
-"pv": "0fab73086e",
+"pv": "eb34e2337c",
 "months": [
 "2026-12"
 ],
@@ -17340,7 +17340,7 @@
 "symbol": "",
 "priced": 0,
 "v": "132e66ea39",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": []
 },
 {
@@ -17356,7 +17356,7 @@
 "symbol": "",
 "priced": 0,
 "v": "14abe873f9",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": []
 },
 {
@@ -17372,7 +17372,7 @@
 "symbol": "",
 "priced": 0,
 "v": "4e197a18d6",
-"pv": "1a9de303ba",
+"pv": "0123cf7dd1",
 "months": []
 },
 {
@@ -17388,7 +17388,7 @@
 "symbol": "",
 "priced": 361,
 "v": "0a56d380ed",
-"pv": "341396f900",
+"pv": "5cfd9a8204",
 "months": [
 "2026-12"
 ]
@@ -17406,7 +17406,7 @@
 "symbol": "",
 "priced": 32,
 "v": "9a13666816",
-"pv": "1427c4a5d0",
+"pv": "c8c054aead",
 "months": [
 "2026-12"
 ]
@@ -17424,7 +17424,7 @@
 "symbol": "",
 "priced": 319,
 "v": "a85579c348",
-"pv": "5b35c13957",
+"pv": "30bea53522",
 "months": [
 "2026-12"
 ]
@@ -17442,7 +17442,7 @@
 "symbol": "",
 "priced": 30,
 "v": "b05d7bf6d6",
-"pv": "7a720e3a3c",
+"pv": "1f123ea162",
 "months": [
 "2026-12"
 ]
@@ -17460,7 +17460,7 @@
 "symbol": "",
 "priced": 246,
 "v": "44599159fd",
-"pv": "3cdf53b9a2",
+"pv": "03d967a5bc",
 "months": [
 "2026-12"
 ]
@@ -17478,7 +17478,7 @@
 "symbol": "",
 "priced": 20,
 "v": "1cce6cd1ef",
-"pv": "99bcafcd1f",
+"pv": "b6232bc584",
 "months": [
 "2026-12"
 ]
@@ -17496,7 +17496,7 @@
 "symbol": "",
 "priced": 299,
 "v": "683ff6b1e6",
-"pv": "f1e2af8e14",
+"pv": "30770111e2",
 "months": [
 "2026-12"
 ]
@@ -17514,7 +17514,7 @@
 "symbol": "",
 "priced": 252,
 "v": "3ea4e527b4",
-"pv": "79143d2f7b",
+"pv": "6179e0a9b8",
 "months": [
 "2026-12"
 ]
@@ -17532,7 +17532,7 @@
 "symbol": "",
 "priced": 252,
 "v": "a5c9db4be5",
-"pv": "9ed0391c6b",
+"pv": "ef7e5968a5",
 "months": [
 "2026-12"
 ]
@@ -17550,7 +17550,7 @@
 "symbol": "",
 "priced": 12,
 "v": "7bc438ce49",
-"pv": "c2d49755f6",
+"pv": "cc2a660164",
 "months": [
 "2026-12"
 ]
@@ -17568,7 +17568,7 @@
 "symbol": "",
 "priced": 268,
 "v": "6c7649a570",
-"pv": "5fa2427128",
+"pv": "d2f7a6db3c",
 "months": [
 "2026-12"
 ]
@@ -17586,7 +17586,7 @@
 "symbol": "",
 "priced": 205,
 "v": "e6bb088e57",
-"pv": "b7971b7c75",
+"pv": "59ae84d5c2",
 "months": [
 "2026-12"
 ]
@@ -17604,7 +17604,7 @@
 "symbol": "",
 "priced": 208,
 "v": "21811a5d8f",
-"pv": "97aba8c98d",
+"pv": "7c6357cad2",
 "months": [
 "2026-12"
 ]
@@ -17622,7 +17622,7 @@
 "symbol": "",
 "priced": 40,
 "v": "51e08ea249",
-"pv": "824655baef",
+"pv": "f50605b756",
 "months": [
 "2026-12"
 ]
@@ -17640,7 +17640,7 @@
 "symbol": "",
 "priced": 265,
 "v": "902ebae5b1",
-"pv": "829f9b76d5",
+"pv": "e601298d33",
 "months": [
 "2026-12"
 ]
@@ -17658,7 +17658,7 @@
 "symbol": "",
 "priced": 234,
 "v": "0abdc9c954",
-"pv": "e616a093ba",
+"pv": "8bd0461165",
 "months": [
 "2026-12"
 ]
@@ -17676,7 +17676,7 @@
 "symbol": "",
 "priced": 214,
 "v": "5c3fd88247",
-"pv": "b211f000f0",
+"pv": "558afcc8ee",
 "months": [
 "2026-12"
 ]
@@ -17694,7 +17694,7 @@
 "symbol": "",
 "priced": 220,
 "v": "247c276d60",
-"pv": "2405e97921",
+"pv": "2c833a41e3",
 "months": [
 "2026-12"
 ]
@@ -17712,7 +17712,7 @@
 "symbol": "",
 "priced": 30,
 "v": "d3cfe1fcb6",
-"pv": "46e1914c15",
+"pv": "86c65b14d5",
 "months": [
 "2026-12"
 ]
@@ -17730,7 +17730,7 @@
 "symbol": "",
 "priced": 267,
 "v": "fcee9e9d14",
-"pv": "c478aa7f14",
+"pv": "7fb86fe1e8",
 "months": [
 "2026-12"
 ]
@@ -17748,7 +17748,7 @@
 "symbol": "",
 "priced": 218,
 "v": "1e0528495e",
-"pv": "6dfb7a600d",
+"pv": "9f72e1a8cf",
 "months": [
 "2026-12"
 ]
@@ -17766,7 +17766,7 @@
 "symbol": "",
 "priced": 56,
 "v": "14e9e2a3ef",
-"pv": "980e5c5907",
+"pv": "3f897bf089",
 "months": [
 "2026-12"
 ]
@@ -17784,7 +17784,7 @@
 "symbol": "",
 "priced": 220,
 "v": "1cc73028a0",
-"pv": "733cf3861f",
+"pv": "51967a3fe5",
 "months": [
 "2026-12"
 ]
@@ -17802,7 +17802,7 @@
 "symbol": "",
 "priced": 260,
 "v": "6b5b14b846",
-"pv": "e2d8bf8741",
+"pv": "6d8ae5fe38",
 "months": [
 "2026-12"
 ]
@@ -17820,7 +17820,7 @@
 "symbol": "",
 "priced": 194,
 "v": "6cd2e0e712",
-"pv": "ec06de2490",
+"pv": "7df3b19c12",
 "months": [
 "2026-12"
 ]
@@ -17838,7 +17838,7 @@
 "symbol": "",
 "priced": 74,
 "v": "2e6fed1f02",
-"pv": "1fd70419ae",
+"pv": "18fbe2aceb",
 "months": [
 "2026-12"
 ]
@@ -17856,7 +17856,7 @@
 "symbol": "",
 "priced": 196,
 "v": "636fd39d98",
-"pv": "ed1de2eedf",
+"pv": "843748813d",
 "months": [
 "2026-12"
 ]
@@ -17874,7 +17874,7 @@
 "symbol": "",
 "priced": 29,
 "v": "57075805f1",
-"pv": "bf6f6bccc7",
+"pv": "f62fc75236",
 "months": [
 "2026-12"
 ]
@@ -17892,7 +17892,7 @@
 "symbol": "",
 "priced": 234,
 "v": "85ca414fb0",
-"pv": "40b59ee158",
+"pv": "761bf90446",
 "months": [
 "2026-12"
 ]
@@ -17910,7 +17910,7 @@
 "symbol": "",
 "priced": 195,
 "v": "2d40e3ba68",
-"pv": "9055ee6152",
+"pv": "e78a3458e5",
 "months": [
 "2026-12"
 ]
@@ -17928,7 +17928,7 @@
 "symbol": "",
 "priced": 68,
 "v": "9db0423adf",
-"pv": "84f157e45d",
+"pv": "bcb2d5404a",
 "months": [
 "2026-12"
 ]
@@ -17946,7 +17946,7 @@
 "symbol": "",
 "priced": 192,
 "v": "d7e6bc7ff3",
-"pv": "a9ccc82d84",
+"pv": "c6b49bd6e1",
 "months": [
 "2026-12"
 ]
